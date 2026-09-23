@@ -2,7 +2,7 @@
  * Service Worker - Offline Desteği
  */
 
-const CACHE_NAME = 'rutr-v74';
+const CACHE_NAME = 'rutr-v75';
 // Phase 7 runtime revision: phase7-trki-listening-4
 const ASSETS = [
     './',

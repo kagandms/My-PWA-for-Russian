@@ -14,6 +14,7 @@ class FakeElement {
         this.dataset = {};
         this.onclick = null;
         this.onkeydown = null;
+        this.children = [];
         this.classList = {
             values: new Set(),
             add: name => this.classList.values.add(name),
@@ -27,34 +28,40 @@ class FakeElement {
     }
 
     focus() {}
+    appendChild(child) { this.children.push(child); }
+    replaceChildren(...children) { this.children = children; }
 }
 
-function loadProductionMode({ exercises }) {
+function loadProductionMode({ exercises, windowApp = null }) {
     const source = fs.readFileSync(path.join(ROOT, 'js/production-mode.js'), 'utf8');
     const coreSource = fs.readFileSync(path.join(ROOT, 'js/production-core.js'), 'utf8');
     const elements = new Map([
         'productionPrompt', 'productionInput', 'productionSubmit', 'productionFeedback',
         'productionNext', 'productionProgress', 'productionStatus', 'productionHint',
         'productionHintTarget', 'productionExercisePanel', 'productionSummary',
-        'productionSummaryDetails', 'productionRestart', 'productionExit'
+        'productionSummaryDetails', 'productionSummaryRows', 'productionUnassistedRate', 'productionRestart', 'productionExit'
     ].map(id => [id, new FakeElement()]));
     const attempts = [];
     const legacyAnswerCalls = [];
     const notebookEvents = [];
     const exitCalls = [];
+    const application = {
+        shuffleArray: values => [...values],
+        recordAnswer: (...args) => legacyAnswerCalls.push(args),
+        closeMode: () => exitCalls.push('closed')
+    };
     const window = {
-        app: {
-            shuffleArray: values => [...values],
-            recordAnswer: (...args) => legacyAnswerCalls.push(args),
-            closeMode: () => exitCalls.push('closed')
-        },
+        app: windowApp ?? application,
         vocabularyRepository: { getProductionExercises: () => exercises },
         learningProgressStore: { recordAttempt: attempt => attempts.push(attempt) },
         errorNotebookStore: { recordFromTypedRecall: event => notebookEvents.push(event) }
     };
-    const document = { getElementById: id => elements.get(id) || null };
+    const document = {
+        getElementById: id => elements.get(id) || null,
+        createElement: () => new FakeElement()
+    };
     vm.runInNewContext(coreSource, { window, globalThis: window, console }, { filename: 'production-core.js' });
-    vm.runInNewContext(source, { window, globalThis: window, document, console }, { filename: 'production-mode.js' });
+    vm.runInNewContext(source, { window, globalThis: window, document, console, app: application }, { filename: 'production-mode.js' });
     return { mode: new window.ProductionMode(), elements, attempts, legacyAnswerCalls, notebookEvents, exitCalls, window };
 }
 
@@ -226,11 +233,15 @@ test('classifies all outcomes and replaces the final item with a truthful summar
     assert.equal(mode.state, 'summary');
     assert.equal(elements.get('productionExercisePanel').classList.contains('hidden'), true);
     assert.equal(elements.get('productionSummary').classList.contains('hidden'), false);
-    assert.match(elements.get('productionSummaryDetails').textContent, /1 \/ 5 — 20%/u);
-    assert.match(elements.get('productionSummaryDetails').textContent, /İpucusuz hedef kullanım oranı/u);
-    assert.match(elements.get('productionSummaryDetails').textContent, /Hedef ipucusuz kullanıldı: 1 \/ 5 — 20%/u);
-    assert.match(elements.get('productionSummaryDetails').textContent, /Ek inceleme gerekli: 1 \/ 5 — 20%/u);
-    assert.doesNotMatch(elements.get('productionSummaryDetails').textContent, /doğruluk|accuracy|grammar score/iu);
+    assert.equal(elements.get('productionUnassistedRate').textContent, '1 / 5 — 20%');
+    assert.deepEqual(elements.get('productionSummaryRows').children.map(row => row.textContent), [
+        'Hedef ipucusuz kullanıldı: 1 / 5 — 20%',
+        'Hedef ipucuyla kullanıldı: 1 / 5 — 20%',
+        'Hedef bulunamadı: 1 / 5 — 20%',
+        'Boş / geçildi: 1 / 5 — 20%',
+        'Ek inceleme gerekli: 1 / 5 — 20%'
+    ]);
+    assert.doesNotMatch(elements.get('productionSummaryRows').children.map(row => row.textContent).join(' '), /doğruluk|accuracy|grammar score/iu);
     assert.equal(attempts.length, 5);
     assert.equal(attempts.reduce((sum, attempt) => sum + (attempt.hint_used ? 1 : 0), 0), 1);
     assert.equal(mode.outcomes.length, 5);
@@ -266,5 +277,13 @@ test('summary exit delegates to the normal app mode close path', () => {
     elements.get('productionExit').onclick();
 
     assert.equal(mode.state, 'exited');
+    assert.deepEqual(exitCalls, ['closed']);
+});
+
+test('summary exit skips the window.app DOM-name collision and uses the application instance', () => {
+    const { mode, exitCalls } = loadProductionMode({ exercises: [], windowApp: { nodeType: 1, closeMode: undefined } });
+
+    mode.exit();
+
     assert.deepEqual(exitCalls, ['closed']);
 });

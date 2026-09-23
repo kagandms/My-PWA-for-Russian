@@ -56,47 +56,32 @@
         return 'error';
     }
 
-    function applyTokenAlignment(operations, tokenStates, tokenOffset, options) {
-        let tokenIndex = tokenOffset;
-        let lastAlignedIndex = -1;
-        operations.forEach((operation) => {
-            if (operation.type === 'extra') return;
-            if (operation.type === 'match') {
-                tokenStates[tokenIndex] = options.matchState;
-                lastAlignedIndex = tokenIndex;
-            }
-            if (['missing', 'substitution'].includes(operation.type) && options.markUnmatched) {
-                tokenStates[tokenIndex] = 'unmatched';
-            }
-            if (operation.type === 'substitution') lastAlignedIndex = tokenIndex;
-            tokenIndex += 1;
-        });
-        return lastAlignedIndex;
-    }
-
     function buildTokenStates(expectedText, finalTranscript, partialTranscript, isFinal) {
         const expectedTokens = root.SpeakingCore.tokenizeTranscript(expectedText);
         const tokenStates = expectedTokens.map(() => 'pending');
         const finalTokens = root.SpeakingCore.tokenizeTranscript(finalTranscript);
-        let lastAlignedIndex = -1;
-        if (finalTokens.length) {
-            const alignment = root.SpeakingCore.alignTranscript(expectedText, finalTranscript);
-            lastAlignedIndex = applyTokenAlignment(alignment.operations, tokenStates, 0, {
-                matchState: 'confirmed_final',
-                markUnmatched: isFinal
-            });
-        }
-        if (isFinal) return tokenStates;
         const partialTokens = root.SpeakingCore.tokenizeTranscript(partialTranscript);
-        if (!partialTokens.length) return tokenStates;
-        const nextTokenIndex = lastAlignedIndex + 1;
-        const remainingText = expectedTokens.slice(nextTokenIndex).join(' ');
-        const alignment = root.SpeakingCore.alignTranscript(remainingText, partialTranscript, {
-            transcriptState: 'partial_only'
+        const transcriptTokens = [...finalTokens, ...partialTokens];
+        const alignment = root.SpeakingCore.alignTranscript(expectedText, transcriptTokens.join(' '), {
+            transcriptState: isFinal ? 'final_result' : 'partial_only'
         });
-        applyTokenAlignment(alignment.operations, tokenStates, nextTokenIndex, {
-            matchState: 'detected_interim',
-            markUnmatched: false
+        let expectedIndex = 0;
+        let transcriptIndex = 0;
+        alignment.operations.forEach((operation) => {
+            if (operation.type === 'extra') {
+                transcriptIndex += 1;
+                return;
+            }
+            if (operation.type === 'match') {
+                tokenStates[expectedIndex] = transcriptIndex < finalTokens.length
+                    ? 'confirmed_final'
+                    : 'detected_interim';
+            }
+            if (isFinal && ['missing', 'substitution'].includes(operation.type)) {
+                tokenStates[expectedIndex] = 'unmatched';
+            }
+            if (operation.type !== 'missing') transcriptIndex += 1;
+            expectedIndex += 1;
         });
         return tokenStates;
     }
@@ -293,14 +278,19 @@
             this.startedAt = getNow(this);
             this.adapterAvailability = { speech: false, recorder: false };
             this.lastStoredEvent = null;
-            this.speechAdapter = this.createSpeechAdapter();
-            this.recorderAdapter = this.createRecorderAdapter();
+            const speechAdapter = this.createSpeechAdapter();
+            const recorderAdapter = this.createRecorderAdapter();
+            this.speechAdapter = speechAdapter;
+            this.recorderAdapter = recorderAdapter;
             this.render();
             const results = await Promise.allSettled([
-                this.speechAdapter.start(),
-                this.recorderAdapter.start()
+                speechAdapter.start(),
+                recorderAdapter.start()
             ]);
-            if (!this.isActiveAttempt(attemptGeneration, attemptId)) return false;
+            if (!this.isActiveAttempt(attemptGeneration, attemptId)) {
+                await this.cancelAdapterPair(speechAdapter, recorderAdapter);
+                return false;
+            }
             this.adapterAvailability = {
                 speech: results[0].status === 'fulfilled',
                 recorder: results[1].status === 'fulfilled'
@@ -313,7 +303,8 @@
                     .filter((result) => result.status === 'rejected')
                     .map((result) => result.reason));
                 this.render();
-                await this.releaseAdapters();
+                await this.cancelAdapterPair(speechAdapter, recorderAdapter);
+                this.adapterAvailability = { speech: false, recorder: false };
                 return false;
             }
             this.state = 'recording';
@@ -559,6 +550,12 @@
             this.speechAdapter?.dispose?.();
             this.recorderAdapter?.release?.();
             this.adapterAvailability = { speech: false, recorder: false };
+        }
+
+        async cancelAdapterPair(speechAdapter, recorderAdapter) {
+            speechAdapter?.dispose?.();
+            await Promise.allSettled([Promise.resolve(recorderAdapter?.cancel?.())]);
+            recorderAdapter?.release?.();
         }
 
         dispose() {

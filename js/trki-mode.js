@@ -26,6 +26,8 @@
             this.queue = [];
             this.session = null;
             this.mode = 'study';
+            this.selectedSection = 'all';
+            this.pendingSessionChoice = null;
             this.selectedOption = null;
             this.hasSubmitted = false;
             this.timerHandle = null;
@@ -33,6 +35,8 @@
         }
 
         init() {
+            this.pendingSessionChoice = null;
+            this.hideSessionChoice();
             this.bindControls();
             this.showStartPanel();
             this.renderTimer();
@@ -48,54 +52,150 @@
             getElement('trkiPause').onclick = () => this.togglePause();
             getElement('trkiRestart').onclick = () => this.reset();
             getElement('trkiWritingInput').oninput = () => this.renderWritingCount();
+            getElement('trkiResumeSession').onclick = () => this.resumePendingSession();
+            getElement('trkiSwitchSession').onclick = () => this.switchPendingSession();
         }
 
         start(mode) {
-            if (this.session?.session_status === 'active' || this.session?.session_status === 'paused') {
-                if (this.mode !== mode) {
-                    this.setStatus(`Devam eden ${this.mode} oturumu var; önce onu tamamlayın.`);
+            const requested = {
+                mode,
+                level: getElement('trkiLevel')?.value || 'B1',
+                section: getElement('trkiSection')?.value || 'all'
+            };
+            const existingSession = this.getExistingSession();
+            if (existingSession) {
+                const existingQueue = existingSession.session_id === this.session?.session_id
+                    ? this.queue
+                    : this.resolveSessionQueue(existingSession);
+                if (existingQueue.length !== existingSession.planned_items.length) {
+                    this.setStatus('Devam eden TRKI oturumu için içerik bulunamadı.');
                     return;
                 }
-                this.startTimerRefresh();
-                this.renderExercise();
-                return;
+                const existingSection = this.getSessionSection(existingSession, existingQueue);
+                const isSameDestination = existingSession.mode === requested.mode
+                    && existingSession.level === requested.level
+                    && existingSection === requested.section;
+                if (!isSameDestination) {
+                    this.showSessionChoice(existingSession, existingQueue, existingSection, requested);
+                    this.syncModeTitle(requested.section);
+                    return;
+                }
+                this.hideSessionChoice();
+                return this.restoreSession(existingSession, existingQueue, existingSection);
             }
-            const persistedSession = this.sessionStore.getActiveSession?.();
-            if (persistedSession) {
-                this.restoreSession(persistedSession);
-                return;
-            }
-            this.mode = mode;
-            const level = getElement('trkiLevel')?.value || 'B1';
-            const section = getElement('trkiSection')?.value || 'all';
-            this.queue = this.buildQueue(level, section, mode);
+            this.pendingSessionChoice = null;
+            this.hideSessionChoice();
+            this.mode = requested.mode;
+            this.selectedSection = requested.section;
+            this.syncModeTitle(requested.section);
+            this.queue = this.buildQueue(requested.level, requested.section, requested.mode);
             if (this.queue.length === 0) {
                 this.setStatus('Bu seçim için doğrulanmış TRKI içeriği yok.');
                 return;
             }
             this.session = this.sessionStore.createSession({
-                mode,
-                level,
-                duration_seconds: mode === 'exam' ? 45 * 60 : 20 * 60,
+                mode: requested.mode,
+                level: requested.level,
+                section: requested.section,
+                duration_seconds: requested.mode === 'exam' ? 45 * 60 : 20 * 60,
                 planned_items: this.queue.map(exercise => ({ exercise_id: exercise.exercise_id }))
             });
             this.startTimerRefresh();
             this.renderExercise();
         }
 
-        restoreSession(session) {
+        getExistingSession() {
+            if (['active', 'paused'].includes(this.session?.session_status)) return this.session;
+            return this.sessionStore.getActiveSession?.() || null;
+        }
+
+        resolveSessionQueue(session) {
             const allExercises = this.repository.getAllExercises();
             const exerciseById = new Map(allExercises.map(exercise => [exercise.exercise_id, exercise]));
-            const queue = session.planned_items.map(item => exerciseById.get(item.exercise_id)).filter(Boolean);
-            if (queue.length !== session.planned_items.length) {
-                this.setStatus('Devam eden TRKI oturumu için içerik bulunamadı.');
-                return;
+            return session.planned_items.map(item => exerciseById.get(item.exercise_id)).filter(Boolean);
+        }
+
+        getSessionSection(session, queue) {
+            if (session.section) return session.section;
+            const sections = [...new Set(queue.map(exercise => exercise.section))];
+            if (sections.every(section => ['grammar', 'lexicon'].includes(section))) return 'objective';
+            return sections.length === 1 ? sections[0] : 'all';
+        }
+
+        showSessionChoice(session, queue, sessionSection, requested) {
+            this.pendingSessionChoice = { session, queue, sessionSection, requested };
+            const sectionName = section => ({
+                objective: 'TRKI Test', reading: 'Reading', writing: 'Writing', all: 'Tümü', grammar: 'Grammar', lexicon: 'Lexicon'
+            }[section] || section);
+            getElement('trkiSessionChoiceMessage').textContent =
+                `Devam eden ${sectionName(sessionSection)} oturumu var. ${sectionName(requested.section)} bölümüne geçmek isterseniz oturum kayıtları korunarak mevcut oturum bırakılır.`;
+            const choice = getElement('trkiSessionChoice');
+            if (choice) {
+                choice.hidden = false;
+                choice.classList.remove('hidden');
             }
-            this.session = session;
-            this.mode = session.mode;
+        }
+
+        resumePendingSession() {
+            const choice = this.pendingSessionChoice;
+            if (!choice) return;
+            this.pendingSessionChoice = null;
+            this.hideSessionChoice();
+            return this.restoreSession(choice.session, choice.queue, choice.sessionSection);
+        }
+
+        switchPendingSession() {
+            const choice = this.pendingSessionChoice;
+            if (!choice) return;
+            const section = getElement('trkiSection')?.value || 'all';
+            const level = getElement('trkiLevel')?.value || 'B1';
+            if (section !== choice.requested.section || level !== choice.requested.level) {
+                this.pendingSessionChoice = null;
+                this.hideSessionChoice();
+                return this.start(choice.requested.mode);
+            }
+            this.sessionStore.abandon(choice.session.session_id);
+            this.disposeTimer();
+            this.session = null;
+            this.queue = [];
+            this.pendingSessionChoice = null;
+            getElement('trkiSection').value = choice.requested.section;
+            getElement('trkiLevel').value = choice.requested.level;
+            this.hideSessionChoice();
+            return this.start(choice.requested.mode);
+        }
+
+        hideSessionChoice() {
+            const choice = getElement('trkiSessionChoice');
+            if (choice) {
+                choice.hidden = true;
+                choice.classList.add('hidden');
+            }
+        }
+
+        restoreSession(session, queue, section = this.getSessionSection(session, queue)) {
+            const restoredSession = session.session_status === 'paused'
+                ? this.sessionStore.resume(session.session_id)
+                : session;
+            this.session = restoredSession;
+            this.mode = restoredSession.mode;
+            this.selectedSection = section;
             this.queue = queue;
+            getElement('trkiSection').value = section;
+            getElement('trkiLevel').value = restoredSession.level;
+            this.syncModeTitle(section);
             this.startTimerRefresh();
             this.renderExercise();
+        }
+
+        syncModeTitle(section) {
+            const title = {
+                reading: 'TRKI · Reading',
+                objective: 'TRKI Test · Grammar / Lexicon',
+                writing: 'TRKI · Writing'
+            }[section] || 'TRKI';
+            const heading = getElement('trkiModeTitle');
+            if (heading) heading.textContent = title;
         }
 
         buildQueue(level, section, mode) {

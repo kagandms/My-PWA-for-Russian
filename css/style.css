@@ -2927,6 +2927,35 @@ body {
     margin: 1rem 0;
 }
 
+.trki-session-choice {
+    display: grid;
+    gap: 0.65rem;
+    margin-block: 1rem;
+    max-width: 42rem;
+}
+
+.production-summary-details {
+    display: grid;
+    gap: 0.8rem;
+}
+
+.production-summary-rate {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.production-summary-rows {
+    display: grid;
+    gap: 0.4rem;
+    margin: 0;
+    padding-inline-start: 1.25rem;
+}
+
+.production-summary-row--review {
+    margin-block-start: 0.35rem;
+}
+
 .trki-controls select {
     min-width: 7rem;
     padding: 0.55rem;

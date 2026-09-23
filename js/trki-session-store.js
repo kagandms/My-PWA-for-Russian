@@ -57,6 +57,7 @@
                 session_id: plan.session_id || this.idFactory(),
                 mode: plan.mode,
                 level: plan.level,
+                section: plan.section || 'all',
                 created_at: this.now(),
                 session_status: 'active',
                 planned_items: cloneValue(plan.planned_items),
@@ -113,6 +114,18 @@
             session.timer = this.timer.complete(session.timer);
             session.session_status = 'completed';
             this.snapshot.active_session_id = null;
+            this.persist();
+            return cloneValue(session);
+        }
+
+        abandon(sessionId = this.snapshot.active_session_id) {
+            const session = this.requireSession(sessionId);
+            if (!['active', 'paused'].includes(session.session_status)) {
+                throw new Error('Only an active or paused TRKI session can be abandoned.');
+            }
+            session.timer = this.timer.complete(session.timer);
+            session.session_status = 'abandoned';
+            if (this.snapshot.active_session_id === sessionId) this.snapshot.active_session_id = null;
             this.persist();
             return cloneValue(session);
         }

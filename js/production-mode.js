@@ -7,6 +7,15 @@
         'needs_review'
     ]);
 
+    function getApplication() {
+        if (typeof root.app?.closeMode === 'function' || typeof root.app?.shuffleArray === 'function') {
+            return root.app;
+        }
+        if (typeof app !== 'undefined'
+            && (typeof app.closeMode === 'function' || typeof app.shuffleArray === 'function')) return app;
+        return null;
+    }
+
     class ProductionMode {
         constructor() {
             this.exercises = [];
@@ -38,7 +47,7 @@
         }
 
         selectExercises(exercises) {
-            const application = root.app || (typeof app !== 'undefined' ? app : null);
+            const application = getApplication();
             const shuffled = application?.shuffleArray ? application.shuffleArray(exercises) : [...exercises];
             const seenIds = new Set();
             return shuffled.filter((exercise) => {
@@ -185,7 +194,14 @@
             this.setVisible('productionStatus', false);
             this.setVisible('productionSummary', true);
             document.getElementById('productionProgress').textContent = `${this.selectedCount}/${this.selectedCount}`;
-            document.getElementById('productionSummaryDetails').textContent = this.buildSummary();
+            const summary = this.buildSummary();
+            document.getElementById('productionUnassistedRate').textContent = summary.unassistedRate;
+            document.getElementById('productionSummaryRows').replaceChildren(...summary.rows.map(({ text, isReview }) => {
+                const row = document.createElement('li');
+                row.textContent = text;
+                if (isReview) row.className = 'production-summary-row--review';
+                return row;
+            }));
             this.state = 'summary';
         }
 
@@ -193,15 +209,19 @@
             const counts = Object.fromEntries(OUTCOME_CATEGORIES.map((category) => [category, 0]));
             this.outcomes.forEach(({ category }) => { counts[category] += 1; });
             const format = (label, count) => `${label}: ${count} / ${this.selectedCount} — ${Math.round((count / this.selectedCount) * 100)}%`;
-            const lines = [
-                format('Hedef ipucusuz kullanıldı', counts.target_detected_unassisted),
-                format('Hedef ipucuyla kullanıldı', counts.target_detected_after_hint),
-                format('Hedef bulunamadı', counts.target_not_detected),
-                format('Boş / geçildi', counts.empty_or_skipped),
-                format('İpucusuz hedef kullanım oranı', counts.target_detected_unassisted)
+            const rows = [
+                { text: format('Hedef ipucusuz kullanıldı', counts.target_detected_unassisted) },
+                { text: format('Hedef ipucuyla kullanıldı', counts.target_detected_after_hint) },
+                { text: format('Hedef bulunamadı', counts.target_not_detected) },
+                { text: format('Boş / geçildi', counts.empty_or_skipped) }
             ];
-            if (counts.needs_review > 0) lines.splice(4, 0, format('Ek inceleme gerekli', counts.needs_review));
-            return lines.join('\n');
+            if (counts.needs_review > 0) {
+                rows.push({ text: format('Ek inceleme gerekli', counts.needs_review), isReview: true });
+            }
+            return {
+                unassistedRate: `${counts.target_detected_unassisted} / ${this.selectedCount} — ${Math.round((counts.target_detected_unassisted / this.selectedCount) * 100)}%`,
+                rows
+            };
         }
 
         restart() {
@@ -210,7 +230,7 @@
 
         exit() {
             this.state = 'exited';
-            const application = root.app || (typeof app !== 'undefined' ? app : null);
+            const application = getApplication();
             application?.closeMode?.();
         }
     }

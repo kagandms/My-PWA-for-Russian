@@ -91,6 +91,8 @@
             && attempt?.skill
             && SKILLS.has(attempt.skill)
             && attempt?.result
+            && !(attempt.skill === 'production'
+                && (attempt.hint_used === true || attempt.mastery_eligible === false))
         );
     }
 

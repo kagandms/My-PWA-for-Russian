@@ -85,3 +85,39 @@ test('renders Error Notebook detail fields and lifecycle actions for active erro
     assert.deepEqual(JSON.parse(JSON.stringify(lifecycleCalls)), [{ error_id: 'error:1', status: 'resolved' }]);
     assert.equal(currentError.status, 'resolved');
 });
+
+test('renders objective evidence stored in the new reference and observation fields', () => {
+    const event = {
+        ...createError(),
+        expected_reference: { answer: 'ev' },
+        user_observation: { answer: 'oda' },
+        evidence: {
+            attempt_id: 'quiz-attempt:1',
+            expected_reference: { answer: 'ev' },
+            user_observation: { answer: 'oda' }
+        }
+    };
+    const { Mode, elements } = loadMode({ getAggregates: () => ({ total_active: 1 }), getErrors: () => [event] });
+
+    new Mode().init();
+
+    const renderedText = elements.get('errorNotebookList').children[0].children.map(child => child.textContent).join(' ');
+    assert.match(renderedText, /Kullanıcı cevabı: oda/u);
+    assert.match(renderedText, /Beklenen: ev/u);
+});
+
+test('renders Listening selected option as the observed answer', () => {
+    const event = {
+        ...createError(),
+        expected_reference: { answer: 'doğru seçenek' },
+        user_observation: { selected_option: 'seçilen seçenek' },
+        evidence: { user_answer: '' }
+    };
+    const { Mode, elements } = loadMode({ getAggregates: () => ({ total_active: 1 }), getErrors: () => [event] });
+
+    new Mode().init();
+
+    const renderedText = elements.get('errorNotebookList').children[0].children.map(child => child.textContent).join(' ');
+    assert.match(renderedText, /Kullanıcı cevabı: seçilen seçenek/u);
+    assert.match(renderedText, /Beklenen: doğru seçenek/u);
+});

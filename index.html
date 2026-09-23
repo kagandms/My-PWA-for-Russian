@@ -375,6 +375,11 @@
                         <button id="trkiStudyStart" class="next-btn">Study başlat</button>
                         <button id="trkiExamStart" class="modal-btn">Exam başlat</button>
                     </div>
+                    <div id="trkiSessionChoice" class="trki-session-choice hidden" role="group" aria-label="Devam eden TRKI oturumu">
+                        <p id="trkiSessionChoiceMessage" role="status"></p>
+                        <button id="trkiResumeSession" class="modal-btn" type="button">Mevcut oturuma dön</button>
+                        <button id="trkiSwitchSession" class="modal-btn" type="button">Mevcut oturumu bırak ve seçilen bölüme geç</button>
+                    </div>
                 </div>
                 <div id="trkiExercisePanel" class="trki-exercise-panel hidden">
                     <p id="trkiSectionLabel" class="adaptive-module"></p>
@@ -512,7 +517,10 @@
             <p id="productionStatus" class="production-status hidden" role="status"></p>
             <section id="productionSummary" class="production-summary hidden" aria-live="polite">
                 <h3>Production oturumu tamamlandı</h3>
-                <p id="productionSummaryDetails" class="production-summary-details"></p>
+                <div id="productionSummaryDetails" class="production-summary-details">
+                    <p class="production-summary-rate">İpucusuz hedef kullanım oranı: <strong id="productionUnassistedRate"></strong></p>
+                    <ul id="productionSummaryRows" class="production-summary-rows"></ul>
+                </div>
                 <button id="productionRestart" class="next-btn" type="button">Aynı oturumu yeniden başlat</button>
                 <button id="productionExit" class="modal-btn" type="button">Çıkış</button>
             </section>

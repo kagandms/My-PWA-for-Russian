@@ -7,24 +7,37 @@ import test from 'node:test';
 const ROOT = process.cwd();
 
 function createElement(id) {
+    const classes = new Set();
     return {
         id,
         value: '',
         textContent: '',
         innerHTML: '',
+        hidden: false,
         disabled: false,
         children: [],
-        classList: { add() {}, remove() {}, toggle() {} },
+        classList: {
+            add(name) { classes.add(name); },
+            remove(name) { classes.delete(name); },
+            toggle(name, force) {
+                const isEnabled = force ?? !classes.has(name);
+                if (isEnabled) classes.add(name);
+                else classes.delete(name);
+                return isEnabled;
+            },
+            contains(name) { return classes.has(name); }
+        },
         addEventListener(type, handler) { this[`on${type}`] = handler; },
         appendChild(child) { this.children.push(child); },
         focus() {}
     };
 }
 
-function loadMode({ exercises, attempts, profiles, notebook }) {
+function loadMode({ exercises, attempts, profiles, notebook, sessionStore: providedSessionStore = null }) {
     const ids = [
         'trkiStartPanel', 'trkiExercisePanel', 'trkiCompletionPanel', 'trkiLevel', 'trkiSection', 'trkiStudyStart',
-        'trkiExamStart', 'trkiStatus', 'trkiProgress', 'trkiTimer', 'trkiSectionLabel', 'trkiSourceMeta', 'trkiPrompt', 'trkiPassage',
+        'trkiExamStart', 'trkiStatus', 'trkiProgress', 'trkiTimer', 'trkiSectionLabel', 'trkiSourceMeta', 'trkiPrompt', 'trkiPassage', 'trkiModeTitle',
+        'trkiSessionChoice', 'trkiSessionChoiceMessage', 'trkiResumeSession', 'trkiSwitchSession',
         'trkiOptions', 'trkiWritingInput', 'trkiWritingMeta', 'trkiWritingCount', 'trkiSubmit', 'trkiPause', 'trkiFeedback', 'trkiNext', 'trkiSummary', 'trkiRestart'
     ];
     const elements = new Map(ids.map(id => [id, createElement(id)]));
@@ -37,7 +50,7 @@ function loadMode({ exercises, attempts, profiles, notebook }) {
         }
     };
     const session = { session_id: 'session:trki:1', session_status: 'active', current_index: 0, planned_items: exercises };
-    const sessionStore = {
+    const sessionStore = providedSessionStore || {
         createSession: ({ planned_items }) => ({ ...session, planned_items }),
         getElapsedSeconds: () => 2,
         pause: () => ({ ...session, session_status: 'paused' }),
@@ -155,4 +168,167 @@ test('keeps exam feedback neutral until the session is completed', () => {
     assert.match(elements.get('trkiFeedback').textContent, /Yanıt kaydedildi/u);
     assert.doesNotMatch(elements.get('trkiFeedback').textContent, /Doğru seçenek/u);
     assert.doesNotMatch(elements.get('trkiFeedback').textContent, /времени/u);
+});
+
+test('requires an explicit choice before leaving an active section and preserves its attempt history', () => {
+    const reading = createObjective({ exercise_id: 'trki:b1:reading:1', section: 'reading' });
+    const writing = createWriting();
+    const sessions = [];
+    const sessionStore = {
+        createSession(plan) {
+            const session = { ...plan, session_id: `session:${sessions.length + 1}`, session_status: 'active', current_index: 0 };
+            sessions.push(session);
+            return session;
+        },
+        getActiveSession() { return sessions.find(session => ['active', 'paused'].includes(session.session_status)) || null; },
+        abandon(sessionId) {
+            const session = sessions.find(item => item.session_id === sessionId);
+            session.session_status = 'abandoned';
+            return session;
+        },
+        getElapsedSeconds: () => 2
+    };
+    const { window, elements } = loadMode({ exercises: [reading, writing], attempts: [], profiles: [], notebook: [], sessionStore });
+    window.trkiController.init();
+    elements.get('trkiSection').value = 'reading';
+    window.trkiController.start('study');
+    elements.get('trkiSection').value = 'writing';
+    window.trkiController.start('study');
+
+    assert.equal(elements.get('trkiSessionChoice').hidden, false);
+    assert.match(elements.get('trkiSessionChoiceMessage').textContent, /Reading.*Writing/u);
+    assert.equal(window.trkiController.getCurrentExercise().section, 'reading');
+
+    elements.get('trkiSwitchSession').onclick();
+
+    assert.equal(sessions[0].session_status, 'abandoned');
+    assert.equal(window.trkiController.getCurrentExercise().section, 'writing');
+    assert.equal(elements.get('trkiModeTitle').textContent, 'TRKI · Writing');
+});
+
+test('resumes the actual section and updates the title when that choice is selected', () => {
+    const reading = createObjective({ exercise_id: 'trki:b1:reading:1', section: 'reading' });
+    const sessions = [];
+    const sessionStore = {
+        createSession(plan) {
+            const session = { ...plan, session_id: `session:${sessions.length + 1}`, session_status: 'active', current_index: 0 };
+            sessions.push(session);
+            return session;
+        },
+        getActiveSession() { return sessions.find(session => ['active', 'paused'].includes(session.session_status)) || null; },
+        abandon(sessionId) { sessions.find(item => item.session_id === sessionId).session_status = 'abandoned'; },
+        getElapsedSeconds: () => 2
+    };
+    const { window, elements } = loadMode({ exercises: [reading, createWriting()], attempts: [], profiles: [], notebook: [], sessionStore });
+    window.trkiController.init();
+    elements.get('trkiSection').value = 'reading';
+    window.trkiController.start('study');
+    elements.get('trkiSection').value = 'writing';
+    window.trkiController.start('study');
+
+    elements.get('trkiResumeSession').onclick();
+
+    assert.equal(elements.get('trkiSection').value, 'reading');
+    assert.equal(elements.get('trkiModeTitle').textContent, 'TRKI · Reading');
+    assert.equal(window.trkiController.getCurrentExercise().section, 'reading');
+});
+
+test('clears a pending switch choice when navigation reinitializes TRKI', () => {
+    const writing = createWriting();
+    const reading = createObjective({ exercise_id: 'trki:b1:reading:1', section: 'reading' });
+    const sessions = [];
+    const sessionStore = {
+        createSession(plan) {
+            const session = { ...plan, session_id: `session:${sessions.length + 1}`, session_status: 'active', current_index: 0 };
+            sessions.push(session);
+            return session;
+        },
+        getActiveSession() { return sessions.find(session => ['active', 'paused'].includes(session.session_status)) || null; },
+        abandon(sessionId) { sessions.find(item => item.session_id === sessionId).session_status = 'abandoned'; },
+        getElapsedSeconds: () => 2
+    };
+    const { window, elements } = loadMode({ exercises: [writing, reading, createObjective()], attempts: [], profiles: [], notebook: [], sessionStore });
+    window.trkiController.init();
+    elements.get('trkiSection').value = 'writing';
+    window.trkiController.start('study');
+    elements.get('trkiSection').value = 'reading';
+    window.trkiController.start('study');
+
+    elements.get('trkiSection').value = 'objective';
+    window.trkiController.init();
+    elements.get('trkiSwitchSession').onclick();
+
+    assert.equal(sessions[0].session_status, 'active');
+    assert.equal(window.trkiController.pendingSessionChoice, null);
+    assert.equal(elements.get('trkiSessionChoice').hidden, true);
+});
+
+test('validates the selected destination before abandoning the current session', () => {
+    const writing = createWriting();
+    const reading = createObjective({ exercise_id: 'trki:b1:reading:1', section: 'reading' });
+    const exercises = [writing, reading, createObjective()];
+    const sessions = [];
+    const sessionStore = {
+        createSession(plan) {
+            const session = { ...plan, session_id: `session:${sessions.length + 1}`, session_status: 'active', current_index: 0 };
+            sessions.push(session);
+            return session;
+        },
+        getActiveSession() { return sessions.find(session => ['active', 'paused'].includes(session.session_status)) || null; },
+        abandon(sessionId) { sessions.find(item => item.session_id === sessionId).session_status = 'abandoned'; },
+        getElapsedSeconds: () => 2
+    };
+    const { window, elements } = loadMode({ exercises, attempts: [], profiles: [], notebook: [], sessionStore });
+    window.trkiController.init();
+    elements.get('trkiSection').value = 'writing';
+    window.trkiController.start('study');
+    elements.get('trkiSection').value = 'reading';
+    window.trkiController.start('study');
+    elements.get('trkiSection').value = 'objective';
+    elements.get('trkiSwitchSession').onclick();
+
+    assert.equal(sessions[0].session_status, 'active');
+    assert.equal(window.trkiController.pendingSessionChoice.requested.section, 'objective');
+    assert.match(elements.get('trkiSessionChoiceMessage').textContent, /TRKI Test/u);
+});
+
+test('resumes a paused session before rendering it as active and recording an answer', () => {
+    const exercise = createObjective({ exercise_id: 'trki:b1:reading:1', section: 'reading' });
+    const session = {
+        session_id: 'session:paused:1',
+        mode: 'study',
+        level: 'B1',
+        section: 'reading',
+        session_status: 'paused',
+        planned_items: [{ exercise_id: exercise.exercise_id }],
+        current_index: 0
+    };
+    const sessionStore = {
+        getActiveSession: () => session,
+        resume(sessionId) {
+            assert.equal(sessionId, session.session_id);
+            session.session_status = 'active';
+            return { ...session };
+        },
+        completeItem(sessionId, exerciseId) {
+            assert.equal(sessionId, session.session_id);
+            assert.equal(exerciseId, exercise.exercise_id);
+            assert.equal(session.session_status, 'active');
+            session.session_status = 'completed';
+            return { ...session, current_index: 1 };
+        },
+        getElapsedSeconds: () => 2
+    };
+    const { window, elements } = loadMode({ exercises: [exercise], attempts: [], profiles: [], notebook: [], sessionStore });
+    window.trkiController.init();
+    elements.get('trkiSection').value = 'writing';
+    window.trkiController.start('study');
+    elements.get('trkiResumeSession').onclick();
+    elements.get('trkiOptions').children[1].onclick();
+    elements.get('trkiSubmit').onclick();
+    elements.get('trkiNext').onclick();
+
+    assert.equal(window.trkiController.session.session_status, 'completed');
+    assert.equal(session.session_status, 'completed');
+    assert.equal(elements.get('trkiCompletionPanel').classList.contains('hidden'), false);
 });

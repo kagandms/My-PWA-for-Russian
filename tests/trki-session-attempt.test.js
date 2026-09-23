@@ -87,6 +87,20 @@ test('returns the persisted active session for explicit resume flows', () => {
     assert.equal(store.getActiveSession().session_id, created.session_id);
 });
 
+test('abandons a session without deleting it and permits the selected section to start', () => {
+    const { TrkiSessionStore } = loadStores();
+    const store = new TrkiSessionStore({ storage: createStorage(), now: () => '2026-09-21T10:00:00.000Z', idFactory: (() => { let index = 0; return () => `session:switch:${++index}`; })() });
+    const previous = store.createSession({ mode: 'study', level: 'B1', section: 'reading', planned_items: [{ exercise_id: 'trki:reading:1' }], duration_seconds: 600 });
+
+    const abandoned = store.abandon(previous.session_id);
+    const next = store.createSession({ mode: 'study', level: 'B1', section: 'writing', planned_items: [{ exercise_id: 'trki:writing:1' }], duration_seconds: 600 });
+
+    assert.equal(abandoned.session_status, 'abandoned');
+    assert.equal(store.getSession(previous.session_id).session_status, 'abandoned');
+    assert.equal(store.getActiveSession().session_id, next.session_id);
+    assert.equal(abandoned.timer.status, 'completed');
+});
+
 test('stores attempts append-only and forces writing attempts to remain practice-only', () => {
     const { TrkiAttemptStore } = loadStores();
     const storage = createStorage();

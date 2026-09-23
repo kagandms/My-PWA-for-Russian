@@ -2,6 +2,12 @@
  * Quiz Modu
  */
 
+const ACCEPTED_QUIZ_VERIFICATION_STATUSES = new Set(['reviewed', 'verified']);
+
+function normalizeQuizEvidenceAnswer(answer) {
+    return String(answer ?? '').normalize('NFC').trim().toLocaleLowerCase('tr-TR');
+}
+
 class QuizMode {
     constructor() {
         this.words = [];
@@ -243,10 +249,31 @@ class QuizMode {
     recordObjectiveMismatch(word, selectedAnswer) {
         if (word?.identityStatus !== 'matched'
             || !word.lexicalUnitId
+            || !Array.isArray(word.senseIds)
+            || word.senseIds.length !== 1
             || !window.errorNotebookStore
             || !window.ErrorNotebookCore) return null;
 
-        const senseId = word.senseIds?.length === 1 ? word.senseIds[0] : null;
+        const senseId = word.senseIds[0];
+        const repository = window.vocabularyRepository;
+        const lexicalUnit = repository?.getLexicalUnit?.(word.lexicalUnitId);
+        const sense = repository?.getSense?.(senseId);
+        const canonicalAnswer = sense?.definitions?.find(definition => (
+            normalizeQuizEvidenceAnswer(definition) === normalizeQuizEvidenceAnswer(word.turkish)
+        ));
+        const hasVerifiedAnswerEvidence = lexicalUnit?.id === word.lexicalUnitId
+            && Array.isArray(lexicalUnit.senses)
+            && lexicalUnit.senses.some(item => item.sense_id === senseId)
+            && ACCEPTED_QUIZ_VERIFICATION_STATUSES.has(lexicalUnit.verification_status)
+            && lexicalUnit.exercise_eligible === true
+            && lexicalUnit.source_direction === 'ru→tr'
+            && sense?.sense_id === senseId
+            && ACCEPTED_QUIZ_VERIFICATION_STATUSES.has(sense?.verification_status)
+            && sense.exercise_eligible === true
+            && sense.source_direction === 'ru→tr'
+            && typeof canonicalAnswer === 'string';
+        if (!hasVerifiedAnswerEvidence) return null;
+
         const attemptId = `quiz-attempt:${word.id}:${this.currentIndex}:${Date.now()}:${Math.random().toString(36).slice(2)}`;
         const error = window.ErrorNotebookCore.createObjectiveMismatch({
             mode: 'quiz',
@@ -270,11 +297,21 @@ class QuizMode {
             lexicalUnitId: word.lexicalUnitId,
             senseId,
             sourceReference: {
-                source_id: 'legacy-vocabulary-identity-map',
+                source_id: 'vocabulary-lexical-units.v1',
+                lexical_unit_id: word.lexicalUnitId,
+                sense_id: senseId,
+                source_file_name: lexicalUnit.provenance?.source_file_name || null,
+                source_sha256: lexicalUnit.provenance?.source_hash || null,
+                canonical_source_line_number: lexicalUnit.provenance?.source_line_numbers?.[0] ?? null,
+                legacy_identity_map: {
+                    source_id: 'legacy-vocabulary-identity-map',
+                    legacy_id: word.id,
+                    source_line_number: word.sourceLineNumber || null
+                },
                 legacy_id: word.id,
                 source_line_number: word.sourceLineNumber || null
             },
-            expectedReference: { answer: word.turkish },
+            expectedReference: { answer: canonicalAnswer, sense_id: senseId },
             userObservation: { answer: selectedAnswer }
         });
         return error ? window.errorNotebookStore.recordError(error) : null;

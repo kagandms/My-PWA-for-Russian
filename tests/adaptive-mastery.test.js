@@ -62,6 +62,25 @@ test('keeps production observations out of accuracy and marks evidence insuffici
     assert.equal(mastery.empty_answer_count, 1);
 });
 
+test('excludes assisted Production attempts while preserving unassisted and legacy observations', () => {
+    const storage = createStorage();
+    const { Model } = loadMastery(storage);
+    const model = new Model({ storage });
+    const attempts = [
+        { lexical_unit_id: 'lu:production', sense_id: 'sense:1', skill: 'production', result: 'completed', hint_used: true, mastery_eligible: false },
+        { lexical_unit_id: 'lu:production', sense_id: 'sense:1', skill: 'production', result: 'target_not_detected', mastery_eligible: false },
+        { lexical_unit_id: 'lu:production', sense_id: 'sense:1', skill: 'production', result: 'completed', hint_used: false, mastery_eligible: true },
+        { lexical_unit_id: 'lu:legacy', sense_id: 'sense:1', skill: 'production', result: 'completed' }
+    ];
+
+    model.rebuild(attempts);
+
+    assert.equal(model.getMastery({ lexicalUnitId: 'lu:production', senseId: 'sense:1', skill: 'production' }).attempts, 1);
+    assert.equal(model.getMastery({ lexicalUnitId: 'lu:production', senseId: 'sense:1', skill: 'production' }).completed_observations, 1);
+    assert.equal(model.getMastery({ lexicalUnitId: 'lu:legacy', senseId: 'sense:1', skill: 'production' }).completed_observations, 1);
+    assert.equal(attempts.length, 4);
+});
+
 test('derives explainable learning statuses from meaningful binary evidence', () => {
     const storage = createStorage();
     const { Model } = loadMastery(storage);

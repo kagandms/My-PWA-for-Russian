@@ -1,4 +1,16 @@
 (function exposeErrorNotebookMode(root) {
+    function firstEvidenceValue(values) {
+        return values.find(value => value !== undefined
+            && value !== null
+            && value !== ''
+            && (!Array.isArray(value) || value.length > 0));
+    }
+
+    function formatEvidenceValue(value) {
+        if (Array.isArray(value)) return value.join(', ');
+        return value === undefined ? '' : String(value);
+    }
+
     class ErrorNotebookMode {
         init() {
             this.render();
@@ -28,8 +40,20 @@
             details.textContent = `Kaynak: ${error.skill || 'unknown'} / ${error.exercise_type || 'unknown'} · Durum: ${error.status} · Verification: ${error.verification_status} · Tarih: ${error.created_at || 'unknown'}`;
             const answers = document.createElement('p');
             const evidence = error.evidence || {};
-            const expected = evidence.expected_answers || evidence.expected_data || [];
-            answers.textContent = `Kullanıcı cevabı: ${evidence.user_answer || '(boş)'} · Beklenen: ${Array.isArray(expected) ? expected.join(', ') : String(expected)}`;
+            const expected = formatEvidenceValue(firstEvidenceValue([
+                evidence.expected_answers,
+                evidence.expected_data,
+                error.expected_reference?.answer,
+                evidence.expected_reference?.answer
+            ]) || []);
+            const observed = formatEvidenceValue(firstEvidenceValue([
+                evidence.user_answer,
+                error.user_observation?.answer,
+                error.user_observation?.selected_option,
+                evidence.user_observation?.answer,
+                evidence.user_observation?.selected_option
+            ]));
+            answers.textContent = `Kullanıcı cevabı: ${observed || '(boş)'} · Beklenen: ${expected}`;
             item.append(title, details, answers);
             if (error.status === 'active') this.appendLifecycleActions(item, error.error_id);
             list.append(item);

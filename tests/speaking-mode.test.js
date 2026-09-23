@@ -368,6 +368,26 @@ test('updates sequence-aware interim and confirmed-final token states without pe
     assert.equal(recordedEvents[0].transcript_state, 'final_result');
 });
 
+test('aligns interim words after a final-prefix substitution without losing live matches', async () => {
+    const { mode, document, repository } = createMode();
+    repository.readAloud.expected_text = 'Я вижу дом';
+    await mode.init();
+    await mode.start();
+
+    mode.speechAdapter.emitSnapshot({
+        runtime: 'started',
+        transcript: 'ты вижу дом',
+        final_transcript: 'ты',
+        partial_transcript: 'вижу дом',
+        transcript_state: 'partial_only'
+    });
+
+    const tokenStates = document.getElementById('speakingTranscriptTarget').children
+        .filter(element => element.dataset.tokenState)
+        .map(element => element.dataset.tokenState);
+    assert.deepEqual(tokenStates, ['pending', 'detected_interim', 'detected_interim']);
+});
+
 test('renders final missing target tokens as unmatched without pronunciation scoring', async () => {
     const { mode, document } = createMode({
         speechOptions: {
@@ -552,6 +572,44 @@ test('cancellation invalidates pending normal completion and creates no learning
 
     assert.equal(mode.state, 'idle');
     assert.equal(recordedEvents.length, 0);
+});
+
+test('cancels an active recorder when Read Aloud cannot start speech recognition', async () => {
+    const recorderAdapter = new FakeRecorderAdapter({
+        snapshot: { runtime: 'started', recording: true, blob: null, mime_type: 'audio/webm', duration_ms: 0 }
+    });
+    const { mode } = createMode({
+        speechOptions: { startError: Object.assign(new Error('unsupported'), { code: 'unsupported' }) },
+        recorderAdapterFactory: () => recorderAdapter
+    });
+    await mode.init();
+
+    await mode.start();
+
+    assert.equal(mode.state, 'unsupported');
+    assert.equal(recorderAdapter.cancels, 1);
+    assert.equal(recorderAdapter.releases, 1);
+});
+
+test('cancels a recorder that starts after its Speaking attempt was invalidated', async () => {
+    const recorderAdapter = new FakeRecorderAdapter({
+        snapshot: { runtime: 'started', recording: true, blob: null, mime_type: 'audio/webm', duration_ms: 0 }
+    });
+    let resolveRecorderStart;
+    recorderAdapter.start = () => new Promise(resolve => {
+        resolveRecorderStart = () => resolve(recorderAdapter.snapshot);
+    });
+    const { mode } = createMode({ recorderAdapterFactory: () => recorderAdapter });
+    await mode.init();
+    const startPromise = mode.start();
+
+    await Promise.resolve();
+    mode.handleSpeechError(Object.assign(new Error('unsupported'), { code: 'unsupported' }));
+    resolveRecorderStart();
+    await startPromise;
+
+    assert.equal(recorderAdapter.cancels, 2);
+    assert.equal(recorderAdapter.releases, 2);
 });
 
 test('late speech callbacks after commit cannot create or mutate a second event', async () => {
