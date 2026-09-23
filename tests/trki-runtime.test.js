@@ -11,7 +11,11 @@ test('wires the TRKI mode, artifacts, persisted stores, and controller in depend
     const app = read('js/app.js');
     const serviceWorker = read('sw.js');
 
-    assert.match(index, /data-mode="trki"/u);
+    assert.match(index, /data-mode="trkiHub"/u);
+    assert.match(index, /data-trki-route="reading"/u);
+    assert.match(index, /data-trki-route="test"/u);
+    assert.match(index, /data-trki-route="writing"/u);
+    assert.doesNotMatch(index.match(/<div class="mode-grid">([\s\S]*?)<\/div>/u)?.[1] || '', /data-mode="trki"/u);
     assert.match(index, /id="trkiMode"/u);
     assert.match(index, /id="trkiStudyStart"/u);
     assert.match(index, /id="trkiExamStart"/u);
@@ -23,7 +27,7 @@ test('wires the TRKI mode, artifacts, persisted stores, and controller in depend
     assert.match(serviceWorker, /\.\/js\/trki-mode\.js/u);
     assert.match(serviceWorker, /\.\/data\/trki\/source-catalog\.v1\.json/u);
     assert.match(serviceWorker, /\.\/data\/trki\/exercises\.v1\.json/u);
-    assert.match(serviceWorker, /rutr-v71/u);
+    assert.match(serviceWorker, /rutr-v74/u);
 });
 
 test('TRKI artifacts are synthetic fixtures and objective records carry source references', () => {

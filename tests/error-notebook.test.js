@@ -42,6 +42,32 @@ function createError() {
     };
 }
 
+function createObjectiveError() {
+    return {
+        error_id: 'quiz:objective:attempt:1',
+        mode: 'trki_listening',
+        lexical_unit_id: null,
+        sense_id: null,
+        skill: 'trki_listening',
+        exercise_type: 'multiple_choice',
+        item_identity: { package_id: 'package-1', question_id: 'question-1' },
+        error_type: 'objective.mismatch',
+        error_subtype: 'unclassified',
+        detection_method: 'deterministic',
+        verification_status: 'verified',
+        confidence: 'high',
+        exercise_eligible: false,
+        adaptive_eligible: false,
+        evidence_scope: 'verified_objective_answer',
+        assertion_scope: 'answer_key_mismatch',
+        source_reference: { source_id: 'src:1' },
+        expected_reference: { option_index: 0 },
+        user_observation: { option_index: 1 },
+        created_at: '2026-09-23T10:00:00.000Z',
+        evidence: { attempt_id: 'attempt:1' }
+    };
+}
+
 test('stores immutable events separately from lifecycle updates and excludes dismissed records from aggregates', () => {
     const storage = createStorage();
     const store = loadStore(storage);
@@ -83,4 +109,40 @@ test('does not permit inferred error events to become verified', () => {
     const store = loadStore(createStorage());
 
     assert.throws(() => store.recordError({ ...createError(), detection_method: 'inferred' }), /must remain candidate/u);
+});
+
+test('stores and restores neutral objective evidence without inventing a lexical identity', () => {
+    const storage = createStorage();
+    const store = loadStore(storage);
+
+    const recorded = store.recordError(createObjectiveError());
+    store.recordLifecycleUpdate({ error_id: recorded.error_id, status: 'resolved' });
+    const restored = loadStore(storage).getErrors()[0];
+
+    assert.equal(restored.error_type, 'objective.mismatch');
+    assert.equal(restored.lexical_unit_id, null);
+    assert.deepEqual(JSON.parse(JSON.stringify(restored.item_identity)), { package_id: 'package-1', question_id: 'question-1' });
+    assert.deepEqual(JSON.parse(JSON.stringify(restored.source_reference)), { source_id: 'src:1' });
+    assert.deepEqual(JSON.parse(JSON.stringify(restored.expected_reference)), { option_index: 0 });
+    assert.deepEqual(JSON.parse(JSON.stringify(restored.user_observation)), { option_index: 1 });
+    assert.equal(restored.status, 'resolved');
+});
+
+test('keeps previously persisted v1 events readable without rewriting their shape', () => {
+    const storage = createStorage();
+    const previous = {
+        schema_version: 1,
+        namespace: 'ru_tr_error_notebook_v1',
+        updated_at: '2026-09-20T12:00:00.000Z',
+        events: [createError()],
+        lifecycle_updates: [{ error_id: 'error:1', status: 'dismissed', timestamp: '2026-09-20T12:00:00.000Z' }]
+    };
+    storage.setItem('ru_tr_error_notebook_v1', JSON.stringify(previous));
+
+    const store = loadStore(storage);
+
+    assert.equal(store.getErrors()[0].error_type, 'recall.mismatch');
+    assert.equal(store.getErrors()[0].mode, undefined);
+    assert.equal(store.getErrors()[0].status, 'dismissed');
+    assert.deepEqual(JSON.parse(storage.getItem('ru_tr_error_notebook_v1')), previous);
 });

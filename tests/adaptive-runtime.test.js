@@ -30,11 +30,12 @@ function createElement() {
     };
 }
 
-test('exposes Today and Analytics navigation without removing existing modes', () => {
+test('keeps adaptive daily practice routed but removes it from simplified Home', () => {
     const indexHtml = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
     const appSource = fs.readFileSync(path.join(ROOT, 'js/app.js'), 'utf8');
 
-    assert.match(indexHtml, /data-mode="adaptive"/u);
+    const home = indexHtml.match(/<div class="mode-grid">([\s\S]*?)<\/div>/u)?.[1] || '';
+    assert.doesNotMatch(home, /data-mode="adaptive"/u);
     assert.match(indexHtml, /data-mode="analytics"/u);
     assert.match(indexHtml, /id="adaptiveMode"/u);
     assert.match(indexHtml, /id="analyticsMode"/u);

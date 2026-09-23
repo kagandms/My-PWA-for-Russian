@@ -5,6 +5,7 @@
 class App {
     constructor() {
         this.currentMode = null;
+        this.returnToTrkiHubOnExit = false;
         this.pendingMode = null;
         this.pendingSessionOptions = this.normalizeSessionOptions();
         this.selectedQuestionCount = null;
@@ -307,6 +308,10 @@ class App {
             });
         });
 
+        document.querySelectorAll('[data-trki-route]').forEach(button => {
+            button.addEventListener('click', () => this.openTrkiHubRoute(button.dataset.trkiRoute));
+        });
+
         // Geri butonları
         document.querySelectorAll('[data-back]').forEach(btn => {
             btn.addEventListener('click', (e) => {
@@ -607,7 +612,7 @@ class App {
         }
 
         const sourceIndependentModes = ['errorNotebook', 'grammarLab', 'analytics', 'speaking'];
-        const contentIndependentModes = [...sourceIndependentModes, 'trki', 'trkiListening', 'trkiSpeaking'];
+        const contentIndependentModes = [...sourceIndependentModes, 'trkiHub', 'trki', 'trkiListening', 'trkiSpeaking'];
         if (WORDS.length === 0 && !contentIndependentModes.includes(mode)) {
             this.showNoWords();
             return;
@@ -629,6 +634,25 @@ class App {
         } else {
             this.startMode(mode);
         }
+    }
+
+    openTrkiHubRoute(route) {
+        const routes = {
+            reading: { mode: 'trki', section: 'reading', title: 'TRKI · Reading' },
+            test: { mode: 'trki', section: 'objective', title: 'TRKI Test · Grammar / Lexicon' },
+            writing: { mode: 'trki', section: 'writing', title: 'TRKI · Writing' },
+            listening: { mode: 'trkiListening' },
+            speaking: { mode: 'trkiSpeaking' }
+        };
+        const destination = routes[route];
+        if (!destination) return;
+
+        if (destination.section) {
+            document.getElementById('trkiSection').value = destination.section;
+            document.getElementById('trkiModeTitle').textContent = destination.title;
+        }
+        this.returnToTrkiHubOnExit = true;
+        this.startMode(destination.mode);
     }
 
     startMode(mode, questionCount = null, sessionOptions = {}) {
@@ -717,6 +741,16 @@ class App {
 
     closeMode() {
         if (this.currentMode) {
+            if (this.returnToTrkiHubOnExit) {
+                if (this.currentMode === 'speaking') window.speakingController?.dispose?.();
+                if (this.currentMode === 'trki') window.trkiController?.dispose?.();
+                if (this.currentMode === 'trkiListening') window.trkiListeningController?.dispose?.();
+                document.getElementById(`${this.currentMode}Mode`)?.classList.add('hidden');
+                document.getElementById('trkiHubMode')?.classList.remove('hidden');
+                this.currentMode = 'trkiHub';
+                this.returnToTrkiHubOnExit = false;
+                return;
+            }
             if (this.currentMode === 'speaking') window.speakingController?.dispose?.();
             if (this.currentMode === 'trki') window.trkiController?.dispose?.();
             if (this.currentMode === 'trkiListening') window.trkiListeningController?.dispose?.();

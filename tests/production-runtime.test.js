@@ -18,6 +18,10 @@ class FakeElement {
             values: new Set(),
             add: name => this.classList.values.add(name),
             remove: name => this.classList.values.delete(name),
+            toggle: (name, force) => {
+                if (force === undefined ? !this.classList.values.has(name) : force) this.classList.values.add(name);
+                else this.classList.values.delete(name);
+            },
             contains: name => this.classList.values.has(name)
         };
     }
@@ -30,15 +34,19 @@ function loadProductionMode({ exercises }) {
     const coreSource = fs.readFileSync(path.join(ROOT, 'js/production-core.js'), 'utf8');
     const elements = new Map([
         'productionPrompt', 'productionInput', 'productionSubmit', 'productionFeedback',
-        'productionNext', 'productionProgress', 'productionStatus'
+        'productionNext', 'productionProgress', 'productionStatus', 'productionHint',
+        'productionHintTarget', 'productionExercisePanel', 'productionSummary',
+        'productionSummaryDetails', 'productionRestart', 'productionExit'
     ].map(id => [id, new FakeElement()]));
     const attempts = [];
     const legacyAnswerCalls = [];
     const notebookEvents = [];
+    const exitCalls = [];
     const window = {
         app: {
             shuffleArray: values => [...values],
-            recordAnswer: (...args) => legacyAnswerCalls.push(args)
+            recordAnswer: (...args) => legacyAnswerCalls.push(args),
+            closeMode: () => exitCalls.push('closed')
         },
         vocabularyRepository: { getProductionExercises: () => exercises },
         learningProgressStore: { recordAttempt: attempt => attempts.push(attempt) },
@@ -47,7 +55,7 @@ function loadProductionMode({ exercises }) {
     const document = { getElementById: id => elements.get(id) || null };
     vm.runInNewContext(coreSource, { window, globalThis: window, console }, { filename: 'production-core.js' });
     vm.runInNewContext(source, { window, globalThis: window, document, console }, { filename: 'production-mode.js' });
-    return { mode: new window.ProductionMode(), elements, attempts, legacyAnswerCalls, notebookEvents };
+    return { mode: new window.ProductionMode(), elements, attempts, legacyAnswerCalls, notebookEvents, exitCalls, window };
 }
 
 function createExercise(overrides = {}) {
@@ -78,7 +86,7 @@ test('records exact production completion without writing recognition or recall'
     assert.equal(attempts[0].result, 'completed');
     assert.equal(legacyAnswerCalls.length, 0);
     assert.equal(elements.get('productionFeedback').dataset.result, 'completed');
-    assert.match(elements.get('productionFeedback').textContent, /Canonical hedef biçim tespit edildi/u);
+    assert.match(elements.get('productionFeedback').textContent, /Hedef biçim yanıt metninde bulundu/u);
 });
 
 test('preserves uncertainty for an inflected or transformed non-exact answer', () => {
@@ -92,7 +100,7 @@ test('preserves uncertainty for an inflected or transformed non-exact answer', (
 
     assert.equal(attempts[0].result, 'target_not_detected');
     assert.equal(elements.get('productionFeedback').dataset.result, 'target_not_detected');
-    assert.match(elements.get('productionFeedback').textContent, /otomatik olarak tespit edemedim/u);
+    assert.match(elements.get('productionFeedback').textContent, /otomatik metin taramasında bulunamadı/u);
     assert.equal(elements.get('productionFeedback').textContent.includes('kullanmadın'), false);
 });
 
@@ -123,4 +131,140 @@ test('supports an eligible phrase target without converting it to a lemma', () =
 
     assert.equal(attempts[0].result, 'completed');
     assert.equal(attempts[0].target_form, 'Мир тесен');
+});
+
+test('constructs the selected 5, 10, or 20 item session without silent duplication', () => {
+    const exercises = Array.from({ length: 20 }, (_, index) => createExercise({
+        exercise_id: `exercise:${index}`,
+        target_form: `слово${index}`
+    }));
+
+    for (const count of [5, 10, 20]) {
+        const { mode, elements } = loadProductionMode({ exercises });
+        mode.init(count);
+
+        assert.equal(mode.exercises.length, count);
+        assert.equal(elements.get('productionProgress').textContent, `1/${count}`);
+        assert.equal(new Set(mode.exercises.map((exercise) => exercise.exercise_id)).size, count);
+    }
+});
+
+test('reports an insufficient eligible pool instead of starting a shorter or duplicated session', () => {
+    const exercises = [createExercise({ exercise_id: 'exercise:1' }), createExercise({ exercise_id: 'exercise:2' })];
+    const { mode, elements } = loadProductionMode({ exercises });
+    mode.init(5);
+
+    assert.equal(mode.state, 'insufficient_pool');
+    assert.equal(mode.exercises.length, 0);
+    assert.match(elements.get('productionStatus').textContent, /5.*2/u);
+    assert.equal(elements.get('productionSubmit').disabled, true);
+});
+
+test('deduplicates repeated exercise identities before checking the selected pool size', () => {
+    const exercises = [
+        createExercise({ exercise_id: 'exercise:same' }),
+        createExercise({ exercise_id: 'exercise:same' }),
+        createExercise({ exercise_id: 'exercise:other' })
+    ];
+    const { mode } = loadProductionMode({ exercises });
+    mode.init(3);
+
+    assert.equal(mode.state, 'insufficient_pool');
+    assert.equal(mode.exercises.length, 0);
+});
+
+test('reveals the canonical Russian target and persists the hint state on the attempt', () => {
+    const { mode, elements, attempts } = loadProductionMode({ exercises: [createExercise()] });
+    mode.init(1);
+
+    assert.equal(elements.get('productionHint').textContent, 'Rusçasını göster');
+    elements.get('productionHint').onclick();
+    elements.get('productionInput').value = 'Я хочу учиться.';
+    mode.submitAnswer();
+
+    assert.equal(elements.get('productionHintTarget').textContent, 'учиться');
+    assert.equal(attempts[0].hint_used, true);
+    assert.equal(attempts[0].mastery_eligible, false);
+    assert.equal(mode.state, 'summary');
+});
+
+test('classifies all outcomes and replaces the final item with a truthful summary', () => {
+    const exercises = [
+        createExercise({ exercise_id: 'exercise:1', target_form: 'дом' }),
+        createExercise({ exercise_id: 'exercise:2', target_form: 'книга' }),
+        createExercise({ exercise_id: 'exercise:3', target_form: 'вода' }),
+        createExercise({ exercise_id: 'exercise:4', target_form: 'друг' }),
+        createExercise({ exercise_id: 'exercise:5', target_form: '' })
+    ];
+    const { mode, elements, attempts } = loadProductionMode({ exercises });
+    mode.init(5);
+
+    elements.get('productionInput').value = 'дом';
+    mode.submitAnswer();
+    elements.get('productionNext').onclick();
+
+    elements.get('productionHint').onclick();
+    elements.get('productionInput').value = 'книга';
+    mode.submitAnswer();
+    elements.get('productionNext').onclick();
+
+    elements.get('productionInput').value = 'кошка';
+    mode.submitAnswer();
+    elements.get('productionNext').onclick();
+
+    elements.get('productionInput').value = '';
+    mode.submitAnswer();
+    elements.get('productionNext').onclick();
+
+    elements.get('productionInput').value = 'текст';
+    mode.submitAnswer();
+
+    assert.deepEqual(JSON.parse(JSON.stringify(mode.outcomes.map((outcome) => outcome.category))), [
+        'target_detected_unassisted', 'target_detected_after_hint',
+        'target_not_detected', 'empty_or_skipped', 'needs_review'
+    ]);
+    assert.equal(mode.state, 'summary');
+    assert.equal(elements.get('productionExercisePanel').classList.contains('hidden'), true);
+    assert.equal(elements.get('productionSummary').classList.contains('hidden'), false);
+    assert.match(elements.get('productionSummaryDetails').textContent, /1 \/ 5 — 20%/u);
+    assert.match(elements.get('productionSummaryDetails').textContent, /İpucusuz hedef kullanım oranı/u);
+    assert.match(elements.get('productionSummaryDetails').textContent, /Hedef ipucusuz kullanıldı: 1 \/ 5 — 20%/u);
+    assert.match(elements.get('productionSummaryDetails').textContent, /Ek inceleme gerekli: 1 \/ 5 — 20%/u);
+    assert.doesNotMatch(elements.get('productionSummaryDetails').textContent, /doğruluk|accuracy|grammar score/iu);
+    assert.equal(attempts.length, 5);
+    assert.equal(attempts.reduce((sum, attempt) => sum + (attempt.hint_used ? 1 : 0), 0), 1);
+    assert.equal(mode.outcomes.length, 5);
+});
+
+test('restart starts a fresh selected-size session and reload does not resume an incomplete item', () => {
+    const exercises = Array.from({ length: 5 }, (_, index) => createExercise({
+        exercise_id: `exercise:${index}`,
+        target_form: `слово${index}`
+    }));
+    const first = loadProductionMode({ exercises });
+    first.mode.init(5);
+    first.elements.get('productionInput').value = 'слово0';
+    first.mode.submitAnswer();
+    first.elements.get('productionNext').onclick();
+    first.elements.get('productionRestart').onclick();
+
+    assert.equal(first.mode.state, 'active_unanswered');
+    assert.equal(first.mode.currentIndex, 0);
+    assert.equal(first.mode.outcomes.length, 0);
+
+    const reloaded = loadProductionMode({ exercises });
+    reloaded.mode.init(5);
+    assert.equal(reloaded.mode.state, 'active_unanswered');
+    assert.equal(reloaded.attempts.length, 0);
+});
+
+test('summary exit delegates to the normal app mode close path', () => {
+    const { mode, elements, exitCalls } = loadProductionMode({ exercises: [createExercise()] });
+    mode.init(1);
+    elements.get('productionInput').value = 'учиться';
+    mode.submitAnswer();
+    elements.get('productionExit').onclick();
+
+    assert.equal(mode.state, 'exited');
+    assert.deepEqual(exitCalls, ['closed']);
 });

@@ -79,6 +79,14 @@ test('keeps partial transcript out of deterministic observation eligibility', ()
     assert.equal(result.alignment_status, 'partial');
 });
 
+test('aligns repeated interim words from the beginning of the target sequence', () => {
+    const core = loadCore();
+
+    const result = core.alignTranscript('да да да', 'да да', { transcriptState: 'partial_only' });
+
+    assert.deepEqual(Array.from(result.operations, (operation) => operation.type), ['match', 'match', 'missing']);
+});
+
 test('detects exact paired targets without cross-sense reconstruction', () => {
     const core = loadCore();
 

@@ -100,10 +100,16 @@
 
         buildQueue(level, section, mode) {
             return this.repository.getAllExercises()
-                .filter(exercise => exercise.level === level && (section === 'all' || exercise.section === section))
+                .filter(exercise => exercise.level === level && this.matchesSection(exercise, section))
                 .filter(exercise => mode === 'study'
                     || exercise.section === 'writing'
                     || (exercise.verification_status === 'verified' && exercise.exercise_eligible === true));
+        }
+
+        matchesSection(exercise, section) {
+            if (section === 'all') return true;
+            if (section === 'objective') return ['grammar', 'lexicon'].includes(exercise.section);
+            return exercise.section === section;
         }
 
         getCurrentExercise() {

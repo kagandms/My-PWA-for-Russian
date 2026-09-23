@@ -67,3 +67,60 @@ test('does not create an Error Notebook event for a valid answer belonging to an
 
     assert.equal(error, null);
 });
+
+test('creates a neutral verified objective mismatch with common evidence fields', () => {
+    const core = loadCore();
+    const error = core.createObjectiveMismatch({
+        mode: 'quiz',
+        exercise: {
+            exercise_type: 'multiple_choice',
+            verification_status: 'verified',
+            exercise_eligible: true
+        },
+        attempt: {
+            attempt_id: 'attempt:objective-1',
+            result: 'incorrect',
+            objective_scoreable: true,
+            answered_at: '2026-09-23T10:00:00.000Z'
+        },
+        itemIdentity: { legacy_id: 17, lexical_unit_id: 'lu:1' },
+        lexicalUnitId: 'lu:1',
+        senseId: 'sense:1',
+        sourceReference: { source_id: 'legacy-vocabulary-runtime', row_id: 17 },
+        expectedReference: { answer: 'ev' },
+        userObservation: { answer: 'oda' }
+    });
+
+    assert.equal(error.error_type, 'objective.mismatch');
+    assert.equal(error.error_subtype, 'unclassified');
+    assert.equal(error.mode, 'quiz');
+    assert.equal(error.lexical_unit_id, 'lu:1');
+    assert.equal(error.sense_id, 'sense:1');
+    assert.deepEqual(JSON.parse(JSON.stringify(error.item_identity)), { legacy_id: 17, lexical_unit_id: 'lu:1' });
+    assert.equal(error.evidence_scope, 'verified_objective_answer');
+    assert.equal(error.assertion_scope, 'answer_key_mismatch');
+    assert.equal(error.verification_status, 'verified');
+    assert.equal(error.detection_method, 'deterministic');
+    assert.equal(error.adaptive_eligible, false);
+    assert.equal(error.exercise_eligible, false);
+    assert.equal(error.expected_reference.answer, 'ev');
+    assert.equal(error.user_observation.answer, 'oda');
+    assert.equal(error.source_reference.source_id, 'legacy-vocabulary-runtime');
+});
+
+test('does not create a neutral objective event for unverified, ineligible, or correct attempts', () => {
+    const core = loadCore();
+    const input = {
+        mode: 'trki',
+        exercise: { exercise_type: 'multiple_choice', verification_status: 'verified', exercise_eligible: true },
+        attempt: { attempt_id: 'attempt:objective-2', result: 'incorrect', objective_scoreable: true },
+        itemIdentity: 'exercise:1',
+        expectedReference: { option_index: 0 },
+        userObservation: { option_index: 1 }
+    };
+
+    assert.equal(core.createObjectiveMismatch({ ...input, exercise: { ...input.exercise, verification_status: 'candidate' } }), null);
+    assert.equal(core.createObjectiveMismatch({ ...input, exercise: { ...input.exercise, exercise_eligible: false } }), null);
+    assert.equal(core.createObjectiveMismatch({ ...input, attempt: { ...input.attempt, result: 'correct' } }), null);
+    assert.equal(core.createObjectiveMismatch({ ...input, attempt: { ...input.attempt, objective_scoreable: false } }), null);
+});

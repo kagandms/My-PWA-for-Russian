@@ -223,6 +223,7 @@ class QuizMode {
                 exerciseType: 'quiz',
                 senseId: correctWord.senseIds?.[0] || null
             });
+            this.recordObjectiveMismatch(correctWord, btn.textContent);
             this.updateScore();
 
             let explanation = '';
@@ -237,6 +238,46 @@ class QuizMode {
 
         // Snackbar'daki "Devam Et" butonuna basılınca Promise çözülür ve direk buraya düşeriz.
         this.nextQuestion();
+    }
+
+    recordObjectiveMismatch(word, selectedAnswer) {
+        if (word?.identityStatus !== 'matched'
+            || !word.lexicalUnitId
+            || !window.errorNotebookStore
+            || !window.ErrorNotebookCore) return null;
+
+        const senseId = word.senseIds?.length === 1 ? word.senseIds[0] : null;
+        const attemptId = `quiz-attempt:${word.id}:${this.currentIndex}:${Date.now()}:${Math.random().toString(36).slice(2)}`;
+        const error = window.ErrorNotebookCore.createObjectiveMismatch({
+            mode: 'quiz',
+            exercise: {
+                exercise_type: 'multiple_choice',
+                verification_status: 'verified',
+                exercise_eligible: true
+            },
+            attempt: {
+                attempt_id: attemptId,
+                result: 'incorrect',
+                objective_scoreable: true,
+                error_notebook_eligible: true
+            },
+            itemIdentity: {
+                legacy_id: word.id,
+                source_line_number: word.sourceLineNumber || null,
+                lexical_unit_id: word.lexicalUnitId,
+                sense_ids: [...(word.senseIds || [])]
+            },
+            lexicalUnitId: word.lexicalUnitId,
+            senseId,
+            sourceReference: {
+                source_id: 'legacy-vocabulary-identity-map',
+                legacy_id: word.id,
+                source_line_number: word.sourceLineNumber || null
+            },
+            expectedReference: { answer: word.turkish },
+            userObservation: { answer: selectedAnswer }
+        });
+        return error ? window.errorNotebookStore.recordError(error) : null;
     }
 
     nextQuestion() {

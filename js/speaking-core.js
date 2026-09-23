@@ -57,6 +57,20 @@
             const transcriptToken = transcriptTokens[transcriptIndex - 1];
             const diagonalCost = matrix[expectedIndex - 1][transcriptIndex - 1]
                 + (expectedToken === transcriptToken ? 0 : 1);
+            const hasEarlierOccurrence = expectedTokens
+                .slice(0, expectedIndex - 1)
+                .includes(expectedToken);
+            const missingCost = matrix[expectedIndex - 1][transcriptIndex] + 1;
+            if (expectedToken === transcriptToken
+                && hasEarlierOccurrence
+                && matrix[expectedIndex][transcriptIndex] === missingCost) {
+                return {
+                    type: 'missing',
+                    expected_token: expectedToken,
+                    next_expected_index: expectedIndex - 1,
+                    next_transcript_index: transcriptIndex
+                };
+            }
             if (matrix[expectedIndex][transcriptIndex] === diagonalCost) {
                 return {
                     type: expectedToken === transcriptToken ? 'match' : 'substitution',
@@ -248,4 +262,3 @@
         transition
     });
 })(typeof window !== 'undefined' ? window : globalThis);
-

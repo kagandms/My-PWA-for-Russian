@@ -110,22 +110,10 @@
                     <span class="mode-desc">Rusça cümlede hedef biçimi kullan</span>
                 </button>
 
-                <button class="mode-card" data-mode="adaptive">
-                    <span class="mode-icon">📅</span>
-                    <span class="mode-title">Bugünkü Çalışmam</span>
-                    <span class="mode-desc">Adaptif günlük çalışma</span>
-                </button>
-
                 <button class="mode-card" data-mode="speaking">
                     <span class="mode-icon">🎙️</span>
                     <span class="mode-title">Speaking</span>
                     <span class="mode-desc">Read Aloud · Prompted · Free Speech</span>
-                </button>
-
-                <button class="mode-card" data-mode="trkiSpeaking">
-                    <span class="mode-icon">🎤</span>
-                    <span class="mode-title">TRKI Speaking</span>
-                    <span class="mode-desc">Existing Speaking engine · practice-only context</span>
                 </button>
 
                 <button class="mode-card" data-mode="analytics">
@@ -140,22 +128,10 @@
                     <span class="mode-desc">Hata gözlemlerini incele</span>
                 </button>
 
-                <button class="mode-card" data-mode="grammarLab">
-                    <span class="mode-icon">🧠</span>
-                    <span class="mode-title">Grammar Lab</span>
-                    <span class="mode-desc">Kaynaklı grammar çalışmaları</span>
-                </button>
-
-                <button class="mode-card" data-mode="trki">
+                <button class="mode-card" data-mode="trkiHub">
                     <span class="mode-icon">🎓</span>
-                    <span class="mode-title">TRKI B1/B2</span>
-                    <span class="mode-desc">Grammar · Lexicon · Reading · Writing</span>
-                </button>
-
-                <button class="mode-card" data-mode="trkiListening">
-                    <span class="mode-icon">🎧</span>
-                    <span class="mode-title">TRKI Listening</span>
-                    <span class="mode-desc">Version-bound synthetic Listening practice</span>
+                    <span class="mode-title">TRKI</span>
+                    <span class="mode-desc">Reading · Test · Writing · Other practice</span>
                 </button>
 
                 <button class="mode-card" data-mode="categories">
@@ -164,13 +140,44 @@
                     <span class="mode-desc">Изучай слова по юнитам</span>
                 </button>
 
-                <button class="mode-card" data-mode="prefixes">
-                    <span class="mode-icon">🧩</span>
-                    <span class="mode-title">Префиксы</span>
-                    <span class="mode-desc">Тест префиксов</span>
-                </button>
             </div>
         </main>
+
+        <section id="trkiHubMode" class="mode-screen hidden">
+            <div class="mode-header">
+                <button class="back-btn" data-back>← Ana Sayfa</button>
+                <h2>TRKI çalışma merkezi</h2>
+            </div>
+            <div class="trki-hub-container">
+                <h3>Temel bölümler</h3>
+                <div class="trki-hub-grid">
+                    <button class="mode-card" data-trki-route="reading">
+                        <span class="mode-icon">📖</span><span class="mode-title">Reading</span>
+                        <span class="mode-desc">TRKI okuma pratiği</span>
+                    </button>
+                    <button class="mode-card" data-trki-route="test">
+                        <span class="mode-icon">📝</span><span class="mode-title">TRKI Test</span>
+                        <span class="mode-desc">Doğrulanmış Grammar / Lexicon yerel pratiği</span>
+                    </button>
+                    <button class="mode-card" data-trki-route="writing">
+                        <span class="mode-icon">✍️</span><span class="mode-title">Writing</span>
+                        <span class="mode-desc">Practice-only yazma alıştırmaları</span>
+                    </button>
+                </div>
+                <h3>Diğer TRKI pratiği</h3>
+                <div class="trki-hub-grid trki-hub-secondary">
+                    <button class="mode-card" data-trki-route="listening">
+                        <span class="mode-icon">🎧</span><span class="mode-title">Listening</span>
+                        <span class="mode-desc">Mevcut Listening çalışma akışı</span>
+                    </button>
+                    <button class="mode-card" data-trki-route="speaking">
+                        <span class="mode-icon">🎙️</span><span class="mode-title">Speaking</span>
+                        <span class="mode-desc">Mevcut Speaking çalışma akışı</span>
+                    </button>
+                </div>
+                <p class="production-status">TRKI Test, resmî veya tam sınav sonucu değildir.</p>
+            </div>
+        </section>
 
         <!-- Adaptive Daily Mode -->
         <section id="adaptiveMode" class="mode-screen hidden">
@@ -233,20 +240,24 @@
                 <div class="progress-indicator" id="speakingExerciseType">Speaking</div>
             </div>
             <div class="speaking-container">
+                <div id="speakingReadAloudInteraction" class="speaking-read-aloud" hidden>
+                    <p id="speakingTranscriptTarget" class="speaking-transcript-target" aria-label="Rusça hedef cümle"></p>
+                    <p id="speakingMessage" class="speaking-message" role="status" aria-live="polite"></p>
+                </div>
                 <p id="speakingPrompt" class="question-word"></p>
                 <p id="speakingTargets" class="speaking-targets"></p>
-                <div class="speaking-status-grid">
+                <div id="speakingStatusGrid" class="speaking-status-grid">
                     <p id="speakingRecordingState" class="production-status"></p>
                     <p id="speakingTranscriptState" class="production-status"></p>
                 </div>
                 <p id="speakingPrivacyNotice" class="speaking-privacy"></p>
                 <div class="speaking-controls">
-                    <button id="speakingStart" class="next-btn">Start</button>
-                    <button id="speakingStop" class="next-btn" disabled>Stop</button>
-                    <button id="speakingCancel" class="modal-btn" disabled>Cancel</button>
+                    <button id="speakingStart" class="next-btn" type="button" aria-pressed="false">Start</button>
+                    <button id="speakingStop" class="next-btn" type="button" disabled hidden>Stop</button>
+                    <button id="speakingCancel" class="modal-btn" type="button" disabled hidden>Cancel</button>
                 </div>
                 <div id="speakingResult" class="quiz-feedback" role="status" aria-live="polite"></div>
-                <div class="speaking-evaluation">
+                <div id="speakingEvaluation" class="speaking-evaluation">
                     <p id="speakingPronunciation">Pronunciation: not_evaluated</p>
                     <p id="speakingStress">Stress: not_evaluated</p>
                     <p id="speakingFluency">Fluency: not_evaluated</p>
@@ -337,7 +348,7 @@
         <section id="trkiMode" class="mode-screen hidden">
             <div class="mode-header">
                 <button class="back-btn" data-back>← Назад</button>
-                <h2>TRKI B1/B2</h2>
+                <h2 id="trkiModeTitle">TRKI</h2>
                 <div class="progress-indicator" id="trkiProgress">0/0</div>
                 <p id="trkiTimer" class="production-status">Süre: 00:00</p>
             </div>
@@ -353,6 +364,7 @@
                         <label for="trkiSection">Bölüm</label>
                         <select id="trkiSection">
                             <option value="all">Tümü</option>
+                            <option value="objective">Grammar / Lexicon · TRKI Test</option>
                             <option value="grammar">Grammar</option>
                             <option value="lexicon">Lexicon</option>
                             <option value="reading">Reading</option>
@@ -483,7 +495,7 @@
                 <h2>Production</h2>
                 <div class="progress-indicator" id="productionProgress">1/0</div>
             </div>
-            <div class="production-container">
+            <div id="productionExercisePanel" class="production-container">
                 <div class="quiz-question">
                     <p class="typed-recall-label">Türkçe sense</p>
                     <p class="question-word" id="productionPrompt"></p>
@@ -491,11 +503,19 @@
                 </div>
                 <label class="typed-recall-label" for="productionInput">Rusça cümlen</label>
                 <textarea id="productionInput" class="word-form-input production-input" rows="4" autocomplete="off" autocapitalize="none"></textarea>
+                <button id="productionHint" class="modal-btn" type="button">Rusçasını göster</button>
+                <p id="productionHintTarget" class="production-hint-target hidden" role="status" aria-live="polite"></p>
                 <button id="productionSubmit" class="next-btn">Cümleyi kontrol et</button>
                 <div id="productionFeedback" class="quiz-feedback hidden" role="status" aria-live="polite"></div>
                 <button id="productionNext" class="next-btn hidden">Sonraki soru →</button>
-                <p id="productionStatus" class="production-status hidden" role="status"></p>
             </div>
+            <p id="productionStatus" class="production-status hidden" role="status"></p>
+            <section id="productionSummary" class="production-summary hidden" aria-live="polite">
+                <h3>Production oturumu tamamlandı</h3>
+                <p id="productionSummaryDetails" class="production-summary-details"></p>
+                <button id="productionRestart" class="next-btn" type="button">Aynı oturumu yeniden başlat</button>
+                <button id="productionExit" class="modal-btn" type="button">Çıkış</button>
+            </section>
         </section>
 
         <!-- Categories Mode -->

@@ -95,7 +95,10 @@
             };
             if (attempt.skill === 'production') {
                 event.exercise_id = attempt.exercise_id;
-                event.target_form = String(attempt.target_form);
+                event.target_form = String(attempt.target_form ?? '');
+                event.hint_used = attempt.hint_used === true;
+                event.mastery_eligible = attempt.mastery_eligible !== false && !event.hint_used;
+                event.outcome_category = attempt.outcome_category || null;
             }
             this.snapshot.attempts.push(event);
             this.updateMastery(event);
@@ -109,7 +112,10 @@
             if (!SKILLS.has(attempt.skill)) throw new Error(`Unsupported skill: ${attempt.skill}`);
             if (attempt.skill === 'production') {
                 if (!PRODUCTION_RESULTS.has(attempt.result)) throw new Error(`Unsupported production result: ${attempt.result}`);
-                if (!attempt.exercise_id || !attempt.target_form) throw new Error('Production exercise identity is required.');
+                if (!attempt.exercise_id || (!attempt.target_form && attempt.result !== 'needs_review')) {
+                    throw new Error('Production exercise identity is required.');
+                }
+                if (attempt.hint_used !== undefined && typeof attempt.hint_used !== 'boolean') throw new Error('Production hint state must be boolean.');
                 return;
             }
             if (!RESULTS.has(attempt.result)) throw new Error(`Unsupported attempt result: ${attempt.result}`);
@@ -118,6 +124,7 @@
         updateMastery(event) {
             const key = buildProgressKey(event.lexical_unit_id, event.sense_id, event.skill);
             const mastery = this.snapshot.mastery[key] || createMasteryRecord(event.lexical_unit_id, event.sense_id, event.skill);
+            if (event.skill === 'production' && event.hint_used === true) return;
             mastery.attempts += 1;
             if (event.skill === 'production') {
                 for (const result of PRODUCTION_RESULTS) {

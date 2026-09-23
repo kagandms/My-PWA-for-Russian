@@ -90,7 +90,15 @@
         }
 
         validateError(errorRecord) {
-            if (!errorRecord?.lexical_unit_id || !errorRecord.exercise_type) throw new Error('Error event identity is required.');
+            const hasLexicalIdentity = typeof errorRecord?.lexical_unit_id === 'string'
+                && errorRecord.lexical_unit_id.length > 0;
+            const itemIdentity = errorRecord?.item_identity;
+            const hasItemIdentity = (typeof itemIdentity === 'string' && itemIdentity.length > 0)
+                || (itemIdentity && typeof itemIdentity === 'object' && !Array.isArray(itemIdentity)
+                    && Object.keys(itemIdentity).length > 0);
+            if ((!hasLexicalIdentity && !hasItemIdentity) || !errorRecord.exercise_type) {
+                throw new Error('Error event identity is required.');
+            }
             root.ErrorTaxonomy.assertErrorType(errorRecord.error_type);
             root.ErrorTaxonomy.assertDetectionMethod(errorRecord.detection_method);
             root.ErrorTaxonomy.assertVerificationStatus(errorRecord.verification_status);
@@ -98,6 +106,25 @@
                 throw new Error('Inferred error events must remain candidate.');
             }
             if (errorRecord.exercise_eligible !== false) throw new Error('Error events must not be exercise eligible.');
+            if (errorRecord.error_type === 'objective.mismatch') {
+                const hasSourceReference = typeof errorRecord.source_reference === 'string'
+                    ? errorRecord.source_reference.trim().length > 0
+                    : Boolean(errorRecord.source_reference && typeof errorRecord.source_reference === 'object'
+                        && !Array.isArray(errorRecord.source_reference)
+                        && Object.keys(errorRecord.source_reference).length > 0);
+                if (!errorRecord.mode
+                    || !hasItemIdentity
+                    || errorRecord.evidence_scope !== 'verified_objective_answer'
+                    || errorRecord.assertion_scope !== 'answer_key_mismatch'
+                    || errorRecord.detection_method !== 'deterministic'
+                    || errorRecord.verification_status !== 'verified'
+                    || errorRecord.adaptive_eligible !== false
+                    || !hasSourceReference
+                    || errorRecord.expected_reference == null
+                    || errorRecord.user_observation == null) {
+                    throw new Error('Neutral objective events require verified source and answer evidence.');
+                }
+            }
             if (errorRecord.error_type.startsWith('speaking.')) {
                 if (errorRecord.evidence_scope !== 'stt_final_transcript'
                     || !['transcript_alignment', 'target_presence_in_transcript'].includes(errorRecord.assertion_scope)

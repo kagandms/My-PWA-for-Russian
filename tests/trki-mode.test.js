@@ -64,12 +64,13 @@ function loadMode({ exercises, attempts, profiles, notebook }) {
     return { window, elements };
 }
 
-function createObjective() {
+function createObjective(overrides = {}) {
     return {
         exercise_id: 'trki:b1:grammar:1', level: 'B1', section: 'grammar', exercise_type: 'multiple_choice',
         prompt: 'У меня нет ___', options: ['времени', 'время'], answer_key: { option_index: 0 },
         source_reference: { source_id: 'src:test' }, verification_status: 'verified', exercise_eligible: true,
-        scoring: { mode: 'objective', points: 1 }, error_mapping: { error_type: 'trki.grammar.case.genitive' }
+        scoring: { mode: 'objective', points: 1 }, error_mapping: { error_type: 'trki.grammar.case.genitive' },
+        ...overrides
     };
 }
 
@@ -127,6 +128,21 @@ test('disables pause for exam sessions', () => {
 
     assert.equal(elements.get('trkiPause').disabled, true);
     assert.equal(elements.get('trkiTimer').textContent, 'Süre: 00:02');
+});
+
+test('TRKI Test section includes only Grammar and Lexicon exercises', () => {
+    const exercises = [
+        createObjective(),
+        createObjective({ exercise_id: 'trki:b1:lexicon:1', section: 'lexicon' }),
+        createObjective({ exercise_id: 'trki:b1:reading:1', section: 'reading' }),
+        createWriting()
+    ];
+    const { window } = loadMode({ exercises, attempts: [], profiles: [], notebook: [] });
+
+    const queue = window.trkiController.buildQueue('B1', 'objective', 'exam');
+
+    assert.deepEqual(queue.map((exercise) => exercise.section), ['grammar', 'lexicon']);
+    assert.equal(queue.every((exercise) => exercise.verification_status === 'verified' && exercise.exercise_eligible), true);
 });
 
 test('keeps exam feedback neutral until the session is completed', () => {

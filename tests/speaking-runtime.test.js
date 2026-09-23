@@ -16,6 +16,12 @@ test('wires Speaking card, screen, dependency order, and cache-safe backup key',
     assert.match(storage, /ru_tr_speaking_events_v1/);
 });
 
+test('keeps the generic Speaking status grid hidden in the Read Aloud surface', () => {
+    const styles = fs.readFileSync(path.join(ROOT, 'css/style.css'), 'utf8');
+
+    assert.match(styles, /#speakingStatusGrid\[hidden\]\s*\{\s*display:\s*none\s*;?\s*\}/u);
+});
+
 test('keeps the Speaking controller when the DOM creates a named speakingMode property', () => {
     const source = fs.readFileSync(path.join(ROOT, 'js/speaking-mode.js'), 'utf8');
     const window = {
@@ -50,23 +56,26 @@ function loadMode() {
 
 function createDocument() {
     const elements = new Map();
+    const createElement = id => ({
+        id,
+        textContent: '',
+        innerHTML: '',
+        disabled: false,
+        hidden: false,
+        dataset: {},
+        children: [],
+        classList: { toggle() {}, add() {}, remove() {} },
+        addEventListener() {},
+        setAttribute() {},
+        appendChild(child) { this.children.push(child); },
+        replaceChildren(...children) { this.children = children; }
+    });
     return {
         getElementById(id) {
-            if (!elements.has(id)) {
-                elements.set(id, {
-                    id,
-                    textContent: '',
-                    innerHTML: '',
-                    disabled: false,
-                    classList: { toggle() {}, add() {}, remove() {} },
-                    addEventListener() {}
-                });
-            }
+            if (!elements.has(id)) elements.set(id, createElement(id));
             return elements.get(id);
         },
-        createElement() {
-            return { textContent: '', appendChild() {} };
-        }
+        createElement
     };
 }
 

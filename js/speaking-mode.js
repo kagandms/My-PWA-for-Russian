@@ -4,9 +4,33 @@
         prompted_speech: 'Prompted Speech',
         free_speech: 'Free Speech'
     });
+    const TOKEN_PART_PATTERN = /[\p{L}\p{M}\p{N}]+|[^\p{L}\p{M}\p{N}]+/gu;
+    const PERMISSION_ERROR_CODES = new Set([
+        'not-allowed',
+        'service-not-allowed',
+        'permission-denied',
+        'notallowederror'
+    ]);
+    const UNSUPPORTED_ERROR_CODES = new Set([
+        'unsupported',
+        'not-supported',
+        'language-not-supported',
+        'notsupportederror'
+    ]);
+    const TOKEN_STATE_LABELS = Object.freeze({
+        pending: 'henüz hizalanmadı',
+        detected_interim: 'geçici transcript ile hizalandı',
+        confirmed_final: 'final transcript ile hizalandı',
+        unmatched: 'final transcript ile hizalanmadı'
+    });
 
     function cloneValue(value) {
         return JSON.parse(JSON.stringify(value));
+    }
+
+    function setHidden(element, isHidden) {
+        element.hidden = isHidden;
+        element.classList?.toggle?.('hidden', isHidden);
     }
 
     function getNow(options) {
@@ -14,7 +38,104 @@
     }
 
     function getErrorCode(error) {
-        return error?.code || (String(error?.message || '').toLowerCase().includes('denied') ? 'permission_denied' : 'error');
+        const codes = [error?.code, error?.cause?.code, error?.cause?.name]
+            .filter(Boolean)
+            .map((code) => String(code).toLowerCase());
+        if (codes.some((code) => PERMISSION_ERROR_CODES.has(code))) return 'permission_denied';
+        if (codes.some((code) => UNSUPPORTED_ERROR_CODES.has(code))) return 'unsupported';
+        if (codes.length) return codes[0];
+        return String(error?.message || '').toLowerCase().includes('denied')
+            ? 'permission_denied'
+            : 'error';
+    }
+
+    function getFailureState(errors) {
+        const codes = errors.map(getErrorCode);
+        if (codes.includes('permission_denied')) return 'permission_denied';
+        if (codes.includes('unsupported')) return 'unsupported';
+        return 'error';
+    }
+
+    function applyTokenAlignment(operations, tokenStates, tokenOffset, options) {
+        let tokenIndex = tokenOffset;
+        let lastAlignedIndex = -1;
+        operations.forEach((operation) => {
+            if (operation.type === 'extra') return;
+            if (operation.type === 'match') {
+                tokenStates[tokenIndex] = options.matchState;
+                lastAlignedIndex = tokenIndex;
+            }
+            if (['missing', 'substitution'].includes(operation.type) && options.markUnmatched) {
+                tokenStates[tokenIndex] = 'unmatched';
+            }
+            if (operation.type === 'substitution') lastAlignedIndex = tokenIndex;
+            tokenIndex += 1;
+        });
+        return lastAlignedIndex;
+    }
+
+    function buildTokenStates(expectedText, finalTranscript, partialTranscript, isFinal) {
+        const expectedTokens = root.SpeakingCore.tokenizeTranscript(expectedText);
+        const tokenStates = expectedTokens.map(() => 'pending');
+        const finalTokens = root.SpeakingCore.tokenizeTranscript(finalTranscript);
+        let lastAlignedIndex = -1;
+        if (finalTokens.length) {
+            const alignment = root.SpeakingCore.alignTranscript(expectedText, finalTranscript);
+            lastAlignedIndex = applyTokenAlignment(alignment.operations, tokenStates, 0, {
+                matchState: 'confirmed_final',
+                markUnmatched: isFinal
+            });
+        }
+        if (isFinal) return tokenStates;
+        const partialTokens = root.SpeakingCore.tokenizeTranscript(partialTranscript);
+        if (!partialTokens.length) return tokenStates;
+        const nextTokenIndex = lastAlignedIndex + 1;
+        const remainingText = expectedTokens.slice(nextTokenIndex).join(' ');
+        const alignment = root.SpeakingCore.alignTranscript(remainingText, partialTranscript, {
+            transcriptState: 'partial_only'
+        });
+        applyTokenAlignment(alignment.operations, tokenStates, nextTokenIndex, {
+            matchState: 'detected_interim',
+            markUnmatched: false
+        });
+        return tokenStates;
+    }
+
+    function renderSentenceTokens(document, container, expectedText, tokenStates) {
+        const parts = String(expectedText ?? '').match(TOKEN_PART_PATTERN) || [];
+        const elements = [];
+        let tokenIndex = 0;
+        parts.forEach((part) => {
+            const element = document.createElement('span');
+            element.textContent = part;
+            const normalized = root.SpeakingCore.tokenizeTranscript(part);
+            if (normalized.length) {
+                const state = tokenStates[tokenIndex] ?? 'pending';
+                element.className = 'speaking-token speaking-token--' + state;
+                element.dataset.tokenState = state;
+                element.setAttribute?.('aria-label', part + ': ' + TOKEN_STATE_LABELS[state]);
+                tokenIndex += 1;
+            } else {
+                element.className = 'speaking-token-punctuation';
+            }
+            elements.push(element);
+        });
+        container.replaceChildren(...elements);
+    }
+
+    function getReadAloudMessage(mode, transcriptState) {
+        if (mode.state === 'requesting_permission') return 'Mikrofon izni bekleniyor…';
+        if (mode.state === 'recording') return 'Dinleniyor. Bitirmek için mikrofona dokunun.';
+        if (mode.state === 'processing') return 'Final transcript bekleniyor…';
+        if (mode.state === 'permission_denied') return 'Mikrofon izni verilmedi. Tarayıcı ayarlarından izin verip yeniden deneyin.';
+        if (mode.state === 'unsupported') return 'Bu tarayıcı konuşma tanımayı desteklemiyor; transcript üretilemedi.';
+        if (mode.state === 'error') return 'Konuşma tanıma başlatılamadı. Yeniden deneyin.';
+        if (mode.state === 'result') {
+            return transcriptState === 'final_result'
+                ? 'Final transcript eşleşmeleri kaydedildi.'
+                : 'Kullanılabilir bir final transcript alınmadı.';
+        }
+        return 'Cümleyi sesli okuyun; başlatmak için mikrofona dokunun.';
     }
 
     class SpeakingMode {
@@ -83,7 +204,7 @@
         bindControls() {
             if (this.boundControls) return;
             this.boundControls = true;
-            this.document.getElementById('speakingStart')?.addEventListener('click', () => { void this.start(); });
+            this.document.getElementById('speakingStart')?.addEventListener('click', () => this.toggleCapture());
             this.document.getElementById('speakingStop')?.addEventListener('click', () => { void this.stop(); });
             this.document.getElementById('speakingCancel')?.addEventListener('click', () => { void this.cancel(); });
         }
@@ -115,7 +236,7 @@
                 window: this.browserWindow,
                 navigator: this.navigator,
                 onUpdate: () => this.render(),
-                onError: () => this.render()
+                onError: (error) => this.handleSpeechError(error)
             });
         }
 
@@ -126,6 +247,27 @@
                 onUpdate: () => this.render(),
                 onError: () => this.render()
             });
+        }
+
+        handleSpeechError(error) {
+            const isReadAloud = this.currentExercise?.exercise_type === 'read_aloud';
+            if (isReadAloud && ['requesting_permission', 'recording', 'processing'].includes(this.state)) {
+                this.attemptGeneration += 1;
+                this.attemptId = null;
+                this.startedAt = null;
+                this.state = getFailureState([error]);
+                this.speechAdapter?.dispose?.();
+                const cancelResult = this.recorderAdapter?.cancel?.();
+                void Promise.resolve(cancelResult).finally(() => this.recorderAdapter?.release?.());
+                this.adapterAvailability = { speech: false, recorder: false };
+            }
+            this.render();
+        }
+
+        toggleCapture() {
+            if (this.state === 'recording') return this.stop();
+            if (['requesting_permission', 'processing'].includes(this.state)) return false;
+            return this.start();
         }
 
         async start() {
@@ -145,7 +287,9 @@
         async startAdapters() {
             this.state = 'requesting_permission';
             this.attemptGeneration += 1;
+            const attemptGeneration = this.attemptGeneration;
             this.attemptId = this.idFactory();
+            const attemptId = this.attemptId;
             this.startedAt = getNow(this);
             this.adapterAvailability = { speech: false, recorder: false };
             this.lastStoredEvent = null;
@@ -156,14 +300,18 @@
                 this.speechAdapter.start(),
                 this.recorderAdapter.start()
             ]);
+            if (!this.isActiveAttempt(attemptGeneration, attemptId)) return false;
             this.adapterAvailability = {
                 speech: results[0].status === 'fulfilled',
                 recorder: results[1].status === 'fulfilled'
             };
-            if (!this.adapterAvailability.speech && !this.adapterAvailability.recorder) {
-                this.state = results.some((result) => getErrorCode(result.reason) === 'permission_denied')
-                    ? 'permission_denied'
-                    : 'unsupported';
+            const cannotProvideReadAloudTranscript = this.currentExercise.exercise_type === 'read_aloud'
+                && !this.adapterAvailability.speech;
+            if (cannotProvideReadAloudTranscript
+                || (!this.adapterAvailability.speech && !this.adapterAvailability.recorder)) {
+                this.state = getFailureState(results
+                    .filter((result) => result.status === 'rejected')
+                    .map((result) => result.reason));
                 this.render();
                 await this.releaseAdapters();
                 return false;
@@ -422,25 +570,28 @@
 
         render() {
             const typeElement = this.document?.getElementById('speakingExerciseType');
-            const promptElement = this.document?.getElementById('speakingPrompt');
-            const targetsElement = this.document?.getElementById('speakingTargets');
-            const recordingElement = this.document?.getElementById('speakingRecordingState');
-            const transcriptElement = this.document?.getElementById('speakingTranscriptState');
-            const resultElement = this.document?.getElementById('speakingResult');
-            const pronunciationElement = this.document?.getElementById('speakingPronunciation');
-            const stressElement = this.document?.getElementById('speakingStress');
-            const fluencyElement = this.document?.getElementById('speakingFluency');
-            const startButton = this.document?.getElementById('speakingStart');
-            const stopButton = this.document?.getElementById('speakingStop');
-            const cancelButton = this.document?.getElementById('speakingCancel');
-            const privacyElement = this.document?.getElementById('speakingPrivacyNotice');
             if (!typeElement) return;
-            const transcriptState = this.state === 'result'
-                ? this.lastStoredEvent?.transcript_state
-                : this.speechAdapter?.getSnapshot?.().transcript_state;
             const exerciseType = this.currentExercise?.exercise_type
                 ?? (this.currentExercise?.topic_id ? 'free_speech' : 'none');
+            const isReadAloud = exerciseType === 'read_aloud';
             typeElement.textContent = TYPE_LABELS[exerciseType] ?? 'Speaking';
+            this.renderExerciseSurface(isReadAloud);
+            this.renderCaptureControls(isReadAloud);
+            this.renderStatus(isReadAloud);
+            this.renderTranscriptTarget(isReadAloud);
+            this.renderEvaluation(isReadAloud);
+            this.renderPrivacyNotice();
+        }
+
+        renderExerciseSurface(isReadAloud) {
+            const readAloudElement = this.document.getElementById('speakingReadAloudInteraction');
+            const promptElement = this.document.getElementById('speakingPrompt');
+            const targetsElement = this.document.getElementById('speakingTargets');
+            const statusGrid = this.document.getElementById('speakingStatusGrid');
+            setHidden(readAloudElement, !isReadAloud);
+            setHidden(promptElement, isReadAloud);
+            setHidden(targetsElement, isReadAloud);
+            setHidden(statusGrid, isReadAloud);
             promptElement.textContent = this.currentExercise?.expected_text
                 || this.currentExercise?.prompt
                 || this.currentExercise?.prompt_tr
@@ -448,6 +599,42 @@
             targetsElement.textContent = (this.currentExercise?.targets || [])
                 .map((target) => target.target_surface)
                 .join(' · ') || 'No explicit lexical targets';
+        }
+
+        renderCaptureControls(isReadAloud) {
+            const startButton = this.document.getElementById('speakingStart');
+            const stopButton = this.document.getElementById('speakingStop');
+            const cancelButton = this.document.getElementById('speakingCancel');
+            const isBusy = ['requesting_permission', 'processing'].includes(this.state);
+            startButton.textContent = isReadAloud
+                ? this.getReadAloudButtonLabel()
+                : 'Start';
+            startButton.disabled = isBusy || (!isReadAloud && this.state === 'recording');
+            startButton.setAttribute?.('aria-pressed', String(isReadAloud && this.state === 'recording'));
+            setHidden(startButton, false);
+            setHidden(stopButton, isReadAloud);
+            setHidden(cancelButton, isReadAloud);
+            stopButton.disabled = this.state !== 'recording';
+            cancelButton.disabled = !['recording', 'processing', 'requesting_permission'].includes(this.state);
+        }
+
+        getReadAloudButtonLabel() {
+            if (this.state === 'requesting_permission') return 'Mikrofon izni bekleniyor…';
+            if (this.state === 'recording') return '⏹ Dinlemeyi bitir';
+            if (this.state === 'processing') return 'Transcript bekleniyor…';
+            if (this.state === 'result') return 'Tekrar dene';
+            if (['permission_denied', 'unsupported', 'error'].includes(this.state)) return 'Yeniden dene';
+            return '🎙️ Mikrofonu başlat';
+        }
+
+        renderStatus(isReadAloud) {
+            const recordingElement = this.document.getElementById('speakingRecordingState');
+            const transcriptElement = this.document.getElementById('speakingTranscriptState');
+            const resultElement = this.document.getElementById('speakingResult');
+            const messageElement = this.document.getElementById('speakingMessage');
+            const transcriptState = this.state === 'result'
+                ? this.lastStoredEvent?.transcript_state
+                : this.speechAdapter?.getSnapshot?.().transcript_state;
             recordingElement.textContent = 'Recording: ' + this.state;
             transcriptElement.textContent = 'Transcript: ' + (transcriptState || 'not_attempted');
             resultElement.textContent = this.state !== 'result'
@@ -455,13 +642,48 @@
                 : this.lastStoredEvent?.evaluation_availability === 'transcript_observation'
                     ? 'Transcript observation saved; acoustic skills remain not evaluated.'
                     : 'Speaking attempt saved; no final transcript was available. Acoustic skills remain not evaluated.';
-            pronunciationElement.textContent = 'Pronunciation: not_evaluated';
-            stressElement.textContent = 'Stress: not_evaluated';
-            fluencyElement.textContent = 'Fluency: not_evaluated';
+            setHidden(resultElement, isReadAloud);
+            setHidden(messageElement, !isReadAloud);
+            messageElement.textContent = isReadAloud
+                ? getReadAloudMessage(this, transcriptState)
+                : '';
+        }
+
+        renderTranscriptTarget(isReadAloud) {
+            if (!isReadAloud) return;
+            const container = this.document.getElementById('speakingTranscriptTarget');
+            const expectedText = this.currentExercise?.expected_text ?? '';
+            const snapshot = this.state === 'result'
+                ? {
+                    final_transcript: this.lastStoredEvent?.transcript_state === 'final_result'
+                        ? this.lastStoredEvent.transcript_text
+                        : '',
+                    partial_transcript: ''
+                }
+                : this.speechAdapter?.getSnapshot?.() ?? {};
+            const tokenStates = buildTokenStates(
+                expectedText,
+                snapshot.final_transcript,
+                snapshot.partial_transcript,
+                this.state === 'result'
+            );
+            renderSentenceTokens(this.document, container, expectedText, tokenStates);
+        }
+
+        renderEvaluation(isReadAloud) {
+            const evaluation = this.document.getElementById('speakingEvaluation');
+            setHidden(evaluation, isReadAloud);
+            setHidden(this.document.getElementById('speakingPronunciation'), isReadAloud);
+            setHidden(this.document.getElementById('speakingStress'), isReadAloud);
+            setHidden(this.document.getElementById('speakingFluency'), isReadAloud);
+            this.document.getElementById('speakingPronunciation').textContent = 'Pronunciation: not_evaluated';
+            this.document.getElementById('speakingStress').textContent = 'Stress: not_evaluated';
+            this.document.getElementById('speakingFluency').textContent = 'Fluency: not_evaluated';
+        }
+
+        renderPrivacyNotice() {
+            const privacyElement = this.document.getElementById('speakingPrivacyNotice');
             privacyElement.textContent = 'Audio is kept only in session memory by this app. Browser speech-service processing may follow browser policy.';
-            startButton.disabled = this.state === 'recording' || this.state === 'processing';
-            stopButton.disabled = this.state !== 'recording';
-            cancelButton.disabled = !['recording', 'processing', 'requesting_permission'].includes(this.state);
         }
     }
 

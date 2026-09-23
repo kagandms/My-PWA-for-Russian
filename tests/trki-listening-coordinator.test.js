@@ -93,9 +93,12 @@ function createRepository({ storageMode = 'bundled_synthetic' } = {}) {
     };
 }
 
-function loadCoordinator() {
+function loadCoordinator(errorEvents) {
     const window = { setInterval, clearInterval, addEventListener() {}, removeEventListener() {}, console };
     const context = { window, globalThis: window, console, structuredClone, Date, Promise };
+    ['error-taxonomy.js', 'error-notebook-core.js', 'trki-error-taxonomy.js', 'trki-error-bridge.js']
+        .forEach((file) => vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'js', file), 'utf8'), context, { filename: file }));
+    window.errorNotebookStore = { recordError: error => errorEvents.push(error) };
     ['trki-timer.js', 'trki-listening-core.js', 'trki-listening-playback.js', 'trki-listening-session-store.js', 'trki-listening-attempt-store.js', 'trki-listening-session-coordinator.js']
         .forEach((file) => vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'js', file), 'utf8'), context, { filename: file }));
     return window.TrkiListeningSessionCoordinator;
@@ -116,7 +119,8 @@ function createCoordinator(overrides = {}) {
     const storage = overrides.storage ?? createStorage();
     const now = overrides.now ?? (() => '2026-09-21T10:00:00.000Z');
     const stores = loadStores(storage, now);
-    const Coordinator = loadCoordinator();
+    const errorEvents = [];
+    const Coordinator = loadCoordinator(errorEvents);
     const audioCalls = [];
     const document = new FakeDocument();
     const coordinator = new Coordinator({
@@ -131,7 +135,7 @@ function createCoordinator(overrides = {}) {
         }),
         ...overrides
     });
-    return { coordinator, storage, stores, audioCalls };
+    return { coordinator, storage, stores, audioCalls, errorEvents };
 }
 
 test('starts synthetic Study without autoplay and consumes one logical play', async () => {
@@ -193,7 +197,7 @@ test('persists playback and restores active session without playing on reload', 
 });
 
 test('records a scored answer with the package-bound historical snapshot', async () => {
-    const { coordinator, stores } = createCoordinator();
+    const { coordinator, stores, errorEvents } = createCoordinator();
     await coordinator.init();
     await coordinator.start('study');
     coordinator.selectAnswer(0);
@@ -202,11 +206,31 @@ test('records a scored answer with the package-bound historical snapshot', async
     assert.equal(attempt.result, 'correct');
     assert.equal(attempt.evaluation.answer_key_snapshot.option_index, 0);
     assert.equal(stores.attemptStore.getSnapshot().attempts.length, 1);
+    assert.equal(errorEvents.length, 0);
+});
+
+test('records verified wrong Listening answers as neutral Error Notebook observations', async () => {
+    const { coordinator, stores, errorEvents } = createCoordinator();
+    await coordinator.init();
+    await coordinator.start('study');
+    coordinator.selectAnswer(1);
+
+    const attempt = coordinator.submit();
+
+    assert.equal(attempt.result, 'incorrect');
+    assert.equal(attempt.error_notebook_eligible, true);
+    assert.equal(stores.attemptStore.getSnapshot().attempts.length, 1);
+    assert.equal(errorEvents.length, 1);
+    assert.equal(errorEvents[0].error_type, 'objective.mismatch');
+    assert.equal(errorEvents[0].mode, 'trki_listening');
+    assert.equal(errorEvents[0].adaptive_eligible, false);
+    assert.equal(errorEvents[0].expected_reference.answer, 'Читает');
+    assert.equal(errorEvents[0].user_observation.selected_option, 'Спит');
 });
 
 test('times out unavailable restricted audio as technical and non-comparable', async () => {
     let now = '2026-09-21T10:00:00.000Z';
-    const { coordinator, stores } = createCoordinator({
+    const { coordinator, stores, errorEvents } = createCoordinator({
         repository: createRepository({ storageMode: 'local_restricted' }),
         now: () => now
     });
@@ -223,6 +247,7 @@ test('times out unavailable restricted audio as technical and non-comparable', a
     assert.equal(attempt.mastery_eligible, false);
     assert.equal(attempt.error_notebook_eligible, false);
     assert.equal(attempt.adaptive_eligible, false);
+    assert.equal(errorEvents.length, 0);
     assert.equal(view.summary.comparable, false);
     assert.equal(view.session.session_status, 'timed_out');
 });

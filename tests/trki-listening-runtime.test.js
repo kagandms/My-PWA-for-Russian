@@ -10,8 +10,9 @@ test('wires Listening and TRKI Speaking routes with dependency order', () => {
     const index = read('index.html');
     const app = read('js/app.js');
 
-    assert.match(index, /data-mode="trkiListening"/u);
-    assert.match(index, /data-mode="trkiSpeaking"/u);
+    assert.match(index, /data-trki-route="listening"/u);
+    assert.match(index, /data-trki-route="speaking"/u);
+    assert.doesNotMatch(index.match(/<div class="mode-grid">([\s\S]*?)<\/div>/u)?.[1] || '', /data-mode="trki(Listening|Speaking)"/u);
     assert.match(index, /id="trkiListeningMode"/u);
     assert.ok(index.indexOf('js/trki-listening-core.js') < index.indexOf('js/trki-listening-repository.js'));
     assert.ok(index.indexOf('js/trki-listening-repository.js') < index.indexOf('js/trki-listening-session-coordinator.js'));
@@ -20,11 +21,11 @@ test('wires Listening and TRKI Speaking routes with dependency order', () => {
     assert.match(app, /trkiSpeaking/u);
 });
 
-test('ships only synthetic Listening metadata and static runtime modules in v71', () => {
+test('ships only synthetic Listening metadata and static runtime modules in v74', () => {
     const source = read('sw.js');
     const assetsBlock = source.match(/const ASSETS = \[(.*?)\];/s)?.[1] || '';
 
-    assert.match(source, /rutr-v71/u);
+    assert.match(source, /rutr-v74/u);
     for (const asset of [
         './js/trki-listening-core.js',
         './js/trki-listening-repository.js',

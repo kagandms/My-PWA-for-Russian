@@ -140,6 +140,52 @@ test('stores production events with target identity and isolated mastery counter
     assert.equal(storage.getValue('stats'), '{"legacy":true}');
 });
 
+test('persists hinted Production observation without counting it as ordinary mastery evidence', () => {
+    const storage = createStorage();
+    const store = createStore(storage);
+
+    const event = store.recordAttempt({
+        exercise_id: 'exercise:hinted',
+        lexical_unit_id: 'lu:hinted',
+        sense_id: 'sense:hinted',
+        skill: 'production',
+        exercise_type: 'target_word_sentence',
+        result: 'completed',
+        timestamp: '2026-09-23T12:00:00.000Z',
+        user_answer: 'Я хочу учиться.',
+        target_form: 'учиться',
+        hint_used: true,
+        mastery_eligible: false,
+        outcome_category: 'target_detected_after_hint'
+    });
+
+    assert.equal(event.hint_used, true);
+    assert.equal(event.outcome_category, 'target_detected_after_hint');
+    assert.equal(store.getSnapshot().attempts.length, 1);
+    const mastery = store.getMastery({ lexicalUnitId: 'lu:hinted', senseId: 'sense:hinted', skill: 'production' });
+    assert.equal(mastery.attempts, 0);
+    assert.equal(mastery.completed, 0);
+});
+
+test('persists needs-review Production observations without requiring an unusable target form', () => {
+    const store = createStore(createStorage());
+
+    const event = store.recordAttempt({
+        exercise_id: 'exercise:review',
+        lexical_unit_id: 'lu:review',
+        sense_id: 'sense:review',
+        skill: 'production',
+        exercise_type: 'target_word_sentence',
+        result: 'needs_review',
+        target_form: '',
+        hint_used: false
+    });
+
+    assert.equal(event.result, 'needs_review');
+    assert.equal(event.target_form, '');
+    assert.equal(store.getSnapshot().attempts.length, 1);
+});
+
 test('persists non-completed production results without treating them as recognition or recall failures', () => {
     const storage = createStorage();
     const store = createStore(storage);

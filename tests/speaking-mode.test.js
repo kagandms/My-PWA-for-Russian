@@ -15,10 +15,18 @@ class FakeElement {
         this.disabled = false;
         this.dataset = {};
         this.listeners = {};
+        this.children = [];
+        this.classes = new Set();
         this.classList = {
-            toggle: (name, value) => { this[name] = Boolean(value); },
-            add: (name) => { this[name] = true; },
-            remove: (name) => { this[name] = false; }
+            toggle: (name, value) => {
+                const shouldAdd = value ?? !this.classes.has(name);
+                if (shouldAdd) this.classes.add(name);
+                else this.classes.delete(name);
+                return shouldAdd;
+            },
+            add: (name) => { this.classes.add(name); },
+            remove: (name) => { this.classes.delete(name); },
+            contains: (name) => this.classes.has(name)
         };
     }
 
@@ -27,11 +35,11 @@ class FakeElement {
     }
 
     click() {
-        this.listeners.click?.({ preventDefault() {} });
+        return this.listeners.click?.({ preventDefault() {} });
     }
 
-    appendChild() {}
-    replaceChildren() {}
+    appendChild(child) { this.children.push(child); }
+    replaceChildren(...children) { this.children = children; }
 }
 
 class FakeDocument {
@@ -85,6 +93,15 @@ class FakeSpeechAdapter {
 
     getSnapshot() {
         return { ...this.snapshot };
+    }
+
+    emitSnapshot(snapshot) {
+        this.snapshot = { ...snapshot };
+        this.options.onUpdate?.(this.getSnapshot());
+    }
+
+    emitError(error) {
+        this.options.onError?.(error);
     }
 }
 
@@ -255,8 +272,10 @@ function createMode(overrides = {}) {
         document,
         exerciseRepository: repository,
         capabilityDetector: { detect: () => ({ processing_mode: 'browser_managed_unspecified' }) },
-        speechAdapterFactory: overrides.speechAdapterFactory ?? (() => new FakeSpeechAdapter(speechOptions)),
-        recorderAdapterFactory: overrides.recorderAdapterFactory ?? (() => new FakeRecorderAdapter(recorderOptions)),
+        speechAdapterFactory: overrides.speechAdapterFactory
+            ?? ((adapterOptions) => new FakeSpeechAdapter({ ...speechOptions, ...adapterOptions })),
+        recorderAdapterFactory: overrides.recorderAdapterFactory
+            ?? ((adapterOptions) => new FakeRecorderAdapter({ ...recorderOptions, ...adapterOptions })),
         eventStore: {
             recordEvent: (event) => {
                 recordedEvents.push(event);
@@ -289,6 +308,118 @@ test('renders Read Aloud, Prompted Speech, and Free Speech without starting capt
     mode.render();
     assert.match(document.getElementById('speakingExerciseType').textContent, /Free/);
     assert.equal(document.getElementById('speakingStart').disabled, false);
+});
+
+test('uses one microphone toggle for the Read Aloud lifecycle', async () => {
+    const { mode, document } = createMode();
+    await mode.init();
+
+    const microphone = document.getElementById('speakingStart');
+    assert.equal(microphone.textContent, '🎙️ Mikrofonu başlat');
+    assert.equal(document.getElementById('speakingStop').hidden, true);
+    assert.equal(document.getElementById('speakingCancel').hidden, true);
+    assert.equal(document.getElementById('speakingStatusGrid').classList.contains('hidden'), true);
+
+    await microphone.click();
+    assert.equal(mode.state, 'recording');
+    assert.equal(microphone.textContent, '⏹ Dinlemeyi bitir');
+
+    await microphone.click();
+    assert.equal(mode.state, 'result');
+    assert.equal(microphone.textContent, 'Tekrar dene');
+});
+
+test('updates sequence-aware interim and confirmed-final token states without persisting interim text', async () => {
+    const { mode, document, repository, recordedEvents } = createMode();
+    repository.readAloud.expected_text = 'да, да, дом.';
+    await mode.init();
+
+    const target = document.getElementById('speakingTranscriptTarget');
+    const getTokenStates = () => target.children
+        .filter((element) => element.dataset.tokenState)
+        .map((element) => ({ text: element.textContent, state: element.dataset.tokenState }));
+    assert.deepEqual(getTokenStates().map(({ state }) => state), ['pending', 'pending', 'pending']);
+
+    await mode.start();
+    mode.speechAdapter.emitSnapshot({
+        runtime: 'partial_only', transcript: 'да', final_transcript: '',
+        partial_transcript: 'да', transcript_state: 'partial_only'
+    });
+
+    assert.deepEqual(JSON.parse(JSON.stringify(getTokenStates())), [
+        { text: 'да', state: 'detected_interim' },
+        { text: 'да', state: 'pending' },
+        { text: 'дом', state: 'pending' }
+    ]);
+    assert.equal(recordedEvents.length, 0);
+
+    mode.speechAdapter.emitSnapshot({
+        runtime: 'final_result', transcript: 'да да дом', final_transcript: 'да да дом',
+        partial_transcript: '', transcript_state: 'final_result'
+    });
+    assert.deepEqual(getTokenStates().map(({ state }) => state), [
+        'confirmed_final', 'confirmed_final', 'confirmed_final'
+    ]);
+    assert.equal(recordedEvents.length, 0);
+
+    await mode.stop();
+
+    assert.equal(recordedEvents.length, 1);
+    assert.equal(recordedEvents[0].transcript_state, 'final_result');
+});
+
+test('renders final missing target tokens as unmatched without pronunciation scoring', async () => {
+    const { mode, document } = createMode({
+        speechOptions: {
+            snapshot: {
+                runtime: 'final_result', transcript: 'Я вижу.', final_transcript: 'Я вижу.',
+                partial_transcript: '', transcript_state: 'final_result'
+            }
+        }
+    });
+    await mode.init();
+    await mode.start();
+    await mode.stop();
+
+    const tokens = document.getElementById('speakingTranscriptTarget').children
+        .filter((element) => element.dataset.tokenState);
+    assert.deepEqual(tokens.map((element) => element.dataset.tokenState), [
+        'confirmed_final', 'confirmed_final', 'unmatched'
+    ]);
+    assert.equal(document.getElementById('speakingPronunciation').hidden, true);
+    assert.doesNotMatch(document.getElementById('speakingMessage').textContent, /pronunciation|telaffuz/iu);
+});
+
+test('permission denial and unsupported speech recognition create no transcript event or linguistic error', async () => {
+    for (const [startError, expectedState, messagePattern] of [
+        [Object.assign(new Error('blocked'), { code: 'not-allowed' }), 'permission_denied', /izni verilmedi/u],
+        [Object.assign(new Error('missing'), { code: 'unsupported' }), 'unsupported', /desteklemiyor/u]
+    ]) {
+        const { mode, document, recordedEvents, bridgeCalls } = createMode({
+            speechOptions: { startError },
+            recorderOptions: { startError }
+        });
+        await mode.init();
+        await mode.start();
+
+        assert.equal(mode.state, expectedState);
+        assert.match(document.getElementById('speakingMessage').textContent, messagePattern);
+        assert.equal(recordedEvents.length, 0);
+        assert.equal(bridgeCalls.length, 0);
+    }
+});
+
+test('does not save Read Aloud audio as a fallback after live STT failure', async () => {
+    const { mode, recordedEvents, bridgeCalls } = createMode();
+    await mode.init();
+    await mode.start();
+
+    mode.speechAdapter.emitError(Object.assign(new Error('blocked'), { code: 'not-allowed' }));
+    await mode.stop();
+
+    assert.equal(mode.state, 'permission_denied');
+    assert.equal(recordedEvents.length, 0);
+    assert.equal(bridgeCalls.length, 0);
 });
 
 test('starts microphone and speech adapters only after explicit start', async () => {

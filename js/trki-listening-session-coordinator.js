@@ -27,6 +27,8 @@
             this.repository = options.repository ?? root.trkiListeningRepository;
             this.sessionStore = options.sessionStore ?? new root.TrkiListeningSessionStore();
             this.attemptStore = options.attemptStore ?? new root.TrkiListeningAttemptStore();
+            this.errorBridge = options.errorBridge ?? root.TrkiErrorBridge;
+            this.errorNotebook = options.errorNotebook ?? root.errorNotebookStore;
             this.playbackFactory = options.playbackFactory ?? root.ListeningPlayback.create;
             this.audioAdapterFactory = options.audioAdapterFactory ?? ((item, handlers) => this.createAudioAdapter(item, handlers));
             this.audioMemory = new Map();
@@ -291,15 +293,21 @@
                 objective_scoreable: true,
                 score: result.score,
                 mastery_eligible: true,
-                error_notebook_eligible: false,
+                error_notebook_eligible: true,
                 adaptive_eligible: false,
                 replay: this.playback.getSnapshot(),
                 evaluation,
                 answered_at: this.now()
             });
+            this.recordNotebookError(item, attempt);
             this.hasSubmitted = true;
             this.render();
             return attempt;
+        }
+
+        recordNotebookError(item, attempt) {
+            const error = this.errorBridge?.createListeningNotebookError?.({ item, attempt });
+            if (error) this.errorNotebook?.recordError?.(error);
         }
 
         next() {

@@ -34,5 +34,69 @@
         };
     }
 
-    root.ErrorNotebookCore = Object.freeze({ createTypedRecallError });
+    function createObjectiveMismatch({
+        mode,
+        exercise,
+        attempt,
+        itemIdentity,
+        lexicalUnitId = null,
+        senseId = null,
+        sourceReference = null,
+        expectedReference,
+        userObservation,
+        errorId = null
+    } = {}) {
+        const hasSourceReference = typeof sourceReference === 'string'
+            ? sourceReference.trim().length > 0
+            : Boolean(sourceReference && typeof sourceReference === 'object'
+                && !Array.isArray(sourceReference) && Object.keys(sourceReference).length > 0);
+        if (attempt?.result !== 'incorrect'
+            || attempt.objective_scoreable !== true
+            || attempt.error_notebook_eligible === false
+            || exercise?.verification_status !== 'verified'
+            || exercise.exercise_eligible !== true
+            || typeof mode !== 'string'
+            || !mode
+            || !exercise.exercise_type
+            || (!itemIdentity && !lexicalUnitId)
+            || !hasSourceReference
+            || !expectedReference
+            || !userObservation) return null;
+
+        const attemptId = attempt.attempt_id || attempt.event_id;
+        if (!attemptId) return null;
+
+        const expected = cloneValue(expectedReference);
+        const observed = cloneValue(userObservation);
+        return {
+            error_id: errorId || `${mode}:objective:${attemptId}`,
+            mode,
+            lexical_unit_id: lexicalUnitId,
+            sense_id: senseId,
+            skill: mode,
+            exercise_type: exercise.exercise_type,
+            item_identity: cloneValue(itemIdentity || { lexical_unit_id: lexicalUnitId, sense_id: senseId }),
+            error_type: 'objective.mismatch',
+            error_subtype: 'unclassified',
+            detection_method: 'deterministic',
+            verification_status: 'verified',
+            confidence: 'high',
+            exercise_eligible: false,
+            adaptive_eligible: false,
+            evidence_scope: 'verified_objective_answer',
+            assertion_scope: 'answer_key_mismatch',
+            source_reference: cloneValue(sourceReference),
+            expected_reference: expected,
+            user_observation: observed,
+            created_at: attempt.answered_at || attempt.timestamp || attempt.recorded_at || null,
+            source: `${mode}_verified_answer_key`,
+            evidence: {
+                attempt_id: attemptId,
+                expected_reference: expected,
+                user_observation: observed
+            }
+        };
+    }
+
+    root.ErrorNotebookCore = Object.freeze({ createTypedRecallError, createObjectiveMismatch });
 })(typeof window !== 'undefined' ? window : globalThis);
