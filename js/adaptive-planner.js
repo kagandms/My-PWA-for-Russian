@@ -52,9 +52,10 @@
         return reasons.reduce((total, reason) => total + (PRIORITY_WEIGHTS[reason] || 0), 0);
     }
 
-    function createRegularCandidate({ module, skill, exerciseType, source, prompt, acceptedAnswers, targetForm, exerciseId, lexicalUnitId, senseId, entryType, grammarTopic, masteryReadModel, errors, now }) {
+    function createRegularCandidate({ module, skill, exerciseType, source, prompt, acceptedAnswers, verifiedAcceptedAlternatives, targetForm, exerciseId, lexicalUnitId, senseId, entryType, grammarTopic, masteryReadModel, errors, now }) {
         const mastery = masteryReadModel.getMastery({ lexicalUnitId, senseId, skill });
         const item = { module, skill, exercise_type: exerciseType, prompt, accepted_answers: acceptedAnswers, target_form: targetForm, exercise_id: exerciseId, lexical_unit_id: lexicalUnitId, sense_id: senseId, entry_type: entryType, grammar_topic: grammarTopic };
+        if (module === 'recall') item.verified_accepted_alternatives = verifiedAcceptedAlternatives || [];
         const selectionReason = chooseReasons(item, mastery, errors, now);
         return { ...item, item_id: `${module}:${lexicalUnitId || 'none'}:${senseId || grammarTopic || exerciseId}`, selection_reason: selectionReason, priority: calculatePriority(selectionReason), estimated_seconds: ESTIMATED_SECONDS[module] || 45, source_refs: [source] };
     }
@@ -90,6 +91,7 @@
                     source: `vocabulary:${question.lexical_unit_id}:${question.sense_id}`,
                     prompt: question.prompt,
                     acceptedAnswers: question.accepted_answers,
+                    verifiedAcceptedAlternatives: question.verified_accepted_alternatives,
                     lexicalUnitId: question.lexical_unit_id,
                     senseId: question.sense_id,
                     entryType: question.entry_type,

@@ -165,7 +165,8 @@
                 root.grammarProgressStore?.recordAttempt?.({ exercise_id: item.exercise_id, grammar_topic: item.grammar_topic, result: result.result, user_answer: userAnswer, expected_answers: result.expected_answers, verification_status: 'verified', exercise_eligible: true });
                 return;
             }
-            const attempt = { lexical_unit_id: item.lexical_unit_id, sense_id: item.sense_id, skill: item.skill, exercise_type: item.exercise_type, result: result.result, timestamp: new Date().toISOString(), user_answer: userAnswer, expected_answers: item.accepted_answers || [item.target_form] };
+            const expectedAnswers = item.module === 'recall' ? result.expected_answers : item.accepted_answers || [item.target_form];
+            const attempt = { lexical_unit_id: item.lexical_unit_id, sense_id: item.sense_id, skill: item.skill, exercise_type: item.exercise_type, result: result.result, timestamp: new Date().toISOString(), user_answer: userAnswer, expected_answers: expectedAnswers };
             if (item.module === 'production') {
                 attempt.exercise_id = item.exercise_id;
                 attempt.target_form = item.target_form;

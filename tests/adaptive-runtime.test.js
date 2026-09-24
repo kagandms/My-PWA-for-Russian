@@ -139,3 +139,35 @@ test('adaptive error review exposes its completion control', () => {
     assert.equal(elements.get('adaptiveReviewDone').classList.contains('hidden'), false);
     assert.equal(elements.get('adaptiveSubmit').classList.contains('hidden'), true);
 });
+
+test('Adaptive Recall records a verified alternative as correct without a false mismatch', () => {
+    const window = {};
+    const attempts = [];
+    const notebookResults = [];
+    const context = { window, globalThis: window, console, Date };
+    for (const name of ['typed-recall-core', 'error-notebook-core', 'adaptive-mode']) {
+        const source = fs.readFileSync(path.join(ROOT, `js/${name}.js`), 'utf8');
+        vm.runInNewContext(source, context, { filename: `${name}.js` });
+    }
+    window.learningProgressStore = { recordAttempt: attempt => {
+        attempts.push(attempt);
+        return { ...attempt, event_id: 'event:adaptive:1' };
+    } };
+    window.errorNotebookStore = { recordFromTypedRecall: payload => {
+        notebookResults.push(window.ErrorNotebookCore.createTypedRecallError(payload));
+    } };
+    const item = {
+        module: 'recall', skill: 'recall', exercise_type: 'typed_recall',
+        lexical_unit_id: 'lu:fixture:prompt', sense_id: 'sense:fixture:prompt', prompt: 'örnek',
+        accepted_answers: ['пример'], verified_accepted_alternatives: [{ answer: 'образец',
+            lexical_unit_id: 'lu:fixture:answer', sense_id: 'sense:fixture:answer', record_id: 'accepted:fixture:1' }]
+    };
+    const mode = new window.AdaptiveMode();
+
+    const result = mode.evaluate(item, 'образец');
+    mode.recordAttempt(item, result, 'образец');
+
+    assert.equal(result.result, 'correct');
+    assert.deepEqual(Array.from(attempts[0].expected_answers), ['пример', 'образец']);
+    assert.deepEqual(notebookResults, [null]);
+});

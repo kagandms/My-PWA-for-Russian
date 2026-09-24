@@ -129,3 +129,27 @@ test('ignores verified speaking transcript observations when adaptive eligibilit
     assert.equal(after.planned_items.some(item => item.selection_reason.includes('grammar_weakness')), false);
     assert.equal(after.planned_items.some(item => item.selection_reason.includes('recent_verified_error')), false);
 });
+
+test('carries verified Recall alternatives into planned items without changing policy', () => {
+    const buildPlan = loadPlanner();
+    const alternative = { answer: 'образец', lexical_unit_id: 'lu:fixture:answer',
+        sense_id: 'sense:fixture:answer', record_id: 'accepted:fixture:1' };
+    const plan = buildPlan({
+        durationMinutes: 5,
+        repository: {
+            getTypedRecallQuestions: () => [{ lexical_unit_id: 'lu:fixture:prompt', sense_id: 'sense:fixture:prompt',
+                prompt: 'örnek', accepted_answers: ['пример'], verified_accepted_alternatives: [alternative], entry_type: 'lemma' }],
+            getProductionExercises: () => []
+        },
+        masteryReadModel: createMastery(),
+        errorStore: { getErrors: () => [] },
+        grammarRepository: { getScoredExercises: () => [] },
+        now: () => '2026-09-20T10:00:00.000Z'
+    });
+
+    const recall = plan.planned_items.find(item => item.skill === 'recall');
+    assert.equal(plan.policy_version, 'adaptive-policy-v1');
+    assert.ok(recall);
+    assert.ok(Array.isArray(recall.verified_accepted_alternatives));
+    assert.deepEqual(JSON.parse(JSON.stringify(recall.verified_accepted_alternatives)), [alternative]);
+});

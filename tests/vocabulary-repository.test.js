@@ -166,6 +166,38 @@ test('same gloss and candidate relation do not create an accepted alternative', 
     assert.deepEqual(prompt.accepted_answers, ['пример']);
 });
 
+test('keeps canonical v1 questions available when the optional answer artifact is missing', async () => {
+    const fixtures = readFixtures();
+    delete fixtures['data/vocabulary/typed-recall-accepted-answers.v1.json'];
+    const repository = loadRepository(createFetch(fixtures));
+
+    const loaded = await repository.load();
+    const question = repository.getTypedRecallQuestions()[0];
+
+    assert.equal(loaded, true);
+    assert.equal(repository.getDiagnostics().mode, 'v1');
+    assert.equal(repository.getDiagnostics().accepted_answer_status, 'unavailable');
+    assert.equal(question.accepted_answers.length > 0, true);
+    assert.deepEqual(JSON.parse(JSON.stringify(question.verified_accepted_alternatives)), []);
+    assert.equal(repository.getProductionExercises().length, 2011);
+});
+
+test('quarantines a stale accepted-answer artifact while retaining canonical v1 questions', async () => {
+    const { fixtures, record } = createVerifiedAlternativeFixture();
+    const accepted = fixtures['data/vocabulary/typed-recall-accepted-answers.v1.json'];
+    accepted.records.push(record);
+    accepted.base_artifact.source_sha256 = 'stale-source';
+    const repository = loadRepository(createFetch(fixtures));
+
+    const loaded = await repository.load();
+    const question = repository.getTypedRecallQuestions().find(item => item.sense_id === 'sense:fixture:prompt');
+
+    assert.equal(loaded, true);
+    assert.equal(repository.getDiagnostics().accepted_answer_status, 'unavailable');
+    assert.deepEqual(JSON.parse(JSON.stringify(question.verified_accepted_alternatives)), []);
+    assert.deepEqual(question.accepted_answers, ['пример']);
+});
+
 test('rejects unverified, unsupported, or dangling accepted-answer records', async () => {
     const cases = [
         { name: 'candidate', change: record => { record.verification_status = 'candidate'; } },
@@ -190,8 +222,11 @@ test('rejects unverified, unsupported, or dangling accepted-answer records', asy
         fixtures['data/vocabulary/typed-recall-accepted-answers.v1.json'].records.push(record);
         const repository = loadRepository(createFetch(fixtures));
 
-        assert.equal(await repository.load(), false, testCase.name);
-        assert.equal(repository.getDiagnostics().mode, 'error', testCase.name);
+        assert.equal(await repository.load(), true, testCase.name);
+        assert.equal(repository.getDiagnostics().mode, 'v1', testCase.name);
+        assert.equal(repository.getDiagnostics().accepted_answer_status, 'unavailable', testCase.name);
+        const prompt = repository.getTypedRecallQuestions().find(question => question.sense_id === 'sense:fixture:prompt');
+        assert.deepEqual(JSON.parse(JSON.stringify(prompt.verified_accepted_alternatives)), [], testCase.name);
     }
 });
 

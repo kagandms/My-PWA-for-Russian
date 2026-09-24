@@ -274,7 +274,8 @@
     }
 
     function createDiagnostics() {
-        return { mode: 'uninitialized', fallback_reason: null, error: null, conflicts: [] };
+        return { mode: 'uninitialized', fallback_reason: null, error: null, conflicts: [],
+            accepted_answer_status: 'uninitialized', accepted_answer_error: null };
     }
 
     class VocabularyRepository {
@@ -294,6 +295,7 @@
             this.unitsByLemma = new Map();
             this.enrichment = { records: [], conflicts: [] };
             this.acceptedAlternatives = new Map();
+            this.acceptedAnswerError = null;
         }
 
         isEnabled() {
@@ -315,7 +317,9 @@
                 if (!fetchImpl) throw new Error('Fetch API is unavailable.');
                 const payloads = await this.fetchArtifacts(fetchImpl);
                 this.installPayloads(payloads);
-                this.diagnostics = { mode: 'v1', fallback_reason: null, error: null, conflicts: this.enrichment.conflicts };
+                this.diagnostics = { mode: 'v1', fallback_reason: null, error: null, conflicts: this.enrichment.conflicts,
+                    accepted_answer_status: this.acceptedAnswerError ? 'unavailable' : 'verified',
+                    accepted_answer_error: this.acceptedAnswerError };
                 this.loaded = true;
                 return true;
             } catch (error) {
@@ -327,8 +331,13 @@
 
         async fetchArtifacts(fetchImpl) {
             const keys = Object.keys(this.paths);
-            const values = await Promise.all(keys.map(key => fetchJson(this.paths[key], fetchImpl)));
-            return Object.fromEntries(keys.map((key, index) => [key, values[index]]));
+            const results = await Promise.allSettled(keys.map(key => fetchJson(this.paths[key], fetchImpl)));
+            const requiredFailure = results.find((result, index) => result.status === 'rejected' && keys[index] !== 'acceptedAnswers');
+            if (requiredFailure) throw requiredFailure.reason;
+            const payloads = Object.fromEntries(keys.map((key, index) => [key, results[index].status === 'fulfilled' ? results[index].value : null]));
+            const acceptedResult = results[keys.indexOf('acceptedAnswers')];
+            payloads.acceptedAnswersError = acceptedResult?.status === 'rejected' ? acceptedResult.reason.message : null;
+            return payloads;
         }
 
         installPayloads(payloads) {
@@ -337,12 +346,23 @@
             validateOverlay(payloads.corpus, 'corpus enrichment', indexes.lexicalUnitIds, indexes.senseIds, payloads.base);
             validateOverlay(payloads.quality, 'quality overlay', indexes.lexicalUnitIds, indexes.senseIds, payloads.base);
             validateIdentityMap(payloads.identity, indexes.lexicalUnitIds, indexes.senseIds, payloads.base);
-            const acceptedAlternatives = validateAcceptedAnswers(payloads.acceptedAnswers, payloads.base);
             this.base = cloneValue(payloads.base);
             this.identity = cloneValue(payloads.identity);
             this.enrichment = composeEnrichment(payloads.reviewed, payloads.corpus, payloads.quality);
-            this.acceptedAlternatives = acceptedAlternatives;
             this.indexBase(this.base);
+            this.installAcceptedAnswers(payloads.acceptedAnswers, payloads.acceptedAnswersError);
+        }
+
+        installAcceptedAnswers(artifact, requestError) {
+            try {
+                if (!artifact) throw new Error(requestError || 'Typed Recall accepted answers are unavailable.');
+                this.acceptedAlternatives = validateAcceptedAnswers(artifact, this.base);
+                this.acceptedAnswerError = null;
+            } catch (error) {
+                this.acceptedAlternatives = new Map();
+                this.acceptedAnswerError = error.message;
+                this.logger.error('Typed Recall accepted answers unavailable.', error);
+            }
         }
 
         indexBase(artifact) {
