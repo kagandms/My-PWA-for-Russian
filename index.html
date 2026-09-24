@@ -487,6 +487,8 @@
                 </div>
                 <label class="typed-recall-label" for="typedRecallInput">Rusça cevabın</label>
                 <input id="typedRecallInput" class="word-form-input typed-recall-input" type="text" autocomplete="off" autocapitalize="none">
+                <button id="typedRecallHint" class="progressive-hint-button" type="button">Harf göster</button>
+                <p id="typedRecallHintTarget" class="progressive-hint-target hidden" role="status" aria-live="polite"></p>
                 <button id="typedRecallSubmit" class="next-btn">Cevabı kontrol et</button>
                 <div id="typedRecallFeedback" class="quiz-feedback hidden" role="status" aria-live="polite"></div>
                 <button id="typedRecallNext" class="next-btn hidden">Sonraki soru →</button>
@@ -508,8 +510,8 @@
                 </div>
                 <label class="typed-recall-label" for="productionInput">Rusça cümlen</label>
                 <textarea id="productionInput" class="word-form-input production-input" rows="4" autocomplete="off" autocapitalize="none"></textarea>
-                <button id="productionHint" class="modal-btn" type="button">Rusçasını göster</button>
-                <p id="productionHintTarget" class="production-hint-target hidden" role="status" aria-live="polite"></p>
+                <button id="productionHint" class="progressive-hint-button" type="button">Harf göster</button>
+                <p id="productionHintTarget" class="progressive-hint-target hidden" role="status" aria-live="polite"></p>
                 <button id="productionSubmit" class="next-btn">Cümleyi kontrol et</button>
                 <div id="productionFeedback" class="quiz-feedback hidden" role="status" aria-live="polite"></div>
                 <button id="productionNext" class="next-btn hidden">Sonraki soru →</button>
@@ -870,6 +872,7 @@
     <script src="js/app.js"></script>
     <script src="js/flashcard.js"></script>
     <script src="js/quiz.js"></script>
+    <script src="js/progressive-hint.js"></script>
     <script src="js/typed-recall.js"></script>
     <script src="js/production-mode.js"></script>
     <script src="js/adaptive-mode.js"></script>

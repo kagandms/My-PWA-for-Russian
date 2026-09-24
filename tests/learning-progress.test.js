@@ -155,16 +155,34 @@ test('persists hinted Production observation without counting it as ordinary mas
         user_answer: 'Я хочу учиться.',
         target_form: 'учиться',
         hint_used: true,
+        hint_revealed_chars: 2,
         mastery_eligible: false,
         outcome_category: 'target_detected_after_hint'
     });
 
     assert.equal(event.hint_used, true);
+    assert.equal(event.hint_revealed_chars, 2);
     assert.equal(event.outcome_category, 'target_detected_after_hint');
     assert.equal(store.getSnapshot().attempts.length, 1);
     const mastery = store.getMastery({ lexicalUnitId: 'lu:hinted', senseId: 'sense:hinted', skill: 'production' });
     assert.equal(mastery.attempts, 0);
     assert.equal(mastery.completed, 0);
+});
+
+test('rejects invalid Production reveal counts and treats revealed characters as assisted', () => {
+    const store = createStore(createStorage());
+    const baseAttempt = {
+        exercise_id: 'exercise:hint', lexical_unit_id: 'lu:hint', sense_id: 'sense:hint',
+        skill: 'production', exercise_type: 'target_word_sentence', result: 'completed',
+        target_form: 'дом', user_answer: 'дом'
+    };
+
+    assert.throws(() => store.recordAttempt({ ...baseAttempt, hint_revealed_chars: -1 }), /reveal count/u);
+    const event = store.recordAttempt({ ...baseAttempt, hint_revealed_chars: 1 });
+
+    assert.equal(event.hint_used, true);
+    assert.equal(event.mastery_eligible, false);
+    assert.equal(store.getMastery({ lexicalUnitId: 'lu:hint', senseId: 'sense:hint', skill: 'production' }).attempts, 0);
 });
 
 test('persists needs-review Production observations without requiring an unusable target form', () => {
@@ -208,4 +226,37 @@ test('persists non-completed production results without treating them as recogni
     assert.equal(productionMastery.empty_answer, 1);
     assert.equal(productionMastery.incorrect, 0);
     assert.equal(store.getSnapshot().attempts.length, 2);
+});
+
+test('stores hinted Recall evidence without incrementing ordinary Recall mastery', () => {
+    const store = createStore(createStorage());
+    const attempt = {
+        lexical_unit_id: 'lu:hinted-recall', sense_id: 'sense:hinted-recall',
+        skill: 'recall', exercise_type: 'typed_recall', result: 'correct',
+        user_answer: 'дом', expected_answers: ['дом'], hint_used: true,
+        hint_revealed_chars: 1, mastery_eligible: false
+    };
+
+    const event = store.recordAttempt(attempt);
+    store.recordAttempt({ ...attempt, result: 'incorrect', user_answer: 'кот' });
+
+    assert.equal(event.hint_used, true);
+    assert.equal(event.hint_revealed_chars, 1);
+    assert.equal(event.mastery_eligible, false);
+    assert.equal(store.getSnapshot().attempts.length, 2);
+    assert.equal(store.getMastery({ lexicalUnitId: 'lu:hinted-recall', senseId: 'sense:hinted-recall', skill: 'recall' }).attempts, 0);
+});
+
+test('rejects malformed Recall hint counts and preserves legacy unassisted events', () => {
+    const store = createStore(createStorage());
+    const attempt = {
+        lexical_unit_id: 'lu:legacy-recall', sense_id: 'sense:legacy-recall', skill: 'recall',
+        exercise_type: 'typed_recall', result: 'correct', user_answer: 'дом', expected_answers: ['дом']
+    };
+
+    assert.throws(() => store.recordAttempt({ ...attempt, hint_revealed_chars: -1 }), /reveal count/u);
+    const legacy = store.recordAttempt(attempt);
+
+    assert.equal(Object.hasOwn(legacy, 'hint_revealed_chars'), false);
+    assert.equal(store.getMastery({ lexicalUnitId: 'lu:legacy-recall', senseId: 'sense:legacy-recall', skill: 'recall' }).correct, 1);
 });

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "artifact_type": "typed-recall-accepted-answers",
+  "base_artifact": {
+    "import_batch_id": "import-128c08f1c905",
+    "source_sha256": "128c08f1c9056d2f45ca7fe78db4de24186f20813e7b10e52807e7454bbafd46"
+  },
+  "records": []
+}

@@ -39,7 +39,10 @@
             isCorrect: result === 'correct',
             target_sense_id: question.sense_id,
             user_answer: String(userAnswer ?? ''),
-            expected_answers: uniqueAnswers(question.accepted_answers),
+            expected_answers: uniqueAnswers([
+                ...question.accepted_answers,
+                ...(question.verified_accepted_alternatives || []).map(item => item.answer)
+            ]),
             sense_prompt: question.prompt || '',
             ...details
         };
@@ -53,6 +56,18 @@
             return createResult(question, userAnswer, 'correct', {
                 matched_answer: targetMatch.answer,
                 matched_sense_id: question.sense_id
+            });
+        }
+
+        const verifiedAlternative = (question.verified_accepted_alternatives || []).find(item => (
+            normalizeAnswer(item.answer) === normalizedUserAnswer
+        ));
+        if (verifiedAlternative) {
+            return createResult(question, userAnswer, 'correct', {
+                matched_answer: verifiedAlternative.answer,
+                matched_sense_id: verifiedAlternative.sense_id,
+                matched_lexical_unit_id: verifiedAlternative.lexical_unit_id,
+                matched_record_id: verifiedAlternative.record_id
             });
         }
 

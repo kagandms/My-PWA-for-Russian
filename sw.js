@@ -2,7 +2,7 @@
  * Service Worker - Offline Desteği
  */
 
-const CACHE_NAME = 'rutr-v75';
+const CACHE_NAME = 'rutr-v76';
 // Phase 7 runtime revision: phase7-trki-listening-4
 const ASSETS = [
     './',
@@ -30,6 +30,7 @@ const ASSETS = [
     './js/flashcard.js',
     './js/quiz.js',
     './js/typed-recall.js',
+    './js/progressive-hint.js',
     './js/production-mode.js',
     './js/error-taxonomy.js',
     './js/trki-error-taxonomy.js',
@@ -85,6 +86,7 @@ const ASSETS = [
     './data/vocabulary/enrichment-corpus.v1b.json',
     './data/vocabulary/enrichment-corpus-quality.v1b3.json',
     './data/vocabulary/legacy-identity-map.v1.json',
+    './data/vocabulary/typed-recall-accepted-answers.v1.json',
     './data/grammar/error-taxonomy.v1.json',
     './data/grammar/grammar-lab.v1.json',
     './data/grammar/contrast-training.v1.json',
@@ -108,6 +110,7 @@ const NETWORK_FIRST_PATHS = new Set([
     '/data/vocabulary/enrichment-corpus.v1b.json',
     '/data/vocabulary/enrichment-corpus-quality.v1b3.json',
     '/data/vocabulary/legacy-identity-map.v1.json',
+    '/data/vocabulary/typed-recall-accepted-answers.v1.json',
     '/data/grammar/error-taxonomy.v1.json',
     '/data/grammar/grammar-lab.v1.json',
     '/data/grammar/contrast-training.v1.json',

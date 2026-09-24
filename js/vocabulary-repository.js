@@ -9,7 +9,8 @@
         reviewed: 'data/vocabulary/enrichment.v1b.json',
         corpus: 'data/vocabulary/enrichment-corpus.v1b.json',
         quality: 'data/vocabulary/enrichment-corpus-quality.v1b3.json',
-        identity: 'data/vocabulary/legacy-identity-map.v1.json'
+        identity: 'data/vocabulary/legacy-identity-map.v1.json',
+        acceptedAnswers: 'data/vocabulary/typed-recall-accepted-answers.v1.json'
     });
     const QUALITY_FIELDS = new Set([
         'candidate_text',
@@ -197,12 +198,58 @@
         return answer ? [answer] : [];
     }
 
-    function buildTypedRecallQuestion(unit, sense, otherSenses) {
+    function validateAcceptedAnswerRecord(record, units, recordIds) {
+        validateUniqueId(recordIds, record.record_id, 'accepted-answer record ID');
+        const promptUnit = units.get(record.prompt_lexical_unit_id);
+        const answerUnit = units.get(record.accepted_lexical_unit_id);
+        const promptSense = promptUnit?.senses.find(sense => sense.sense_id === record.prompt_sense_id);
+        const answerSense = answerUnit?.senses.find(sense => sense.sense_id === record.accepted_sense_id);
+        if (!promptSense || !answerSense) throw new Error('Accepted answer references an unknown or misplaced sense.');
+        if (!isTypedRecallEligible(promptUnit, promptSense) || !isTypedRecallEligible(answerUnit, answerSense)
+            || promptUnit.verification_status !== 'reviewed' || promptSense.verification_status !== 'reviewed'
+            || answerUnit.verification_status !== 'reviewed' || answerSense.verification_status !== 'reviewed') {
+            throw new Error('Accepted answer references an unreviewed or ineligible lexical unit or sense.');
+        }
+        if (record.verification_status !== 'verified' || record.exercise_eligible !== true) {
+            throw new Error('Accepted answer requires verified, eligible review.');
+        }
+        if (typeof record.evidence?.source_reference !== 'string' || !record.evidence.source_reference.trim()
+            || typeof record.evidence?.reviewer_rationale !== 'string' || !record.evidence.reviewer_rationale.trim()) {
+            throw new Error('Accepted answer requires source and reviewer evidence.');
+        }
+        return { promptUnit, promptSense, answerUnit, answerSense };
+    }
+
+    function validateAcceptedAnswers(artifact, baseArtifact) {
+        if (artifact?.schema_version !== 1 || artifact.artifact_type !== 'typed-recall-accepted-answers') {
+            throw new Error('Unsupported Typed Recall accepted-answer artifact.');
+        }
+        if (artifact.base_artifact?.source_sha256 !== baseArtifact.source?.sha256
+            || artifact.base_artifact?.import_batch_id !== baseArtifact.import_batch_id) {
+            throw new Error('Typed Recall accepted answers belong to a different base source.');
+        }
+        requireArray(artifact.records, 'typed recall accepted-answer records');
+        const units = new Map(baseArtifact.lexical_units.map(unit => [unit.id, unit]));
+        const recordIds = new Set();
+        const alternatives = new Map();
+        for (const record of artifact.records) {
+            const { promptUnit, promptSense, answerUnit, answerSense } = validateAcceptedAnswerRecord(record, units, recordIds);
+            const key = `${promptUnit.id}|${promptSense.sense_id}`;
+            const existing = alternatives.get(key) || [];
+            existing.push({ answer: buildCanonicalAnswers(answerUnit)[0], lexical_unit_id: answerUnit.id,
+                sense_id: answerSense.sense_id, record_id: record.record_id });
+            alternatives.set(key, existing);
+        }
+        return alternatives;
+    }
+
+    function buildTypedRecallQuestion(unit, sense, otherSenses, verifiedAlternatives) {
         return {
             lexical_unit_id: unit.id,
             sense_id: sense.sense_id,
             prompt: sense.definitions.join('; '),
             accepted_answers: buildCanonicalAnswers(unit),
+            verified_accepted_alternatives: verifiedAlternatives,
             other_senses: otherSenses.map(otherSense => ({
                 sense_id: otherSense.sense_id,
                 accepted_answers: buildCanonicalAnswers(unit)
@@ -246,6 +293,7 @@
             this.unitsBySurface = new Map();
             this.unitsByLemma = new Map();
             this.enrichment = { records: [], conflicts: [] };
+            this.acceptedAlternatives = new Map();
         }
 
         isEnabled() {
@@ -289,9 +337,11 @@
             validateOverlay(payloads.corpus, 'corpus enrichment', indexes.lexicalUnitIds, indexes.senseIds, payloads.base);
             validateOverlay(payloads.quality, 'quality overlay', indexes.lexicalUnitIds, indexes.senseIds, payloads.base);
             validateIdentityMap(payloads.identity, indexes.lexicalUnitIds, indexes.senseIds, payloads.base);
+            const acceptedAlternatives = validateAcceptedAnswers(payloads.acceptedAnswers, payloads.base);
             this.base = cloneValue(payloads.base);
             this.identity = cloneValue(payloads.identity);
             this.enrichment = composeEnrichment(payloads.reviewed, payloads.corpus, payloads.quality);
+            this.acceptedAlternatives = acceptedAlternatives;
             this.indexBase(this.base);
         }
 
@@ -375,7 +425,8 @@
                     questions.push(buildTypedRecallQuestion(
                         unit,
                         sense,
-                        eligibleSenses.filter(otherSense => otherSense.sense_id !== sense.sense_id)
+                        eligibleSenses.filter(otherSense => otherSense.sense_id !== sense.sense_id),
+                        this.acceptedAlternatives.get(`${unit.id}|${sense.sense_id}`) || []
                     ));
                 }
             }

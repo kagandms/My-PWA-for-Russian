@@ -13,7 +13,8 @@ function loadRepository() {
         'data/vocabulary/enrichment.v1b.json',
         'data/vocabulary/enrichment-corpus.v1b.json',
         'data/vocabulary/enrichment-corpus-quality.v1b3.json',
-        'data/vocabulary/legacy-identity-map.v1.json'
+        'data/vocabulary/legacy-identity-map.v1.json',
+        'data/vocabulary/typed-recall-accepted-answers.v1.json'
     ];
     const fixtures = Object.fromEntries(files.map(file => [file, JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8'))]));
     const window = { VOCABULARY_RUNTIME_CONFIG: { USE_VOCABULARY_V1: true } };

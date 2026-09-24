@@ -57,6 +57,22 @@ test('accepts one of multiple canonical answers for the target sense', () => {
     assert.equal(result.matched_answer, 'изучать');
 });
 
+test('accepts an explicitly verified prompt alternative without changing the canonical target', () => {
+    const core = loadCore();
+    const question = createQuestion({
+        accepted_answers: ['пример'],
+        verified_accepted_alternatives: [{ answer: 'образец', lexical_unit_id: 'lu:fixture:answer', sense_id: 'sense:fixture:answer', record_id: 'accepted:fixture:1' }]
+    });
+
+    const result = core.evaluateAnswer({ question, userAnswer: 'Образец' });
+
+    assert.equal(result.result, 'correct');
+    assert.equal(result.isCorrect, true);
+    assert.equal(result.matched_answer, 'образец');
+    assert.equal(result.matched_sense_id, 'sense:fixture:answer');
+    assert.deepEqual(Array.from(result.expected_answers), ['пример', 'образец']);
+});
+
 test('reports a canonical answer for another sense without scoring it as target correct', () => {
     const core = loadCore();
 

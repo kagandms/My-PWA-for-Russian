@@ -4,6 +4,7 @@ class TypedRecallMode {
         this.currentIndex = 0;
         this.correctCount = 0;
         this.answered = false;
+        this.hintRevealedChars = 0;
     }
 
     init(questionCount = null) {
@@ -12,6 +13,7 @@ class TypedRecallMode {
         this.currentIndex = 0;
         this.correctCount = 0;
         this.answered = false;
+        this.hintRevealedChars = 0;
         this.setupEventListeners();
         this.showQuestion();
     }
@@ -32,6 +34,8 @@ class TypedRecallMode {
 
         submit.onclick = () => this.submitAnswer();
         next.onclick = () => this.nextQuestion();
+        const hint = document.getElementById('typedRecallHint');
+        if (hint) hint.onclick = () => this.revealHint();
         input.onkeydown = event => {
             if (event.key === 'Enter') this.submitAnswer();
         };
@@ -52,6 +56,14 @@ class TypedRecallMode {
             input.disabled = true;
             submit.disabled = true;
             next.classList.add('hidden');
+            this.hintRevealedChars = 0;
+            const hint = document.getElementById('typedRecallHint');
+            if (hint) hint.disabled = true;
+            const hintTarget = document.getElementById('typedRecallHintTarget');
+            if (hintTarget) {
+                hintTarget.textContent = '';
+                hintTarget.classList.add('hidden');
+            }
             return;
         }
 
@@ -64,7 +76,30 @@ class TypedRecallMode {
         feedback.classList.add('hidden');
         next.classList.add('hidden');
         this.answered = false;
+        this.hintRevealedChars = 0;
+        this.renderHint();
         input.focus();
+    }
+
+    revealHint() {
+        if (this.answered) return;
+        const question = this.questions[this.currentIndex];
+        const nextHint = window.ProgressiveHint.format(question?.accepted_answers?.[0], this.hintRevealedChars + 1);
+        if (nextHint.revealedCharacters === this.hintRevealedChars) return;
+        this.hintRevealedChars = nextHint.revealedCharacters;
+        this.renderHint();
+    }
+
+    renderHint() {
+        const button = document.getElementById('typedRecallHint');
+        const target = document.getElementById('typedRecallHintTarget');
+        if (!button || !target) return;
+        const question = this.questions[this.currentIndex];
+        const hint = window.ProgressiveHint.format(question?.accepted_answers?.[0], this.hintRevealedChars);
+        button.textContent = `Harf göster · ${hint.revealedCharacters}/${hint.totalCharacters}`;
+        button.disabled = this.answered || hint.revealedCharacters >= hint.totalCharacters;
+        target.textContent = hint.text;
+        target.classList.toggle('hidden', hint.totalCharacters === 0);
     }
 
     submitAnswer() {
@@ -79,6 +114,8 @@ class TypedRecallMode {
         this.renderFeedback(question, result);
         input.disabled = true;
         document.getElementById('typedRecallSubmit').disabled = true;
+        const hint = document.getElementById('typedRecallHint');
+        if (hint) hint.disabled = true;
         document.getElementById('typedRecallNext').classList.remove('hidden');
         if (result.isCorrect) this.correctCount += 1;
     }
@@ -92,7 +129,10 @@ class TypedRecallMode {
             result: result.result,
             timestamp: new Date().toISOString(),
             user_answer: userAnswer,
-            expected_answers: question.accepted_answers
+            expected_answers: result.expected_answers,
+            hint_used: this.hintRevealedChars > 0,
+            hint_revealed_chars: this.hintRevealedChars,
+            mastery_eligible: this.hintRevealedChars === 0
         };
         let storedAttempt = attempt;
         try {

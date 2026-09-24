@@ -6,7 +6,7 @@ import test from 'node:test';
 
 const ROOT = process.cwd();
 
-test('service worker ships a v75 schema-compatible runtime artifact set', () => {
+test('service worker ships a v76 schema-compatible runtime artifact set', () => {
     const serviceWorker = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
     const expectedAssets = [
         './js/vocabulary-repository.js',
@@ -14,6 +14,7 @@ test('service worker ships a v75 schema-compatible runtime artifact set', () => 
         './js/typed-recall-core.js',
         './js/production-core.js',
         './js/typed-recall.js',
+        './js/progressive-hint.js',
         './js/production-mode.js',
         './js/error-taxonomy.js',
         './js/error-notebook-core.js',
@@ -35,12 +36,13 @@ test('service worker ships a v75 schema-compatible runtime artifact set', () => 
         './data/vocabulary/enrichment-corpus.v1b.json',
         './data/vocabulary/enrichment-corpus-quality.v1b3.json',
         './data/vocabulary/legacy-identity-map.v1.json',
+        './data/vocabulary/typed-recall-accepted-answers.v1.json',
         './data/grammar/error-taxonomy.v1.json',
         './data/grammar/grammar-lab.v1.json',
         './data/grammar/contrast-training.v1.json'
     ];
 
-    assert.match(serviceWorker, /rutr-v75/u);
+    assert.match(serviceWorker, /rutr-v76/u);
     for (const asset of expectedAssets) assert.match(serviceWorker, new RegExp(asset.replaceAll('.', '\\.'), 'u'));
     assert.match(serviceWorker, /NETWORK_FIRST_PATHS/u);
     assert.match(serviceWorker, /legacy-identity-map\.v1\.json/u);
@@ -53,6 +55,7 @@ test('versioned runtime assets exist and legacy source remains available for fal
         'js/typed-recall-core.js',
         'js/production-core.js',
         'js/typed-recall.js',
+        'js/progressive-hint.js',
         'js/production-mode.js',
         'js/error-taxonomy.js',
         'js/error-notebook-core.js',
@@ -74,6 +77,7 @@ test('versioned runtime assets exist and legacy source remains available for fal
         'data/vocabulary/enrichment-corpus.v1b.json',
         'data/vocabulary/enrichment-corpus-quality.v1b3.json',
         'data/vocabulary/legacy-identity-map.v1.json',
+        'data/vocabulary/typed-recall-accepted-answers.v1.json',
         'data/grammar/error-taxonomy.v1.json',
         'data/grammar/grammar-lab.v1.json',
         'data/grammar/contrast-training.v1.json',
@@ -93,10 +97,10 @@ test('repository bridge loads before data.js and does not touch localStorage', (
     assert.equal(repositorySource.includes('localStorage'), false);
 });
 
-test('service worker serves the v75 artifact from cache while offline and removes v54', async () => {
+test('service worker serves the v76 artifact from cache while offline and removes older caches', async () => {
     const source = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
     const handlers = {};
-    const cacheStores = new Map([['rutr-v54', new Map()]]);
+    const cacheStores = new Map([['rutr-v54', new Map()], ['rutr-v75', new Map()]]);
     const responseFor = url => ({ status: 200, type: 'basic', url, clone() { return this; } });
     const requestKey = request => new URL(request.url, 'https://app.test/').href;
     const createCache = name => ({
@@ -109,7 +113,7 @@ test('service worker serves the v75 artifact from cache while offline and remove
             if (!cacheStores.has(name)) cacheStores.set(name, new Map());
             return createCache(name);
         },
-        match: async request => cacheStores.get('rutr-v75')?.get(requestKey(request)) || null,
+        match: async request => cacheStores.get('rutr-v76')?.get(requestKey(request)) || null,
         keys: async () => [...cacheStores.keys()],
         delete: async name => cacheStores.delete(name)
     };
@@ -141,7 +145,7 @@ test('service worker serves the v75 artifact from cache while offline and remove
     const installWaits = [];
     handlers.install({ waitUntil: promise => installWaits.push(promise) });
     await Promise.all(installWaits);
-    cacheStores.get('rutr-v75').set(
+    cacheStores.get('rutr-v76').set(
         'https://app.test/data/vocabulary/lexical-units.v1.json',
         responseFor('https://app.test/data/vocabulary/lexical-units.v1.json')
     );
@@ -158,6 +162,7 @@ test('service worker serves the v75 artifact from cache while offline and remove
     const response = await fetchWaits[0];
 
     assert.equal(cacheStores.has('rutr-v54'), false);
+    assert.equal(cacheStores.has('rutr-v75'), false);
     assert.equal(response.status, 200);
     assert.equal(response.url, 'https://app.test/data/vocabulary/lexical-units.v1.json');
 });

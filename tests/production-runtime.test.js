@@ -35,6 +35,7 @@ class FakeElement {
 function loadProductionMode({ exercises, windowApp = null }) {
     const source = fs.readFileSync(path.join(ROOT, 'js/production-mode.js'), 'utf8');
     const coreSource = fs.readFileSync(path.join(ROOT, 'js/production-core.js'), 'utf8');
+    const hintSource = fs.readFileSync(path.join(ROOT, 'js/progressive-hint.js'), 'utf8');
     const elements = new Map([
         'productionPrompt', 'productionInput', 'productionSubmit', 'productionFeedback',
         'productionNext', 'productionProgress', 'productionStatus', 'productionHint',
@@ -61,6 +62,7 @@ function loadProductionMode({ exercises, windowApp = null }) {
         createElement: () => new FakeElement()
     };
     vm.runInNewContext(coreSource, { window, globalThis: window, console }, { filename: 'production-core.js' });
+    vm.runInNewContext(hintSource, { window, globalThis: window, console }, { filename: 'progressive-hint.js' });
     vm.runInNewContext(source, { window, globalThis: window, document, console, app: application }, { filename: 'production-mode.js' });
     return { mode: new window.ProductionMode(), elements, attempts, legacyAnswerCalls, notebookEvents, exitCalls, window };
 }
@@ -180,19 +182,47 @@ test('deduplicates repeated exercise identities before checking the selected poo
     assert.equal(mode.exercises.length, 0);
 });
 
-test('reveals the canonical Russian target and persists the hint state on the attempt', () => {
+test('reveals one canonical character per click and persists assisted evidence', () => {
     const { mode, elements, attempts } = loadProductionMode({ exercises: [createExercise()] });
     mode.init(1);
 
-    assert.equal(elements.get('productionHint').textContent, 'Rusçasını göster');
+    assert.equal(elements.get('productionHintTarget').textContent, '_______');
+    assert.equal(typeof elements.get('productionHint').onclick, 'function');
     elements.get('productionHint').onclick();
+    assert.equal(elements.get('productionHintTarget').textContent, 'у______');
+    assert.equal(elements.get('productionHint').disabled, false);
+    assert.equal(elements.get('productionInput').disabled, false);
+    elements.get('productionHint').onclick();
+    assert.equal(elements.get('productionHintTarget').textContent, 'уч_____');
     elements.get('productionInput').value = 'Я хочу учиться.';
     mode.submitAnswer();
 
-    assert.equal(elements.get('productionHintTarget').textContent, 'учиться');
     assert.equal(attempts[0].hint_used, true);
+    assert.equal(attempts[0].hint_revealed_chars, 2);
     assert.equal(attempts[0].mastery_eligible, false);
     assert.equal(mode.state, 'summary');
+});
+
+test('stops at the full target and resets the hint on the next item and restart', () => {
+    const exercises = [
+        createExercise({ exercise_id: 'exercise:1', target_form: 'дом' }),
+        createExercise({ exercise_id: 'exercise:2', target_form: 'мир' })
+    ];
+    const { mode, elements, attempts } = loadProductionMode({ exercises });
+    mode.init(2);
+
+    for (let press = 0; press < 6; press++) elements.get('productionHint').onclick();
+    assert.equal(elements.get('productionHintTarget').textContent, 'дом');
+    assert.equal(elements.get('productionHint').disabled, true);
+    elements.get('productionInput').value = 'дом';
+    mode.submitAnswer();
+    assert.equal(attempts[0].hint_revealed_chars, 3);
+    mode.nextExercise();
+    assert.equal(elements.get('productionHintTarget').textContent, '___');
+    assert.equal(mode.hintRevealedChars, 0);
+    mode.restart();
+    assert.equal(elements.get('productionHintTarget').textContent, '___');
+    assert.equal(mode.hintRevealedChars, 0);
 });
 
 test('classifies all outcomes and replaces the final item with a truthful summary', () => {

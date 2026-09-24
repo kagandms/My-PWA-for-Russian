@@ -23,6 +23,7 @@
             this.selectedCount = 0;
             this.answered = false;
             this.hintUsed = false;
+            this.hintRevealedChars = 0;
             this.outcomes = [];
             this.state = 'idle';
         }
@@ -37,6 +38,7 @@
             this.currentIndex = 0;
             this.answered = false;
             this.hintUsed = false;
+            this.hintRevealedChars = 0;
             this.outcomes = [];
             this.setupEventListeners();
             if (this.selectedCount === 0 || this.exercises.length < this.selectedCount) {
@@ -78,6 +80,7 @@
             this.state = 'active_unanswered';
             this.answered = false;
             this.hintUsed = false;
+            this.hintRevealedChars = 0;
             this.setVisible('productionExercisePanel', true);
             this.setVisible('productionSummary', false);
             this.setVisible('productionStatus', false);
@@ -90,10 +93,7 @@
             document.getElementById('productionFeedback').dataset.result = '';
             document.getElementById('productionFeedback').classList.add('hidden');
             document.getElementById('productionNext').classList.add('hidden');
-            document.getElementById('productionHint').disabled = false;
-            document.getElementById('productionHint').textContent = 'Rusçasını göster';
-            document.getElementById('productionHintTarget').textContent = '';
-            document.getElementById('productionHintTarget').classList.add('hidden');
+            this.renderHint();
             document.getElementById('productionInput').focus();
         }
 
@@ -115,12 +115,24 @@
         }
 
         revealTarget() {
-            if (this.state !== 'active_unanswered' || this.hintUsed) return;
-            this.hintUsed = true;
+            if (this.state !== 'active_unanswered') return;
             const exercise = this.exercises[this.currentIndex];
-            document.getElementById('productionHintTarget').textContent = exercise.target_form || 'Hedef biçim kullanılamıyor; inceleme gerekli.';
-            document.getElementById('productionHintTarget').classList.remove('hidden');
-            document.getElementById('productionHint').disabled = true;
+            const nextHint = root.ProgressiveHint.format(exercise?.target_form, this.hintRevealedChars + 1);
+            if (nextHint.revealedCharacters === this.hintRevealedChars) return;
+            this.hintRevealedChars = nextHint.revealedCharacters;
+            this.hintUsed = true;
+            this.renderHint();
+        }
+
+        renderHint() {
+            const exercise = this.exercises[this.currentIndex];
+            const hint = root.ProgressiveHint.format(exercise?.target_form, this.hintRevealedChars);
+            const button = document.getElementById('productionHint');
+            const target = document.getElementById('productionHintTarget');
+            button.textContent = `Harf göster · ${hint.revealedCharacters}/${hint.totalCharacters}`;
+            button.disabled = this.state !== 'active_unanswered' || hint.revealedCharacters >= hint.totalCharacters;
+            target.textContent = hint.text;
+            target.classList.toggle('hidden', hint.totalCharacters === 0);
         }
 
         submitAnswer() {
@@ -162,6 +174,7 @@
                     target_form: exercise.target_form,
                     expected_answers: [exercise.target_form].filter(Boolean),
                     hint_used: this.hintUsed,
+                    hint_revealed_chars: this.hintRevealedChars,
                     mastery_eligible: !this.hintUsed,
                     outcome_category: category
                 });

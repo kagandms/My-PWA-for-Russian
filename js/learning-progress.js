@@ -96,9 +96,16 @@
             if (attempt.skill === 'production') {
                 event.exercise_id = attempt.exercise_id;
                 event.target_form = String(attempt.target_form ?? '');
-                event.hint_used = attempt.hint_used === true;
+                event.hint_revealed_chars = attempt.hint_revealed_chars ?? 0;
+                event.hint_used = attempt.hint_used === true || event.hint_revealed_chars > 0;
                 event.mastery_eligible = attempt.mastery_eligible !== false && !event.hint_used;
                 event.outcome_category = attempt.outcome_category || null;
+            }
+            if (attempt.skill === 'recall' && (attempt.hint_used !== undefined
+                || attempt.hint_revealed_chars !== undefined || attempt.mastery_eligible !== undefined)) {
+                event.hint_revealed_chars = attempt.hint_revealed_chars ?? 0;
+                event.hint_used = attempt.hint_used === true || event.hint_revealed_chars > 0;
+                event.mastery_eligible = attempt.mastery_eligible !== false && !event.hint_used;
             }
             this.snapshot.attempts.push(event);
             this.updateMastery(event);
@@ -116,15 +123,25 @@
                     throw new Error('Production exercise identity is required.');
                 }
                 if (attempt.hint_used !== undefined && typeof attempt.hint_used !== 'boolean') throw new Error('Production hint state must be boolean.');
+                if (attempt.hint_revealed_chars !== undefined && (!Number.isInteger(attempt.hint_revealed_chars) || attempt.hint_revealed_chars < 0)) {
+                    throw new Error('Production reveal count must be a non-negative integer.');
+                }
                 return;
             }
             if (!RESULTS.has(attempt.result)) throw new Error(`Unsupported attempt result: ${attempt.result}`);
+            if (attempt.skill === 'recall' && attempt.hint_used !== undefined && typeof attempt.hint_used !== 'boolean') {
+                throw new Error('Recall hint state must be boolean.');
+            }
+            if (attempt.skill === 'recall' && attempt.hint_revealed_chars !== undefined
+                && (!Number.isInteger(attempt.hint_revealed_chars) || attempt.hint_revealed_chars < 0)) {
+                throw new Error('Recall reveal count must be a non-negative integer.');
+            }
         }
 
         updateMastery(event) {
             const key = buildProgressKey(event.lexical_unit_id, event.sense_id, event.skill);
             const mastery = this.snapshot.mastery[key] || createMasteryRecord(event.lexical_unit_id, event.sense_id, event.skill);
-            if (event.skill === 'production' && event.hint_used === true) return;
+            if (event.hint_used === true || event.mastery_eligible === false) return;
             mastery.attempts += 1;
             if (event.skill === 'production') {
                 for (const result of PRODUCTION_RESULTS) {

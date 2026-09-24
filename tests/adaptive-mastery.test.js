@@ -81,6 +81,21 @@ test('excludes assisted Production attempts while preserving unassisted and lega
     assert.equal(attempts.length, 4);
 });
 
+test('rebuild excludes hinted Recall while preserving unassisted and legacy Recall', () => {
+    const { Model } = loadMastery(createStorage());
+    const model = new Model({ storage: createStorage() });
+    model.rebuild([
+        { lexical_unit_id: 'lu:hint', sense_id: 'sense:1', skill: 'recall', result: 'correct', hint_used: true, mastery_eligible: false },
+        { lexical_unit_id: 'lu:hint', sense_id: 'sense:1', skill: 'recall', result: 'incorrect', hint_revealed_chars: 1 },
+        { lexical_unit_id: 'lu:hint', sense_id: 'sense:1', skill: 'recall', result: 'correct', hint_used: false, mastery_eligible: true },
+        { lexical_unit_id: 'lu:legacy', sense_id: 'sense:1', skill: 'recall', result: 'correct' }
+    ]);
+
+    assert.equal(model.getMastery({ lexicalUnitId: 'lu:hint', senseId: 'sense:1', skill: 'recall' }).attempts, 1);
+    assert.equal(model.getMastery({ lexicalUnitId: 'lu:hint', senseId: 'sense:1', skill: 'recall' }).correct_count, 1);
+    assert.equal(model.getMastery({ lexicalUnitId: 'lu:legacy', senseId: 'sense:1', skill: 'recall' }).attempts, 1);
+});
+
 test('derives explainable learning statuses from meaningful binary evidence', () => {
     const storage = createStorage();
     const { Model } = loadMastery(storage);

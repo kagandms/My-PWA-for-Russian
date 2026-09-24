@@ -929,6 +929,37 @@ body {
     text-align: center;
 }
 
+.progressive-hint-button {
+    align-self: flex-start;
+    min-height: 44px;
+    padding: 0.5rem 0.85rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.progressive-hint-button:focus-visible {
+    outline: 3px solid var(--primary-blue);
+    outline-offset: 2px;
+}
+
+.progressive-hint-button:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.progressive-hint-target {
+    max-width: 100%;
+    margin: 0;
+    font-size: 1.15rem;
+    letter-spacing: 0.08em;
+    overflow-wrap: anywhere;
+}
+
 .next-btn {
     margin-top: 1rem;
     padding: 1rem 2rem;

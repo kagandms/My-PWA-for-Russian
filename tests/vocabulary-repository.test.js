@@ -38,7 +38,40 @@ function readFixtures() {
         'data/vocabulary/enrichment-corpus-quality.v1b3.json',
         'data/vocabulary/legacy-identity-map.v1.json'
     ];
-    return Object.fromEntries(files.map(file => [file, JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8'))]));
+    const fixtures = Object.fromEntries(files.map(file => [file, JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8'))]));
+    const acceptedPath = 'data/vocabulary/typed-recall-accepted-answers.v1.json';
+    const acceptedFile = path.join(ROOT, acceptedPath);
+    fixtures[acceptedPath] = fs.existsSync(acceptedFile)
+        ? JSON.parse(fs.readFileSync(acceptedFile, 'utf8'))
+        : { schema_version: 1, records: [] };
+    fixtures[acceptedPath].base_artifact ||= {
+        source_sha256: fixtures['data/vocabulary/lexical-units.v1.json'].source.sha256,
+        import_batch_id: fixtures['data/vocabulary/lexical-units.v1.json'].import_batch_id
+    };
+    return fixtures;
+}
+
+function createVerifiedAlternativeFixture() {
+    const fixtures = readFixtures();
+    const base = fixtures['data/vocabulary/lexical-units.v1.json'];
+    const seed = base.lexical_units.find(unit => unit.entry_type === 'lemma' && unit.exercise_eligible === true && unit.senses[0]?.exercise_eligible === true);
+    assert.ok(seed);
+    const makeUnit = (id, senseId, surfaceForm) => ({
+        ...structuredClone(seed), id, lemma: surfaceForm, surface_form: surfaceForm,
+        verification_status: 'reviewed', exercise_eligible: true, relations: [],
+        senses: [{ ...structuredClone(seed.senses[0]), sense_id: senseId, definitions: ['örnek'],
+            source_direction: 'ru→tr', verification_status: 'reviewed', exercise_eligible: true, relations: [] }]
+    });
+    base.lexical_units.push(makeUnit('lu:fixture:prompt', 'sense:fixture:prompt', 'пример'));
+    base.lexical_units.push(makeUnit('lu:fixture:answer', 'sense:fixture:answer', 'образец'));
+    fixtures['data/vocabulary/legacy-identity-map.v1.json'].base_artifact.lexical_unit_count += 2;
+    const record = {
+        record_id: 'accepted:fixture:1', prompt_lexical_unit_id: 'lu:fixture:prompt',
+        prompt_sense_id: 'sense:fixture:prompt', accepted_lexical_unit_id: 'lu:fixture:answer',
+        accepted_sense_id: 'sense:fixture:answer', verification_status: 'verified', exercise_eligible: true,
+        evidence: { source_reference: 'fixture:manual-review', reviewer_rationale: 'Synthetic fixture relation.' }
+    };
+    return { fixtures, record };
 }
 
 test('loads v1 artifacts and preserves lookup and non-lemma entry types', async () => {
@@ -98,6 +131,68 @@ test('builds Typed Recall questions only from eligible canonical senses', async 
     assert.ok(questions.every(question => question.accepted_answers.length > 0));
     assert.ok(questions.every(question => question.entry_type === 'lemma'));
     assert.ok(questions.every(question => question.other_senses.every(sense => sense.sense_id !== question.sense_id)));
+});
+
+test('exposes only explicitly verified alternatives for the exact prompt sense', async () => {
+    const { fixtures, record } = createVerifiedAlternativeFixture();
+    fixtures['data/vocabulary/typed-recall-accepted-answers.v1.json'].records.push(record);
+    const repository = loadRepository(createFetch(fixtures));
+
+    assert.equal(await repository.load(), true);
+    const questions = repository.getTypedRecallQuestions();
+    const prompt = questions.find(question => question.sense_id === 'sense:fixture:prompt');
+    const reverse = questions.find(question => question.sense_id === 'sense:fixture:answer');
+
+    assert.deepEqual(prompt.accepted_answers, ['пример']);
+    assert.ok(Array.isArray(prompt.verified_accepted_alternatives));
+    assert.deepEqual(JSON.parse(JSON.stringify(prompt.verified_accepted_alternatives)), [{
+        answer: 'образец', lexical_unit_id: 'lu:fixture:answer',
+        sense_id: 'sense:fixture:answer', record_id: 'accepted:fixture:1'
+    }]);
+    assert.deepEqual(JSON.parse(JSON.stringify(reverse.verified_accepted_alternatives)), []);
+});
+
+test('same gloss and candidate relation do not create an accepted alternative', async () => {
+    const { fixtures } = createVerifiedAlternativeFixture();
+    const units = fixtures['data/vocabulary/lexical-units.v1.json'].lexical_units;
+    units.at(-2).relations.push({ target_lexical_unit_id: 'lu:fixture:answer', verification_status: 'candidate' });
+    const repository = loadRepository(createFetch(fixtures));
+
+    assert.equal(await repository.load(), true);
+    const prompt = repository.getTypedRecallQuestions().find(question => question.sense_id === 'sense:fixture:prompt');
+
+    assert.ok(Array.isArray(prompt.verified_accepted_alternatives));
+    assert.deepEqual(JSON.parse(JSON.stringify(prompt.verified_accepted_alternatives)), []);
+    assert.deepEqual(prompt.accepted_answers, ['пример']);
+});
+
+test('rejects unverified, unsupported, or dangling accepted-answer records', async () => {
+    const cases = [
+        { name: 'candidate', change: record => { record.verification_status = 'candidate'; } },
+        { name: 'no evidence', change: record => { record.evidence.source_reference = ''; } },
+        { name: 'non-string evidence', change: record => {
+            record.evidence.source_reference = 123;
+            record.evidence.reviewer_rationale = 456;
+        } },
+        { name: 'unknown sense', change: record => { record.accepted_sense_id = 'sense:missing'; } },
+        { name: 'wrong ownership', change: record => { record.accepted_sense_id = 'sense:fixture:prompt'; } },
+        { name: 'ineligible', change: record => { record.exercise_eligible = false; } },
+        { name: 'unreviewed answer unit', change: (record, fixtures) => {
+            fixtures['data/vocabulary/lexical-units.v1.json'].lexical_units.at(-1).verification_status = 'candidate';
+        } },
+        { name: 'wrong source', change: (record, fixtures) => {
+            fixtures['data/vocabulary/typed-recall-accepted-answers.v1.json'].base_artifact.source_sha256 = 'wrong';
+        } }
+    ];
+    for (const testCase of cases) {
+        const { fixtures, record } = createVerifiedAlternativeFixture();
+        testCase.change(record, fixtures);
+        fixtures['data/vocabulary/typed-recall-accepted-answers.v1.json'].records.push(record);
+        const repository = loadRepository(createFetch(fixtures));
+
+        assert.equal(await repository.load(), false, testCase.name);
+        assert.equal(repository.getDiagnostics().mode, 'error', testCase.name);
+    }
 });
 
 test('builds a Typed Recall question for an eligible canonical phrase from surface_form', async () => {

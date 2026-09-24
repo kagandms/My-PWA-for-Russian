@@ -68,6 +68,17 @@ test('does not create an Error Notebook event for a valid answer belonging to an
     assert.equal(error, null);
 });
 
+test('does not create a mismatch for a verified alternative accepted as correct', () => {
+    const core = loadCore();
+
+    const error = core.createTypedRecallError({
+        attempt: { ...createAttempt(), result: 'correct', user_answer: 'образец', expected_answers: ['пример', 'образец'] },
+        result: { result: 'correct', matched_answer: 'образец', matched_record_id: 'accepted:fixture:1' }
+    });
+
+    assert.equal(error, null);
+});
+
 test('creates a neutral verified objective mismatch with common evidence fields', () => {
     const core = loadCore();
     const error = core.createObjectiveMismatch({
