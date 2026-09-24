@@ -5,5 +5,19 @@
     "import_batch_id": "import-128c08f1c905",
     "source_sha256": "128c08f1c9056d2f45ca7fe78db4de24186f20813e7b10e52807e7454bbafd46"
   },
-  "records": []
+  "records": [
+    {
+      "record_id": "accepted:lu-c48c79b7c926d3af657c:sense-19516d806206e6b5de8a",
+      "prompt_lexical_unit_id": "lu:c48c79b7c926d3af657c",
+      "prompt_sense_id": "sense:19516d806206e6b5de8a",
+      "accepted_lexical_unit_id": "lu:67d545e784b207a97da3",
+      "accepted_sense_id": "sense:efcc6412402a4b592974",
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "evidence": {
+        "source_reference": "Малый академический словарь (Словарь русского языка), статья «дискуссия»: https://gufo.me/dict/mas/%D0%B4%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D0%B8%D1%8F; Jeck Labs, «Словарь русских синонимов», статьи «дискуссия» и «спор»: https://jeck.ru/tools/SynonymsDictionary/%D0%B4%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D0%B8%D1%8F and https://jeck.ru/tools/SynonymsDictionary/%D1%81%D0%BF%D0%BE%D1%80; Mysynonyms.ru, статья «Синонимы к слову спор»: https://mysynonyms.ru/s-letter/spor-139528",
+        "reviewer_rationale": "For the broad Turkish recall prompt 'Tartışma', спор is an acceptable lexical response alongside дискуссия. This is prompt-level acceptance only and does not assert unrestricted contextual synonymy."
+      }
+    }
+  ]
 }
