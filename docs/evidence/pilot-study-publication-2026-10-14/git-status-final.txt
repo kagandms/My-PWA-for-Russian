@@ -1,0 +1,90 @@
+ M css/style.css
+ M data/speaking/read-aloud-exercises.v1.json
+ M data/trki/exercises.v1.json
+ M data/trki/source-catalog.v1.json
+ M index.html
+ M js/adaptive-mode.js
+ M js/adaptive-planner.js
+ M js/app.js
+ M js/learning-progress.js
+ M js/production-core.js
+ M js/production-mode.js
+ M js/speaking-adaptive-provider.js
+ M js/speaking-core.js
+ M js/speaking-exercise-repository.js
+ M js/speaking-mode.js
+ M js/storage.js
+ M js/trki-mode.js
+ M js/trki-validator.js
+ M js/vocabulary-repository.js
+ M sw.js
+ M tests/adaptive-planner.test.js
+ M tests/learning-progress.test.js
+ M tests/production-core.test.js
+ M tests/production-runtime.test.js
+ M tests/speaking-adaptive.test.js
+ M tests/speaking-core.test.js
+ M tests/speaking-exercise-repository.test.js
+ M tests/speaking-mode.test.js
+ M tests/speaking-service-worker.test.js
+ M tests/storage-backup.test.js
+ M tests/trki-hub-runtime.test.js
+ M tests/trki-listening-runtime.test.js
+ M tests/trki-mode.test.js
+ M tests/trki-repository.test.js
+ M tests/trki-runtime.test.js
+ M tests/trki-storage.test.js
+ M tests/trki-validator.test.js
+ M tests/typed-recall-core.test.js
+ M tests/vocabulary-repository.test.js
+ M tests/vocabulary-runtime-cache.test.js
+?? Ru-Tr-AI-Handoff-Plan.md
+?? data/conjunctions/
+?? data/content-coverage/
+?? data/sentences/
+?? data/study/
+?? data/vocabulary/production-verb-forms.v1.json
+?? docs/category-candidates-v1.review.json
+?? docs/category-candidates-v2.semantic-review.json
+?? docs/category-candidates-v3.adjudicated-review.json
+?? docs/conjunctions-content-review.md
+?? docs/content-coverage-pilot-review-2026-10-14.md
+?? docs/content-coverage-report-2026-10-14.md
+?? docs/evidence/
+?? docs/pilot-study-publication-2026-10-14.md
+?? docs/production-verb-coverage.v1.json
+?? docs/production-verb-recognition-audit.md
+?? docs/sentence-candidates-v1.review.md
+?? docs/superpowers/plans/2026-09-20-vocabulary-runtime-integration.md
+?? docs/superpowers/specs/2026-09-20-vocabulary-runtime-integration-design.md
+?? docs/trki-reading-test-review-2026-10-14.md
+?? docs/vocabulary-source-expansion-plan-2026-10-14.md
+?? js/conjunction-attempt-store.js
+?? js/conjunction-core.js
+?? js/conjunction-mode.js
+?? js/conjunction-repository.js
+?? js/sentence-attempt-store.js
+?? js/sentence-core.js
+?? js/sentence-mode.js
+?? js/sentence-repository.js
+?? lib/content-coverage/
+?? scripts/build-content-coverage.mjs
+?? scripts/build-production-verb-forms.py
+?? scripts/build-vocabulary-content-pilot.mjs
+?? scripts/publish-content-coverage-pilot.mjs
+?? scripts/validate-sentence-exercises.mjs
+?? scripts/verify-pilot-study-browser.mjs
+?? tests/conjunction-content.test.js
+?? tests/conjunction-core.test.js
+?? tests/conjunction-mode.test.js
+?? tests/conjunction-storage.test.js
+?? tests/content-coverage-pilot.test.js
+?? tests/content-coverage.test.js
+?? tests/fixtures/
+?? tests/harness/
+?? tests/pilot-study-publication.test.js
+?? tests/sentence-content-validator.test.js
+?? tests/sentence-core.test.js
+?? tests/sentence-runtime.test.js
+?? tests/sentence-service-worker.test.js
+?? tests/sentence-storage.test.js

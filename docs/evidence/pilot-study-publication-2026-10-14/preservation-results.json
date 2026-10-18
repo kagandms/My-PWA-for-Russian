@@ -1,0 +1,68 @@
+{
+  "head": "2d28a0b6c374d4b05094058073eaa26f47837e62",
+  "baseline_file_count": 283,
+  "modified_baseline_files": [
+    "data/content-coverage/coverage-registry.v1.csv",
+    "data/content-coverage/coverage-registry.v1.json",
+    "data/sentences/sentence-exercises.v1.json",
+    "docs/content-coverage-report-2026-10-14.md",
+    "lib/content-coverage/registry.mjs",
+    "tests/content-coverage.test.js",
+    "tests/sentence-content-validator.test.js",
+    "tests/sentence-service-worker.test.js",
+    "data/speaking/read-aloud-exercises.v1.json",
+    "data/trki/exercises.v1.json",
+    "data/trki/source-catalog.v1.json",
+    "js/speaking-adaptive-provider.js",
+    "js/speaking-exercise-repository.js",
+    "js/speaking-mode.js",
+    "js/trki-mode.js",
+    "sw.js",
+    "tests/speaking-adaptive.test.js",
+    "tests/speaking-exercise-repository.test.js",
+    "tests/speaking-mode.test.js",
+    "tests/speaking-service-worker.test.js",
+    "tests/trki-listening-runtime.test.js",
+    "tests/trki-mode.test.js",
+    "tests/trki-repository.test.js",
+    "tests/trki-runtime.test.js",
+    "tests/vocabulary-runtime-cache.test.js"
+  ],
+  "protected_files_unchanged": [
+    "data/conjunctions/conjunctions.v1.json",
+    "data/content-coverage/candidates/pilot-lexical-review.v1.json",
+    "data/content-coverage/candidates/sentence-candidates.v1.json",
+    "data/content-coverage/candidates/source-catalog.v1.json",
+    "data/content-coverage/candidates/speaking-candidates.v1.json",
+    "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+    "data/content-coverage/candidates/trki-test-candidates.v1.json",
+    "data/content-coverage/candidates/unlinked-targets-review.v1.json",
+    "data/vocabulary/production-verb-forms.v1.json",
+    "docs/content-coverage-pilot-review-2026-10-14.md",
+    "data/vocabulary/lexical-units.v1.json",
+    "index.html",
+    "js/app.js",
+    "js/production-core.js",
+    "js/production-mode.js",
+    "js/storage.js"
+  ],
+  "preserved_runtime_records": {
+    "data/sentences/sentence-exercises.v1.json": {
+      "preserved_count": 29,
+      "same_order_and_values": true
+    },
+    "data/speaking/read-aloud-exercises.v1.json": {
+      "preserved_count": 300,
+      "same_order_and_values": true
+    },
+    "data/trki/exercises.v1.json": {
+      "preserved_count": 16,
+      "same_order_and_values": true
+    },
+    "data/trki/source-catalog.v1.json": {
+      "preserved_count": 7,
+      "same_order_and_values": true
+    }
+  },
+  "other_worktree_status_unchanged": true
+}

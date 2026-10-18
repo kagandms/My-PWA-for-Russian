@@ -32,7 +32,7 @@ class FakeElement {
     replaceChildren(...children) { this.children = children; }
 }
 
-function loadProductionMode({ exercises, windowApp = null }) {
+function loadProductionMode({ exercises, windowApp = null, extraElements = [] }) {
     const source = fs.readFileSync(path.join(ROOT, 'js/production-mode.js'), 'utf8');
     const coreSource = fs.readFileSync(path.join(ROOT, 'js/production-core.js'), 'utf8');
     const hintSource = fs.readFileSync(path.join(ROOT, 'js/progressive-hint.js'), 'utf8');
@@ -40,7 +40,8 @@ function loadProductionMode({ exercises, windowApp = null }) {
         'productionPrompt', 'productionInput', 'productionSubmit', 'productionFeedback',
         'productionNext', 'productionProgress', 'productionStatus', 'productionHint',
         'productionHintTarget', 'productionExercisePanel', 'productionSummary',
-        'productionSummaryDetails', 'productionSummaryRows', 'productionUnassistedRate', 'productionRestart', 'productionExit'
+        'productionSummaryDetails', 'productionSummaryRows', 'productionUnassistedRate', 'productionRestart', 'productionExit',
+        ...extraElements
     ].map(id => [id, new FakeElement()]));
     const attempts = [];
     const legacyAnswerCalls = [];
@@ -316,4 +317,192 @@ test('summary exit skips the window.app DOM-name collision and uses the applicat
     mode.exit();
 
     assert.deepEqual(exitCalls, ['closed']);
+});
+
+test('enforces writing 3 separate sentences when multiple inputs are present in production mode', () => {
+    const { mode, elements, attempts } = loadProductionMode({
+        exercises: [createExercise({ target_form: 'учиться' })],
+        extraElements: ['productionInput2', 'productionInput3']
+    });
+    mode.init(1);
+
+    // 1) When only 1 or 2 sentences are provided, blocks submission
+    elements.get('productionInput').value = 'Я люблю учиться.';
+    elements.get('productionInput2').value = 'Он продолжает учиться.';
+    elements.get('productionInput3').value = '';
+    mode.submitAnswer();
+
+    assert.equal(attempts.length, 0); // Not submitted yet
+    assert.match(elements.get('productionFeedback').textContent, /3 ayrı cümlenin hepsini yazın/u);
+    assert.equal(elements.get('productionInput').disabled, false);
+
+    // 2) When duplicate sentences are provided, blocks submission
+    elements.get('productionInput3').value = 'Я люблю учиться.';
+    mode.submitAnswer();
+    assert.equal(attempts.length, 0);
+    assert.match(elements.get('productionFeedback').textContent, /birbirinden farklı/u);
+
+    // 3) When 3 distinct sentences are provided, all using the target word
+    elements.get('productionInput3').value = 'Мы хотим учиться вместе.';
+    mode.submitAnswer();
+
+    assert.equal(attempts.length, 1);
+    assert.equal(attempts[0].result, 'completed');
+    assert.match(elements.get('productionFeedback').textContent, /Hedef biçim yanıt metninde bulundu|hepsinde de hedef biçim/u);
+    assert.equal(elements.get('productionInput').disabled, true);
+    assert.equal(elements.get('productionInput2').disabled, true);
+    assert.equal(elements.get('productionInput3').disabled, true);
+});
+
+test('detects target absence in specific sentences in 3-sentence production mode', () => {
+    const { mode, elements, attempts } = loadProductionMode({
+        exercises: [createExercise({ target_form: 'учиться' })],
+        extraElements: ['productionInput2', 'productionInput3']
+    });
+    mode.init(1);
+
+    elements.get('productionInput').value = 'Я люблю учиться.';
+    elements.get('productionInput2').value = 'Сегодня хорошая погода.'; // missing target
+    elements.get('productionInput3').value = 'Мы будем учиться завтра.';
+    mode.submitAnswer();
+
+    assert.equal(attempts.length, 1);
+    assert.equal(attempts[0].result, 'target_not_detected');
+    assert.match(elements.get('productionFeedback').textContent, /2\. cümle/u);
+});
+
+test('handles all empty sentences as empty_answer in 3-sentence production mode', () => {
+    const { mode, elements, attempts } = loadProductionMode({
+        exercises: [createExercise({ target_form: 'учиться' })],
+        extraElements: ['productionInput2', 'productionInput3']
+    });
+    mode.init(1);
+
+    elements.get('productionInput').value = '';
+    elements.get('productionInput2').value = '   ';
+    elements.get('productionInput3').value = '';
+    mode.submitAnswer();
+
+    assert.equal(attempts.length, 1);
+    assert.equal(attempts[0].result, 'empty_answer');
+    assert.match(elements.get('productionFeedback').textContent, /Yanıt boş olarak kaydedildi/u);
+    assert.equal(elements.get('productionInput').disabled, true);
+    assert.equal(elements.get('productionInput2').disabled, true);
+    assert.equal(elements.get('productionInput3').disabled, true);
+});
+
+test('rejects sentences that are identical after normalization (punctuation/case differences)', () => {
+    const { mode, elements, attempts } = loadProductionMode({
+        exercises: [createExercise({ target_form: 'учиться' })],
+        extraElements: ['productionInput2', 'productionInput3']
+    });
+    mode.init(1);
+
+    elements.get('productionInput').value = 'Я люблю учиться.';
+    elements.get('productionInput2').value = 'я люблю учиться!'; // Same normalized
+    elements.get('productionInput3').value = 'Мы хотим учиться.';
+    mode.submitAnswer();
+
+    assert.equal(attempts.length, 0);
+    assert.match(elements.get('productionFeedback').textContent, /birbirinden farklı/u);
+    assert.equal(elements.get('productionInput').disabled, false);
+});
+
+test('clarifies target presence without grammar or fluency claims and tracks hints in 3-sentence mode', () => {
+    const { mode, elements, attempts } = loadProductionMode({
+        exercises: [createExercise({ target_form: 'учиться' })],
+        extraElements: ['productionInput2', 'productionInput3']
+    });
+    mode.init(1);
+
+    // Use hint
+    mode.revealTarget();
+    assert.equal(mode.hintUsed, true);
+
+    elements.get('productionInput').value = 'Я люблю учиться.';
+    elements.get('productionInput2').value = 'Он продолжает учиться.';
+    elements.get('productionInput3').value = 'Мы хотим учиться.';
+    mode.submitAnswer();
+
+    assert.equal(attempts.length, 1);
+    assert.equal(attempts[0].result, 'completed');
+    assert.equal(attempts[0].hint_used, true);
+    assert.equal(attempts[0].mastery_eligible, false);
+    assert.equal(attempts[0].outcome_category, 'target_detected_after_hint');
+
+    const feedback = elements.get('productionFeedback').textContent;
+    assert.match(feedback, /Hedef biçim yanıt metninde bulundu/u);
+    assert.match(feedback, /zaman, kişi, görünüş veya cümlenin dil bilgisi doğruluğunu onaylamaz/u);
+    assert.doesNotMatch(feedback, /Tebrikler/u);
+});
+
+function createAttestedExercise(targetForm = 'Учиться') {
+    const artifact = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/vocabulary/production-verb-forms.v1.json'), 'utf8'));
+    const record = artifact.records.find(item => item.target_form === targetForm);
+    return createExercise({ lexical_unit_id: record.lexical_unit_id, sense_id: record.sense_ids[0],
+        target_form: targetForm, verb_forms: { ...record, sense_id: record.sense_ids[0],
+            data_version: artifact.data_version, source_revision: artifact.source.revision } });
+}
+
+test('evaluates three conjugated sentences independently and preserves assisted session evidence', () => {
+    const { mode, elements, attempts, legacyAnswerCalls, notebookEvents } = loadProductionMode({
+        exercises: [createAttestedExercise()], extraElements: ['productionInput2', 'productionInput3']
+    });
+    mode.init(1);
+    mode.revealTarget();
+
+    elements.get('productionInput').value = 'Я учусь каждый день.';
+    elements.get('productionInput2').value = 'Она училась в школе.';
+    elements.get('productionInput3').value = 'Мы учимся вместе.';
+    mode.submitAnswer();
+    mode.submitAnswer();
+
+    assert.equal(attempts.length, 1);
+    assert.equal(attempts[0].result, 'completed');
+    assert.equal(attempts[0].hint_revealed_chars, 1);
+    assert.equal(attempts[0].mastery_eligible, false);
+    assert.equal(attempts[0].target_observations.length, 3);
+    assert.deepEqual(Array.from(attempts[0].target_observations, item => item.matched_surface), ['учусь', 'училась', 'учимся']);
+    assert.ok(attempts[0].target_observations.every(item => item.match_type === 'verified_verb_form'));
+    assert.match(elements.get('productionFeedback').textContent, /3\. cümle: Hedef fiilin doğrulanmış biçimi bulundu/u);
+    assert.equal(mode.state, 'summary');
+    assert.match(elements.get('productionSummaryRows').children[1].textContent, /1 \/ 1/u);
+    assert.equal(legacyAnswerCalls.length, 0);
+    assert.equal(notebookEvents.length, 0);
+});
+
+test('does not borrow a detected conjugation from another sentence', () => {
+    const { mode, elements, attempts } = loadProductionMode({ exercises: [createAttestedExercise()],
+        extraElements: ['productionInput2', 'productionInput3'] });
+    mode.init(1);
+
+    elements.get('productionInput').value = 'Я учусь каждый день.';
+    elements.get('productionInput2').value = 'Она учит русский язык.';
+    elements.get('productionInput3').value = 'Мы учимся вместе.';
+    mode.submitAnswer();
+
+    assert.equal(attempts[0].result, 'target_not_detected');
+    assert.equal(attempts[0].target_observations[0].result, 'completed');
+    assert.equal(attempts[0].target_observations[1].result, 'target_not_detected');
+    assert.match(elements.get('productionFeedback').textContent, /2\. cümle: Hedef otomatik tanınamadı/u);
+});
+
+test('records unsupported verb sentences as needs_review and exposes their individual observations', () => {
+    const artifact = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/vocabulary/production-verb-forms.v1.json'), 'utf8'));
+    const record = artifact.records.find(item => item.verification_status === 'unavailable');
+    const exercise = createAttestedExercise(record.target_form);
+    const { mode, elements, attempts } = loadProductionMode({ exercises: [exercise],
+        extraElements: ['productionInput2', 'productionInput3'] });
+    mode.init(1);
+
+    elements.get('productionInput').value = `Нужно ${record.target_form}.`;
+    elements.get('productionInput2').value = 'Я написал письмо.';
+    elements.get('productionInput3').value = 'Она читает книгу.';
+    mode.submitAnswer();
+
+    assert.equal(attempts[0].result, 'needs_review');
+    assert.equal(attempts[0].target_observations[0].result, 'completed');
+    assert.equal(attempts[0].target_observations[1].result, 'needs_review');
+    assert.match(elements.get('productionFeedback').textContent, /biçim verisi yetersiz/u);
+    assert.equal(mode.outcomes[0].category, 'needs_review');
 });

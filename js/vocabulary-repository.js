@@ -10,7 +10,8 @@
         corpus: 'data/vocabulary/enrichment-corpus.v1b.json',
         quality: 'data/vocabulary/enrichment-corpus-quality.v1b3.json',
         identity: 'data/vocabulary/legacy-identity-map.v1.json',
-        acceptedAnswers: 'data/vocabulary/typed-recall-accepted-answers.v1.json'
+        acceptedAnswers: 'data/vocabulary/typed-recall-accepted-answers.v1.json',
+        productionVerbs: 'data/vocabulary/production-verb-forms.v1.json'
     });
     const QUALITY_FIELDS = new Set([
         'candidate_text',
@@ -258,7 +259,51 @@
         };
     }
 
-    function buildProductionExercise(unit, sense) {
+    function validateVerbRecord(record, units) {
+        const unit = units.get(record.lexical_unit_id);
+        if (!unit || unit.entry_type !== 'lemma' || record.target_form !== (unit.lemma || unit.surface_form)) {
+            throw new Error('Production verb target identity mismatch.');
+        }
+        if (!Array.isArray(record.sense_ids) || record.sense_ids.length !== unit.senses.length
+            || new Set(record.sense_ids).size !== record.sense_ids.length
+            || !unit.senses.every(sense => record.sense_ids.includes(sense.sense_id))) {
+            throw new Error('Production verb sense identity mismatch.');
+        }
+        if (!['verified', 'unavailable'].includes(record.verification_status)
+            || !Array.isArray(record.forms) || !record.forms.every(form => typeof form === 'string' && /^[а-яё]+$/u.test(form))
+            || new Set(record.forms).size !== record.forms.length
+            || (record.verification_status === 'verified' && record.forms.length === 0)
+            || (record.verification_status === 'unavailable' && record.forms.length !== 0)
+            || !Array.isArray(record.dictionary_paradigm_ids)
+            || !record.dictionary_paradigm_ids.every(Number.isInteger)
+            || (record.verification_status === 'verified' && record.dictionary_paradigm_ids.length === 0)) {
+            throw new Error('Production verb forms lack verified dictionary evidence.');
+        }
+    }
+
+    function validateProductionVerbs(artifact, base) {
+        if (artifact?.schema_version !== 1 || artifact.artifact_type !== 'production-verb-forms'
+            || typeof artifact.data_version !== 'string' || !artifact.data_version
+            || artifact.base_artifact?.source_sha256 !== base.source.sha256
+            || artifact.base_artifact?.import_batch_id !== base.import_batch_id
+            || artifact.source?.name !== 'OpenCorpora' || !artifact.source.revision
+            || !artifact.source.distribution || !artifact.source.license
+            || !/^[a-f0-9]{64}$/u.test(artifact.source.dictionary_sha256 || '')) {
+            throw new Error('Production verb artifact source/version mismatch.');
+        }
+        requireArray(artifact.records, 'production verb records');
+        const units = new Map(base.lexical_units.map(unit => [unit.id, unit]));
+        const records = new Map();
+        for (const record of artifact.records) {
+            validateVerbRecord(record, units);
+            validateUniqueId(records, record.lexical_unit_id, 'production verb identity');
+            records.set(record.lexical_unit_id, { ...record, data_version: artifact.data_version,
+                source_revision: artifact.source.revision });
+        }
+        return records;
+    }
+
+    function buildProductionExercise(unit, sense, verbRecord) {
         const targetForm = unit.lemma || unit.surface_form;
         return {
             exercise_id: `exercise:${unit.id}:${sense.sense_id}:target_word_sentence`,
@@ -269,6 +314,7 @@
             prompt: sense.definitions.join('; '),
             target_form: targetForm,
             entry_type: unit.entry_type,
+            ...(verbRecord ? { verb_forms: { ...verbRecord, sense_id: sense.sense_id } } : {}),
             exercise_eligible: true
         };
     }
@@ -296,6 +342,8 @@
             this.enrichment = { records: [], conflicts: [] };
             this.acceptedAlternatives = new Map();
             this.acceptedAnswerError = null;
+            this.productionVerbs = new Map();
+            this.productionVerbError = null;
         }
 
         isEnabled() {
@@ -319,7 +367,9 @@
                 this.installPayloads(payloads);
                 this.diagnostics = { mode: 'v1', fallback_reason: null, error: null, conflicts: this.enrichment.conflicts,
                     accepted_answer_status: this.acceptedAnswerError ? 'unavailable' : 'verified',
-                    accepted_answer_error: this.acceptedAnswerError };
+                    accepted_answer_error: this.acceptedAnswerError,
+                    production_verb_status: this.productionVerbError ? 'unavailable' : 'verified',
+                    production_verb_error: this.productionVerbError };
                 this.loaded = true;
                 return true;
             } catch (error) {
@@ -332,7 +382,8 @@
         async fetchArtifacts(fetchImpl) {
             const keys = Object.keys(this.paths);
             const results = await Promise.allSettled(keys.map(key => fetchJson(this.paths[key], fetchImpl)));
-            const requiredFailure = results.find((result, index) => result.status === 'rejected' && keys[index] !== 'acceptedAnswers');
+            const optionalKeys = new Set(['acceptedAnswers', 'productionVerbs']);
+            const requiredFailure = results.find((result, index) => result.status === 'rejected' && !optionalKeys.has(keys[index]));
             if (requiredFailure) throw requiredFailure.reason;
             const payloads = Object.fromEntries(keys.map((key, index) => [key, results[index].status === 'fulfilled' ? results[index].value : null]));
             const acceptedResult = results[keys.indexOf('acceptedAnswers')];
@@ -351,6 +402,18 @@
             this.enrichment = composeEnrichment(payloads.reviewed, payloads.corpus, payloads.quality);
             this.indexBase(this.base);
             this.installAcceptedAnswers(payloads.acceptedAnswers, payloads.acceptedAnswersError);
+            this.installProductionVerbs(payloads.productionVerbs);
+        }
+
+        installProductionVerbs(artifact) {
+            try {
+                this.productionVerbs = validateProductionVerbs(artifact, this.base);
+                this.productionVerbError = null;
+            } catch (error) {
+                this.productionVerbs = new Map();
+                this.productionVerbError = error.message;
+                this.logger.error('Production verb forms unavailable.', error);
+            }
         }
 
         installAcceptedAnswers(artifact, requestError) {
@@ -387,6 +450,16 @@
 
         getLexicalUnit(id) {
             return cloneValue(this.unitsById.get(id) || null);
+        }
+
+        /**
+         * Returns the legacy dictionary row attached to an existing canonical word ID.
+         * @param {string|number} legacyId Canonical ID in the original dictionary list.
+         * @returns {object|null} Matched identity row, or null when the ID is unknown.
+         */
+        getLegacyIdentity(legacyId) {
+            const entry = this.identity?.entries.find(item => String(item.legacy_id) === String(legacyId));
+            return cloneValue(entry || null);
         }
 
         getSense(id) {
@@ -457,7 +530,7 @@
             const exercises = [];
             for (const unit of this.unitsById.values()) {
                 const eligibleSenses = unit.senses.filter(sense => isTypedRecallEligible(unit, sense));
-                for (const sense of eligibleSenses) exercises.push(buildProductionExercise(unit, sense));
+                for (const sense of eligibleSenses) exercises.push(buildProductionExercise(unit, sense, this.productionVerbs.get(unit.id)));
             }
             return cloneValue(exercises);
         }

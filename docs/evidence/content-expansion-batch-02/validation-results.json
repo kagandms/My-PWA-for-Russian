@@ -1,0 +1,68 @@
+{
+  "completed_on": "2026-10-16",
+  "head": "2d28a0b6c374d4b05094058073eaa26f47837e62",
+  "protected_preexisting_file_count": 315,
+  "preexisting_files_changed": [],
+  "other_worktree_status_unchanged": true,
+  "runtime_counts_unchanged": {
+    "sentence": 53,
+    "speaking_read_aloud": 324,
+    "trki": 32,
+    "conjunction": 7
+  },
+  "candidate_counts": {
+    "selected_meanings": 50,
+    "sentence": 50,
+    "speaking": 50,
+    "conjunction": 17,
+    "reading": 10,
+    "grammar": 10,
+    "lexicon": 10,
+    "total_exercises": 147,
+    "reading_microtexts": 5
+  },
+  "sentence_directions": {
+    "tr->ru": 30,
+    "ru->tr": 20
+  },
+  "accepted_tile_sequences": 68,
+  "conjunction_multiple_answer_questions": 5,
+  "part_of_speech_review_counts": {
+    "noun": 21,
+    "adjective": 14,
+    "verb": 10,
+    "adverb": 5
+  },
+  "trki_distinct_target_meanings": 20,
+  "trki_distinct_context_meanings": 15,
+  "tests": {
+    "new_test_cases": 13,
+    "full": {
+      "total": 490,
+      "passed": 490,
+      "failed": 0
+    },
+    "previous_full_run": {
+      "total": 489,
+      "passed": 488,
+      "failed": 1,
+      "cause": "new nested candidate folder violated pre-existing flat JSON directory contract",
+      "resolution": "moved only new package outside the old candidate directory; no existing test or runtime file changed"
+    }
+  },
+  "checks": {
+    "candidate_generator_check": "passed",
+    "existing_pilot_publication_check": "passed",
+    "existing_coverage_registry_check": "passed",
+    "git_diff_check": "passed"
+  },
+  "publication": false,
+  "commit": false,
+  "push": false,
+  "deploy": false,
+  "language_review": "AI editorial, expression-specific dictionary/reference evidence; not independent human approval",
+  "source_access_limits": [
+    "Some direct Gramota requests returned 403/429; dictionary article text returned by web search was reviewed.",
+    "Current official B1 PDF link could not be retrieved; no task/key/passage copied and no precise official multiple-choice format equivalence claimed."
+  ]
+}

@@ -162,6 +162,10 @@
                     ? 'exact'
                     : 'mismatch';
 
+        const matchedTokens = operations.filter((operation) => operation.type === 'match').length;
+        const matchRatio = expectedTokens.length > 0 ? (matchedTokens / expectedTokens.length) : 0;
+        const isSuccessful = hasTranscript && matchRatio >= 0.8;
+
         return {
             expected_text: String(expectedText ?? ''),
             transcript: String(transcript ?? ''),
@@ -172,6 +176,9 @@
             transcript_state: transcriptState,
             observation_eligible: transcriptState === FINAL_TRANSCRIPT_STATE && hasTranscript,
             alignment_status: alignmentStatus,
+            matched_count: matchedTokens,
+            match_ratio: matchRatio,
+            is_successful: isSuccessful,
             operations: operations.map((operation) => {
                 const { next_expected_index, next_transcript_index, ...publicOperation } = operation;
                 return publicOperation;

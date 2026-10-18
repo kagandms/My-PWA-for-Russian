@@ -1,0 +1,1773 @@
+{
+  "schema_version": 1,
+  "artifact_type": "conjunction-study-content",
+  "content_version": "1.2",
+  "source_images_available": true,
+  "source_provenance": "Kullanıcı, bu konuşmada önceki mesajlarında paylaşılan dört görselin bu bağlamda mevcut olduğunu ve ifadelerin yazılı aktarımını sağladığını belirtti. Grup ve ifade yanındaki kullanım notları bu görsel aktarımına dayanır; akademik tür, çekim ve örnek doğrulamaları ayrıca kaynaklandırılmıştır.",
+  "groups": [
+    {
+      "id": "contrast",
+      "label_tr": "Zıtlık",
+      "source_note_image": "Zıtlık: однако; тем не менее; в то время как / тогда как (zıtlık anlamında); напротив; в отличие от + родительный.",
+      "source_kind": "user-transcribed-image-list",
+      "conjunctions": [
+        {
+          "conjunction_id": "conj:contrast:01",
+          "russian": "однако",
+          "turkish_equivalent": "ancak; ne var ki",
+          "grammatical_type": "coordinating_conjunction",
+          "structure_case": "İki cümleyi veya üyeyi karşıtlıkla bağlar; ardından noktalama bağlama göre değişir.",
+          "usage_context_tr": "Önceki ifadeyi sınırlar veya onunla çelişen bilgi ekler.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: однако",
+              "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D0%B4%D0%BD%D0%B0%D0%BA%D0%BE",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Soru yalnızca bağlaç kullanımını mı hedeflesin; cümle/öbek bağlama ile giriş sözcüğü noktalamasını nasıl ayıracağız?"
+        },
+        {
+          "conjunction_id": "conj:contrast:02",
+          "russian": "тем не менее",
+          "turkish_equivalent": "buna rağmen; yine de",
+          "grammatical_type": "discourse_connector",
+          "structure_case": "Bağlaç ya da zarf işlevli ifade; durumuna göre noktalama değişir.",
+          "usage_context_tr": "Önceki duruma rağmen sonucu/eylemi bildirir.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: тем не менее",
+              "url": "https://gramota.ru/poisk?mode=spravka&query=%D1%82%D0%B5%D0%BC+%D0%BD%D0%B5+%D0%BC%D0%B5%D0%BD%D0%B5%D0%B5",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Bu maddede bağlaç mı zarf/partikül mü hedeflenecek; cümle konumu doğru seçeneği tekilleştiriyor mu?"
+        },
+        {
+          "conjunction_id": "conj:contrast:03",
+          "russian": "в то время как",
+          "turkish_equivalent": "oysa; -iken",
+          "grammatical_type": "subordinating_conjunction",
+          "structure_case": "İki yan cümleyi bağlar; karşıtlık anlamı bağlamla kurulur.",
+          "usage_context_tr": "Eşzamanlılık yanında iki durumu karşılaştırıp karşıtlaştırabilir.",
+          "source_note_image": "zıtlık anlamında",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: в то время как",
+              "url": "https://gramota.ru/poisk?query=%D0%B2+%D1%82%D0%BE+%D0%B2%D1%80%D0%B5%D0%BC%D1%8F+%D0%BA%D0%B0%D0%BA&simple=0",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Görselde istenen karşıtlık anlamı, zamansal “-iken” anlamından örnekle kesin ayrılmalı."
+        },
+        {
+          "conjunction_id": "conj:contrast:04",
+          "russian": "тогда как",
+          "turkish_equivalent": "oysa; halbuki",
+          "grammatical_type": "subordinating_conjunction",
+          "structure_case": "İki yan cümleyi bağlar; karşıtlık anlamı bağlamla kurulur.",
+          "usage_context_tr": "İki özelliği veya durumu karşılaştırır; bağlama göre zamansal da olabilir.",
+          "source_note_image": "zıtlık anlamında",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: тогда как",
+              "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/togda-kak",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Kaynak, Türkçe karşılık ve tek/çoklu kabul cevabı madde bazında tamamlanmalı."
+        },
+        {
+          "conjunction_id": "conj:contrast:05",
+          "russian": "напротив",
+          "turkish_equivalent": "tersine; aksine",
+          "grammatical_type": "discourse_connector",
+          "structure_case": "Cümle/ifade bağlayıcısı; genellikle ardından virgül gelir.",
+          "usage_context_tr": "Önceki yargının karşıtını veya tersini bildirir.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: напротив",
+              "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Cümle bağlayıcısı “aksine” anlamı seçilmeli; yön/konum bildiren kullanım dışlanmalı."
+        },
+        {
+          "conjunction_id": "conj:contrast:06",
+          "russian": "в отличие от",
+          "turkish_equivalent": "-den farklı olarak; -in aksine",
+          "grammatical_type": "prepositional_construction",
+          "structure_case": "в отличие от + родительный падеж.",
+          "usage_context_tr": "Kişi, nesne veya durumları karşılaştırır.",
+          "source_note_image": "+ родительный",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: в отличие от",
+              "url": "https://gramota.ru/poisk?mode=spravka&query=%D0%B2+%D0%BE%D1%82%D0%BB%D0%B8%D1%87%D0%B8%D0%B5+%D0%BE%D1%82+%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D1%85",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Genitifli karşılaştırma yapısı korunmalı; doğal bir tamlama ve tek hedefli seçenek bağlamı seçilmeli."
+        }
+      ]
+    },
+    {
+      "id": "cause",
+      "label_tr": "Sebep",
+      "source_note_image": "Sebep: так как; поскольку; ввиду того, что; благодаря тому, что (olumlu neden); из-за того, что (olumsuz neden).",
+      "source_kind": "user-transcribed-image-list",
+      "conjunctions": [
+        {
+          "conjunction_id": "conj:cause:01",
+          "russian": "так как",
+          "turkish_equivalent": "çünkü; -dığı için",
+          "grammatical_type": "subordinating_conjunction",
+          "structure_case": "Sebep yan cümlesi başlatır.",
+          "usage_context_tr": "Ana cümledeki eylem veya yargının nedenini verir.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: так как",
+              "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D1%82%D0%B0%D0%BA+%D0%BA%D0%B0%D0%BA&simple=0",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Поскольку ile çoğu bağlamda yer değiştirebilir; alıştırmada ikisi de kabul edilmeli ya da bağlam tekilleştirilmeli."
+        },
+        {
+          "conjunction_id": "conj:cause:02",
+          "russian": "поскольку",
+          "turkish_equivalent": "çünkü; mademki; -dığı için",
+          "grammatical_type": "subordinating_conjunction",
+          "structure_case": "Sebep yan cümlesi başlatır.",
+          "usage_context_tr": "Bilinen/öncül kabul edilen bir nedene dayanarak sonuç bildirir.",
+          "source_note_image": null,
+          "lexical_unit_id": "lu:99a174b7b61f2793ad56",
+          "sense_id": "sense:1b991cc7fd66c4786adf",
+          "canonical_word_id": "1250",
+          "dictionary_status": {
+            "verification_status": "reviewed",
+            "exercise_eligible": true
+          },
+          "translation_review_status": "reviewed_from_existing_dictionary",
+          "verification_status": "verified",
+          "exercise_eligible": true,
+          "sources": [
+            {
+              "title": "Грамота.ру: поскольку",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%BF%D0%BE%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D1%83",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": {
+            "artifact_path": "data/vocabulary/lexical-units.v1.json",
+            "lexical_unit_id": "lu:99a174b7b61f2793ad56",
+            "sense_id": "sense:1b991cc7fd66c4786adf",
+            "definitions_tr": [
+              "çünkü, -diği için"
+            ]
+          },
+          "source_review_status": "expression_specific_reference_reviewed",
+          "translation_provenance": "Yerel lexical_unit_id/sense_id Türkçe tanımı ve kaynaklı Rusça anlam notu",
+          "owner_decision_tr": null
+        },
+        {
+          "conjunction_id": "conj:cause:03",
+          "russian": "ввиду того, что",
+          "turkish_equivalent": "-dığı için; nedeniyle",
+          "grammatical_type": "conjunctional_construction",
+          "structure_case": "ввиду + родительный (того) + что içeren yan cümle.",
+          "usage_context_tr": "Daha resmî/kitabî sebep bildirir.",
+          "source_note_image": "+ родительный içinde: того",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: ввиду того, что",
+              "url": "https://gramota.ru/poisk?mode=spravochniki&query=%D0%B2%D0%B2%D0%B8%D0%B4%D1%83+%D1%82%D0%BE%D0%B3%D0%BE+%D1%87%D1%82%D0%BE&simple=0",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Kitabî neden yapısı ve союз içi virgül kullanımı için seçilen yerleşim onaylanmalı."
+        },
+        {
+          "conjunction_id": "conj:cause:04",
+          "russian": "благодаря тому, что",
+          "turkish_equivalent": "sayesinde; -dığı için",
+          "grammatical_type": "conjunctional_construction",
+          "structure_case": "благодаря + дательный (тому) + что içeren yan cümle.",
+          "usage_context_tr": "Olumlu sonuç doğuran nedeni bildirir.",
+          "source_note_image": "olumlu neden",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "editorially_reviewed_against_expression_specific_reference",
+          "verification_status": "verified",
+          "exercise_eligible": true,
+          "sources": [
+            {
+              "title": "Грамота.ру: благодаря тому, что",
+              "url": "https://gramota.ru/poisk?mode=spravochniki&query=%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D0%B4%D0%B0%D1%80%D1%8F+%D1%82%D0%BE%D0%BC%D1%83+%D1%87%D1%82%D0%BE&simple=0",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_reviewed",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "exercise_review_note": "Tek bir bağlamda seçeneklerin geçerliliği madde bazında değerlendirildi; alıştırma cümlesi özgün editoryal örnektir.",
+          "owner_decision_tr": null
+        },
+        {
+          "conjunction_id": "conj:cause:05",
+          "russian": "из-за того, что",
+          "turkish_equivalent": "- yüzünden; -dığı için",
+          "grammatical_type": "conjunctional_construction",
+          "structure_case": "из-за + родительный (того) + что içeren yan cümle.",
+          "usage_context_tr": "Genellikle olumsuz sonuç doğuran nedeni bildirir.",
+          "source_note_image": "olumsuz neden",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "editorially_reviewed_against_expression_specific_reference",
+          "verification_status": "verified",
+          "exercise_eligible": true,
+          "sources": [
+            {
+              "title": "Грамота.ру: из-за того, что",
+              "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/iz-za-togo-chto",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_reviewed",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "exercise_review_note": "Tek bir bağlamda seçeneklerin geçerliliği madde bazında değerlendirildi; alıştırma cümlesi özgün editoryal örnektir.",
+          "owner_decision_tr": null
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "label_tr": "Sonuç",
+      "source_note_image": "Sonuç: следовательно; таким образом; в результате + родительный; вследствие этого; поэтому.",
+      "source_kind": "user-transcribed-image-list",
+      "conjunctions": [
+        {
+          "conjunction_id": "conj:result:01",
+          "russian": "следовательно",
+          "turkish_equivalent": "dolayısıyla; öyleyse",
+          "grammatical_type": "discourse_connector",
+          "structure_case": "Çıkarım bağlacı veya giriş ifadesi; bağlama göre virgül kullanılır.",
+          "usage_context_tr": "Önceki öncüllerden sonuç çıkarır.",
+          "source_note_image": null,
+          "lexical_unit_id": "lu:379637b975114b4f7ea9",
+          "sense_id": "sense:d25d2d11214d11d37541",
+          "canonical_word_id": "397",
+          "dictionary_status": {
+            "verification_status": "reviewed",
+            "exercise_eligible": true
+          },
+          "translation_review_status": "reviewed_from_existing_dictionary",
+          "verification_status": "verified",
+          "exercise_eligible": true,
+          "sources": [
+            {
+              "title": "Грамота.ру: следовательно",
+              "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/sledovatelno",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": {
+            "artifact_path": "data/vocabulary/lexical-units.v1.json",
+            "lexical_unit_id": "lu:379637b975114b4f7ea9",
+            "sense_id": "sense:d25d2d11214d11d37541",
+            "definitions_tr": [
+              "Dolayısıyla"
+            ]
+          },
+          "source_review_status": "expression_specific_reference_reviewed",
+          "translation_provenance": "Yerel lexical_unit_id/sense_id Türkçe tanımı ve kaynaklı Rusça anlam notu",
+          "owner_decision_tr": null
+        },
+        {
+          "conjunction_id": "conj:result:02",
+          "russian": "таким образом",
+          "turkish_equivalent": "böylece; sonuç olarak",
+          "grammatical_type": "discourse_connector",
+          "structure_case": "Sonuç bildiren giriş ifadesi; “bu şekilde” anlamında cümle ögesi de olabilir.",
+          "usage_context_tr": "Önceki bilgiden sonuç çıkarır; bağlam belirleyicidir.",
+          "source_note_image": null,
+          "lexical_unit_id": "lu:2f6f67e66ad6a1551942",
+          "sense_id": "sense:a8198f1c732d5d092fa1",
+          "canonical_word_id": "405",
+          "dictionary_status": {
+            "verification_status": "needs_review",
+            "exercise_eligible": false
+          },
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: таким образом",
+              "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/takim-obrazom",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": {
+            "artifact_path": "data/vocabulary/lexical-units.v1.json",
+            "lexical_unit_id": "lu:2f6f67e66ad6a1551942",
+            "sense_id": "sense:a8198f1c732d5d092fa1",
+            "definitions_tr": [
+              "Böylece"
+            ]
+          },
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Yerel lexical_unit_id/sense_id Türkçe tanımı ve kaynaklı Rusça anlam notu",
+          "owner_decision_tr": "Kaynak, Türkçe karşılık ve tek/çoklu kabul cevabı madde bazında tamamlanmalı."
+        },
+        {
+          "conjunction_id": "conj:result:03",
+          "russian": "в результате",
+          "turkish_equivalent": "sonucunda; neticesinde",
+          "grammatical_type": "prepositional_construction",
+          "structure_case": "в результате + родительный падеж.",
+          "usage_context_tr": "Bir olayın doğurduğu sonucu belirtir.",
+          "source_note_image": "+ родительный",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: в результате",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%B2+%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D0%B5",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Sonuç adıyla genitif isteyen isimli yapı; в результате + genitif kullanımını örnek bağlamında doğrula."
+        },
+        {
+          "conjunction_id": "conj:result:04",
+          "russian": "вследствие этого",
+          "turkish_equivalent": "bunun sonucunda; bundan dolayı",
+          "grammatical_type": "prepositional_construction",
+          "structure_case": "вследствие + родительный падеж (этого).",
+          "usage_context_tr": "Önceki olayı neden göstererek sonuç bildirir.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: вследствие этого",
+              "url": "https://gramota.ru/poisk?mode=spravka&query=%D0%B2%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B8%D0%B5+%D1%8D%D1%82%D0%BE%D0%B3%D0%BE+%D0%B7%D0%B0%D0%BF%D1%8F%D1%82%D0%B0%D1%8F",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Bitişik вследствие yazımı ve “bunun sonucunda” anlamı soru bağlamında ayrıştırılmalı."
+        },
+        {
+          "conjunction_id": "conj:result:05",
+          "russian": "поэтому",
+          "turkish_equivalent": "bu nedenle; bu yüzden",
+          "grammatical_type": "pronominal_adverb_connector",
+          "structure_case": "Genellikle önceki cümleyle nedensel-sonuç ilişkisi kurar; ardından yeni cümle veya bölüm gelir.",
+          "usage_context_tr": "Neden-sonuç bağlantısının sonuç tarafını bildirir.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: поэтому",
+              "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%9F%D0%BE%D1%8D%D1%82%D0%BE%D0%BC%D1%83",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Sözlük sınıflandırması союзное слово/zarf işlevini de içeriyor; dar anlamda bağlaç diye etiketlenmesi onaylanmalı."
+        }
+      ]
+    },
+    {
+      "id": "concession",
+      "label_tr": "Taviz",
+      "source_note_image": "Taviz: хотя; несмотря на то, что; невзирая на + винительный; как бы ни + geçmiş biçim; при всём этом.",
+      "source_kind": "user-transcribed-image-list",
+      "conjunctions": [
+        {
+          "conjunction_id": "conj:concession:01",
+          "russian": "хотя",
+          "turkish_equivalent": "her ne kadar; -mesine rağmen",
+          "grammatical_type": "subordinating_conjunction",
+          "structure_case": "Ulaç yan cümlesi başlatır; ana cümleyle birlikte kullanılır.",
+          "usage_context_tr": "Beklenen sonucun tersine gerçekleşen durumu bildirir.",
+          "source_note_image": null,
+          "lexical_unit_id": "lu:40831c4daddff9d1b22c",
+          "sense_id": "sense:f2301d670510952e9775",
+          "canonical_word_id": "147",
+          "dictionary_status": {
+            "verification_status": "reviewed",
+            "exercise_eligible": true
+          },
+          "translation_review_status": "reviewed_from_existing_dictionary",
+          "verification_status": "verified",
+          "exercise_eligible": true,
+          "sources": [
+            {
+              "title": "Грамота.ру: хотя",
+              "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%85%D0%BE%D1%82%D1%8F",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": {
+            "artifact_path": "data/vocabulary/lexical-units.v1.json",
+            "lexical_unit_id": "lu:40831c4daddff9d1b22c",
+            "sense_id": "sense:f2301d670510952e9775",
+            "definitions_tr": [
+              "-e rağmen"
+            ]
+          },
+          "source_review_status": "expression_specific_reference_reviewed",
+          "translation_provenance": "Yerel lexical_unit_id/sense_id Türkçe tanımı ve kaynaklı Rusça anlam notu",
+          "owner_decision_tr": null
+        },
+        {
+          "conjunction_id": "conj:concession:02",
+          "russian": "несмотря на то, что",
+          "turkish_equivalent": "-mesine rağmen; her ne kadar",
+          "grammatical_type": "conjunctional_construction",
+          "structure_case": "несмотря на то + что yan cümlesi.",
+          "usage_context_tr": "Beklenen sonuca aykırı durumu bildirir.",
+          "source_note_image": "+ придаточное предложение",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: несмотря на то, что",
+              "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/nesmotrya-na-to-chto",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Birleşik союза virgülle bölme durumu ve хотя alternatifi cümle bazında karara bağlanmalı."
+        },
+        {
+          "conjunction_id": "conj:concession:03",
+          "russian": "невзирая на",
+          "turkish_equivalent": "-e rağmen; -i dikkate almadan",
+          "grammatical_type": "prepositional_construction",
+          "structure_case": "невзирая на + винительный падеж; isim/iyelik öbeği ister.",
+          "usage_context_tr": "Bir engel veya koşula aldırmadan yapılanı bildirir.",
+          "source_note_image": "+ винительный",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: невзирая на",
+              "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B5%D0%B2%D0%B7%D0%B8%D1%80%D0%B0%D1%8F",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Accusative isim tamlamasıyla preposition kullanımı hedeflenmeli; kullanıcı listesindeki + винительный notu korunmalı."
+        },
+        {
+          "conjunction_id": "conj:concession:04",
+          "russian": "как бы ни",
+          "turkish_equivalent": "ne kadar ...-se de; her ne ...-se de",
+          "grammatical_type": "concessive_construction",
+          "structure_case": "как бы ни + geçmiş zaman fiil biçimi; ana cümle gerekir.",
+          "usage_context_tr": "Miktar/koşul değişse bile ana sonucun değişmediğini bildirir.",
+          "source_note_image": "+ geçmiş biçim",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: как бы ни",
+              "url": "https://gramota.ru/poisk?mode=spravka&query=%D0%BA%D0%B0%D0%BA+%D0%B1%D1%8B+%D0%BD%D0%B8",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Fiil çekimi, ни parçacığı ve ana cümleli taviz yapısı aynı örnekte değerlendirilmeden yayınlanmamalı."
+        },
+        {
+          "conjunction_id": "conj:concession:05",
+          "russian": "при всём этом",
+          "turkish_equivalent": "bütün bunlara rağmen; yine de",
+          "grammatical_type": "prepositional_discourse_phrase",
+          "structure_case": "при + предложный падеж (всём этом).",
+          "usage_context_tr": "Önceki olgulara karşın yeni yargıyı ekler.",
+          "source_note_image": "+ предложный içinde: всём этом",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: при всём этом",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%BF%D1%80%D0%B8%20%D0%B2%D1%81%D1%91%D0%BC%20%D1%8D%D1%82%D0%BE%D0%BC",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "İlgeçli geçiş kalıbı olarak etiketlenmeli; bağlaç etiketi verilmemeli."
+        }
+      ]
+    },
+    {
+      "id": "purpose",
+      "label_tr": "Amaç",
+      "source_note_image": "Amaç: чтобы; для того, чтобы; с тем, чтобы; с целью + родительный; в целях + родительный.",
+      "source_kind": "user-transcribed-image-list",
+      "conjunctions": [
+        {
+          "conjunction_id": "conj:purpose:01",
+          "russian": "чтобы",
+          "turkish_equivalent": "-mek/-ması için; diye",
+          "grammatical_type": "subordinating_conjunction",
+          "structure_case": "Amaç yan cümlesi başlatır; yan cümlede çoğunlukla geçmiş zaman biçimli fiil kullanılır.",
+          "usage_context_tr": "Bir eylemin amacını bildirir.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: чтобы",
+              "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%87%D1%82%D0%BE%D0%B1%D1%8B",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Amaç ve изъяснительное kullanımlar karışabildiği için yalnızca açık amaç bağlamı puanlanmalı."
+        },
+        {
+          "conjunction_id": "conj:purpose:02",
+          "russian": "для того, чтобы",
+          "turkish_equivalent": "-mek/-ması için",
+          "grammatical_type": "conjunctional_construction",
+          "structure_case": "для + родительный (того) + чтобы yan cümlesi.",
+          "usage_context_tr": "Amaç ilişkisini açıkça ve vurgulu biçimde kurar.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "editorially_reviewed_against_expression_specific_reference",
+          "verification_status": "verified",
+          "exercise_eligible": true,
+          "sources": [
+            {
+              "title": "Грамота.ру: для того, чтобы",
+              "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/dlya-togo-chtoby",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_reviewed",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "exercise_review_note": "Tek bir bağlamda seçeneklerin geçerliliği madde bazında değerlendirildi; alıştırma cümlesi özgün editoryal örnektir.",
+          "owner_decision_tr": null
+        },
+        {
+          "conjunction_id": "conj:purpose:03",
+          "russian": "с тем, чтобы",
+          "turkish_equivalent": "-mek/-ması amacıyla",
+          "grammatical_type": "conjunctional_construction",
+          "structure_case": "с + творительный (тем) + чтобы yan cümlesi.",
+          "usage_context_tr": "Kitabî/resmî amaç yapısı.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: с тем, чтобы",
+              "url": "https://gramota.ru/poisk?mode=spravochniki&query=%D1%81+%D1%82%D0%B5%D0%BC+%D1%87%D1%82%D0%BE%D0%B1%D1%8B&simple=0",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Amaç anlamı, kaynakta belirtilen kitapî kullanım ve isteğe bağlı bölümleme virgülü korunmalı."
+        },
+        {
+          "conjunction_id": "conj:purpose:04",
+          "russian": "с целью",
+          "turkish_equivalent": "amacıyla; amacıyla",
+          "grammatical_type": "prepositional_construction",
+          "structure_case": "с целью + родительный падеж; ardından isim-fiil/isim öbeği gelir.",
+          "usage_context_tr": "Eylemin amacını isim öbeğiyle belirtir.",
+          "source_note_image": "+ родительный",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: с целью",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D1%81+%D1%86%D0%B5%D0%BB%D1%8C%D1%8E",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Roditelniy ile isim öbeği örneği kullanılmalı; fiil mastarı doğrudan hedef biçimmiş gibi sunulmamalı."
+        },
+        {
+          "conjunction_id": "conj:purpose:05",
+          "russian": "в целях",
+          "turkish_equivalent": "-mek amacıyla; amaçlarıyla",
+          "grammatical_type": "prepositional_construction",
+          "structure_case": "в целях + родительный падеж; çoğunlukla resmî çoğul kalıp.",
+          "usage_context_tr": "Belge ve resmî dilde hedeflenen amacı belirtir.",
+          "source_note_image": "+ родительный",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: в целях",
+              "url": "https://gramota.ru/poisk?mode=spravka&query=%D0%B2+%D1%86%D0%B5%D0%BB%D1%8F%D1%85&simple=0",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Resmî çoğul kalıp ve ardından родительный kullanımı için üslup/örnek onayı gerekli."
+        }
+      ]
+    },
+    {
+      "id": "condition",
+      "label_tr": "Koşul",
+      "source_note_image": "Koşul: если; если бы; в случае, если; в случае + родительный; при условии, что; при отсутствии / наличии + родительный.",
+      "source_kind": "user-transcribed-image-list",
+      "conjunctions": [
+        {
+          "conjunction_id": "conj:condition:01",
+          "russian": "если",
+          "turkish_equivalent": "eğer; -se/-sa",
+          "grammatical_type": "subordinating_conjunction",
+          "structure_case": "Koşul yan cümlesi başlatır; gerçek/olası koşul.",
+          "usage_context_tr": "Bir sonucun hangi koşulda gerçekleşeceğini bildirir.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: если",
+              "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B5%D1%81%D0%BB%D0%B8",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Genel koşul yapısı olduğu için hedeflenen yapı/kip açık olmalı; pek çok başka koşul ifadesi de kabul edilebilir."
+        },
+        {
+          "conjunction_id": "conj:condition:02",
+          "russian": "если бы",
+          "turkish_equivalent": "eğer ... olsaydı; -seydi",
+          "grammatical_type": "counterfactual_conjunction",
+          "structure_case": "если бы + geçmiş zaman biçimi; varsayımsal koşul.",
+          "usage_context_tr": "Gerçekleşmemiş/varsayımsal durumu ve olası sonucu kurar.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: если бы",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%B5%D1%81%D0%BB%D0%B8+%D0%B1%D1%8B",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Geçmiş biçimli fiil ve gerçekleşmemiş koşul bağlamı açık olmalı; hedeflenen sonuç cümlesi eksiksiz olmalı."
+        },
+        {
+          "conjunction_id": "conj:condition:03",
+          "russian": "в случае, если",
+          "turkish_equivalent": "şu durumda ki; eğer ... olursa",
+          "grammatical_type": "conjunctional_construction",
+          "structure_case": "в случае + родительный (случае) + если yan cümlesi.",
+          "usage_context_tr": "Olası bir duruma bağlı koşulu belirtir.",
+          "source_note_image": "+ родительный içinde: случае",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "editorially_reviewed_against_expression_specific_reference",
+          "verification_status": "verified",
+          "exercise_eligible": true,
+          "sources": [
+            {
+              "title": "Грамота.ру: в случае, если",
+              "url": "https://gramota.ru/poisk?mode=spravka&query=%D0%B2+%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B5%2C+%D0%B5%D1%81%D0%BB",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_reviewed",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "exercise_review_note": "Tek bir bağlamda seçeneklerin geçerliliği madde bazında değerlendirildi; alıştırma cümlesi özgün editoryal örnektir.",
+          "owner_decision_tr": null
+        },
+        {
+          "conjunction_id": "conj:condition:04",
+          "russian": "в случае",
+          "turkish_equivalent": "-mesi durumunda",
+          "grammatical_type": "prepositional_construction",
+          "structure_case": "в случае + родительный падеж.",
+          "usage_context_tr": "İsimle ifade edilen olası koşulu belirtir.",
+          "source_note_image": "+ родительный",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: в случае",
+              "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2+%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B5",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "İlgeç + родительный isim öbeği hedeflenmeli; в случае если союзuyla karışma önlenmeli."
+        },
+        {
+          "conjunction_id": "conj:condition:05",
+          "russian": "при условии, что",
+          "turkish_equivalent": "şartıyla; koşuluyla",
+          "grammatical_type": "conjunctional_construction",
+          "structure_case": "при + предложный (условии) + что yan cümlesi.",
+          "usage_context_tr": "Bir eylemin hangi koşul sağlanırsa gerçekleşeceğini belirtir.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: при условии, что",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%BF%D1%80%D0%B8+%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B8",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": " при условии что varyantında союз içi virgülün bağlam/aksanla değişmesi not edilmeli."
+        },
+        {
+          "conjunction_id": "conj:condition:06",
+          "russian": "при отсутствии",
+          "turkish_equivalent": "yokluğunda; bulunmaması halinde",
+          "grammatical_type": "prepositional_construction",
+          "structure_case": "при + предложный (отсутствии) + родительный падеж.",
+          "usage_context_tr": "Bir şeyin bulunmamasına bağlı koşul.",
+          "source_note_image": "при отсутствии + родительный",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: при отсутствии",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%BF%D1%80%D0%B8%20%D0%BE%D1%82%D1%81%D1%83%D1%82%D1%81%D1%82%D0%B2%D0%B8%D0%B8",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "“Yokluğunda” anlamında ardından родительный isim öbeği gerekir; при + предложный ile yönetilen существительное ayrılmalı."
+        },
+        {
+          "conjunction_id": "conj:condition:07",
+          "russian": "при наличии",
+          "turkish_equivalent": "varlığında; bulunması halinde",
+          "grammatical_type": "prepositional_construction",
+          "structure_case": "при + предложный (наличии) + родительный падеж.",
+          "usage_context_tr": "Bir şeyin bulunmasına bağlı koşul.",
+          "source_note_image": "при наличии + родительный",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: при наличии",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%BF%D1%80%D0%B8%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "“Varlığında” anlamında ardından родительный isim öbeği gerekir; koşul ilişkisi bağlamda açık olmalı."
+        }
+      ]
+    },
+    {
+      "id": "addition-order",
+      "label_tr": "Ekleme / sıralama",
+      "source_note_image": "Ekleme ve sıralama: кроме того; более того; к тому же; помимо этого / помимо + родительный; а также.",
+      "source_kind": "user-transcribed-image-list",
+      "conjunctions": [
+        {
+          "conjunction_id": "conj:addition-order:01",
+          "russian": "кроме того",
+          "turkish_equivalent": "bunun dışında; ayrıca",
+          "grammatical_type": "discourse_connector",
+          "structure_case": "Cümle bağlayıcısı; çoğunlukla giriş ifadesi olarak virgülle ayrılır.",
+          "usage_context_tr": "Ek bilgi veya ek gerekçe sunar.",
+          "source_note_image": null,
+          "lexical_unit_id": "lu:aa2894954d14ef3465ba",
+          "sense_id": "sense:5d29aa571724032df407",
+          "canonical_word_id": "471",
+          "dictionary_status": {
+            "verification_status": "needs_review",
+            "exercise_eligible": false
+          },
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: кроме того",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%BA%D1%80%D0%BE%D0%BC%D0%B5+%D1%82%D0%BE%D0%B3%D0%BE",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": {
+            "artifact_path": "data/vocabulary/lexical-units.v1.json",
+            "lexical_unit_id": "lu:aa2894954d14ef3465ba",
+            "sense_id": "sense:5d29aa571724032df407",
+            "definitions_tr": [
+              "Buna ek olarak; ayrıca"
+            ]
+          },
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Yerel lexical_unit_id/sense_id Türkçe tanımı ve kaynaklı Rusça anlam notu",
+          "owner_decision_tr": "Mevcut sözlük kimliği needs_review; ayrıca более того ve к тому же ile birden çok yanıt muhtemel."
+        },
+        {
+          "conjunction_id": "conj:addition-order:02",
+          "russian": "более того",
+          "turkish_equivalent": "dahası; üstelik",
+          "grammatical_type": "discourse_connector",
+          "structure_case": "Cümle bağlayıcısı; çoğunlukla virgülle ayrılır.",
+          "usage_context_tr": "Önceki bilgiyi güçlendiren ek bilgi verir.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: более того",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%B1%D0%BE%D0%BB%D0%B5%D0%B5+%D1%82%D0%BE%D0%B3%D0%BE",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Dahası anlamı önceki iddiayı güçlendirmeli; кроме того ve к тому же ile kabul edilebilir örtüşme incelenmeli."
+        },
+        {
+          "conjunction_id": "conj:addition-order:03",
+          "russian": "к тому же",
+          "turkish_equivalent": "üstelik; ayrıca",
+          "grammatical_type": "discourse_connector",
+          "structure_case": "Cümle/ifade bağlayıcısı; noktalama konuma göre değişir.",
+          "usage_context_tr": "Ek ve çoğu zaman gerekçeyi pekiştiren bilgi verir.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: к тому же",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%BA+%D1%82%D0%BE%D0%BC%D1%83+%D0%B6%D0%B5",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Ek gerekçe vurgusu bağlamda belirgin olmalı; diğer ekleme bağlaçlarıyla alternatiflik çözülmeli."
+        },
+        {
+          "conjunction_id": "conj:addition-order:04",
+          "russian": "помимо этого",
+          "turkish_equivalent": "bunun yanı sıra; bunun dışında",
+          "grammatical_type": "prepositional_discourse_phrase",
+          "structure_case": "помимо + родительный (этого).",
+          "usage_context_tr": "Mevcut listeye ek unsur ekler.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: помимо этого",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%BF%D0%BE%D0%BC%D0%B8%D0%BC%D0%BE+%D1%8D%D1%82%D0%BE%D0%B3%D0%BE",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Kalıp ilgeç/öbek türü; ekleme veya dışlama anlamı örnek bağlamında tekleştirilmeli."
+        },
+        {
+          "conjunction_id": "conj:addition-order:05",
+          "russian": "помимо",
+          "turkish_equivalent": "-in yanı sıra; dışında",
+          "grammatical_type": "prepositional_construction",
+          "structure_case": "помимо + родительный падеж.",
+          "usage_context_tr": "Bir gruba ek unsur ekler veya onu kapsam dışında bırakır; anlam bağlama bağlıdır.",
+          "source_note_image": "+ родительный",
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: помимо",
+              "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BF%D0%BE%D0%BC%D0%B8%D0%BC%D0%BE",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Roditelniy gereksinimi ve “-in yanı sıra / dışında” anlam ayrımı açıklaştırılmalı."
+        },
+        {
+          "conjunction_id": "conj:addition-order:06",
+          "russian": "а также",
+          "turkish_equivalent": "ve ayrıca; ayrıca",
+          "grammatical_type": "coordinating_conjunction",
+          "structure_case": "Eşdeğer sözcük/öbekleri veya yan cümleleri bağlar.",
+          "usage_context_tr": "Önceki listeye aynı düzeyde unsur ekler.",
+          "source_note_image": null,
+          "lexical_unit_id": "lu:791d9d9d4b8a5f6cc86a",
+          "sense_id": "sense:e81d0c1c90fc03a9b4ba",
+          "canonical_word_id": "403",
+          "dictionary_status": {
+            "verification_status": "needs_review",
+            "exercise_eligible": false
+          },
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: а также",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%B0+%D1%82%D0%B0%D0%BA%D0%B6%D0%B5",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": {
+            "artifact_path": "data/vocabulary/lexical-units.v1.json",
+            "lexical_unit_id": "lu:791d9d9d4b8a5f6cc86a",
+            "sense_id": "sense:e81d0c1c90fc03a9b4ba",
+            "definitions_tr": [
+              "Ve ayrıca"
+            ]
+          },
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Yerel lexical_unit_id/sense_id Türkçe tanımı ve kaynaklı Rusça anlam notu",
+          "owner_decision_tr": "Mevcut sözlük kimliği needs_review; eşdeğer üyeleri bağlama işlevi diğer ekleme seçenekleriyle karışabilir."
+        }
+      ]
+    },
+    {
+      "id": "example-summary",
+      "label_tr": "Örnekleme / özetleme",
+      "source_note_image": "Örnekleme ve özetleme: в частности; а именно; к примеру; в заключение; подводя итог; в целом.",
+      "source_kind": "user-transcribed-image-list",
+      "conjunctions": [
+        {
+          "conjunction_id": "conj:example-summary:01",
+          "russian": "в частности",
+          "turkish_equivalent": "özellikle; bilhassa",
+          "grammatical_type": "discourse_marker",
+          "structure_case": "Cümle/öbek içinde örnek veya alt kümeyi belirtir; noktalama bağlama bağlıdır.",
+          "usage_context_tr": "Genel yargı içinden belirli bir örneği/unsuru seçer.",
+          "source_note_image": null,
+          "lexical_unit_id": "lu:9db690817ca29959a0bf",
+          "sense_id": "sense:53074ac39f39162d3ade",
+          "canonical_word_id": "1267",
+          "dictionary_status": {
+            "verification_status": "needs_review",
+            "exercise_eligible": false
+          },
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: в частности",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%B2+%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": {
+            "artifact_path": "data/vocabulary/lexical-units.v1.json",
+            "lexical_unit_id": "lu:9db690817ca29959a0bf",
+            "sense_id": "sense:53074ac39f39162d3ade",
+            "definitions_tr": [
+              "bilhassa"
+            ]
+          },
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Yerel lexical_unit_id/sense_id Türkçe tanımı ve kaynaklı Rusça anlam notu",
+          "owner_decision_tr": "Mevcut sözlük kimliği needs_review; örnekleme/özel olarak vurgulama kapsamı soruda sınırlandırılmalı."
+        },
+        {
+          "conjunction_id": "conj:example-summary:02",
+          "russian": "а именно",
+          "turkish_equivalent": "yani; başka bir deyişle; özellikle şu",
+          "grammatical_type": "explanatory_conjunction",
+          "structure_case": "Önceki genel ifadeyi açıklayan öğe veya yan cümleyi başlatır.",
+          "usage_context_tr": "Açıklama, özelleştirme veya liste sunar.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: а именно",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%B0+%D0%B8%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Açıklama/özelleştirme türü seçilmeli; örnekleme bağlaçlarından ayrımı ve liste noktalaması onaylanmalı."
+        },
+        {
+          "conjunction_id": "conj:example-summary:03",
+          "russian": "к примеру",
+          "turkish_equivalent": "örneğin",
+          "grammatical_type": "discourse_marker",
+          "structure_case": "Örnekleyici giriş ifadesi; konuma göre noktalama alır.",
+          "usage_context_tr": "Önceki yargıya örnek verir.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: к примеру",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%BA+%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%83",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Örnekleme geçiş ifadesi; например alternatifi sözlükte olsa bile kullanıcı listesinde olmadığı için soru seçenekleri netleştirilmeli."
+        },
+        {
+          "conjunction_id": "conj:example-summary:04",
+          "russian": "в заключение",
+          "turkish_equivalent": "son olarak; sonuç bölümünde",
+          "grammatical_type": "prepositional_discourse_phrase",
+          "structure_case": "в + винительный (заключение); metin/konuşma sonlandırıcısı.",
+          "usage_context_tr": "Konuşmanın veya yazının kapanışına işaret eder; “sonuç olarak”la her bağlamda eşdeğer değildir.",
+          "source_note_image": null,
+          "lexical_unit_id": "lu:dbbdc42cd4d0e378d458",
+          "sense_id": "sense:fe1d66148b8fce10c786",
+          "canonical_word_id": "406",
+          "dictionary_status": {
+            "verification_status": "needs_review",
+            "exercise_eligible": false
+          },
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: в заключение",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%B2+%D0%B7%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": {
+            "artifact_path": "data/vocabulary/lexical-units.v1.json",
+            "lexical_unit_id": "lu:dbbdc42cd4d0e378d458",
+            "sense_id": "sense:fe1d66148b8fce10c786",
+            "definitions_tr": [
+              "Sonuç olarak"
+            ]
+          },
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Yerel lexical_unit_id/sense_id Türkçe tanımı ve kaynaklı Rusça anlam notu",
+          "owner_decision_tr": "Mevcut sözlük kimliği needs_review; “son olarak” metin düzenleyicisi ile “sonuç bölümünde” ilgeçli kullanım ayrılmalı."
+        },
+        {
+          "conjunction_id": "conj:example-summary:05",
+          "russian": "подводя итог",
+          "turkish_equivalent": "özetle; sonucu toparlayarak",
+          "grammatical_type": "participial_discourse_phrase",
+          "structure_case": "подводя + doğrudan nesne olan винительный (итог); ulaç yapısı.",
+          "usage_context_tr": "Önceki noktaları özetleyip sonuç sunar.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: подводя итог",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%BF%D0%BE%D0%B4%D0%B2%D0%BE%D0%B4%D1%8F+%D0%B8%D1%82%D0%BE%D0%B3",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Ulaç yapısı, eylemi yapan öznenin ana cümle öznesiyle uyuştuğu örnekle gösterilmeli."
+        },
+        {
+          "conjunction_id": "conj:example-summary:06",
+          "russian": "в целом",
+          "turkish_equivalent": "genel olarak; bütünüyle",
+          "grammatical_type": "adverbial_phrase",
+          "structure_case": "в + предложный (целом).",
+          "usage_context_tr": "Bütünü veya genel değerlendirmeyi ifade eder.",
+          "source_note_image": null,
+          "lexical_unit_id": null,
+          "sense_id": null,
+          "canonical_word_id": null,
+          "dictionary_status": "not_found",
+          "translation_review_status": "candidate",
+          "verification_status": "candidate",
+          "exercise_eligible": false,
+          "sources": [
+            {
+              "title": "Грамота.ру: в целом",
+              "url": "https://gramota.ru/poisk?mode=all&query=%D0%B2+%D1%86%D0%B5%D0%BB%D0%BE%D0%BC",
+              "evidence_scope": "İfadenin Rusça tür/kullanım/punktuasyon taraması; birebir alıntı örneği olduğu iddiası değildir."
+            }
+          ],
+          "source_note": "Görsel kaynak notu, kullanıcının bu konuşmada görselden aktardığını belirttiği listedir. İfade sınıfı ve yapı alanları editoryal incelemedir.",
+          "dictionary_translation_source": null,
+          "source_review_status": "expression_specific_reference_lookup",
+          "translation_provenance": "Türkçe karşılık kaynaklı Rusça tanım/kullanım bilgisinden editoryal olarak çevrildi; bağımsız çift dilli kaynak bulunmadı.",
+          "owner_decision_tr": "Zarf öbeği; “genel olarak” anlamı “tümüyle” anlamıyla karışmayacak bağlam seçilmeli."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_id": "conj-ex:ru-cloze-cause-001",
+      "content_version": "1.2",
+      "conjunction_id": "conj:cause:02",
+      "group_id": "cause",
+      "verification_status": "verified",
+      "assessment_status": "reviewed",
+      "ambiguity_status": "resolved",
+      "exercise_eligible": true,
+      "sentence_ru": "___ все собрались, то начнём работу.",
+      "completed_sentence_ru": "Поскольку все собрались, то начнём работу.",
+      "meaning_tr": "Madem herkes toplandı, işe başlayalım.",
+      "usage_note_tr": "Поскольку sebep yan cümlesi başlatır; burada toplanma, işe başlama kararının nedenidir.",
+      "hint_tr": "Nedeni bildiren ve “çünkü/mademki” anlamındaki bağlacı seç.",
+      "options": [
+        {
+          "option_id": "поскольку",
+          "text_ru": "поскольку"
+        },
+        {
+          "option_id": "в-отличие-от",
+          "text_ru": "в отличие от"
+        },
+        {
+          "option_id": "кроме-того",
+          "text_ru": "кроме того"
+        }
+      ],
+      "accepted_option_ids": [
+        "поскольку"
+      ],
+      "sources": [
+        {
+          "title": "Грамота.ру, Большой толковый словарь: поскольку",
+          "url": "https://gramota.ru/poisk?mode=all&query=%D0%BF%D0%BE%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D1%83",
+          "example_provenance": "Sözlükteki örnek cümle boşluklu alıştırmaya dönüştürüldü; Rusça ifade aynen korunmuştur."
+        }
+      ],
+      "example_provenance": "Грамота.ру kaynağında aynen yer alan örnek cümle; alıştırma boşluğu ve çeviri editoryal uyarlamadır.",
+      "assessment_scope": "Yalnızca bu bağlamda bağlaç seçimi; cümlenin tüm dilbilgisine ilişkin teşhis değildir."
+    },
+    {
+      "exercise_id": "conj-ex:ru-cloze-result-001",
+      "content_version": "1.2",
+      "conjunction_id": "conj:result:01",
+      "group_id": "result",
+      "verification_status": "verified",
+      "assessment_status": "reviewed",
+      "ambiguity_status": "resolved",
+      "exercise_eligible": true,
+      "sentence_ru": "Я — русский человек, ___ имею право это сказать.",
+      "completed_sentence_ru": "Я — русский человек, следовательно имею право это сказать.",
+      "meaning_tr": "Ben Rus’um; dolayısıyla bunu söylemeye hakkım var.",
+      "usage_note_tr": "Следовательно burada iki yargı arasında çıkarım-sonuç ilişkisi kuran bağlaçtır; giriş ifadesi kullanımındaki noktalama ayrıca değişebilir.",
+      "hint_tr": "“Öyleyse/dolayısıyla” anlamındaki çıkarım bağlacını seç.",
+      "options": [
+        {
+          "option_id": "следовательно",
+          "text_ru": "следовательно"
+        },
+        {
+          "option_id": "в отличие от",
+          "text_ru": "в отличие от"
+        },
+        {
+          "option_id": "хотя",
+          "text_ru": "хотя"
+        }
+      ],
+      "accepted_option_ids": [
+        "следовательно"
+      ],
+      "sources": [
+        {
+          "title": "Грамота.ру, справочник по пунктуации: Следовательно",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/sledovatelno",
+          "example_provenance": "Sözlük/spravoçnik örneği alıştırmada kullanıldı; bağlaç anlamı seçildi."
+        }
+      ],
+      "example_provenance": "Грамота.ру kaynağında aynen yer alan örnek cümle; alıştırma boşluğu ve çeviri editoryal uyarlamadır.",
+      "assessment_scope": "Yalnızca bu bağlamda bağlaç seçimi; cümlenin tüm dilbilgisine ilişkin teşhis değildir."
+    },
+    {
+      "exercise_id": "conj-ex:ru-cloze-concession-001",
+      "content_version": "1.2",
+      "conjunction_id": "conj:concession:01",
+      "group_id": "concession",
+      "verification_status": "verified",
+      "assessment_status": "reviewed",
+      "ambiguity_status": "resolved",
+      "exercise_eligible": true,
+      "sentence_ru": "___ опыта работы в наших условиях у него мало, специалист он грамотный.",
+      "completed_sentence_ru": "Хотя опыта работы в наших условиях у него мало, специалист он грамотный.",
+      "meaning_tr": "Her ne kadar bizim koşullarımızda iş deneyimi az olsa da, o yetkin bir uzmandır.",
+      "usage_note_tr": "Хотя taviz yan cümlesi başlatır. несмотря на то, что aynı bağlamda geçerli bir alternatiftir ve kabul edilir.",
+      "hint_tr": "Az deneyime rağmen uzmanlığın olumlu kaldığını belirten taviz bağlacını seç.",
+      "options": [
+        {
+          "option_id": "хотя",
+          "text_ru": "хотя"
+        },
+        {
+          "option_id": "несмотря-на-то-что",
+          "text_ru": "несмотря на то, что"
+        },
+        {
+          "option_id": "в-отличие-от",
+          "text_ru": "в отличие от"
+        },
+        {
+          "option_id": "с-целью",
+          "text_ru": "с целью"
+        }
+      ],
+      "accepted_option_ids": [
+        "хотя",
+        "несмотря-на-то-что"
+      ],
+      "sources": [
+        {
+          "title": "Грамота.ру, Большой толковый словарь: хотя",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%85%D0%BE%D1%82%D1%8F",
+          "example_provenance": "Örnek cümle sözlükte doğrudan yer alır."
+        },
+        {
+          "title": "Грамота.ру, справочник по пунктуации: Несмотря на (что)",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/nesmotrya-na-chto",
+          "example_provenance": "İkinci kabul edilen seçenek aynı işlevli birleşik bağlaçtır."
+        }
+      ],
+      "example_provenance": "Грамота.ру kaynağında aynen yer alan örnek cümle; alıştırma boşluğu ve çeviri editoryal uyarlamadır.",
+      "assessment_scope": "Yalnızca bu bağlamda bağlaç seçimi; cümlenin tüm dilbilgisine ilişkin teşhis değildir."
+    },
+    {
+      "exercise_id": "conj-ex:ru-cloze-cause-002",
+      "content_version": "1.2",
+      "conjunction_id": "conj:cause:05",
+      "group_id": "cause",
+      "verification_status": "verified",
+      "assessment_status": "reviewed",
+      "ambiguity_status": "resolved",
+      "exercise_eligible": true,
+      "sentence_ru": "___ автобус опоздал, мы не успели на поезд.",
+      "completed_sentence_ru": "Из-за того, что автобус опоздал, мы не успели на поезд.",
+      "meaning_tr": "Otobüs geç kaldığı için treni kaçırdık.",
+      "usage_note_tr": "«Из-за того, что» olumsuz sonucu olan nedeni vurgular. «Так как» aynı olayla doğal ve dilbilgisel bir sebep cümlesi kurduğu için o da kabul edilir. «Благодаря тому, что» olumlu katkı çağrışımıyla bu sonucu doğal biçimde açıklamaz.",
+      "hint_tr": "Otobüsün gecikmesinin trenin kaçırılmasına neden olduğunu bildiren ifadeyi seç.",
+      "options": [
+        {
+          "option_id": "из-за-того-что",
+          "text_ru": "Из-за того, что"
+        },
+        {
+          "option_id": "благодаря-тому-что",
+          "text_ru": "Благодаря тому, что"
+        },
+        {
+          "option_id": "так-как",
+          "text_ru": "Так как"
+        }
+      ],
+      "accepted_option_ids": [
+        "из-за-того-что",
+        "так-как"
+      ],
+      "sources": [
+        {
+          "title": "Грамота.ру: из-за того, что",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/iz-za-togo-chto",
+          "evidence_scope": "İfadenin sınıfı, yapısı ve kullanımı; cümle bu alıştırma için özgün editoryal örnektir.",
+          "example_provenance": "assistant-authored original example; not quoted from the source"
+        }
+      ],
+      "example_provenance": "Özgün editoryal Rusça örnek; resmî kaynaktan alıntı değildir.",
+      "assessment_scope": "Yalnızca bu bağlamda hedef bağlaç ifadesinin seçimi; genel dilbilgisi doğrulaması değildir.",
+      "accepted_sentence_checks": [
+        {
+          "option_id": "из-за-того-что",
+          "sentence_ru": "Из-за того, что автобус опоздал, мы не успели на поезд.",
+          "review_status": "reviewed_natural_and_grammatical"
+        },
+        {
+          "option_id": "так-как",
+          "sentence_ru": "Так как автобус опоздал, мы не успели на поезд.",
+          "review_status": "reviewed_natural_and_grammatical"
+        }
+      ]
+    },
+    {
+      "exercise_id": "conj-ex:ru-cloze-cause-003",
+      "content_version": "1.2",
+      "conjunction_id": "conj:cause:04",
+      "group_id": "cause",
+      "verification_status": "verified",
+      "assessment_status": "reviewed",
+      "ambiguity_status": "resolved",
+      "exercise_eligible": true,
+      "sentence_ru": "___ команда работала слаженно, проект завершили вовремя.",
+      "completed_sentence_ru": "Благодаря тому, что команда работала слаженно, проект завершили вовремя.",
+      "meaning_tr": "Ekibin uyumlu çalışması sayesinde proje zamanında tamamlandı.",
+      "usage_note_tr": "«Благодаря тому, что» olumlu sonucu destekleyen nedeni bildirir. «Поскольку» burada aynı nedeni doğal ve dilbilgisel biçimde kurduğu için kabul edilir. «Из-за того, что» çoğunlukla istenmeyen sonuçlara eşlik eder; bu olumlu sonuç bağlamında doğru anahtar değildir. «Несмотря на то, что» ise sebep değil taviz ilişkisi kurar.",
+      "hint_tr": "Ekibin uyumlu çalışmasının zamanında tamamlanmaya olumlu katkısını bildiren ifadeyi seç.",
+      "options": [
+        {
+          "option_id": "благодаря-тому-что",
+          "text_ru": "Благодаря тому, что"
+        },
+        {
+          "option_id": "поскольку",
+          "text_ru": "Поскольку"
+        },
+        {
+          "option_id": "из-за-того-что",
+          "text_ru": "Из-за того, что"
+        },
+        {
+          "option_id": "несмотря-на-то-что",
+          "text_ru": "Несмотря на то, что"
+        }
+      ],
+      "accepted_option_ids": [
+        "благодаря-тому-что",
+        "поскольку"
+      ],
+      "sources": [
+        {
+          "title": "Грамота.ру: благодаря тому, что",
+          "url": "https://gramota.ru/poisk?mode=spravochniki&query=%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D0%B4%D0%B0%D1%80%D1%8F+%D1%82%D0%BE%D0%BC%D1%83+%D1%87%D1%82%D0%BE&simple=0",
+          "evidence_scope": "İfadenin sınıfı, yapısı ve kullanımı; cümle bu alıştırma için özgün editoryal örnektir.",
+          "example_provenance": "assistant-authored original example; not quoted from the source"
+        }
+      ],
+      "example_provenance": "Özgün editoryal Rusça örnek; resmî kaynaktan alıntı değildir.",
+      "assessment_scope": "Yalnızca bu bağlamda hedef bağlaç ifadesinin seçimi; genel dilbilgisi doğrulaması değildir.",
+      "accepted_sentence_checks": [
+        {
+          "option_id": "благодаря-тому-что",
+          "sentence_ru": "Благодаря тому, что команда работала слаженно, проект завершили вовремя.",
+          "review_status": "reviewed_natural_and_grammatical"
+        },
+        {
+          "option_id": "поскольку",
+          "sentence_ru": "Поскольку команда работала слаженно, проект завершили вовремя.",
+          "review_status": "reviewed_natural_and_grammatical"
+        }
+      ]
+    },
+    {
+      "exercise_id": "conj-ex:ru-cloze-purpose-001",
+      "content_version": "1.2",
+      "conjunction_id": "conj:purpose:02",
+      "group_id": "purpose",
+      "verification_status": "verified",
+      "assessment_status": "reviewed",
+      "ambiguity_status": "resolved",
+      "exercise_eligible": true,
+      "sentence_ru": "Мы записали адрес, ___ не потерять дорогу.",
+      "completed_sentence_ru": "Мы записали адрес, для того чтобы не потерять дорогу.",
+      "meaning_tr": "Yolu kaybetmemek için adresi not ettik.",
+      "usage_note_tr": "Для того чтобы amaç bildirir ve mastarla kullanılabilir. Bu örnekte virgül ana cümleyi amaç bildiren yan yapıdan ayırır; союз içi virgül kullanılmadı.",
+      "hint_tr": "Amaç bildiren, ardından mastar gelebilen yapıyı seç.",
+      "options": [
+        {
+          "option_id": "для-того-чтобы",
+          "text_ru": "для того чтобы"
+        },
+        {
+          "option_id": "из-за-того-что",
+          "text_ru": "из-за того, что"
+        },
+        {
+          "option_id": "в-отличие-от",
+          "text_ru": "в отличие от"
+        }
+      ],
+      "accepted_option_ids": [
+        "для-того-чтобы"
+      ],
+      "sources": [
+        {
+          "title": "Грамота.ру: для того, чтобы",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/dlya-togo-chtoby",
+          "evidence_scope": "İfadenin sınıfı, yapısı ve kullanımı; cümle bu alıştırma için özgün editoryal örnektir.",
+          "example_provenance": "assistant-authored original example; not quoted from the source"
+        }
+      ],
+      "example_provenance": "Özgün editoryal Rusça örnek; resmî kaynaktan alıntı değildir.",
+      "assessment_scope": "Yalnızca bu bağlamda hedef bağlaç ifadesinin seçimi; genel dilbilgisi doğrulaması değildir."
+    },
+    {
+      "exercise_id": "conj-ex:ru-cloze-condition-001",
+      "content_version": "1.2",
+      "conjunction_id": "conj:condition:03",
+      "group_id": "condition",
+      "verification_status": "verified",
+      "assessment_status": "reviewed",
+      "ambiguity_status": "resolved",
+      "exercise_eligible": true,
+      "sentence_ru": "___ завтра будет дождь, матч перенесут в зал.",
+      "completed_sentence_ru": "В случае если завтра будет дождь, матч перенесут в зал.",
+      "meaning_tr": "Yarın yağmur yağarsa maç salona alınacak.",
+      "usage_note_tr": "«В случае если» ve «если» bu koşul anlamında iki doğal, dilbilgisel seçenek. «При условии что» da geçerli bir koşul yapısı olduğundan kabul edilir. Cümle başındaki «в случае если» bölünmedi; nötr «при условии что» yapısında da virgül yalnızca yan cümleyi ana cümleden ayırır.",
+      "hint_tr": "Maçın salona alınmasını yağmurun gerçekleşmesi koşuluna bağlayan ifadeyi seç.",
+      "options": [
+        {
+          "option_id": "в-случае-если",
+          "text_ru": "В случае если"
+        },
+        {
+          "option_id": "если",
+          "text_ru": "Если"
+        },
+        {
+          "option_id": "при-условии-что",
+          "text_ru": "При условии что"
+        },
+        {
+          "option_id": "поскольку",
+          "text_ru": "Поскольку"
+        }
+      ],
+      "accepted_option_ids": [
+        "в-случае-если",
+        "если",
+        "при-условии-что"
+      ],
+      "sources": [
+        {
+          "title": "Грамота.ру: в случае, если",
+          "url": "https://gramota.ru/poisk?mode=spravka&query=%D0%B2+%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B5%2C+%D0%B5%D1%81%D0%BB",
+          "evidence_scope": "İfadenin sınıfı, yapısı ve kullanımı; cümle bu alıştırma için özgün editoryal örnektir.",
+          "example_provenance": "assistant-authored original example; not quoted from the source"
+        }
+      ],
+      "example_provenance": "Özgün editoryal Rusça örnek; resmî kaynaktan alıntı değildir.",
+      "assessment_scope": "Yalnızca bu bağlamda hedef bağlaç ifadesinin seçimi; genel dilbilgisi doğrulaması değildir.",
+      "accepted_sentence_checks": [
+        {
+          "option_id": "в-случае-если",
+          "sentence_ru": "В случае если завтра будет дождь, матч перенесут в зал.",
+          "review_status": "reviewed_natural_and_grammatical"
+        },
+        {
+          "option_id": "если",
+          "sentence_ru": "Если завтра будет дождь, матч перенесут в зал.",
+          "review_status": "reviewed_natural_and_grammatical"
+        },
+        {
+          "option_id": "при-условии-что",
+          "sentence_ru": "При условии что завтра будет дождь, матч перенесут в зал.",
+          "review_status": "reviewed_natural_and_grammatical"
+        }
+      ]
+    }
+  ]
+}

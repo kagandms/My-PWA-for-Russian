@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bağlaçlar kontrollü tarayıcı denemesi</title>
+    <link rel="stylesheet" href="../../css/style.css?v=20261014">
+</head>
+<body>
+    <main class="container">
+        <section id="conjunctionsMode" class="mode-screen"></section>
+    </main>
+    <script src="../../js/conjunction-repository.js?v=20261014"></script>
+    <script src="../../js/conjunction-attempt-store.js?v=20261014"></script>
+    <script src="../../js/conjunction-core.js?v=20261014"></script>
+    <script src="../../js/conjunction-mode.js?v=20261014"></script>
+    <script>
+        const exercise = {
+            exercise_id: 'fixture:conjunction:1', content_version: 'fixture-1', group_id: 'cause', group_label_tr: 'Sebep',
+            sentence_ru: 'Я остался дома, ___ шёл дождь.', completed_sentence_ru: 'Я остался дома, ___ шёл дождь.',
+            meaning_tr: 'Yağmur yağdığı için evde kaldım.', usage_note_tr: 'Bu kontrollü örnek yalnızca arayüz akışını sınar.',
+            hint_tr: 'Sebep bildiren seçeneği düşünün.', assessment_status: 'reviewed', accepted_option_ids: ['because'],
+            options: [{ option_id: 'because', text_ru: 'потому что' }, { option_id: 'but', text_ru: 'но' }]
+        };
+        const repository = { getGroups: () => [{ id: 'cause', label_tr: 'Sebep' }], getExercises: () => [exercise], getContentVersion: () => 'fixture-1' };
+        const attemptStore = new ConjunctionAttemptStore({ inMemory: true, allowFixtures: true });
+        const conjunctionMode = new ConjunctionMode({
+            repository, attemptStore,
+            onExit: () => document.getElementById('conjunctionsMode').classList.add('hidden')
+        });
+        conjunctionMode.init();
+    </script>
+</body>
+</html>

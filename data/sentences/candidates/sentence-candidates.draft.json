@@ -1,0 +1,1358 @@
+{
+  "schema_version": 1,
+  "artifact_type": "sentence-candidates",
+  "generated_at": "2026-10-08T20:45:00Z",
+  "batch_id": "candidate-batch-01",
+  "candidates_count": 30,
+  "candidates": [
+    {
+      "candidate_id": "candidate:lu-04e40af3c6d1:sense-1ace:01",
+      "lexical_unit_id": "lu:04e40af3c6d1a68f317b",
+      "sense_id": "sense:1aceba2a35bd84e5165e",
+      "target_surface_in_prompt": "Временный",
+      "direction": "tr->ru",
+      "prompt": "Bu geçici bir çözüm.",
+      "target_tokens": [
+        "Это",
+        "временное",
+        "решение."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Это",
+          "временное",
+          "решение."
+        ],
+        [
+          "Это",
+          "решение",
+          "временное."
+        ]
+      ],
+      "distractors": [
+        "постоянное",
+        "сложное"
+      ],
+      "ambiguity_handling": {
+        "type": "neutral_copula",
+        "notes": "Cümle nesnel durum bildirmektedir; zamir veya cinsiyet belirsizliği içermez."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-1c33c7a37e1b:sense-f7af:02",
+      "lexical_unit_id": "lu:1c33c7a37e1bffd771f4",
+      "sense_id": "sense:f7afeaa5598fcd79fe79",
+      "target_surface_in_prompt": "Учиться",
+      "direction": "tr->ru",
+      "prompt": "Erkek kardeşim üniversitede okuyor.",
+      "target_tokens": [
+        "Мой",
+        "брат",
+        "учится",
+        "в",
+        "университете."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Мой",
+          "брат",
+          "учится",
+          "в",
+          "университете."
+        ],
+        [
+          "В",
+          "университете",
+          "учится",
+          "мой",
+          "брат."
+        ]
+      ],
+      "distractors": [
+        "сестра",
+        "учит",
+        "школе"
+      ],
+      "ambiguity_handling": {
+        "type": "explicit_lexical",
+        "notes": "'Erkek kardeşim' ifadesiyle Rusça 'мой брат' cinsiyet tercihi açıkça belirtilmiştir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-1c33c7a37e1b:sense-5f0c:03",
+      "lexical_unit_id": "lu:5051c1e35edc166676c4",
+      "sense_id": "sense:7418b5b8cd05117193dd",
+      "target_surface_in_prompt": "Научиться",
+      "direction": "tr->ru",
+      "prompt": "Araba sürmeyi öğrenmek istiyorum.",
+      "target_tokens": [
+        "Я",
+        "хочу",
+        "научиться",
+        "водить",
+        "машину."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Я",
+          "хочу",
+          "научиться",
+          "водить",
+          "машину."
+        ],
+        [
+          "Научиться",
+          "водить",
+          "машину",
+          "я",
+          "хочу."
+        ]
+      ],
+      "distractors": [
+        "он",
+        "хочет",
+        "учить"
+      ],
+      "ambiguity_handling": {
+        "type": "first_person_present",
+        "notes": "1. tekil şahıs şimdiki zaman kullanımı Rusça 'я хочу' ile tam örtüşür."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-952fa4dd0f64:sense-d781:04",
+      "lexical_unit_id": "lu:952fa4dd0f6496f1821a",
+      "sense_id": "sense:d781f79956e4df2bd625",
+      "target_surface_in_prompt": "Учить",
+      "direction": "tr->ru",
+      "prompt": "Öğrenci şiiri ezberliyor [erkek öğrenci].",
+      "target_tokens": [
+        "Студент",
+        "учит",
+        "стихотворение",
+        "наизусть."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Студент",
+          "учит",
+          "стихотворение",
+          "наизусть."
+        ],
+        [
+          "Студент",
+          "наизусть",
+          "учит",
+          "стихотворение."
+        ]
+      ],
+      "distractors": [
+        "студентка",
+        "учат",
+        "песню"
+      ],
+      "ambiguity_handling": {
+        "type": "explicit_bracketed_context",
+        "notes": "Öğrencinin erkek olduğu belirtilerek Rusça 'студент' ve eril çekim netleştirilmiştir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-952fa4dd0f64:sense-978c:05",
+      "lexical_unit_id": "lu:952fa4dd0f6496f1821a",
+      "sense_id": "sense:978c55bbc81a6b6e24c1",
+      "target_surface_in_prompt": "Учить",
+      "direction": "tr->ru",
+      "prompt": "Öğretmen çocuklara Rusça öğretiyor [kadın öğretmen].",
+      "target_tokens": [
+        "Учительница",
+        "учит",
+        "детей",
+        "русскому",
+        "языку."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Учительница",
+          "учит",
+          "детей",
+          "русскому",
+          "языку."
+        ]
+      ],
+      "distractors": [
+        "учитель",
+        "учат",
+        "детям"
+      ],
+      "ambiguity_handling": {
+        "type": "explicit_bracketed_context",
+        "notes": "Kadın öğretmen belirtilerek 'учительница' formu hedeflenmiştir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-d2367f6eb773:sense-11ca:06",
+      "lexical_unit_id": "lu:d2367f6eb7735d692b4a",
+      "sense_id": "sense:11cabaad3f2eb393e0bd",
+      "target_surface_in_prompt": "Выучить",
+      "direction": "tr->ru",
+      "prompt": "Yeni kelimeleri ezberledim [konuşan erkek].",
+      "target_tokens": [
+        "Я",
+        "выучил",
+        "новые",
+        "слова."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Я",
+          "выучил",
+          "новые",
+          "слова."
+        ],
+        [
+          "Новые",
+          "слова",
+          "я",
+          "выучил."
+        ]
+      ],
+      "distractors": [
+        "выучила",
+        "старые",
+        "он"
+      ],
+      "ambiguity_handling": {
+        "type": "explicit_speaker_gender",
+        "notes": "Geçmiş zaman eril formu 'я выучил' için konuşanın erkek olduğu açıkça belirtilmiştir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-a9f3b513c00d:sense-d211:07",
+      "lexical_unit_id": "lu:a9f3b513c00d87503457",
+      "sense_id": "sense:d2112139de6b93290746",
+      "target_surface_in_prompt": "Научить",
+      "direction": "tr->ru",
+      "prompt": "Babam bana yüzmeyi öğretti.",
+      "target_tokens": [
+        "Отец",
+        "научил",
+        "меня",
+        "плавать.",
+        "Папа"
+      ],
+      "accepted_token_sequences": [
+        [
+          "Отец",
+          "научил",
+          "меня",
+          "плавать."
+        ],
+        [
+          "Папа",
+          "научил",
+          "меня",
+          "плавать."
+        ]
+      ],
+      "distractors": [
+        "мать",
+        "научила",
+        "тебя"
+      ],
+      "ambiguity_handling": {
+        "type": "inherent_subject_gender",
+        "notes": "'Baba' eril özne olduğu için Rusça fiil 'научил' eril biçimdedir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-5051c1e35edc:sense-7418:08",
+      "lexical_unit_id": "lu:5051c1e35edc166676c4",
+      "sense_id": "sense:7418b5b8cd05117193dd",
+      "target_surface_in_prompt": "Научиться",
+      "direction": "tr->ru",
+      "prompt": "Hızlı okumayı öğrendi [erkek].",
+      "target_tokens": [
+        "Он",
+        "научился",
+        "быстро",
+        "читать."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Он",
+          "научился",
+          "быстро",
+          "читать."
+        ],
+        [
+          "Быстро",
+          "читать",
+          "он",
+          "научился."
+        ]
+      ],
+      "distractors": [
+        "она",
+        "научилась",
+        "медленно"
+      ],
+      "ambiguity_handling": {
+        "type": "explicit_pronoun_disambiguation",
+        "notes": "Türkçe 3. tekil şahıs belirsizliği [erkek] etiketiyle çözülmüş, 'он научился' hedeflenmiştir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-98b3cb267d55:sense-51bb:09",
+      "lexical_unit_id": "lu:98b3cb267d5577c7b2c4",
+      "sense_id": "sense:51bba9d8dc3a6f6cd336",
+      "target_surface_in_prompt": "Права",
+      "direction": "tr->ru",
+      "prompt": "Sürücü ehliyetini aldı [erkek].",
+      "target_tokens": [
+        "Он",
+        "получил",
+        "водительские",
+        "права."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Он",
+          "получил",
+          "водительские",
+          "права."
+        ],
+        [
+          "Водительские",
+          "права",
+          "он",
+          "получил."
+        ]
+      ],
+      "distractors": [
+        "она",
+        "получила",
+        "паспорт"
+      ],
+      "ambiguity_handling": {
+        "type": "explicit_pronoun_disambiguation",
+        "notes": "'[erkek]' eklenerek 'он получил' seçimi netleştirilmiştir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-c83ee13b317b:sense-83f6:10",
+      "lexical_unit_id": "lu:c83ee13b317b3718fb85",
+      "sense_id": "sense:83f6947164a23e2c051d",
+      "target_surface_in_prompt": "Техпаспорт",
+      "direction": "tr->ru",
+      "prompt": "Arabanın ruhsatı nerede?",
+      "target_tokens": [
+        "Где",
+        "техпаспорт",
+        "на",
+        "машину?"
+      ],
+      "accepted_token_sequences": [
+        [
+          "Где",
+          "техпаспорт",
+          "на",
+          "машину?"
+        ]
+      ],
+      "distractors": [
+        "когда",
+        "права",
+        "машине"
+      ],
+      "ambiguity_handling": {
+        "type": "interrogative_invariable",
+        "notes": "Soru cümlesi cinsiyete bağlı çekim içermez."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-5fd1386c9bef:sense-442f:11",
+      "lexical_unit_id": "lu:5fd1386c9bef31f890e6",
+      "sense_id": "sense:442fe02cc2280713fd6c",
+      "target_surface_in_prompt": "Самостоятельно",
+      "direction": "tr->ru",
+      "prompt": "Ödevini kendi başına yaptı [kız öğrenci].",
+      "target_tokens": [
+        "Она",
+        "сделала",
+        "домашнее",
+        "задание",
+        "самостоятельно."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Она",
+          "сделала",
+          "домашнее",
+          "задание",
+          "самостоятельно."
+        ],
+        [
+          "Она",
+          "самостоятельно",
+          "сделала",
+          "домашнее",
+          "задание."
+        ]
+      ],
+      "distractors": [
+        "он",
+        "сделал",
+        "вместе"
+      ],
+      "ambiguity_handling": {
+        "type": "explicit_pronoun_disambiguation",
+        "notes": "'[kız öğrenci]' ile 'она сделала' dişil biçimi belirlenmiştir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-3f2d2d25f328:sense-756a:12",
+      "lexical_unit_id": "lu:3f2d2d25f328c7f17aea",
+      "sense_id": "sense:756a3cf3f020676e5e7c",
+      "target_surface_in_prompt": "Полтора",
+      "direction": "tr->ru",
+      "prompt": "Bir buçuk saat bekledik.",
+      "target_tokens": [
+        "Мы",
+        "ждали",
+        "полтора",
+        "часа."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Мы",
+          "ждали",
+          "полтора",
+          "часа."
+        ],
+        [
+          "Полтора",
+          "часа",
+          "мы",
+          "ждали."
+        ]
+      ],
+      "distractors": [
+        "они",
+        "два",
+        "минуты"
+      ],
+      "ambiguity_handling": {
+        "type": "plural_invariable",
+        "notes": "1. çoğul şahıs geçmiş zaman Rusçada cinsiyet ayrımı içermez ('ждали')."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-0768ad9d1941:sense-d1b8:13",
+      "lexical_unit_id": "lu:0768ad9d1941daafdbcb",
+      "sense_id": "sense:d1b804e2f8ba7993f954",
+      "target_surface_in_prompt": "Престижный",
+      "direction": "tr->ru",
+      "prompt": "Bu çok prestijli bir üniversite.",
+      "target_tokens": [
+        "Это",
+        "очень",
+        "престижный",
+        "университет."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Это",
+          "очень",
+          "престижный",
+          "университет."
+        ]
+      ],
+      "distractors": [
+        "престижная",
+        "работа",
+        "мало"
+      ],
+      "ambiguity_handling": {
+        "type": "noun_gender_agreement",
+        "notes": "'Университет' eril isim olduğu için sıfat 'престижный' eril olmalıdır."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-36f613ba3ba4:sense-16ef:14",
+      "lexical_unit_id": "lu:36f613ba3ba4636860e6",
+      "sense_id": "sense:16efa3d61289ed427097",
+      "target_surface_in_prompt": "Вакансия",
+      "direction": "tr->ru",
+      "prompt": "Şirkette açık bir pozisyon var.",
+      "target_tokens": [
+        "В",
+        "компании",
+        "есть",
+        "открытая",
+        "вакансия."
+      ],
+      "accepted_token_sequences": [
+        [
+          "В",
+          "компании",
+          "есть",
+          "открытая",
+          "вакансия."
+        ],
+        [
+          "Открытая",
+          "вакансия",
+          "есть",
+          "в",
+          "компании."
+        ]
+      ],
+      "distractors": [
+        "был",
+        "закрытая",
+        "работник"
+      ],
+      "ambiguity_handling": {
+        "type": "existential_present",
+        "notes": "Şimdiki zaman varlık cümlesidir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-17c7e1c9a7d1:sense-3588:15",
+      "lexical_unit_id": "lu:17c7e1c9a7d177c55779",
+      "sense_id": "sense:3588257e6a859cbb2d34",
+      "target_surface_in_prompt": "Зарабатывать",
+      "direction": "tr->ru",
+      "prompt": "İyi para kazanmak istiyor [erkek].",
+      "target_tokens": [
+        "Он",
+        "хочет",
+        "хорошо",
+        "зарабатывать."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Он",
+          "хочет",
+          "хорошо",
+          "зарабатывать."
+        ],
+        [
+          "Хорошо",
+          "зарабатывать",
+          "он",
+          "хочет."
+        ]
+      ],
+      "distractors": [
+        "она",
+        "плохо",
+        "тратить"
+      ],
+      "ambiguity_handling": {
+        "type": "explicit_pronoun_disambiguation",
+        "notes": "'[erkek]' ile 'он хочет' belirlenmiştir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-a48da6910369:sense-834a:16",
+      "lexical_unit_id": "lu:a48da6910369d5aa5e83",
+      "sense_id": "sense:834ab6f4d06d4afb963a",
+      "target_surface_in_prompt": "Заработать",
+      "direction": "tr->ru",
+      "prompt": "Yazın yeterince para kazandı [erkek].",
+      "target_tokens": [
+        "Летом",
+        "он",
+        "заработал",
+        "достаточно",
+        "денег."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Летом",
+          "он",
+          "заработал",
+          "достаточно",
+          "денег."
+        ],
+        [
+          "Он",
+          "заработал",
+          "достаточно",
+          "денег",
+          "летом."
+        ]
+      ],
+      "distractors": [
+        "она",
+        "зимой",
+        "мало"
+      ],
+      "ambiguity_handling": {
+        "type": "explicit_pronoun_disambiguation",
+        "notes": "'[erkek]' ile geçmiş zaman eril 'заработал' belirlenmiştir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-9d52803d74b3:sense-7d91:17",
+      "lexical_unit_id": "lu:9d52803d74b3b569c6fc",
+      "sense_id": "sense:7d91471a1a1fde78a33f",
+      "target_surface_in_prompt": "Подрабатывать",
+      "direction": "tr->ru",
+      "prompt": "Öğrenciler genellikle akşamları ek iş yapıyor.",
+      "target_tokens": [
+        "Студенты",
+        "обычно",
+        "подрабатывают",
+        "по",
+        "вечерам."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Студенты",
+          "обычно",
+          "подрабатывают",
+          "по",
+          "вечерам."
+        ],
+        [
+          "По",
+          "вечерам",
+          "студенты",
+          "обычно",
+          "подрабатывают."
+        ]
+      ],
+      "distractors": [
+        "студент",
+        "утром",
+        "отдыхают"
+      ],
+      "ambiguity_handling": {
+        "type": "plural_generic",
+        "notes": "Çoğul isim 'öğrenciler' Rusçada 'студенты' biçimine denk gelir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-b9a4ca7b4470:sense-f496:18",
+      "lexical_unit_id": "lu:b9a4ca7b4470c36cb36f",
+      "sense_id": "sense:f496138149b04047fdbf",
+      "target_surface_in_prompt": "Подработать",
+      "direction": "tr->ru",
+      "prompt": "Hafta sonu ek iş yapmaya karar verdi [kadın].",
+      "target_tokens": [
+        "Она",
+        "решила",
+        "подработать",
+        "на",
+        "выходных.",
+        "в",
+        "выходные."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Она",
+          "решила",
+          "подработать",
+          "на",
+          "выходных."
+        ],
+        [
+          "Она",
+          "решила",
+          "подработать",
+          "в",
+          "выходные."
+        ],
+        [
+          "На",
+          "выходных",
+          "она",
+          "решила",
+          "подработать."
+        ],
+        [
+          "В",
+          "выходные",
+          "она",
+          "решила",
+          "подработать."
+        ]
+      ],
+      "distractors": [
+        "он",
+        "решил",
+        "буднях"
+      ],
+      "ambiguity_handling": {
+        "type": "time_phrase_variants",
+        "notes": "‘На выходных’ ve ‘в выходные’ doğal seçeneklerdir; Türkçe ‘hafta sonu’ belirli bir hafta sonunu şart koşmadığından iki ifade kabul edilir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-232bd0a9d195:sense-3b30:19",
+      "lexical_unit_id": "lu:232bd0a9d19520d23451",
+      "sense_id": "sense:3b3030ddfc6f1ce777d3",
+      "target_surface_in_prompt": "Объявление",
+      "direction": "ru->tr",
+      "prompt": "Мы прочитали новое объявление о работе.",
+      "target_tokens": [
+        "Yeni",
+        "iş",
+        "ilanını",
+        "okuduk."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Yeni",
+          "iş",
+          "ilanını",
+          "okuduk."
+        ]
+      ],
+      "distractors": [
+        "eski",
+        "yazdık"
+      ],
+      "ambiguity_handling": {
+        "type": "first_person_plural",
+        "notes": "Rusça 'мы прочитали' Türkçe 'okuduk' ile karşılanmıştır."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-8608d9b227b1:sense-108b:20",
+      "lexical_unit_id": "lu:8608d9b227b19f22e754",
+      "sense_id": "sense:108be02417536b5b6d77",
+      "target_surface_in_prompt": "Коллектив",
+      "direction": "ru->tr",
+      "prompt": "У нас очень дружный коллектив.",
+      "target_tokens": [
+        "Bizde",
+        "çok",
+        "uyumlu",
+        "bir",
+        "ekip",
+        "var.",
+        "Ekibimiz"
+      ],
+      "accepted_token_sequences": [
+        [
+          "Bizde",
+          "çok",
+          "uyumlu",
+          "bir",
+          "ekip",
+          "var."
+        ],
+        [
+          "Ekibimiz",
+          "çok",
+          "uyumlu."
+        ]
+      ],
+      "distractors": [
+        "soğuk",
+        "yok"
+      ],
+      "ambiguity_handling": {
+        "type": "alternative_translations",
+        "notes": "‘Дружный коллектив’ burada birbirine uyumlu/iyi anlaşan ekip anlamındadır; iki Türkçe yapı aynı önermeyi verir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-c0c23b06e0a6:sense-c1f7:21",
+      "lexical_unit_id": "lu:c0c23b06e0a64cb25a15",
+      "sense_id": "sense:c1f714c1e70d6c7bde0c",
+      "target_surface_in_prompt": "Консультант",
+      "direction": "ru->tr",
+      "prompt": "Опытный консультант ответил на все вопросы.",
+      "target_tokens": [
+        "Deneyimli",
+        "danışman",
+        "tüm",
+        "soruları",
+        "yanıtladı.",
+        "bütün",
+        "cevapladı."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Deneyimli",
+          "danışman",
+          "tüm",
+          "soruları",
+          "yanıtladı."
+        ],
+        [
+          "Deneyimli",
+          "danışman",
+          "bütün",
+          "soruları",
+          "cevapladı."
+        ],
+        [
+          "Deneyimli",
+          "danışman",
+          "tüm",
+          "soruları",
+          "cevapladı."
+        ],
+        [
+          "Deneyimli",
+          "danışman",
+          "bütün",
+          "soruları",
+          "yanıtladı."
+        ]
+      ],
+      "distractors": [
+        "acemi",
+        "sordu"
+      ],
+      "ambiguity_handling": {
+        "type": "synonym_variants",
+        "notes": "'Tüm/bütün' ve 'yanıtladı/cevapladı' alternatifleri kabul edilir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-6d8d9695d153:sense-cd60:22",
+      "lexical_unit_id": "lu:6d8d9695d15334303c69",
+      "sense_id": "sense:cd601101bba2c9676813",
+      "target_surface_in_prompt": "Работник",
+      "direction": "ru->tr",
+      "prompt": "Каждый работник получил премию.",
+      "target_tokens": [
+        "Her",
+        "çalışan",
+        "ikramiye",
+        "aldı."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Her",
+          "çalışan",
+          "ikramiye",
+          "aldı."
+        ]
+      ],
+      "distractors": [
+        "hiçbiri",
+        "verdi"
+      ],
+      "ambiguity_handling": {
+        "type": "lexical_scope",
+        "notes": "‘Работник’ genel çalışan/iş gören anlamında tutuldu; ‘işçi’ daha dar meslek çağrışımı nedeniyle kabul edilen varyant değildir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-0ee3b1ea6ee0:sense-ce9e:23",
+      "lexical_unit_id": "lu:0ee3b1ea6ee06bdee261",
+      "sense_id": "sense:ce9ef148741f7d422834",
+      "target_surface_in_prompt": "Уважать",
+      "direction": "ru->tr",
+      "prompt": "Коллеги уважают его за честность.",
+      "target_tokens": [
+        "Meslektaşlar",
+        "dürüstlüğü",
+        "için",
+        "ona",
+        "saygı",
+        "duyuyor.",
+        "İş",
+        "arkadaşları",
+        "dürüstlüğünden",
+        "ötürü"
+      ],
+      "accepted_token_sequences": [
+        [
+          "Meslektaşlar",
+          "dürüstlüğü",
+          "için",
+          "ona",
+          "saygı",
+          "duyuyor."
+        ],
+        [
+          "İş",
+          "arkadaşları",
+          "dürüstlüğünden",
+          "ötürü",
+          "ona",
+          "saygı",
+          "duyuyor."
+        ]
+      ],
+      "distractors": [
+        "kızıyor",
+        "yalan"
+      ],
+      "ambiguity_handling": {
+        "type": "lexical_variation",
+        "notes": "Rusça özne ‘коллеги’ iyelik belirtmez; Türkçe ‘meslektaşlar’ biçimi de iyelik ekini kaldırarak bunu korur. İkinci kayıtlı biçim aynı gerekçe anlamını başka söz dizimiyle verir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-262016378602:sense-2c7f:24",
+      "lexical_unit_id": "lu:262016378602d4ef032e",
+      "sense_id": "sense:2c7f4965315212a941ac",
+      "target_surface_in_prompt": "Утомительный",
+      "direction": "ru->tr",
+      "prompt": "Это была долгая и утомительная поездка.",
+      "target_tokens": [
+        "Bu",
+        "uzun",
+        "ve",
+        "yorucu",
+        "bir",
+        "yolculuktu."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Bu",
+          "uzun",
+          "ve",
+          "yorucu",
+          "bir",
+          "yolculuktu."
+        ],
+        [
+          "Uzun",
+          "ve",
+          "yorucu",
+          "bir",
+          "yolculuktu."
+        ]
+      ],
+      "distractors": [
+        "kısa",
+        "kolay"
+      ],
+      "ambiguity_handling": {
+        "type": "optional_demonstrative",
+        "notes": "Baştaki 'bu' sözcüğü isteğe bağlı alternatif olarak da desteklenir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-b3cf350bef92:sense-5ee1:25",
+      "lexical_unit_id": "lu:b3cf350bef928296dccb",
+      "sense_id": "sense:5ee160b6921bc3da81ba",
+      "target_surface_in_prompt": "Бухгалтер",
+      "direction": "ru->tr",
+      "prompt": "Главный бухгалтер проверяет годовой отчёт.",
+      "target_tokens": [
+        "Baş",
+        "muhasebeci",
+        "yıllık",
+        "raporu",
+        "kontrol",
+        "ediyor.",
+        "inceliyor."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Baş",
+          "muhasebeci",
+          "yıllık",
+          "raporu",
+          "kontrol",
+          "ediyor."
+        ],
+        [
+          "Baş",
+          "muhasebeci",
+          "yıllık",
+          "raporu",
+          "inceliyor."
+        ]
+      ],
+      "distractors": [
+        "aylık",
+        "siliyor"
+      ],
+      "ambiguity_handling": {
+        "type": "synonym_variants",
+        "notes": "'Kontrol ediyor' ve 'inceliyor' kabul edilir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-ea0d3f259798:sense-0a9e:26",
+      "lexical_unit_id": "lu:ea0d3f259798337e7c7b",
+      "sense_id": "sense:0a9ebf35c1d446c549fc",
+      "target_surface_in_prompt": "Ездить",
+      "direction": "ru->tr",
+      "prompt": "Он каждый день ездит на работу на метро.",
+      "target_tokens": [
+        "O",
+        "her",
+        "gün",
+        "işe",
+        "metroyla",
+        "gidiyor."
+      ],
+      "accepted_token_sequences": [
+        [
+          "O",
+          "her",
+          "gün",
+          "işe",
+          "metroyla",
+          "gidiyor."
+        ],
+        [
+          "Her",
+          "gün",
+          "işe",
+          "metroyla",
+          "gidiyor."
+        ]
+      ],
+      "distractors": [
+        "otobüsle",
+        "yürüyor"
+      ],
+      "ambiguity_handling": {
+        "type": "optional_subject_pronoun",
+        "notes": "Türkçede şahıs zamiri düşebildiği için 'O' ile veya 'O' olmadan iki dizi kabul edilir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-63727ff95490:sense-c823:27",
+      "lexical_unit_id": "lu:63727ff954905108beac",
+      "sense_id": "sense:c82332211db05c5fc9d5",
+      "target_surface_in_prompt": "Переход",
+      "direction": "ru->tr",
+      "prompt": "Безопасный подземный переход находится около станции.",
+      "target_tokens": [
+        "Güvenli",
+        "alt",
+        "geçit",
+        "istasyonun",
+        "yakınında",
+        "bulunuyor.",
+        "yakınındadır."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Güvenli",
+          "alt",
+          "geçit",
+          "istasyonun",
+          "yakınında",
+          "bulunuyor."
+        ],
+        [
+          "Güvenli",
+          "alt",
+          "geçit",
+          "istasyonun",
+          "yakınındadır."
+        ]
+      ],
+      "distractors": [
+        "tehlikeli",
+        "uzakta"
+      ],
+      "ambiguity_handling": {
+        "type": "contextualized_sense",
+        "notes": "‘Подземный’ bağlamı geçit türünü belirler; sözlükteki ‘alt geçit’ karşılığıyla eşleşir. ‘İstasyonun yakınında’ konumu verir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-6ac70477989e:sense-65b7:28",
+      "lexical_unit_id": "lu:6ac70477989ea43680c8",
+      "sense_id": "sense:65b74939b68355460b68",
+      "target_surface_in_prompt": "Реализировать",
+      "direction": "ru->tr",
+      "prompt": "Команда продолжает реализировать этот важный план.",
+      "target_tokens": [
+        "Ekip",
+        "bu",
+        "önemli",
+        "planı",
+        "gerçekleştirmeye",
+        "devam",
+        "ediyor."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Ekip",
+          "bu",
+          "önemli",
+          "planı",
+          "gerçekleştirmeye",
+          "devam",
+          "ediyor."
+        ]
+      ],
+      "distractors": [
+        "önemsiz",
+        "bırakıyor"
+      ],
+      "ambiguity_handling": {
+        "type": "lexical_aspect",
+        "notes": "Devam eden süreç bildiren 'devam ediyor' yapısı hedeflenmiştir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-028c83b043a5:sense-a725:29",
+      "lexical_unit_id": "lu:028c83b043a5c9ae21b0",
+      "sense_id": "sense:a7255d2c8866cc7cfac5",
+      "target_surface_in_prompt": "Реализовать",
+      "direction": "ru->tr",
+      "prompt": "Мы успешно реализовали проект.",
+      "target_tokens": [
+        "Projeyi",
+        "başarıyla",
+        "gerçekleştirdik.",
+        "hayata",
+        "geçirdik."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Projeyi",
+          "başarıyla",
+          "gerçekleştirdik."
+        ],
+        [
+          "Projeyi",
+          "başarıyla",
+          "hayata",
+          "geçirdik."
+        ]
+      ],
+      "distractors": [
+        "başarısızlıkla",
+        "kaybettik"
+      ],
+      "ambiguity_handling": {
+        "type": "idiomatic_variants",
+        "notes": "Yardımcı ‘смогли’ çıkarılarak hem ‘gerçekleştirdik’ hem ‘hayata geçirdik’ çevirilerindeki başarı/gerçekleşme önermesi eşitlendi."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    },
+    {
+      "candidate_id": "candidate:lu-61f627793d2e:sense-3ae7:30",
+      "lexical_unit_id": "lu:61f627793d2e5ec14362",
+      "sense_id": "sense:3ae77e00751546f0ff03",
+      "target_surface_in_prompt": "Пословица",
+      "direction": "ru->tr",
+      "prompt": "Эта старая русская пословица учит терпению.",
+      "target_tokens": [
+        "Bu",
+        "eski",
+        "Rus",
+        "atasözü",
+        "sabırlı",
+        "olmayı",
+        "öğretir.",
+        "sabır"
+      ],
+      "accepted_token_sequences": [
+        [
+          "Bu",
+          "eski",
+          "Rus",
+          "atasözü",
+          "sabırlı",
+          "olmayı",
+          "öğretir."
+        ],
+        [
+          "Bu",
+          "eski",
+          "Rus",
+          "atasözü",
+          "sabır",
+          "öğretir."
+        ]
+      ],
+      "distractors": [
+        "yeni",
+        "öfke"
+      ],
+      "ambiguity_handling": {
+        "type": "predicate_variants",
+        "notes": "'Sabırlı olmayı öğretir' ve 'sabır öğretir' kabul edilir."
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      }
+    }
+  ]
+}

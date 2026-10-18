@@ -294,6 +294,30 @@ function createMode(overrides = {}) {
     return { mode, document, repository, recordedEvents, bridgeCalls };
 }
 
+test('preserves the authored exercise identity and source version without changing recording or transcript evidence', async () => {
+    const published = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/speaking/read-aloud-exercises.v1.json'), 'utf8')).scored_read_aloud.find(exercise => exercise.publication);
+    const { mode, recordedEvents } = createMode({ speechOptions: { snapshot: {
+        runtime: 'started', transcript: published.expected_text,
+        final_transcript: published.expected_text, partial_transcript: '', transcript_state: 'final_result'
+    } } });
+    await mode.init();
+    mode.currentExercise = { ...published, exercise_type: 'read_aloud' };
+
+    await mode.start();
+    await mode.stop();
+
+    const event = recordedEvents[0];
+    assert.equal(event.exercise_id, published.exercise_id);
+    assert.equal(event.candidate_id, published.candidate_id);
+    assert.equal(event.content_version, published.content_version);
+    assert.equal(event.source_reference.source_sha256, published.source.source_sha256);
+    assert.equal(event.evaluation.pronunciation, 'not_evaluated');
+    assert.equal(event.evaluation.transcript_observation.adaptive_eligible, false);
+    assert.equal(event.evaluation.transcript_observation.exercise_eligible, false);
+    assert.equal(event.recording.stored, false);
+    assert.equal(event.recording.uploaded, false);
+});
+
 test('renders Read Aloud, Prompted Speech, and Free Speech without starting capture during init', async () => {
     const { mode, document, repository } = createMode();
 
@@ -742,4 +766,161 @@ test('deduplicates stop submission and releases recorder result after commit', a
 
     assert.equal(recordedEvents.length, 1);
     assert.equal(mode.recorderAdapter.releases, 1);
+});
+
+test('presents speech recognition match as objective match percentage without pronunciation correctness claims', async () => {
+    // 5 words expected: "Один два три четыре пять."
+    // 4 words match (80%): "Один два три четыре шесть."
+    const { mode, document } = createMode({
+        speechOptions: {
+            snapshot: {
+                runtime: 'started',
+                transcript: 'Один два три четыре шесть.',
+                final_transcript: 'Один два три четыре шесть.',
+                transcript_state: 'final_result'
+            }
+        }
+    });
+
+    await mode.init();
+    mode.exercisePool = [{
+        exercise_id: 'speaking:read:test-80',
+        exercise_type: 'read_aloud',
+        expected_text: 'Один два три четыре пять.',
+        verification_status: 'verified',
+        exercise_eligible: true,
+        targets: [{ lexical_unit_id: 'lu:1', sense_id: 'sense:1', target_surface: 'один' }]
+    }];
+    mode.currentExercise = mode.exercisePool[0];
+    mode.render();
+
+    await mode.start();
+    await mode.stop();
+
+    const message = document.getElementById('speakingMessage').textContent;
+    assert.match(message, /Konuşma tanıma metni hedef cümleyle %80 eşleşti \(hedef eşik: %80 sağlandı\)\./u);
+    assert.doesNotMatch(message, /doğru okundu/iu);
+    assert.doesNotMatch(message, /tebrikler/iu);
+    assert.doesNotMatch(message, /başarılı/iu);
+});
+
+test('nextExercise safely cancels active recording and cleans up all state for the new exercise', async () => {
+    const { mode } = createMode();
+
+    await mode.init();
+    mode.exercisePool = [
+        {
+            exercise_id: 'speaking:read:1',
+            exercise_type: 'read_aloud',
+            expected_text: 'Первое предложение.',
+            verification_status: 'verified',
+            exercise_eligible: true,
+            targets: []
+        },
+        {
+            exercise_id: 'speaking:read:2',
+            exercise_type: 'read_aloud',
+            expected_text: 'Второе предложение.',
+            verification_status: 'verified',
+            exercise_eligible: true,
+            targets: []
+        }
+    ];
+    mode.exerciseIndex = 0;
+    mode.currentExercise = mode.exercisePool[0];
+    mode.render();
+
+    await mode.start();
+    assert.equal(mode.state, 'recording');
+    const oldSpeechAdapter = mode.speechAdapter;
+    const oldRecorderAdapter = mode.recorderAdapter;
+
+    mode.nextExercise();
+
+    assert.equal(mode.state, 'idle');
+    assert.equal(mode.currentExercise.exercise_id, 'speaking:read:2');
+    assert.equal(mode.speechAdapter, null);
+    assert.equal(mode.recorderAdapter, null);
+    assert.equal(oldSpeechAdapter.cancels >= 1, true);
+    assert.equal(oldRecorderAdapter.cancels >= 1, true);
+    assert.equal(mode.lastStoredEvent, null);
+    assert.equal(mode.lastObservation, null);
+});
+
+test('nextExercise clears previous transcript, tokens, and result message so nothing leaks into the next exercise', async () => {
+    const { mode, document } = createMode();
+
+    await mode.init();
+    mode.exercisePool = [
+        {
+            exercise_id: 'speaking:read:1',
+            exercise_type: 'read_aloud',
+            expected_text: 'Первое предложение.',
+            verification_status: 'verified',
+            exercise_eligible: true,
+            targets: []
+        },
+        {
+            exercise_id: 'speaking:read:2',
+            exercise_type: 'read_aloud',
+            expected_text: 'Второе предложение.',
+            verification_status: 'verified',
+            exercise_eligible: true,
+            targets: []
+        }
+    ];
+    mode.exerciseIndex = 0;
+    mode.currentExercise = mode.exercisePool[0];
+    mode.render();
+
+    await mode.start();
+    await mode.stop();
+    assert.equal(mode.state, 'result');
+    assert.notEqual(mode.lastStoredEvent, null);
+
+    mode.nextExercise();
+
+    assert.equal(mode.state, 'idle');
+    assert.equal(mode.currentExercise.exercise_id, 'speaking:read:2');
+    assert.equal(mode.lastStoredEvent, null);
+    assert.equal(mode.lastObservation, null);
+    assert.equal(document.getElementById('speakingMessage').textContent, 'Cümleyi sesli okuyun; başlatmak için mikrofona dokunun.');
+    assert.equal(document.getElementById('speakingResult').textContent, '');
+    const tokens = document.getElementById('speakingTranscriptTarget').children;
+    for (const token of tokens) {
+        if (token.className.includes('speaking-token--')) {
+            assert.equal(token.dataset.tokenState, 'pending');
+        }
+    }
+});
+
+test('mismatch is bridged to Error Notebook even if match_ratio meets the 80% threshold', async () => {
+    const { mode, bridgeCalls } = createMode({
+        speechOptions: {
+            snapshot: {
+                runtime: 'started',
+                transcript: 'Один два три четыре шесть.',
+                final_transcript: 'Один два три четыре шесть.',
+                transcript_state: 'final_result'
+            }
+        }
+    });
+    mode.exercisePool = [{
+        exercise_id: 'speaking:read:test-80-bridge',
+        exercise_type: 'read_aloud',
+        expected_text: 'Один два три четыре пять.',
+        verification_status: 'verified',
+        exercise_eligible: true,
+        targets: [{ lexical_unit_id: 'lu:1', sense_id: 'sense:1', target_surface: 'один' }]
+    }];
+    mode.currentExercise = mode.exercisePool[0];
+
+    await mode.init();
+    await mode.start();
+    await mode.stop();
+
+    // Although match_ratio is 0.8 (80%), there is an alignment mismatch.
+    // The 80% threshold must NOT suppress the deterministic Error Notebook mismatch event.
+    assert.equal(bridgeCalls.length, 1);
+    assert.equal(bridgeCalls[0].alignment_status, 'mismatch');
 });

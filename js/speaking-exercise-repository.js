@@ -3,6 +3,7 @@
     const READ_ALOUD_ARTIFACT = 'speaking-read-aloud-exercises';
     const TOPICS_ARTIFACT = 'speaking-free-speech-topics';
     const SENTENCE_SOURCE_HASH = 'd16bdbd8d166057365b510a12c6b886931fa08d6f55b1e250cd1359a10c7bb3a';
+    const AUTHORED_SOURCE_PATH = 'data/study/pilot-sources.v1.json';
 
     function cloneValue(value) {
         return JSON.parse(JSON.stringify(value));
@@ -14,7 +15,8 @@
         }
     }
 
-    function assertSourceReference(entry) {
+    function assertLegacySourceReference(entry) {
+        if (entry.source?.source_kind) throw new Error('Unsupported Speaking source kind.');
         if (entry.source?.source_sha256 && entry.source.source_sha256 !== SENTENCE_SOURCE_HASH) {
             throw new Error('Speaking sentence source hash mismatch.');
         }
@@ -23,6 +25,23 @@
         }
         if (!Number.isInteger(entry.source?.sentence_index) || entry.source.sentence_index < 0) {
             throw new Error('Speaking sentence index reference is required.');
+        }
+    }
+
+    function assertAuthoredReference(entry, collection, reference) {
+        if (!collection || !reference) throw new Error('Authored Speaking source is unavailable.');
+        if ('source_line_number' in entry.source || 'sentence_index' in entry.source) {
+            throw new Error('Authored sources cannot claim legacy line/index references.');
+        }
+        for (const field of ['source_id', 'document_id', 'version', 'source_path', 'source_sha256']) {
+            if (entry.source[field] !== reference[field]) throw new Error('Authored Speaking source identity/version mismatch.');
+        }
+        const sentence = collection.sentences.find(item => item.source_sentence_id === entry.source.source_sentence_id);
+        if (!sentence || sentence.expected_text !== entry.expected_text || sentence.pilot_id !== entry.pilot_id) {
+            throw new Error('Authored Speaking sentence reference/text mismatch.');
+        }
+        if (JSON.stringify(sentence.targets) !== JSON.stringify(entry.targets)) {
+            throw new Error('Authored Speaking target identity/form mismatch.');
         }
     }
 
@@ -40,7 +59,7 @@
         entry.targets.forEach(assertTargetShape);
         if (options.readAloud) {
             if (!entry.expected_text || !entry.source) throw new Error('Read Aloud source and expected text are required.');
-            assertSourceReference(entry);
+            if (entry.source.source_kind !== 'original_authored') assertLegacySourceReference(entry);
         }
         if (options.prompted && (entry.targets.length < 2 || entry.targets.length > 4)) {
             throw new Error('Prompted Speech must contain two to four targets.');
@@ -49,6 +68,12 @@
 
     function isCatalogEligible(entry) {
         return entry.verification_status === 'verified' && entry.exercise_eligible === true;
+    }
+
+    function compareStudyPriority(left, right) {
+        const isLeftStudy = left.publication?.scope === 'personal-study-only';
+        const isRightStudy = right.publication?.scope === 'personal-study-only';
+        return Number(isRightStudy) - Number(isLeftStudy);
     }
 
     function isCanonicalEligible(repository, target) {
@@ -68,7 +93,7 @@
 
     function mapExercise(entry, type, sourceHash = null) {
         const source = entry.source
-            ? { ...cloneValue(entry.source), ...(sourceHash ? { source_sha256: sourceHash } : {}) }
+            ? { ...cloneValue(entry.source), ...(sourceHash && entry.source.source_kind !== 'original_authored' ? { source_sha256: sourceHash } : {}) }
             : null;
         return {
             exercise_id: entry.exercise_id,
@@ -83,7 +108,11 @@
                 sense_id: target.sense_id,
                 target_surface: target.target_surface,
                 ...(target.accepted_forms ? { accepted_forms: [...target.accepted_forms] } : {})
-            }))
+            })),
+            ...(entry.publication ? {
+                candidate_id: entry.candidate_id, pilot_id: entry.pilot_id,
+                content_version: entry.content_version, publication: cloneValue(entry.publication)
+            } : {})
         };
     }
 
@@ -93,6 +122,7 @@
             this.freeSpeechArtifact = options.freeSpeechArtifact ?? null;
             this.vocabularyRepository = options.vocabularyRepository ?? root.vocabularyRepository;
             this.fetchImpl = options.fetchImpl ?? root.fetch?.bind(root);
+            this.authoredSource = null;
             this.loaded = false;
         }
 
@@ -110,9 +140,37 @@
                 this.readAloudArtifact = await readAloudResponse.json();
                 this.freeSpeechArtifact = await freeSpeechResponse.json();
             }
+            await this.loadAuthoredSource();
             this.validateArtifacts();
             this.loaded = true;
             return true;
+        }
+
+        async loadAuthoredSource() {
+            const reference = this.readAloudArtifact?.authored_source;
+            if (!reference) return;
+            if (reference.source_path !== AUTHORED_SOURCE_PATH || !/^[a-f0-9]{64}$/u.test(reference.source_sha256)) {
+                throw new Error('Authored Speaking source path/hash is invalid.');
+            }
+            if (!this.fetchImpl || !root.crypto?.subtle || !root.TextEncoder) {
+                throw new Error('Authored Speaking source verification is unavailable.');
+            }
+            const response = await this.fetchImpl(reference.source_path);
+            if (!response?.ok) throw new Error('Authored Speaking source request failed.');
+            const text = await response.text();
+            const digest = await root.crypto.subtle.digest('SHA-256', new root.TextEncoder().encode(text));
+            const sha256 = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
+            if (sha256 !== reference.source_sha256) throw new Error('Authored Speaking source hash mismatch.');
+            const artifact = JSON.parse(text);
+            assertArtifact(artifact, 'study-authored-sources');
+            if (artifact.artifact_version !== reference.version || artifact.source_id !== reference.source_id
+                || artifact.document_id !== reference.document_id || !Array.isArray(artifact.sentences)
+                || artifact.content_origin !== 'original_authored') throw new Error('Authored Speaking source/version mismatch.');
+            const sentenceIds = artifact.sentences.map(sentence => sentence.source_sentence_id);
+            if (sentenceIds.some(id => !id) || new Set(sentenceIds).size !== sentenceIds.length) {
+                throw new Error('Authored Speaking source sentence IDs must be unique.');
+            }
+            this.authoredSource = artifact;
         }
 
         validateArtifacts() {
@@ -121,11 +179,16 @@
             if (this.readAloudArtifact.source?.source_sha256 !== SENTENCE_SOURCE_HASH) {
                 throw new Error('Speaking sentence source hash is invalid.');
             }
+            const exerciseIds = ['scored_read_aloud', 'practice_read_aloud', 'prompted_exercises']
+                .flatMap(field => (this.readAloudArtifact[field] || []).map(entry => entry.exercise_id));
+            if (new Set(exerciseIds).size !== exerciseIds.length) throw new Error('Duplicate Speaking exercise ID.');
             for (const entry of this.readAloudArtifact.scored_read_aloud ?? []) {
                 assertEntryShape(entry, { readAloud: true });
+                if (entry.source.source_kind === 'original_authored') assertAuthoredReference(entry, this.authoredSource, this.readAloudArtifact.authored_source);
             }
             for (const entry of this.readAloudArtifact.practice_read_aloud ?? []) {
                 assertEntryShape(entry, { readAloud: true });
+                if (entry.source.source_kind === 'original_authored') assertAuthoredReference(entry, this.authoredSource, this.readAloudArtifact.authored_source);
             }
             for (const entry of this.readAloudArtifact.prompted_exercises ?? []) {
                 assertEntryShape(entry, { prompted: true });
@@ -149,6 +212,7 @@
             return this.readAloudArtifact.scored_read_aloud
                 .filter((entry) => isCatalogEligible(entry))
                 .filter((entry) => entry.targets.every((target) => isCanonicalEligible(this.vocabularyRepository, target)))
+                .sort(compareStudyPriority)
                 .map((entry) => mapExercise(entry, 'read_aloud', this.readAloudArtifact.source.source_sha256))
                 .map(cloneValue);
         }

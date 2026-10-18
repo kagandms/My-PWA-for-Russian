@@ -1,0 +1,629 @@
+{
+  "schema_version": 1,
+  "artifact_type": "unlinked-content-target-classification",
+  "artifact_version": "unlinked-target-review-v1",
+  "registry_sha256": "6e76841268b1d23d1015de694bda2d4b889f9ef8be9919198b8aa5bc3bbfd55d",
+  "classification_counts": {
+    "supported_without_dictionary_identity": 41,
+    "missing_identity_fields": 0,
+    "invalid_identity_or_sense_pair": 0
+  },
+  "classification_policy": "No lexical identity is inferred from surface text. An absent LU/sense/canonical identity is distinguished from a partial or dangling identity.",
+  "records": [
+    {
+      "mode": "conjunctions",
+      "content_id": "conj-ex:ru-cloze-cause-002",
+      "target_content_id": "conj:cause:05",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj-ex:ru-cloze-cause-003",
+      "target_content_id": "conj:cause:04",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj-ex:ru-cloze-condition-001",
+      "target_content_id": "conj:condition:03",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj-ex:ru-cloze-purpose-001",
+      "target_content_id": "conj:purpose:02",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:addition-order:02",
+      "target_content_id": "conj:addition-order:02",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:addition-order:03",
+      "target_content_id": "conj:addition-order:03",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:addition-order:04",
+      "target_content_id": "conj:addition-order:04",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:addition-order:05",
+      "target_content_id": "conj:addition-order:05",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:cause:01",
+      "target_content_id": "conj:cause:01",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:cause:03",
+      "target_content_id": "conj:cause:03",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:cause:04",
+      "target_content_id": "conj:cause:04",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:cause:05",
+      "target_content_id": "conj:cause:05",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:concession:02",
+      "target_content_id": "conj:concession:02",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:concession:03",
+      "target_content_id": "conj:concession:03",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:concession:04",
+      "target_content_id": "conj:concession:04",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:concession:05",
+      "target_content_id": "conj:concession:05",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:condition:01",
+      "target_content_id": "conj:condition:01",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:condition:02",
+      "target_content_id": "conj:condition:02",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:condition:03",
+      "target_content_id": "conj:condition:03",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:condition:04",
+      "target_content_id": "conj:condition:04",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:condition:05",
+      "target_content_id": "conj:condition:05",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:condition:06",
+      "target_content_id": "conj:condition:06",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:condition:07",
+      "target_content_id": "conj:condition:07",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:contrast:01",
+      "target_content_id": "conj:contrast:01",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:contrast:02",
+      "target_content_id": "conj:contrast:02",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:contrast:03",
+      "target_content_id": "conj:contrast:03",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:contrast:04",
+      "target_content_id": "conj:contrast:04",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:contrast:05",
+      "target_content_id": "conj:contrast:05",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:contrast:06",
+      "target_content_id": "conj:contrast:06",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:example-summary:02",
+      "target_content_id": "conj:example-summary:02",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:example-summary:03",
+      "target_content_id": "conj:example-summary:03",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:example-summary:05",
+      "target_content_id": "conj:example-summary:05",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:example-summary:06",
+      "target_content_id": "conj:example-summary:06",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:purpose:01",
+      "target_content_id": "conj:purpose:01",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:purpose:02",
+      "target_content_id": "conj:purpose:02",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:purpose:03",
+      "target_content_id": "conj:purpose:03",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:purpose:04",
+      "target_content_id": "conj:purpose:04",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:purpose:05",
+      "target_content_id": "conj:purpose:05",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:result:03",
+      "target_content_id": "conj:result:03",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:result:04",
+      "target_content_id": "conj:result:04",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    },
+    {
+      "mode": "conjunctions",
+      "content_id": "conj:result:05",
+      "target_content_id": "conj:result:05",
+      "reason": "dictionary_identity_absent",
+      "classification": "supported_without_dictionary_identity",
+      "rationale_tr": "Bağlaçlar modu, kaynaklı ifade/içerik kimliğiyle ayrı bir havuz sunabilir; sözlük LU/sense kimliği olmadığı için kelime kapsamına bağlanamaz. Mevcut mod içeriği değiştirilmedi.",
+      "identity_fields": {
+        "lexical_unit_id": null,
+        "sense_id": null,
+        "canonical_word_id": null
+      },
+      "language_identity_assignment": "none_surface_similarity_not_used",
+      "review_status": "candidate_content_source_and_language_review_still_required"
+    }
+  ]
+}

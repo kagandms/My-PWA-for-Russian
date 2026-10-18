@@ -1,0 +1,4013 @@
+{
+  "schema_version": 1,
+  "artifact_type": "lexical-selection-review",
+  "artifact_version": "expansion02-lexical-selection-review-v1",
+  "verification_status": "candidate",
+  "exercise_eligible": false,
+  "runtime_loaded": false,
+  "independent_human_review": false,
+  "entries": [
+    {
+      "batch_id": "expansion02-01",
+      "lexical_unit_id": "lu:65140a7f30044c3d0e13",
+      "sense_id": "sense:ca43c72c26728d7ecabf",
+      "headword": "Дача",
+      "target_meaning_tr": "Yazlık",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:01"
+      },
+      "usage_claim_tr": "Dişil isim; yazlık ev anlamı, konum na daçe.",
+      "source": {
+        "source_id": "src:expansion02:lexical:01",
+        "headword": "дача",
+        "url": "https://gramota.ru/meta/dacha",
+        "title": "«дача» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/dacha)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Dişil isim; yazlık ev anlamı, konum na daçe.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; yazlık ev anlamı, konum na daçe. Hedef biçim bu örnekte даче; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:01"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; yazlık ev anlamı, konum na daçe. Hedef biçim bu örnekte даче; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:01"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Dişil isim; yazlık ev anlamı, konum na daçe.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-02",
+      "lexical_unit_id": "lu:02a02e6f3bcbbcb5c624",
+      "sense_id": "sense:2c3e0e7acc1769c360e7",
+      "headword": "Мокрый",
+      "target_meaning_tr": "Islak",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:02"
+      },
+      "usage_claim_tr": "Sıfat; sıvıyla ıslanmış nesne; araç hâli yüklem biçimi mokrym.",
+      "source": {
+        "source_id": "src:expansion02:lexical:02",
+        "headword": "мокрый",
+        "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BC%D0%BE%D0%BA%D1%80%D1%8B%D0%B9",
+        "title": "«мокрый» в словарях портала | Поиск по Грамоте (https://gramota.ru/poisk?mode=slovari&query=%D0%BC%D0%BE%D0%BA%D1%80%D1%8B%D0%B9)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; sıvıyla ıslanmış nesne; araç hâli yüklem biçimi mokrym.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; sıvıyla ıslanmış nesne; araç hâli yüklem biçimi mokrym. Hedef biçim bu örnekte мокрым; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:02"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; sıvıyla ıslanmış nesne; araç hâli yüklem biçimi mokrym. Hedef biçim bu örnekte мокрым; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:02"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; sıvıyla ıslanmış nesne; araç hâli yüklem biçimi mokrym.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-03",
+      "lexical_unit_id": "lu:f63081776cd160e80bf1",
+      "sense_id": "sense:3e930b4a503c106e832a",
+      "headword": "Смелый",
+      "target_meaning_tr": "Cesur",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:03"
+      },
+      "usage_claim_tr": "Sıfat; korku karşısında cesaret, insan niteliği.",
+      "source": {
+        "source_id": "src:expansion02:lexical:03",
+        "headword": "смелый",
+        "url": "https://gramota.ru/meta/smelyy",
+        "title": "«смелый» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/smelyy)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; korku karşısında cesaret, insan niteliği.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; korku karşısında cesaret, insan niteliği. Hedef biçim bu örnekte Смелый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:03"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; korku karşısında cesaret, insan niteliği. Hedef biçim bu örnekte Смелый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:03"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; korku karşısında cesaret, insan niteliği.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-04",
+      "lexical_unit_id": "lu:7a0641dea030e657185c",
+      "sense_id": "sense:6db675b9d7ce46da96ef",
+      "headword": "Весёлый",
+      "target_meaning_tr": "Neşeli",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:04"
+      },
+      "usage_claim_tr": "Sıfat; neşeli insan anlamı, sarhoş anlamı değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:04",
+        "headword": "весёлый",
+        "url": "https://gramota.ru/meta/veselyy",
+        "title": "«весёлый» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/veselyy)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; neşeli insan anlamı, sarhoş anlamı değil.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; neşeli insan anlamı, sarhoş anlamı değil. Hedef biçim bu örnekte весёлый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:04"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; neşeli insan anlamı, sarhoş anlamı değil. Hedef biçim bu örnekte весёлый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:04"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; neşeli insan anlamı, sarhoş anlamı değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-05",
+      "lexical_unit_id": "lu:f569ddf04d12a1b5d7ad",
+      "sense_id": "sense:a873535b796a39b532c1",
+      "headword": "Грустный",
+      "target_meaning_tr": "Üzgün",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:05"
+      },
+      "usage_claim_tr": "Sıfat; insanın üzgün durumu.",
+      "source": {
+        "source_id": "src:expansion02:lexical:05",
+        "headword": "грустный",
+        "url": "https://gramota.ru/meta/grustnyy",
+        "title": "«грустный» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/grustnyy)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; insanın üzgün durumu.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; insanın üzgün durumu. Hedef biçim bu örnekte грустная; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:05"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; insanın üzgün durumu. Hedef biçim bu örnekte грустная; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:05"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; insanın üzgün durumu.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-06",
+      "lexical_unit_id": "lu:35754c7c74afcc324a22",
+      "sense_id": "sense:6b8ecf721d4c7c2b5061",
+      "headword": "Толстый",
+      "target_meaning_tr": "Kalın",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:06"
+      },
+      "usage_claim_tr": "Sıfat; nesnenin kalınlığı; şişman anlamı değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:06",
+        "headword": "толстый",
+        "url": "https://gramota.ru/meta/tolstyy",
+        "title": "«толстый» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/tolstyy)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; nesnenin kalınlığı; şişman anlamı değil.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; nesnenin kalınlığı; şişman anlamı değil. Hedef biçim bu örnekte толстый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:06"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; nesnenin kalınlığı; şişman anlamı değil. Hedef biçim bu örnekte толстый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:06"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; nesnenin kalınlığı; şişman anlamı değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-07",
+      "lexical_unit_id": "lu:f8a82e131fa2537ce50d",
+      "sense_id": "sense:0d276a4855298c47a4db",
+      "headword": "Бледный",
+      "target_meaning_tr": "Soluk",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:07"
+      },
+      "usage_claim_tr": "Sıfat; insan yüzünün soluk rengi, araç hâli yüklem.",
+      "source": {
+        "source_id": "src:expansion02:lexical:07",
+        "headword": "бледный",
+        "url": "https://gramota.ru/meta/blednyy",
+        "title": "«бледный» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/blednyy)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; insan yüzünün soluk rengi, araç hâli yüklem.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; insan yüzünün soluk rengi, araç hâli yüklem. Hedef biçim bu örnekte бледным; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:07"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; insan yüzünün soluk rengi, araç hâli yüklem. Hedef biçim bu örnekte бледным; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:07"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; insan yüzünün soluk rengi, araç hâli yüklem.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-08",
+      "lexical_unit_id": "lu:39910aae094357ecce57",
+      "sense_id": "sense:0929365d5882187a3b75",
+      "headword": "Сытый",
+      "target_meaning_tr": "Tok",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:08"
+      },
+      "usage_claim_tr": "Sıfat; açlığı giderilmiş hayvan, yemek niteliği değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:08",
+        "headword": "сытый",
+        "url": "https://gramota.ru/meta/sytyy",
+        "title": "«сытый» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/sytyy)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; açlığı giderilmiş hayvan, yemek niteliği değil.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; açlığı giderilmiş hayvan, yemek niteliği değil. Hedef biçim bu örnekte сытый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:08"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; açlığı giderilmiş hayvan, yemek niteliği değil. Hedef biçim bu örnekte сытый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:08"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; açlığı giderilmiş hayvan, yemek niteliği değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-09",
+      "lexical_unit_id": "lu:4ef1c4c6137100f17e0e",
+      "sense_id": "sense:b41a9073c288dc7cc156",
+      "headword": "Кислый",
+      "target_meaning_tr": "Ekşi",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:09"
+      },
+      "usage_claim_tr": "Sıfat; limonun tadı, bozulmuş veya asık suratlı anlamı değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:09",
+        "headword": "кислый",
+        "url": "https://gramota.ru/poisk?mode=all&query=%D0%9A%D0%B8%D1%81%D0%BB%D1%8B%D0%B9",
+        "title": "Вся информация по запросу «Кислый»: словари, справочники, ответы справочной службы | Поиск по Грамоте (https://gramota.ru/poisk?mode=all&query=%D0%9A%D0%B8%D1%81%D0%BB%D1%8B%D0%B9)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; limonun tadı, bozulmuş veya asık suratlı anlamı değil.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; limonun tadı, bozulmuş veya asık suratlı anlamı değil. Hedef biçim bu örnekte кислый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:09"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; limonun tadı, bozulmuş veya asık suratlı anlamı değil. Hedef biçim bu örnekte кислый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:09"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; limonun tadı, bozulmuş veya asık suratlı anlamı değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-10",
+      "lexical_unit_id": "lu:6dd57a4c1060079188c5",
+      "sense_id": "sense:3de67bb0840eeb992444",
+      "headword": "Тонкий",
+      "target_meaning_tr": "İnce",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:10"
+      },
+      "usage_claim_tr": "Sıfat; nesnenin fiziksel inceliği.",
+      "source": {
+        "source_id": "src:expansion02:lexical:10",
+        "headword": "тонкий",
+        "url": "https://gramota.ru/meta/tonkiy",
+        "title": "«тонкий» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/tonkiy)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; nesnenin fiziksel inceliği.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; nesnenin fiziksel inceliği. Hedef biçim bu örnekte тонкий; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:10"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; nesnenin fiziksel inceliği. Hedef biçim bu örnekte тонкий; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:10"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; nesnenin fiziksel inceliği.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-11",
+      "lexical_unit_id": "lu:5e3e3e200661daf9a3f4",
+      "sense_id": "sense:8b76565cc27f358794d1",
+      "headword": "Широкий",
+      "target_meaning_tr": "Geniş",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:11"
+      },
+      "usage_claim_tr": "Sıfat; yolun genişliği.",
+      "source": {
+        "source_id": "src:expansion02:lexical:11",
+        "headword": "широкий",
+        "url": "https://gramota.ru/meta/shirokiy",
+        "title": "«широкий» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/shirokiy)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; yolun genişliği.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; yolun genişliği. Hedef biçim bu örnekte широкий; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:11"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; yolun genişliği. Hedef biçim bu örnekte широкий; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:11"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; yolun genişliği.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-12",
+      "lexical_unit_id": "lu:370646551453ddee7947",
+      "sense_id": "sense:6387e52cfee4aa3978ee",
+      "headword": "Узкий",
+      "target_meaning_tr": "Dar",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:12"
+      },
+      "usage_claim_tr": "Sıfat; geçidin fiziksel darlığı.",
+      "source": {
+        "source_id": "src:expansion02:lexical:12",
+        "headword": "узкий",
+        "url": "https://gramota.ru/meta/uzkiy",
+        "title": "«узкий» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/uzkiy)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; geçidin fiziksel darlığı.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; geçidin fiziksel darlığı. Hedef biçim bu örnekte узкий; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:12"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; geçidin fiziksel darlığı. Hedef biçim bu örnekte узкий; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:12"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; geçidin fiziksel darlığı.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-13",
+      "lexical_unit_id": "lu:2e7ca48140b25915fc4f",
+      "sense_id": "sense:df61d7f35c46fa31a18a",
+      "headword": "Вежливый",
+      "target_meaning_tr": "Kibar",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:13"
+      },
+      "usage_claim_tr": "Sıfat; insanın kaba olmayan davranışı.",
+      "source": {
+        "source_id": "src:expansion02:lexical:13",
+        "headword": "вежливый",
+        "url": "https://gramota.ru/meta/vezhlivyy",
+        "title": "«вежливый» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/vezhlivyy)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; insanın kaba olmayan davranışı.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; insanın kaba olmayan davranışı. Hedef biçim bu örnekte Вежливый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:13"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; insanın kaba olmayan davranışı. Hedef biçim bu örnekte Вежливый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:13"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; insanın kaba olmayan davranışı.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-14",
+      "lexical_unit_id": "lu:9c9e384a982aab552fab",
+      "sense_id": "sense:97fc85f3089cd5a5e0fd",
+      "headword": "Солнечный",
+      "target_meaning_tr": "Güneşli",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:14"
+      },
+      "usage_claim_tr": "Sıfat; güneşli hava, güneşe ait teknik anlam değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:14",
+        "headword": "солнечный",
+        "url": "https://gramota.ru/poisk?dicts%5B%5D=48&mode=slovari&query=%D1%81%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D1%8B%D0%B9",
+        "title": "солнечный | Большой универсальный словарь русского языка | Поиск в словарях Грамоты (https://gramota.ru/poisk?dicts%5B%5D=48&mode=slovari&query=%D1%81%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D1%8B%D0%B9)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; güneşli hava, güneşe ait teknik anlam değil.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; güneşli hava, güneşe ait teknik anlam değil. Hedef biçim bu örnekte солнечный; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:14"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; güneşli hava, güneşe ait teknik anlam değil. Hedef biçim bu örnekte солнечный; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:14"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; güneşli hava, güneşe ait teknik anlam değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-15",
+      "lexical_unit_id": "lu:b63d6ce50cfee94a9f5c",
+      "sense_id": "sense:6e6fdfb2bec8dcbb92fc",
+      "headword": "Дождливый",
+      "target_meaning_tr": "Yağmurlu",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adjective",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:15"
+      },
+      "usage_claim_tr": "Sıfat; sık yağışlı dönem.",
+      "source": {
+        "source_id": "src:expansion02:lexical:15",
+        "headword": "дождливый",
+        "url": "https://gramota.ru/poisk?dicts%5B%5D=42&mode=slovari&query=%D0%B4%D0%BE%D0%B6%D0%B4%D0%BB%D0%B8%D0%B2%D1%8B%D0%B9",
+        "title": "дождливый | Большой толковый словарь русского языка | Поиск в словарях Грамоты (https://gramota.ru/poisk?dicts%5B%5D=42&mode=slovari&query=%D0%B4%D0%BE%D0%B6%D0%B4%D0%BB%D0%B8%D0%B2%D1%8B%D0%B9)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Sıfat; sık yağışlı dönem.",
+        "reviewed_part_of_speech": "adjective",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; sık yağışlı dönem. Hedef biçim bu örnekte Дождливый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:15"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Sıfat; sık yağışlı dönem. Hedef biçim bu örnekte Дождливый; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:15"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sıfat; sık yağışlı dönem.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-16",
+      "lexical_unit_id": "lu:ec04a2150559ab11bf7b",
+      "sense_id": "sense:f3499cf4a787bc736e32",
+      "headword": "Встреча",
+      "target_meaning_tr": "Buluşma",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:16"
+      },
+      "usage_claim_tr": "Dişil isim; planlı buluşma anlamı.",
+      "source": {
+        "source_id": "src:expansion02:lexical:16",
+        "headword": "встреча",
+        "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B0",
+        "title": "«встреча» в словарях портала | Поиск по Грамоте (https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B0)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Dişil isim; planlı buluşma anlamı.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; planlı buluşma anlamı. Hedef biçim bu örnekte встреча; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:16"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; planlı buluşma anlamı. Hedef biçim bu örnekte встреча; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:16"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Dişil isim; planlı buluşma anlamı.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-17",
+      "lexical_unit_id": "lu:d6ca5b40ec4896d86151",
+      "sense_id": "sense:3a9712ccd11675b97cd4",
+      "headword": "Черновик",
+      "target_meaning_tr": "Taslak",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:17"
+      },
+      "usage_claim_tr": "Eril isim; metnin henüz son olmayan sürümü.",
+      "source": {
+        "source_id": "src:expansion02:lexical:17",
+        "headword": "черновик",
+        "url": "https://gramota.ru/meta/chernovik",
+        "title": "«черновик» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/chernovik)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Eril isim; metnin henüz son olmayan sürümü.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; metnin henüz son olmayan sürümü. Hedef biçim bu örnekte черновик; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:17"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; metnin henüz son olmayan sürümü. Hedef biçim bu örnekte черновик; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:17"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Eril isim; metnin henüz son olmayan sürümü.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-18",
+      "lexical_unit_id": "lu:f956c5855928aa923eb9",
+      "sense_id": "sense:56e2b5f8b38854ab4d3a",
+      "headword": "Чистовик",
+      "target_meaning_tr": "Temize çekilmiş son nüsha",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:18"
+      },
+      "usage_claim_tr": "Eril isim; konuşma dilinde düzeltilmiş temiz nüsha.",
+      "source": {
+        "source_id": "src:expansion02:lexical:18",
+        "headword": "чистовик",
+        "url": "https://gramota.ru/poisk?dicts%5B%5D=42&mode=slovari&query=%D1%87%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%B8%D0%BA",
+        "title": "чистовик | Большой толковый словарь русского языка | Поиск в словарях Грамоты (https://gramota.ru/poisk?dicts%5B%5D=42&mode=slovari&query=%D1%87%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%B8%D0%BA)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Eril isim; konuşma dilinde düzeltilmiş temiz nüsha.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; konuşma dilinde düzeltilmiş temiz nüsha. Hedef biçim bu örnekte чистовик; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:18"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; konuşma dilinde düzeltilmiş temiz nüsha. Hedef biçim bu örnekte чистовик; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:18"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Eril isim; konuşma dilinde düzeltilmiş temiz nüsha.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-19",
+      "lexical_unit_id": "lu:86985036283c6c7b64cd",
+      "sense_id": "sense:ac4c9256c2b206ec1a6b",
+      "headword": "Аудитория",
+      "target_meaning_tr": "Sınıf",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:19"
+      },
+      "usage_claim_tr": "Dişil isim; üniversite dersliği, dinleyici topluluğu değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:19",
+        "headword": "аудитория",
+        "url": "https://gramota.ru/meta/auditoriya",
+        "title": "«аудитория» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/auditoriya)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Dişil isim; üniversite dersliği, dinleyici topluluğu değil.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; üniversite dersliği, dinleyici topluluğu değil. Hedef biçim bu örnekte аудиторию; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:19"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; üniversite dersliği, dinleyici topluluğu değil. Hedef biçim bu örnekte аудиторию; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:19"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Dişil isim; üniversite dersliği, dinleyici topluluğu değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-20",
+      "lexical_unit_id": "lu:ea256e5f5e1b927c6a27",
+      "sense_id": "sense:4d250fda4e8f9445efc2",
+      "headword": "Афиша",
+      "target_meaning_tr": "Afiş",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:20"
+      },
+      "usage_claim_tr": "Dişil isim; etkinliği duyuran asılı afiş.",
+      "source": {
+        "source_id": "src:expansion02:lexical:20",
+        "headword": "афиша",
+        "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B0%D1%84%D0%B8%D1%88%D0%B0",
+        "title": "«афиша» в словарях портала | Поиск по Грамоте (https://gramota.ru/poisk?mode=slovari&query=%D0%B0%D1%84%D0%B8%D1%88%D0%B0)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Dişil isim; etkinliği duyuran asılı afiş.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; etkinliği duyuran asılı afiş. Hedef biçim bu örnekte афиша; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:20"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; etkinliği duyuran asılı afiş. Hedef biçim bu örnekte афиша; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:20"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Dişil isim; etkinliği duyuran asılı afiş.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-21",
+      "lexical_unit_id": "lu:026e9ac767b8b9d96446",
+      "sense_id": "sense:f648e109e0fa0c7e8e49",
+      "headword": "Банка",
+      "target_meaning_tr": "Kavanoz",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:21"
+      },
+      "usage_claim_tr": "Dişil isim; bal içeren kap, banka veya kürekçi oturağı değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:21",
+        "headword": "банка",
+        "url": "https://gramota.ru/poisk?dicts%5B%5D=42&mode=slovari&query=%D0%B1%D0%B0%D0%BD%D0%BA%D0%B0",
+        "title": "банка | Большой толковый словарь русского языка | Поиск в словарях Грамоты (https://gramota.ru/poisk?dicts%5B%5D=42&mode=slovari&query=%D0%B1%D0%B0%D0%BD%D0%BA%D0%B0)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Dişil isim; bal içeren kap, banka veya kürekçi oturağı değil.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; bal içeren kap, banka veya kürekçi oturağı değil. Hedef biçim bu örnekte банка; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:21"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; bal içeren kap, banka veya kürekçi oturağı değil. Hedef biçim bu örnekte банка; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:21"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Dişil isim; bal içeren kap, banka veya kürekçi oturağı değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-22",
+      "lexical_unit_id": "lu:f393ae497dd26964cec8",
+      "sense_id": "sense:d6dd244f65641470732c",
+      "headword": "Бланк",
+      "target_meaning_tr": "Form",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:22"
+      },
+      "usage_claim_tr": "Eril isim; doldurulacak belge şablonu.",
+      "source": {
+        "source_id": "src:expansion02:lexical:22",
+        "headword": "бланк",
+        "url": "https://gramota.ru/meta/blank",
+        "title": "«бланк» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/blank)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Eril isim; doldurulacak belge şablonu.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; doldurulacak belge şablonu. Hedef biçim bu örnekte бланк; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:22"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; doldurulacak belge şablonu. Hedef biçim bu örnekte бланк; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:22"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Eril isim; doldurulacak belge şablonu.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-23",
+      "lexical_unit_id": "lu:aa9e70be884efaa86794",
+      "sense_id": "sense:58fad95b5498066946ff",
+      "headword": "Булочка",
+      "target_meaning_tr": "Çörek",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:23"
+      },
+      "usage_claim_tr": "Dişil isim; küçük hamur işi, tarif veya sağlık iddiası yok.",
+      "source": {
+        "source_id": "src:expansion02:lexical:23",
+        "headword": "булочка",
+        "url": "https://gramota.ru/poisk?query=%D0%B1%D1%83%D0%BB%D0%BE%D1%87%D0%BA%D0%B0",
+        "title": "Вся информация по запросу «булочка»: словари, справочники, ответы справочной службы | Поиск по Грамоте (https://gramota.ru/poisk?query=%D0%B1%D1%83%D0%BB%D0%BE%D1%87%D0%BA%D0%B0)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Dişil isim; küçük hamur işi, tarif veya sağlık iddiası yok.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; küçük hamur işi, tarif veya sağlık iddiası yok. Hedef biçim bu örnekte булочку; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:23"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; küçük hamur işi, tarif veya sağlık iddiası yok. Hedef biçim bu örnekte булочку; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:23"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Dişil isim; küçük hamur işi, tarif veya sağlık iddiası yok.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-24",
+      "lexical_unit_id": "lu:074e4fcb391714a0ca62",
+      "sense_id": "sense:7da920ec22080ee44467",
+      "headword": "Воздух",
+      "target_meaning_tr": "Hava",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:24"
+      },
+      "usage_claim_tr": "Eril isim; solunan hava, hava durumu değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:24",
+        "headword": "воздух",
+        "url": "https://gramota.ru/poisk?mode=all&query=%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85",
+        "title": "Вся информация по запросу «воздух»: словари, справочники, ответы справочной службы | Поиск по Грамоте (https://gramota.ru/poisk?mode=all&query=%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Eril isim; solunan hava, hava durumu değil.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; solunan hava, hava durumu değil. Hedef biçim bu örnekte воздух; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:24"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; solunan hava, hava durumu değil. Hedef biçim bu örnekte воздух; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:24"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Eril isim; solunan hava, hava durumu değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-25",
+      "lexical_unit_id": "lu:7fe7566dd884f6e757ba",
+      "sense_id": "sense:b0b406698f48f6fecbe0",
+      "headword": "Вокзал",
+      "target_meaning_tr": "Tren İstasyonu",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:25"
+      },
+      "usage_claim_tr": "Eril isim; bağlam tren istasyonunu seçer; kelime başka ulaşım terminallerini de kapsar.",
+      "source": {
+        "source_id": "src:expansion02:lexical:25",
+        "headword": "вокзал",
+        "url": "https://gramota.ru/poisk?dicts%5B%5D=42&mode=slovari&query=%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB",
+        "title": "вокзал | Большой толковый словарь русского языка | Поиск в словарях Грамоты (https://gramota.ru/poisk?dicts%5B%5D=42&mode=slovari&query=%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Eril isim; bağlam tren istasyonunu seçer; kelime başka ulaşım terminallerini de kapsar.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; bağlam tren istasyonunu seçer; kelime başka ulaşım terminallerini de kapsar. Hedef biçim bu örnekte вокзала; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:25"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; bağlam tren istasyonunu seçer; kelime başka ulaşım terminallerini de kapsar. Hedef biçim bu örnekte вокзала; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:25"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Eril isim; bağlam tren istasyonunu seçer; kelime başka ulaşım terminallerini de kapsar.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-26",
+      "lexical_unit_id": "lu:f5b8bd00575fbef996ea",
+      "sense_id": "sense:65459073740de49979a1",
+      "headword": "Свет",
+      "target_meaning_tr": "Işık",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:26"
+      },
+      "usage_claim_tr": "Eril isim; lambanın ışığı, dünya veya toplum anlamı değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:26",
+        "headword": "свет",
+        "url": "https://gramota.ru/meta/svet",
+        "title": "«свет» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/svet)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Eril isim; lambanın ışığı, dünya veya toplum anlamı değil.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; lambanın ışığı, dünya veya toplum anlamı değil. Hedef biçim bu örnekte Свет; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:26"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; lambanın ışığı, dünya veya toplum anlamı değil. Hedef biçim bu örnekte Свет; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:26"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Eril isim; lambanın ışığı, dünya veya toplum anlamı değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-27",
+      "lexical_unit_id": "lu:3ab7d94268ce172d35e4",
+      "sense_id": "sense:c12a68d7ba9c05a4d594",
+      "headword": "Темнота",
+      "target_meaning_tr": "Karanlık",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:27"
+      },
+      "usage_claim_tr": "Dişil isim; ışık eksikliği, bilgisizlik mecazı değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:27",
+        "headword": "темнота",
+        "url": "https://gramota.ru/meta/temnota",
+        "title": "«темнота» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/temnota)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Dişil isim; ışık eksikliği, bilgisizlik mecazı değil.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; ışık eksikliği, bilgisizlik mecazı değil. Hedef biçim bu örnekte темнота; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:27"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; ışık eksikliği, bilgisizlik mecazı değil. Hedef biçim bu örnekte темнота; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:27"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Dişil isim; ışık eksikliği, bilgisizlik mecazı değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-28",
+      "lexical_unit_id": "lu:836ae5db57ce69496806",
+      "sense_id": "sense:0bad6f1e5453c55a4dbe",
+      "headword": "Разрешение",
+      "target_meaning_tr": "İzin",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:28"
+      },
+      "usage_claim_tr": "Nötr isim; bir eyleme izin, çözüm veya görüntü çözünürlüğü değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:28",
+        "headword": "разрешение",
+        "url": "https://gramota.ru/meta/razreshenie",
+        "title": "«разрешение» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/razreshenie)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Nötr isim; bir eyleme izin, çözüm veya görüntü çözünürlüğü değil.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Nötr isim; bir eyleme izin, çözüm veya görüntü çözünürlüğü değil. Hedef biçim bu örnekte разрешение; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:28"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Nötr isim; bir eyleme izin, çözüm veya görüntü çözünürlüğü değil. Hedef biçim bu örnekte разрешение; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:28"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Nötr isim; bir eyleme izin, çözüm veya görüntü çözünürlüğü değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-29",
+      "lexical_unit_id": "lu:fd1f00b5e96fbc8e8abe",
+      "sense_id": "sense:9787cc4855df544315f4",
+      "headword": "Покупка",
+      "target_meaning_tr": "Alış",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:29"
+      },
+      "usage_claim_tr": "Dişil isim; satın alma eylemi, satın alınmış nesne değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:29",
+        "headword": "покупка",
+        "url": "https://gramota.ru/meta/pokupka",
+        "title": "«покупка» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/pokupka)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Dişil isim; satın alma eylemi, satın alınmış nesne değil.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; satın alma eylemi, satın alınmış nesne değil. Hedef biçim bu örnekte Покупка; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:29"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; satın alma eylemi, satın alınmış nesne değil. Hedef biçim bu örnekte Покупка; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:29"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Dişil isim; satın alma eylemi, satın alınmış nesne değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-30",
+      "lexical_unit_id": "lu:ccfc9c8becc46158fa12",
+      "sense_id": "sense:f43b6438b50b1f20adc0",
+      "headword": "Продажа",
+      "target_meaning_tr": "Satış",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:30"
+      },
+      "usage_claim_tr": "Dişil isim; satış eylemi.",
+      "source": {
+        "source_id": "src:expansion02:lexical:30",
+        "headword": "продажа",
+        "url": "https://gramota.ru/meta/prodazha",
+        "title": "«продажа» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/prodazha)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Dişil isim; satış eylemi.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; satış eylemi. Hedef biçim bu örnekte Продажа; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:30"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; satış eylemi. Hedef biçim bu örnekte Продажа; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:30"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Dişil isim; satış eylemi.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-31",
+      "lexical_unit_id": "lu:38a7bab5b5e175175246",
+      "sense_id": "sense:b0b32dc049eb1933c808",
+      "headword": "Чистота",
+      "target_meaning_tr": "Temizlik",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:31"
+      },
+      "usage_claim_tr": "Dişil isim; mekânın temizliği; dilsel saflık değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:31",
+        "headword": "чистота",
+        "url": "https://gramota.ru/poisk?dicts%5B%5D=42&mode=slovari&query=%D1%87%D0%B8%D1%81%D1%82%D0%BE%D1%82%D0%B0",
+        "title": "чистота | Большой толковый словарь русского языка | Поиск в словарях Грамоты (https://gramota.ru/poisk?dicts%5B%5D=42&mode=slovari&query=%D1%87%D0%B8%D1%81%D1%82%D0%BE%D1%82%D0%B0)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Dişil isim; mekânın temizliği; dilsel saflık değil.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; mekânın temizliği; dilsel saflık değil. Hedef biçim bu örnekte Чистота; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:31"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; mekânın temizliği; dilsel saflık değil. Hedef biçim bu örnekte Чистота; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:31"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Dişil isim; mekânın temizliği; dilsel saflık değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-32",
+      "lexical_unit_id": "lu:bd084e36e4d27b9a4455",
+      "sense_id": "sense:98d58953b054447d8865",
+      "headword": "Грязь",
+      "target_meaning_tr": "Kir",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:32"
+      },
+      "usage_claim_tr": "Dişil isim; yerdeki kir, mecazî karalama değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:32",
+        "headword": "грязь",
+        "url": "https://gramota.ru/poisk?dicts%5B0%5D=30&l=1&mode=slovari&query=%D0%B3%D1%80%D1%8F%D0%B7%D1%8C&simple=0",
+        "title": "грязь | Словарь синонимов | Поиск в словарях Грамоты (https://gramota.ru/poisk?dicts%5B0%5D=30&l=1&mode=slovari&query=%D0%B3%D1%80%D1%8F%D0%B7%D1%8C&simple=0)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Dişil isim; yerdeki kir, mecazî karalama değil.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; yerdeki kir, mecazî karalama değil. Hedef biçim bu örnekte грязи; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:32"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; yerdeki kir, mecazî karalama değil. Hedef biçim bu örnekte грязи; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:32"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Dişil isim; yerdeki kir, mecazî karalama değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-33",
+      "lexical_unit_id": "lu:f53d50d43f05ddbb0ab0",
+      "sense_id": "sense:acb0da14eaea78d07240",
+      "headword": "Польза",
+      "target_meaning_tr": "Yarar",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:33"
+      },
+      "usage_claim_tr": "Dişil isim; olumlu sonuç veya yarar; tıbbi tavsiye yok.",
+      "source": {
+        "source_id": "src:expansion02:lexical:33",
+        "headword": "польза",
+        "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%B5&simple=0",
+        "title": "«пользе» в словарях портала | Поиск по Грамоте (https://gramota.ru/poisk?mode=slovari&query=%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%B5&simple=0)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Dişil isim; olumlu sonuç veya yarar; tıbbi tavsiye yok.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; olumlu sonuç veya yarar; tıbbi tavsiye yok. Hedef biçim bu örnekte Польза; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:33"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Dişil isim; olumlu sonuç veya yarar; tıbbi tavsiye yok. Hedef biçim bu örnekte Польза; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:33"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Dişil isim; olumlu sonuç veya yarar; tıbbi tavsiye yok.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-34",
+      "lexical_unit_id": "lu:1dc7851671884453aa24",
+      "sense_id": "sense:f5ccedf6f8a1374838f9",
+      "headword": "Вред",
+      "target_meaning_tr": "Zarar",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:34"
+      },
+      "usage_claim_tr": "Eril isim; maddi zarar; sağlık iddiası yok.",
+      "source": {
+        "source_id": "src:expansion02:lexical:34",
+        "headword": "вред",
+        "url": "https://gramota.ru/meta/vred",
+        "title": "«вред» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/vred)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Eril isim; maddi zarar; sağlık iddiası yok.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; maddi zarar; sağlık iddiası yok. Hedef biçim bu örnekte вред; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:34"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Eril isim; maddi zarar; sağlık iddiası yok. Hedef biçim bu örnekte вред; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:34"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Eril isim; maddi zarar; sağlık iddiası yok.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-35",
+      "lexical_unit_id": "lu:05537606fb1c76558969",
+      "sense_id": "sense:2dfbea6e966eadde07d4",
+      "headword": "Согласие",
+      "target_meaning_tr": "Onay",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "noun",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:35"
+      },
+      "usage_claim_tr": "Nötr isim; bir değişikliğe onay, fikir birliğiyle aynı kimliğe otomatik bağlanmaz.",
+      "source": {
+        "source_id": "src:expansion02:lexical:35",
+        "headword": "согласие",
+        "url": "https://gramota.ru/poisk?mode=all&query=%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B5%D0%BD+%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D0%B5&simple=0",
+        "title": "Грамота: согласие, dictionary article in combined lookup",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Nötr isim; bir değişikliğe onay, fikir birliğiyle aynı kimliğe otomatik bağlanmaz.",
+        "reviewed_part_of_speech": "noun",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Nötr isim; bir değişikliğe onay, fikir birliğiyle aynı kimliğe otomatik bağlanmaz. Hedef biçim bu örnekte согласие; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:35"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Nötr isim; bir değişikliğe onay, fikir birliğiyle aynı kimliğe otomatik bağlanmaz. Hedef biçim bu örnekte согласие; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:35"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Nötr isim; bir değişikliğe onay, fikir birliğiyle aynı kimliğe otomatik bağlanmaz.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-36",
+      "lexical_unit_id": "lu:a935dfc0985e079fcd42",
+      "sense_id": "sense:93d3b17dabef75b60e0f",
+      "headword": "Ловить",
+      "target_meaning_tr": "Tutmak, yakalamak",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "verb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:36"
+      },
+      "usage_claim_tr": "Bitmemiş görünüş, geçişli; top tutma becerisi, başarı sonucu zorlanmaz.",
+      "source": {
+        "source_id": "src:expansion02:lexical:36",
+        "headword": "ловить",
+        "url": "https://gramota.ru/poisk?mode=all&query=%D0%9B%D0%BE%D0%B2%D0%B8%D1%82%D1%8C",
+        "title": "Вся информация по запросу «Ловить»: словари, справочники, ответы справочной службы | Поиск по Грамоте (https://gramota.ru/poisk?mode=all&query=%D0%9B%D0%BE%D0%B2%D0%B8%D1%82%D1%8C)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Bitmemiş görünüş, geçişli; top tutma becerisi, başarı sonucu zorlanmaz.",
+        "reviewed_part_of_speech": "verb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, geçişli; top tutma becerisi, başarı sonucu zorlanmaz. Hedef biçim bu örnekte ловить; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:36"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, geçişli; top tutma becerisi, başarı sonucu zorlanmaz. Hedef biçim bu örnekte ловить; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:36"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Bitmemiş görünüş, geçişli; top tutma becerisi, başarı sonucu zorlanmaz.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-37",
+      "lexical_unit_id": "lu:a73e0df7d16ea3ffc0f2",
+      "sense_id": "sense:0c3d0a88d1382f7762c6",
+      "headword": "Кашлять",
+      "target_meaning_tr": "Öksürmek",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "verb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:37"
+      },
+      "usage_claim_tr": "Bitmemiş görünüş, geçişsiz fiil; mastar, tıbbi teşhis yok.",
+      "source": {
+        "source_id": "src:expansion02:lexical:37",
+        "headword": "кашлять",
+        "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BA%D0%B0%D1%88%D0%BB%D1%8F%D1%82%D1%8C",
+        "title": "«кашлять» в словарях портала | Поиск по Грамоте (https://gramota.ru/poisk?mode=slovari&query=%D0%BA%D0%B0%D1%88%D0%BB%D1%8F%D1%82%D1%8C)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Bitmemiş görünüş, geçişsiz fiil; mastar, tıbbi teşhis yok.",
+        "reviewed_part_of_speech": "verb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, geçişsiz fiil; mastar, tıbbi teşhis yok. Hedef biçim bu örnekte кашлять; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:37"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, geçişsiz fiil; mastar, tıbbi teşhis yok. Hedef biçim bu örnekte кашлять; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:37"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Bitmemiş görünüş, geçişsiz fiil; mastar, tıbbi teşhis yok.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-38",
+      "lexical_unit_id": "lu:cd6629414c0fa018f98f",
+      "sense_id": "sense:c6879904c7b8e895760d",
+      "headword": "Сердиться",
+      "target_meaning_tr": "Kızmak",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "verb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:38"
+      },
+      "usage_claim_tr": "Bitmemiş görünüş, dönüşlü; na kogo + belirtme, za çto + belirtme.",
+      "source": {
+        "source_id": "src:expansion02:lexical:38",
+        "headword": "сердиться",
+        "url": "https://gramota.ru/poisk?dicts%5B0%5D=52&mode=slovari&query=%D1%81%D0%B5%D1%80%D0%B4%D0%B8%D1%82%D1%8C%D1%81%D1%8F&simple=0",
+        "title": "сердиться | Большой толковый словарь русских глаголов | Поиск в словарях Грамоты (https://gramota.ru/poisk?dicts%5B0%5D=52&mode=slovari&query=%D1%81%D0%B5%D1%80%D0%B4%D0%B8%D1%82%D1%8C%D1%81%D1%8F&simple=0)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Bitmemiş görünüş, dönüşlü; na kogo + belirtme, za çto + belirtme.",
+        "reviewed_part_of_speech": "verb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, dönüşlü; na kogo + belirtme, za çto + belirtme. Hedef biçim bu örnekte сердится; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:38"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, dönüşlü; na kogo + belirtme, za çto + belirtme. Hedef biçim bu örnekte сердится; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:38"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Bitmemiş görünüş, dönüşlü; na kogo + belirtme, za çto + belirtme.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-39",
+      "lexical_unit_id": "lu:56c94ae8e84700313e33",
+      "sense_id": "sense:c731c64bfadb30e493d1",
+      "headword": "Сомневаться",
+      "target_meaning_tr": "Şüphe duymak",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "verb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:39"
+      },
+      "usage_claim_tr": "Bitmemiş görünüş, dönüşlü; v kom/çom + bulunma hâli.",
+      "source": {
+        "source_id": "src:expansion02:lexical:39",
+        "headword": "сомневаться",
+        "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%81%D0%BE%D0%BC%D0%BD%D0%B5%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+        "title": "«сомневаться» в словарях портала | Поиск по Грамоте (https://gramota.ru/poisk?mode=slovari&query=%D1%81%D0%BE%D0%BC%D0%BD%D0%B5%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Bitmemiş görünüş, dönüşlü; v kom/çom + bulunma hâli.",
+        "reviewed_part_of_speech": "verb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, dönüşlü; v kom/çom + bulunma hâli. Hedef biçim bu örnekte сомневаюсь; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:39"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, dönüşlü; v kom/çom + bulunma hâli. Hedef biçim bu örnekte сомневаюсь; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:39"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Bitmemiş görünüş, dönüşlü; v kom/çom + bulunma hâli.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-40",
+      "lexical_unit_id": "lu:a3434f3c3413b45fbbff",
+      "sense_id": "sense:7c9be6de633c929f699a",
+      "headword": "Принадлежать",
+      "target_meaning_tr": "ait olmak",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "verb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:40"
+      },
+      "usage_claim_tr": "Bitmemiş görünüş, geçişsiz; sahip yönelme hâlinde.",
+      "source": {
+        "source_id": "src:expansion02:lexical:40",
+        "headword": "принадлежать",
+        "url": "https://gramota.ru/meta/prinadlezhat",
+        "title": "«принадлежать» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/prinadlezhat)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Bitmemiş görünüş, geçişsiz; sahip yönelme hâlinde.",
+        "reviewed_part_of_speech": "verb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, geçişsiz; sahip yönelme hâlinde. Hedef biçim bu örnekte принадлежат; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:40"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, geçişsiz; sahip yönelme hâlinde. Hedef biçim bu örnekte принадлежат; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:40"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Bitmemiş görünüş, geçişsiz; sahip yönelme hâlinde.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-41",
+      "lexical_unit_id": "lu:7a3280a95a903f564a50",
+      "sense_id": "sense:3c0f709e5be45febaff1",
+      "headword": "Сообщать",
+      "target_meaning_tr": "Bildirmek",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "verb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:41"
+      },
+      "usage_claim_tr": "Bitmemiş görünüş; bilgi bildirme, muhatap yönelme veya konu o + bulunma.",
+      "source": {
+        "source_id": "src:expansion02:lexical:41",
+        "headword": "сообщать",
+        "url": "https://gramota.ru/meta/soobshchat",
+        "title": "«сообщать» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/soobshchat)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Bitmemiş görünüş; bilgi bildirme, muhatap yönelme veya konu o + bulunma.",
+        "reviewed_part_of_speech": "verb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş; bilgi bildirme, muhatap yönelme veya konu o + bulunma. Hedef biçim bu örnekte сообщает; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:41"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş; bilgi bildirme, muhatap yönelme veya konu o + bulunma. Hedef biçim bu örnekte сообщает; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:41"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Bitmemiş görünüş; bilgi bildirme, muhatap yönelme veya konu o + bulunma.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-42",
+      "lexical_unit_id": "lu:24048e7f67d49e58869d",
+      "sense_id": "sense:9ae36659b38bffb6c166",
+      "headword": "Находиться",
+      "target_meaning_tr": "Bulunmak",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "verb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:42"
+      },
+      "usage_claim_tr": "Bitmemiş görünüş, geçişsiz; konum anlamı; bulunup ortaya çıkma anlamı değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:42",
+        "headword": "находиться",
+        "url": "https://gramota.ru/poisk?dicts%5B%5D=48&mode=slovari&query=%D0%BD%D0%B0%D1%85%D0%BE%D0%B4%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+        "title": "находиться | Большой универсальный словарь русского языка | Поиск в словарях Грамоты (https://gramota.ru/poisk?dicts%5B%5D=48&mode=slovari&query=%D0%BD%D0%B0%D1%85%D0%BE%D0%B4%D0%B8%D1%82%D1%8C%D1%81%D1%8F)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Bitmemiş görünüş, geçişsiz; konum anlamı; bulunup ortaya çıkma anlamı değil.",
+        "reviewed_part_of_speech": "verb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, geçişsiz; konum anlamı; bulunup ortaya çıkma anlamı değil. Hedef biçim bu örnekte находится; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:42"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, geçişsiz; konum anlamı; bulunup ortaya çıkma anlamı değil. Hedef biçim bu örnekte находится; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:42"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Bitmemiş görünüş, geçişsiz; konum anlamı; bulunup ortaya çıkma anlamı değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-43",
+      "lexical_unit_id": "lu:bf412f67fa244608c267",
+      "sense_id": "sense:a4b8fa9914e715cbbcad",
+      "headword": "Хвалить",
+      "target_meaning_tr": "Övmek",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "verb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:43"
+      },
+      "usage_claim_tr": "Bitmemiş görünüş, geçişli; kogo + belirtme; za + belirtme ile övgü nedeni.",
+      "source": {
+        "source_id": "src:expansion02:lexical:43",
+        "headword": "хвалить",
+        "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D1%85%D0%B2%D0%B0%D0%BB%D0%B8%D1%82%D1%8C&simple=0",
+        "title": "хвалить | Большой универсальный словарь русского языка | Поиск в словарях Грамоты (https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D1%85%D0%B2%D0%B0%D0%BB%D0%B8%D1%82%D1%8C&simple=0)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Bitmemiş görünüş, geçişli; kogo + belirtme; za + belirtme ile övgü nedeni.",
+        "reviewed_part_of_speech": "verb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, geçişli; kogo + belirtme; za + belirtme ile övgü nedeni. Hedef biçim bu örnekte хвалит; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:43"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, geçişli; kogo + belirtme; za + belirtme ile övgü nedeni. Hedef biçim bu örnekte хвалит; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:43"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Bitmemiş görünüş, geçişli; kogo + belirtme; za + belirtme ile övgü nedeni.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-44",
+      "lexical_unit_id": "lu:a6c47596f6e1af430bb5",
+      "sense_id": "sense:99ef19d64234adb6c1b5",
+      "headword": "Мириться",
+      "target_meaning_tr": "Barışmak",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "verb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:44"
+      },
+      "usage_claim_tr": "Bitmemiş görünüş, dönüşlü; kavga sonrası barışma süreci, bir şeye katlanma anlamı değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:44",
+        "headword": "мириться",
+        "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%9C%D0%B8%D1%80%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+        "title": "«Мириться» в словарях портала | Поиск по Грамоте (https://gramota.ru/poisk?mode=slovari&query=%D0%9C%D0%B8%D1%80%D0%B8%D1%82%D1%8C%D1%81%D1%8F)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Bitmemiş görünüş, dönüşlü; kavga sonrası barışma süreci, bir şeye katlanma anlamı değil.",
+        "reviewed_part_of_speech": "verb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, dönüşlü; kavga sonrası barışma süreci, bir şeye katlanma anlamı değil. Hedef biçim bu örnekte мирятся; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:44"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, dönüşlü; kavga sonrası barışma süreci, bir şeye katlanma anlamı değil. Hedef biçim bu örnekte мирятся; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:44"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Bitmemiş görünüş, dönüşlü; kavga sonrası barışma süreci, bir şeye katlanma anlamı değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-45",
+      "lexical_unit_id": "lu:83989f51452b1c9851ee",
+      "sense_id": "sense:68c5dc1ce02cc86ab00e",
+      "headword": "Соблюдать",
+      "target_meaning_tr": "Kurala uymak",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "verb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:45"
+      },
+      "usage_claim_tr": "Bitmemiş görünüş, geçişli; kurallar belirtme hâlinde.",
+      "source": {
+        "source_id": "src:expansion02:lexical:45",
+        "headword": "соблюдать",
+        "url": "https://gramota.ru/poisk?mode=all&query=%D1%81%D0%BE%D0%B1%D0%BB%D1%8E%D0%B4%D0%B0%D1%82%D1%8C",
+        "title": "Вся информация по запросу «соблюдать»: словари, справочники, ответы справочной службы | Поиск по Грамоте (https://gramota.ru/poisk?mode=all&query=%D1%81%D0%BE%D0%B1%D0%BB%D1%8E%D0%B4%D0%B0%D1%82%D1%8C)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Bitmemiş görünüş, geçişli; kurallar belirtme hâlinde.",
+        "reviewed_part_of_speech": "verb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, geçişli; kurallar belirtme hâlinde. Hedef biçim bu örnekte соблюдать; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:45"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bitmemiş görünüş, geçişli; kurallar belirtme hâlinde. Hedef biçim bu örnekte соблюдать; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:45"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Bitmemiş görünüş, geçişli; kurallar belirtme hâlinde.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-46",
+      "lexical_unit_id": "lu:e67fefd993c2f8c9d7e4",
+      "sense_id": "sense:69f9b87096efde7d1a3a",
+      "headword": "Вслух",
+      "target_meaning_tr": "Yüksek sesle",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adverb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:46"
+      },
+      "usage_claim_tr": "Zarf; duyulabilir biçimde okuma, bağırma veya ses şiddeti ölçümü değil.",
+      "source": {
+        "source_id": "src:expansion02:lexical:46",
+        "headword": "вслух",
+        "url": "https://gramota.ru/poisk?dicts%5B%5D=42&mode=slovari&query=%D0%B2%D1%81%D0%BB%D1%83%D1%85",
+        "title": "вслух | Большой толковый словарь русского языка | Поиск в словарях Грамоты (https://gramota.ru/poisk?dicts%5B%5D=42&mode=slovari&query=%D0%B2%D1%81%D0%BB%D1%83%D1%85)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Zarf; duyulabilir biçimde okuma, bağırma veya ses şiddeti ölçümü değil.",
+        "reviewed_part_of_speech": "adverb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Zarf; duyulabilir biçimde okuma, bağırma veya ses şiddeti ölçümü değil. Hedef biçim bu örnekte вслух; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:46"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Zarf; duyulabilir biçimde okuma, bağırma veya ses şiddeti ölçümü değil. Hedef biçim bu örnekte вслух; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:46"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Zarf; duyulabilir biçimde okuma, bağırma veya ses şiddeti ölçümü değil.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-47",
+      "lexical_unit_id": "lu:6c20b732174ab549bc6b",
+      "sense_id": "sense:9064c410c91ce504531c",
+      "headword": "Вовремя",
+      "target_meaning_tr": "Zamanında",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adverb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:47"
+      },
+      "usage_claim_tr": "Zaman zarfı; zamanında, vo vremya + isim yapısıyla birleştirilmez.",
+      "source": {
+        "source_id": "src:expansion02:lexical:47",
+        "headword": "вовремя",
+        "url": "https://gramota.ru/poisk?query=%D0%B2%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D1%8F&simple=0",
+        "title": "Вся информация по запросу «вовремя»: словари, справочники, ответы справочной службы | Поиск по Грамоте (https://gramota.ru/poisk?query=%D0%B2%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D1%8F&simple=0)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Zaman zarfı; zamanında, vo vremya + isim yapısıyla birleştirilmez.",
+        "reviewed_part_of_speech": "adverb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Zaman zarfı; zamanında, vo vremya + isim yapısıyla birleştirilmez. Hedef biçim bu örnekte вовремя; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:47"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Zaman zarfı; zamanında, vo vremya + isim yapısıyla birleştirilmez. Hedef biçim bu örnekte вовремя; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:47"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Zaman zarfı; zamanında, vo vremya + isim yapısıyla birleştirilmez.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-48",
+      "lexical_unit_id": "lu:757b9e5c94d3739a143c",
+      "sense_id": "sense:9a28fec85595c6beebce",
+      "headword": "Впервые",
+      "target_meaning_tr": "İlk kez",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adverb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:48"
+      },
+      "usage_claim_tr": "Zarf; bir olayın ilk defa gerçekleşmesi.",
+      "source": {
+        "source_id": "src:expansion02:lexical:48",
+        "headword": "впервые",
+        "url": "https://gramota.ru/poisk?mode=all&query=%D0%92%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B5+%D0%B7%D0%B0%D0%BF%D1%8F%D1%82%D0%B0%D1%8F&simple=0",
+        "title": "Вся информация по запросу «Впервые запятая»: словари, справочники, ответы справочной службы | Поиск по Грамоте (https://gramota.ru/poisk?mode=all&query=%D0%92%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B5+%D0%B7%D0%B0%D0%BF%D1%8F%D1%82%D0%B0%D1%8F&simple=0)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Zarf; bir olayın ilk defa gerçekleşmesi.",
+        "reviewed_part_of_speech": "adverb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Zarf; bir olayın ilk defa gerçekleşmesi. Hedef biçim bu örnekte впервые; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:48"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Zarf; bir olayın ilk defa gerçekleşmesi. Hedef biçim bu örnekte впервые; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:48"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Zarf; bir olayın ilk defa gerçekleşmesi.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-49",
+      "lexical_unit_id": "lu:9b05008000e73b561876",
+      "sense_id": "sense:a236838fcb1e66571b53",
+      "headword": "Нечаянно",
+      "target_meaning_tr": "Yanlışlıkla",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adverb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:49"
+      },
+      "usage_claim_tr": "Zarf; niyet olmadan meydana gelen eylem; sonucu geri alma iddiası yok.",
+      "source": {
+        "source_id": "src:expansion02:lexical:49",
+        "headword": "нечаянно",
+        "url": "https://gramota.ru/poisk?mode=all&query=%D0%BD%D0%B5%D1%87%D0%B0%D1%8F%D0%BD%D0%BD%D0%BE",
+        "title": "Вся информация по запросу «нечаянно»: словари, справочники, ответы справочной службы | Поиск по Грамоте (https://gramota.ru/poisk?mode=all&query=%D0%BD%D0%B5%D1%87%D0%B0%D1%8F%D0%BD%D0%BD%D0%BE)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Zarf; niyet olmadan meydana gelen eylem; sonucu geri alma iddiası yok.",
+        "reviewed_part_of_speech": "adverb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Zarf; niyet olmadan meydana gelen eylem; sonucu geri alma iddiası yok. Hedef biçim bu örnekte нечаянно; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:49"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Zarf; niyet olmadan meydana gelen eylem; sonucu geri alma iddiası yok. Hedef biçim bu örnekte нечаянно; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:49"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Zarf; niyet olmadan meydana gelen eylem; sonucu geri alma iddiası yok.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "batch_id": "expansion02-50",
+      "lexical_unit_id": "lu:74b583fa6800cfc8f051",
+      "sense_id": "sense:5f59a1130a7cde96df5f",
+      "headword": "Сзади",
+      "target_meaning_tr": "Arkada",
+      "canonical_part_of_speech": "unknown",
+      "entry_type": "lemma",
+      "reviewed_part_of_speech": {
+        "value": "adverb",
+        "status": "source_supported_ai_editorial",
+        "source_id": "src:expansion02:lexical:50"
+      },
+      "usage_claim_tr": "Bu örnekte konum zarfı; tamamlayıcı alan edat kullanımıyla karıştırılmaz.",
+      "source": {
+        "source_id": "src:expansion02:lexical:50",
+        "headword": "сзади",
+        "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D1%81%D0%B7%D0%B0%D0%B4%D0%B8&simple=0",
+        "title": "сзади | Большой универсальный словарь русского языка | Поиск в словарях Грамоты (https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D1%81%D0%B7%D0%B0%D0%B4%D0%B8&simple=0)",
+        "accessed_on": "2026-10-14",
+        "access_method": "Dictionary article text returned by web search was inspected; full live-page access was not consistently available. Not evidence based on a URL alone.",
+        "institution": "Gramota.ru; dictionaries named in linked article",
+        "source_type": "dictionary_entry",
+        "license_status": "reference-only; no open redistribution permission established",
+        "redistribution": "URL and original paraphrased review metadata only; no dictionary examples copied",
+        "research_status": "article_content_retrieved",
+        "independent_human_review": false,
+        "claim_supported_tr": "Bu örnekte konum zarfı; tamamlayıcı alan edat kullanımıyla karıştırılmaz.",
+        "reviewed_part_of_speech": "adverb",
+        "translation_scope_tr": "Türkçe hedef anlam mevcut proje sözlüğünden gelir; bağlamsal çeviri AI editoryal karşılaştırmadır, kaynak bağımsız iki dilli çeviri onayı değildir."
+      },
+      "mode_suitability": {
+        "sentence": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bu örnekte konum zarfı; tamamlayıcı alan edat kullanımıyla karıştırılmaz. Hedef biçim bu örnekte сзади; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:50"
+        },
+        "speaking": {
+          "status": "supported_for_this_authored_example",
+          "reviewer_type": "ai_editorial",
+          "independent_human_review": false,
+          "reason": "Bu örnekte konum zarfı; tamamlayıcı alan edat kullanımıyla karıştırılmaz. Hedef biçim bu örnekte сзади; bu karar sözlüğün tüm kullanımlarını onaylamaz.",
+          "source_id": "src:expansion02:lexical:50"
+        },
+        "trki": {
+          "status": "context_scoped_only_if_referenced",
+          "reason": "Yalnız aşağıdaki özgün hedef/bağlam eşleşmeleri için incelenir; her moda dağıtım yok."
+        },
+        "conjunctions": {
+          "status": "unknown",
+          "reason": "Bağlaç hedefi olarak incelenmedi."
+        }
+      },
+      "prior_target_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "prior_context_counts": {
+        "sentence": 0,
+        "conjunctions": 0,
+        "trki": 0,
+        "speaking": 0
+      },
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Bu örnekte konum zarfı; tamamlayıcı alan edat kullanımıyla karıştırılmaz.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    }
+  ],
+  "selection": {
+    "selection_policy": "50 explicit reviewed canonical identity pairs with zero existing identity-bound target references; example-scoped suitability reviewed separately",
+    "requested_meanings": 50,
+    "selected_meanings": 50,
+    "shortage": 0,
+    "needs_review_included": false,
+    "surfaces_used_to_generate_identity": false,
+    "existing_conjunction_distribution": {
+      "contrast": 0,
+      "cause": 3,
+      "result": 1,
+      "concession": 1,
+      "purpose": 1,
+      "condition": 1,
+      "addition-order": 0,
+      "example-summary": 0
+    },
+    "hypothetical_combined_distribution": {
+      "contrast": 3,
+      "cause": 3,
+      "result": 3,
+      "concession": 3,
+      "purpose": 3,
+      "condition": 3,
+      "addition-order": 3,
+      "example-summary": 3
+    },
+    "excluded_during_research": [
+      {
+        "headword": "Восхищаться",
+        "sense_id": "sense:213ec5905cee3126830b",
+        "reason": "Retrieved results primarily described the noun восхищение or perfective восхититься; not accepted as evidence for this distinct imperfective verb. Replaced with separately sourced Находиться."
+      }
+    ],
+    "source_artifacts": [
+      {
+        "path": "data/vocabulary/lexical-units.v1.json",
+        "version": "import-128c08f1c905",
+        "sha256": "6e5ea3130286e641eefc0464a20a197aab011255f752c82b1d228ddc92cf9a08"
+      },
+      {
+        "path": "data/content-coverage/coverage-registry.v1.json",
+        "version": "lexical-content-coverage-v1",
+        "sha256": "d5e6434f84b4744a16387068b3b7f413fcec3c88832c1336232804e3b9084694"
+      },
+      {
+        "path": "data/conjunctions/conjunctions.v1.json",
+        "version": "1.2",
+        "sha256": "22161631ab895768b77b63beaef5166e84f52771e9fc049152324f8925331320"
+      }
+    ]
+  }
+}

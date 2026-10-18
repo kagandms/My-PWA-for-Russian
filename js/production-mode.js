@@ -61,6 +61,8 @@
 
         setupEventListeners() {
             const input = document.getElementById('productionInput');
+            const input2 = document.getElementById('productionInput2');
+            const input3 = document.getElementById('productionInput3');
             const submit = document.getElementById('productionSubmit');
             const next = document.getElementById('productionNext');
             if (!input || !submit || !next) return;
@@ -69,9 +71,11 @@
             document.getElementById('productionHint').onclick = () => this.revealTarget();
             document.getElementById('productionRestart').onclick = () => this.restart();
             document.getElementById('productionExit').onclick = () => this.exit();
-            input.onkeydown = (event) => {
-                if (event.key === 'Enter' && (event.ctrlKey || event.metaKey)) this.submitAnswer();
-            };
+            [input, input2, input3].filter(Boolean).forEach(el => {
+                el.onkeydown = (event) => {
+                    if (event.key === 'Enter' && (event.ctrlKey || event.metaKey)) this.submitAnswer();
+                };
+            });
         }
 
         showExercise() {
@@ -86,8 +90,13 @@
             this.setVisible('productionStatus', false);
             document.getElementById('productionPrompt').textContent = exercise.prompt;
             document.getElementById('productionProgress').textContent = `${this.currentIndex + 1}/${this.selectedCount}`;
-            document.getElementById('productionInput').value = '';
-            document.getElementById('productionInput').disabled = false;
+            const input1 = document.getElementById('productionInput');
+            const input2 = document.getElementById('productionInput2');
+            const input3 = document.getElementById('productionInput3');
+            [input1, input2, input3].filter(Boolean).forEach(el => {
+                el.value = '';
+                el.disabled = false;
+            });
             document.getElementById('productionSubmit').disabled = false;
             document.getElementById('productionFeedback').textContent = '';
             document.getElementById('productionFeedback').dataset.result = '';
@@ -138,19 +147,67 @@
         submitAnswer() {
             if (this.state !== 'active_unanswered') return;
             const exercise = this.exercises[this.currentIndex];
-            const input = document.getElementById('productionInput');
-            if (!exercise || !input || !root.ProductionCore) return;
-            const result = root.ProductionCore.evaluateTargetPresence({ targetForm: exercise.target_form, userAnswer: input.value });
+            const inputs = ['productionInput', 'productionInput2', 'productionInput3']
+                .map(elementId => document.getElementById(elementId)).filter(Boolean);
+            if (!exercise || !inputs.length || !root.ProductionCore) return;
+            const submission = this.prepareSubmission(exercise, inputs);
+            if (!submission) return;
+            const { result, userAnswer } = submission;
             const category = this.getOutcomeCategory(result.result);
             this.outcomes.push({ category, result: result.result, hint_used: this.hintUsed });
-            this.recordAttempt(exercise, result, input.value, category);
+            this.recordAttempt({ exercise, result, userAnswer, category });
             this.renderFeedback(exercise, result);
             this.state = 'active_answered';
-            input.disabled = true;
+            inputs.forEach(input => { input.disabled = true; });
             document.getElementById('productionSubmit').disabled = true;
             document.getElementById('productionHint').disabled = true;
             if (this.outcomes.length === this.selectedCount) this.completeSession();
             else document.getElementById('productionNext').classList.remove('hidden');
+        }
+
+        prepareSubmission(exercise, inputs) {
+            if (inputs.length !== 3) {
+                return { result: this.evaluateSentence(exercise, inputs[0].value), userAnswer: inputs[0].value };
+            }
+            const sentences = inputs.map(input => (input.value || '').trim());
+            if (sentences.every(sentence => !sentence)) {
+                return { result: { target_form: exercise.target_form, user_answer: '', result: 'empty_answer' }, userAnswer: '' };
+            }
+            if (sentences.some(sentence => !sentence)) {
+                this.showInputFeedback('empty_answer', 'Lütfen 3 ayrı cümlenin hepsini yazın (3 cümle zorunludur).');
+                return null;
+            }
+            const normalizedSentences = sentences.map(root.ProductionCore.normalizeText);
+            if (new Set(normalizedSentences).size !== 3) {
+                this.showInputFeedback('target_not_detected', 'Cümleler birbirinden farklı olmalıdır. Lütfen 3 ayrı ve özgün cümle yazın.');
+                return null;
+            }
+            return { result: this.evaluateSentences(exercise, sentences), userAnswer: sentences.join('\n---\n') };
+        }
+
+        showInputFeedback(result, message) {
+            const feedback = document.getElementById('productionFeedback');
+            feedback.dataset.result = result;
+            feedback.textContent = message;
+            feedback.classList.remove('hidden');
+        }
+
+        evaluateSentence(exercise, userAnswer) {
+            return root.ProductionCore.evaluateTargetPresence({ targetForm: exercise.target_form, userAnswer, exercise });
+        }
+
+        evaluateSentences(exercise, sentences) {
+            const observations = sentences.map(sentence => this.evaluateSentence(exercise, sentence));
+            const missing = observations.flatMap((observation, index) => observation.result === 'completed' ? [] : [index + 1]);
+            const hasReview = observations.some(observation => observation.result === 'needs_review');
+            return {
+                target_form: exercise.target_form,
+                user_answer: sentences.join('\n---\n'),
+                result: hasReview ? 'needs_review' : missing.length ? 'target_not_detected' : 'completed',
+                multiple_sentences: true,
+                missing_sentences: missing,
+                sentence_results: observations
+            };
         }
 
         getOutcomeCategory(result) {
@@ -160,7 +217,7 @@
             return 'needs_review';
         }
 
-        recordAttempt(exercise, result, userAnswer, category) {
+        recordAttempt({ exercise, result, userAnswer, category }) {
             try {
                 root.learningProgressStore?.recordAttempt({
                     exercise_id: exercise.exercise_id,
@@ -176,7 +233,8 @@
                     hint_used: this.hintUsed,
                     hint_revealed_chars: this.hintRevealedChars,
                     mastery_eligible: !this.hintUsed,
-                    outcome_category: category
+                    outcome_category: category,
+                    target_observations: result.sentence_results || [result]
                 });
             } catch (error) {
                 console.error('Production progress could not be recorded.', error);
@@ -184,14 +242,31 @@
         }
 
         renderFeedback(exercise, result) {
-            const feedback = document.getElementById('productionFeedback');
-            const answer = result.user_answer || '(boş)';
-            feedback.dataset.result = result.result;
-            if (result.result === 'completed') feedback.textContent = 'Hedef biçim yanıt metninde bulundu; bu dil bilgisi değerlendirmesi değildir.';
-            else if (result.result === 'empty_answer') feedback.textContent = 'Yanıt boş olarak kaydedildi.';
-            else if (result.result === 'needs_review') feedback.textContent = 'Bu hedef güvenle denetlenemedi; ek inceleme gerekli.';
-            else feedback.textContent = `Hedef biçim otomatik metin taramasında bulunamadı: ${exercise.target_form}. Yanıt: ${answer}`;
-            feedback.classList.remove('hidden');
+            this.showInputFeedback(result.result, this.describeFeedback(exercise, result));
+        }
+
+        describeFeedback(exercise, result) {
+            const disclaimer = 'Bu sonuç zaman, kişi, görünüş veya cümlenin dil bilgisi doğruluğunu onaylamaz.';
+            if (result.sentence_results) {
+                return result.sentence_results.map((observation, index) =>
+                    `${index + 1}. cümle: ${this.describeObservation(observation)}`).join('\n') + `\n${disclaimer}`;
+            }
+            if (result.match_type === 'verified_verb_form') return `${this.describeObservation(result)} ${disclaimer}`;
+            if (result.result === 'completed') {
+                return 'Hedef biçim yanıt metninde bulundu; bu dil bilgisi doğruluğu veya doğal Rusça değerlendirmesi değildir.';
+            }
+            if (result.result === 'empty_answer') return 'Yanıt boş olarak kaydedildi.';
+            if (result.result === 'needs_review') return this.describeObservation(result);
+            return `Hedef biçim otomatik metin taramasında bulunamadı: ${exercise.target_form}. Yanıt: ${result.user_answer || '(boş)'}`;
+        }
+
+        describeObservation(observation) {
+            if (observation.match_type === 'verified_verb_form') {
+                return `Hedef fiilin doğrulanmış biçimi bulundu: ${observation.matched_surface}.`;
+            }
+            if (observation.result === 'completed') return 'Hedef biçim yanıt metninde bulundu.';
+            if (observation.result === 'needs_review') return 'Hedef otomatik tanınamadı; biçim verisi yetersiz, ek inceleme gerekli.';
+            return 'Hedef otomatik tanınamadı.';
         }
 
         nextExercise() {

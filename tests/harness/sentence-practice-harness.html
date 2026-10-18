@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Harness: Sentence Practice</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <style>
+        .fixture-warning-banner {
+            background-color: #dc2626;
+            color: #ffffff;
+            font-weight: 700;
+            text-align: center;
+            padding: 12px 16px;
+            font-size: 0.95rem;
+            letter-spacing: 0.05em;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        .fixture-info-bar {
+            background-color: #1e293b;
+            color: #94a3b8;
+            padding: 8px 16px;
+            font-size: 0.85rem;
+            text-align: center;
+        }
+        #harnessContainer {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="fixture-warning-banner" role="alert">
+        TEST FIXTURE — NOT REVIEWED LEARNING CONTENT
+    </div>
+    <div class="fixture-info-bar">
+        In-memory attempt storage active. Normal learner progress and localStorage remain untouched.
+    </div>
+
+    <main id="harnessContainer">
+        <!-- Sentence Practice Container -->
+        <div id="sentencePracticeMode"></div>
+    </main>
+
+    <script src="../../js/sentence-core.js"></script>
+    <script src="../../js/sentence-attempt-store.js"></script>
+    <script src="../../js/sentence-mode.js"></script>
+
+    <script>
+        (async function initHarness() {
+            // 1. Dependency-injected in-memory attempt store
+            const memoryStore = new SentenceAttemptStore({ inMemory: true, allowFixtures: true });
+
+            // 2. Fetch fixture exercises directly
+            const response = await fetch('../fixtures/sentence-exercises.fixture.json');
+            const data = await response.json();
+
+            // 3. Create isolated SentenceMode instance
+            const mode = new SentenceMode({
+                attemptStore: memoryStore,
+                isFixtureHarness: true,
+                onExit: () => {
+                    alert('Test harness: exit invoked. Normal navigation would return to main menu.');
+                }
+            });
+
+            // 4. Initialize with injected fixtures
+            mode.init(data.exercises);
+
+            window.__harness = { mode, memoryStore };
+        })();
+    </script>
+</body>
+</html>

@@ -14,6 +14,7 @@ function createElement(id) {
         textContent: '',
         innerHTML: '',
         hidden: false,
+        href: '',
         disabled: false,
         children: [],
         classList: {
@@ -28,6 +29,7 @@ function createElement(id) {
             contains(name) { return classes.has(name); }
         },
         addEventListener(type, handler) { this[`on${type}`] = handler; },
+        removeAttribute(name) { if (name === 'href') this.href = ''; },
         appendChild(child) { this.children.push(child); },
         focus() {}
     };
@@ -36,7 +38,7 @@ function createElement(id) {
 function loadMode({ exercises, attempts, profiles, notebook, sessionStore: providedSessionStore = null }) {
     const ids = [
         'trkiStartPanel', 'trkiExercisePanel', 'trkiCompletionPanel', 'trkiLevel', 'trkiSection', 'trkiStudyStart',
-        'trkiExamStart', 'trkiStatus', 'trkiProgress', 'trkiTimer', 'trkiSectionLabel', 'trkiSourceMeta', 'trkiPrompt', 'trkiPassage', 'trkiModeTitle',
+        'trkiExamStart', 'trkiStatus', 'trkiProgress', 'trkiTimer', 'trkiSectionLabel', 'trkiSourceMeta', 'trkiSourceLink', 'trkiPrompt', 'trkiPassage', 'trkiModeTitle',
         'trkiSessionChoice', 'trkiSessionChoiceMessage', 'trkiResumeSession', 'trkiSwitchSession',
         'trkiOptions', 'trkiWritingInput', 'trkiWritingMeta', 'trkiWritingCount', 'trkiSubmit', 'trkiPause', 'trkiFeedback', 'trkiNext', 'trkiSummary', 'trkiRestart'
     ];
@@ -61,6 +63,7 @@ function loadMode({ exercises, attempts, profiles, notebook, sessionStore: provi
         document,
         trkiRepository: {
             getAllExercises: () => exercises,
+            getSourceCatalog: () => [],
             getObjectiveExercises: () => exercises.filter(exercise => exercise.exercise_eligible),
             getPracticeExercises: () => exercises.filter(exercise => !exercise.exercise_eligible)
         },
@@ -94,6 +97,33 @@ function createWriting() {
         exercise_eligible: false, scoring: { mode: 'practice_only' }
     };
 }
+
+test('owner-published pilot questions appear in Study but never Exam and always record unscored practice', () => {
+    const exercises = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/trki/exercises.v1.json'), 'utf8')).exercises;
+    const published = exercises.filter(exercise => exercise.publication);
+    const whole = loadMode({ exercises, attempts: [], profiles: [], notebook: [] }).window.trkiController;
+
+    for (const level of ['B1', 'B2']) {
+        const exam = whole.buildQueue(level, 'all', 'exam');
+        assert.equal(exam.some(exercise => exercise.publication), false);
+        assert.equal(exam.length, exercises.filter(exercise => exercise.level === level && (exercise.section === 'writing' || exercise.verification_status === 'verified' && exercise.exercise_eligible)).length);
+    }
+    for (const exercise of published) {
+        const attempts = [], profiles = [], notebook = [];
+        const { window, elements } = loadMode({ exercises: [exercise], attempts, profiles, notebook });
+        window.trkiController.init();
+        elements.get('trkiSection').value = exercise.section;
+        elements.get('trkiStudyStart').onclick();
+        elements.get('trkiOptions').children[exercise.answer_key.option_index].onclick();
+        elements.get('trkiSubmit').onclick();
+        assert.equal(attempts[0].score, null);
+        for (const field of ['objective_scoreable', 'mastery_eligible', 'error_notebook_eligible', 'adaptive_eligible']) assert.equal(attempts[0][field], false);
+        assert.equal(attempts[0].content_version, exercise.content_version);
+        assert.equal(attempts[0].candidate_id, exercise.candidate_id);
+        assert.match(elements.get('trkiFeedback').textContent, /İncelenen yanıt/u);
+        assert.equal(notebook.length, 0);
+    }
+});
 
 test('records a deterministic TRKI objective attempt and sends only mapped errors to Error Notebook', () => {
     const attempts = [];
@@ -132,6 +162,26 @@ test('records writing as practice-only and does not create scoring or Error Note
     assert.equal(attempts[0].adaptive_eligible, false);
     assert.equal(notebook.length, 0);
     assert.equal(profiles.length, 1);
+});
+
+test('scores an accepted alternative and shows only a catalogued official source link', () => {
+    const attempts = [];
+    const profiles = [];
+    const notebook = [];
+    const exercise = createObjective({ answer_key: { option_index: 0, accepted_option_indices: [0, 1] }, source_basis: [{ source_id: 'src:official:b1' }] });
+    const { window, elements } = loadMode({ exercises: [exercise], attempts, profiles, notebook });
+    window.trkiRepository.getSourceCatalog = () => [{
+        source_id: 'src:official:b1', official_trki_provenance: true,
+        url: 'https://www.pushkin.institute/certificates/trki/', title: 'ТРКИ'
+    }];
+    window.trkiController.init();
+    elements.get('trkiStudyStart').onclick();
+    elements.get('trkiOptions').children[1].onclick();
+    elements.get('trkiSubmit').onclick();
+
+    assert.equal(attempts[0].result, 'correct');
+    assert.equal(attempts[0].score, 1);
+    assert.equal(elements.get('trkiSourceLink').href, 'https://www.pushkin.institute/certificates/trki/');
 });
 
 test('disables pause for exam sessions', () => {

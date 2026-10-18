@@ -2,8 +2,8 @@
  * Service Worker - Offline Desteği
  */
 
-const CACHE_NAME = 'rutr-v76';
-// Phase 7 runtime revision: phase7-trki-listening-4
+const CACHE_NAME = 'rutr-v93';
+// Refreshes the mobile home layout while retaining sentence mode assets.
 const ASSETS = [
     './',
     './index.html',
@@ -21,6 +21,14 @@ const ASSETS = [
     './js/trash.js',
     './js/word-categories.js',
     './js/prefixes-mode.js',
+    './js/sentence-core.js',
+    './js/sentence-attempt-store.js',
+    './js/sentence-repository.js',
+    './js/sentence-mode.js',
+    './js/conjunction-repository.js',
+    './js/conjunction-attempt-store.js',
+    './js/conjunction-core.js',
+    './js/conjunction-mode.js',
     './js/study-selector.js',
     './js/favorites.js',
     './js/goals.js',
@@ -87,14 +95,18 @@ const ASSETS = [
     './data/vocabulary/enrichment-corpus-quality.v1b3.json',
     './data/vocabulary/legacy-identity-map.v1.json',
     './data/vocabulary/typed-recall-accepted-answers.v1.json',
+    './data/vocabulary/production-verb-forms.v1.json',
     './data/grammar/error-taxonomy.v1.json',
     './data/grammar/grammar-lab.v1.json',
     './data/grammar/contrast-training.v1.json',
     './data/speaking/read-aloud-exercises.v1.json',
+    './data/study/pilot-sources.v1.json',
     './data/speaking/free-speech-topics.v1.json',
     './data/trki/source-catalog.v1.json',
     './data/trki/exercises.v1.json',
     './data/trki/listening-packages.v1.json',
+    './data/sentences/sentence-exercises.v1.json',
+    './data/conjunctions/conjunctions.v1.json',
     './manifest.json',
     './icon-192.png',
     './icon-512.png'
@@ -111,12 +123,18 @@ const NETWORK_FIRST_PATHS = new Set([
     '/data/vocabulary/enrichment-corpus-quality.v1b3.json',
     '/data/vocabulary/legacy-identity-map.v1.json',
     '/data/vocabulary/typed-recall-accepted-answers.v1.json',
+    '/data/vocabulary/production-verb-forms.v1.json',
     '/data/grammar/error-taxonomy.v1.json',
     '/data/grammar/grammar-lab.v1.json',
     '/data/grammar/contrast-training.v1.json',
     '/data/speaking/read-aloud-exercises.v1.json',
+    '/data/study/pilot-sources.v1.json',
     '/data/speaking/free-speech-topics.v1.json',
+    '/data/trki/source-catalog.v1.json',
+    '/data/trki/exercises.v1.json',
     '/data/trki/listening-packages.v1.json',
+    '/data/sentences/sentence-exercises.v1.json',
+    '/data/conjunctions/conjunctions.v1.json',
     '/manifest.json'
 ]);
 

@@ -1,0 +1,1281 @@
+{
+  "schema_version": 1,
+  "artifact_type": "study-authored-sources",
+  "artifact_version": "pilot-study-sources-v1",
+  "source_id": "src:pilot-study-2026-10-14",
+  "document_id": "doc:pilot-study-2026-10-14",
+  "content_origin": "original_authored",
+  "official_exam_question": false,
+  "source_text_reproduced": false,
+  "publication": {
+    "manifest_id": "publication:pilot-study-2026-10-14-v1",
+    "scope": "personal-study-only",
+    "owner_decision": {
+      "decision": "approved_for_personal_study",
+      "decided_on": "2026-10-14",
+      "authority": "explicit_content_owner_instruction_in_this_task",
+      "independent_human_review": false
+    }
+  },
+  "sentences": [
+    {
+      "source_sentence_id": "pilot-sentence-source:01",
+      "candidate_id": "pilot-sentence:01",
+      "pilot_id": "pilot-01",
+      "expected_text": "Временное решение поможет нам работать до повторного открытия здания.",
+      "meaning_tr": "Geçici çözüm, binanın yeniden açılmasına kadar çalışmamıza yardımcı olacak.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:04e40af3c6d1a68f317b",
+          "sense_id": "sense:1aceba2a35bd84e5165e",
+          "target_surface": "временное"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-01",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Временный",
+          "url": "https://gramota.ru/meta/vremennyy",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Entry defines temporary-duration sense and lists inflection."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:03",
+      "candidate_id": "pilot-sentence:03",
+      "pilot_id": "pilot-03",
+      "expected_text": "Дениз сейчас учится водить машину.",
+      "meaning_tr": "Deniz şu sıralar araba kullanmayı öğreniyor.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:1c33c7a37e1bffd771f4",
+          "sense_id": "sense:5f0c09c9aca0c9e9fda1",
+          "target_surface": "учится"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-03",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Учиться",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Entry supports the skill-acquisition meaning; do not merge this sense with institutional attendance."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:04",
+      "candidate_id": "pilot-sentence:04",
+      "pilot_id": "pilot-04",
+      "expected_text": "Илья летом научился печь хлеб.",
+      "meaning_tr": "İlya yazın ekmek pişirmeyi öğrendi.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:5051c1e35edc166676c4",
+          "sense_id": "sense:7418b5b8cd05117193dd",
+          "target_surface": "научился"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-04",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Научиться",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited dictionary gives perfective and skill-acquisition meaning."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:05",
+      "candidate_id": "pilot-sentence:05",
+      "pilot_id": "pilot-05",
+      "expected_text": "По выходным Тимур зарабатывает частными уроками.",
+      "meaning_tr": "Timur hafta sonları özel ders vererek para kazanıyor.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:17c7e1c9a7d177c55779",
+          "sense_id": "sense:3588257e6a859cbb2d34",
+          "target_surface": "зарабатывает"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-05",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Зарабатывать",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B7%D0%B0%D1%80%D0%B0%D0%B1%D0%B0%D1%82%D1%8B%D0%B2%D0%B0%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Большой толковый словарь русского языка, зарабатывать, meaning 2: earning pay from work; instrumental lesson-based earnings is explicitly illustrated."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:06",
+      "candidate_id": "pilot-sentence:06",
+      "pilot_id": "pilot-06",
+      "expected_text": "На летней стажировке Артём заработал первую зарплату.",
+      "meaning_tr": "Artem yaz stajında ilk maaşını kazandı.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:a48da6910369d5aa5e83",
+          "sense_id": "sense:834ab6f4d06d4afb963a",
+          "target_surface": "заработал"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-06",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Заработать",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B7%D0%B0%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Gramota marks заработать perfective and describes receiving money for work; the new sentence places the earning during the internship."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:07",
+      "candidate_id": "pilot-sentence:07",
+      "pilot_id": "pilot-07",
+      "expected_text": "По средам Лена ездит в архив на трамвае.",
+      "meaning_tr": "Lena çarşamba günleri arşive tramvayla gider.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:ea0d3f259798337e7c7b",
+          "sense_id": "sense:0a9ebf35c1d446c549fc",
+          "target_surface": "ездит"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-07",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Ездить",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B5%D0%B7%D0%B4%D0%B8%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited dictionary labels repeated or non-single movement and travel."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:08",
+      "candidate_id": "pilot-sentence:08",
+      "pilot_id": "pilot-08",
+      "expected_text": "Ранним утром рыбаки вернулись в порт.",
+      "meaning_tr": "Sabah erkenden balıkçılar limana döndü.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:c13649ebc357d7e8764b",
+          "sense_id": "sense:4cf1251482d007386a63",
+          "target_surface": "утром"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-08",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Утро",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%82%D1%80%D0%BE",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited dictionary labels утро as a neuter noun and gives the morning-time meaning."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:09",
+      "candidate_id": "pilot-sentence:09",
+      "pilot_id": "pilot-09",
+      "expected_text": "Днём мастерская закрыта, а заказ я заберу вечером.",
+      "meaning_tr": "Atölye gündüz kapalıdır, siparişimi akşam alacağım.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:fba2e3431597f02051a8",
+          "sense_id": "sense:f90dab71b8816643c11b",
+          "target_surface": "Днём"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-09",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: днём",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%BD%D1%91%D0%BC",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry labels днём as an adverb and describes daytime use."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:10",
+      "candidate_id": "pilot-sentence:10",
+      "pilot_id": "pilot-10",
+      "expected_text": "После тренировки Вера вечером готовит дома ужин.",
+      "meaning_tr": "Antrenmandan sonra Vera akşam evde yemek yapar.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:18aa713bc7fbd04d1c13",
+          "sense_id": "sense:f4e85487aa5cffe04911",
+          "target_surface": "вечером"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-10",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: вечером",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%BE%D0%BC",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited Gramota entry for вечер lists вечером as adverbial use."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:11",
+      "candidate_id": "pilot-sentence:11",
+      "pilot_id": "pilot-11",
+      "expected_text": "Несмотря на поздний час, несколько гостей всё ещё оставались в кафе.",
+      "meaning_tr": "Geç saate rağmen birkaç konuk kafede kalmaya devam etti.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:94ad6bca5694d8c17f39",
+          "sense_id": "sense:bdfc8599940634ac118d",
+          "target_surface": "оставались"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-11",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Оставаться",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry marks imperfective and gives remain-in-place usage."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:12",
+      "candidate_id": "pilot-sentence:12",
+      "pilot_id": "pilot-12",
+      "expected_text": "После встречи Денис решил остаться в офисе, чтобы закончить отчёт.",
+      "meaning_tr": "Toplantıdan sonra Denis raporu bitirmek için ofiste kalmaya karar verdi.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:ff42b8338bde59a252ed",
+          "sense_id": "sense:ff7f5cb08958c3b218c4",
+          "target_surface": "остаться"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-12",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Остаться",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry marks perfective and gives stay/remain meaning."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:13",
+      "candidate_id": "pilot-sentence:13",
+      "pilot_id": "pilot-13",
+      "expected_text": "Перед встречей Дина написала организатору короткое сообщение.",
+      "meaning_tr": "Dina görüşmeden önce organizatöre kısa bir mesaj yazdı.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:4a3aee5465364fd600ab",
+          "sense_id": "sense:9ad3d46556986d623c6e",
+          "target_surface": "написала"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-13",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Написать",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry marks perfective transitive and exposes its paradigm."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:14",
+      "candidate_id": "pilot-sentence:14",
+      "pilot_id": "pilot-14",
+      "expected_text": "Когда на дорогах спокойно, Лена успевает на автобус в семь.",
+      "meaning_tr": "Trafik sakinken Lena saat yedideki otobüse yetişiyor.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:95fbe46cefda4cf31034",
+          "sense_id": "sense:81d063baa1f75f92e30c",
+          "target_surface": "успевает"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-14",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Успевать",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%81%D0%BF%D0%B5%D0%B2%D0%B0%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry distinguishes arrive in time for/on an event and provides usage patterns."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:15",
+      "candidate_id": "pilot-sentence:15",
+      "pilot_id": "pilot-15",
+      "expected_text": "На остановке мы дождались автобуса номер двенадцать.",
+      "meaning_tr": "Durakta on iki numaralı otobüs gelene kadar bekledik.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:4240e4c87d47c3899f27",
+          "sense_id": "sense:7c847eebe396fd8fb8d3",
+          "target_surface": "дождались"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-15",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Дождаться",
+          "url": "https://gramota.ru/poisk?mode=all&query=%D0%B4%D0%BE%D0%B6%D0%B4%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The sentence means wait until bus 12 arrives; Turkish no longer claims they caught it. The linked Gramota usage reference explicitly includes дождаться автобуса.",
+          "access_note": "Dictionary and reference-answer contents were read on Gramota result pages. Direct Q&A URL https://gramota.ru/spravka/vopros/260462 returned 403 in this tool; the link alone is not treated as evidence.",
+          "evidence_locator": "Большой универсальный словарь: дождаться 1.0; Gramota reference answer №260462"
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:16",
+      "candidate_id": "pilot-sentence:16",
+      "pilot_id": "pilot-16",
+      "expected_text": "Извините, не подскажете, где находится ближайшая остановка?",
+      "meaning_tr": "Affedersiniz, en yakın durağın nerede olduğunu söyler misiniz?",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:2621b4db7654a1ae9479",
+          "sense_id": "sense:80a51b34ff25193794d8",
+          "target_surface": "Извините"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-16",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Извините",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B8%D0%B7%D0%B2%D0%B8%D0%BD%D0%B8%D1%82%D0%B5",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Gramota shows both the plural/formal imperative and softening a question as an etiquette formula."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:17",
+      "candidate_id": "pilot-sentence:17",
+      "pilot_id": "pilot-17",
+      "expected_text": "На собеседовании Илья волнуется, но отвечает спокойно.",
+      "meaning_tr": "İş görüşmesinde İlya endişeleniyor ama sakin cevap veriyor.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:c66df4fcc2eb3d3b92c9",
+          "sense_id": "sense:546fb437f9e5da3ad4ce",
+          "target_surface": "волнуется"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-17",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Волноваться",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D0%BE%D0%BB%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry shows перед exam/event and из-за reason patterns."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:18",
+      "candidate_id": "pilot-sentence:18",
+      "pilot_id": "pilot-18",
+      "expected_text": "Соседи радуются тому, что во дворе посадили новые деревья.",
+      "meaning_tr": "Komşular avluya yeni ağaçlar dikilmesine seviniyor.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:cd347581c3bbe2db308d",
+          "sense_id": "sense:2487bdffa69d53acb292",
+          "target_surface": "радуются"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-18",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Радоваться",
+          "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F&simple=0",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The linked Gramota dictionary entry gives dative complements including успеху and also permits a что-clause."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:19",
+      "candidate_id": "pilot-sentence:19",
+      "pilot_id": "pilot-19",
+      "expected_text": "Мой друг Игорь помог мне починить велосипед перед поездкой.",
+      "meaning_tr": "Arkadaşım İgor yolculuktan önce bisikleti tamir etmeme yardım etti.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:8bd649a5ac2532e8e446",
+          "sense_id": "sense:23a5f36c4b2bd02e61f9",
+          "target_surface": "друг"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-19",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Друг",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D1%80%D1%83%D0%B3",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited dictionary entry distinguishes friend meaning and gives inflection."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:20",
+      "candidate_id": "pilot-sentence:20",
+      "pilot_id": "pilot-20",
+      "expected_text": "В этот день музей работает до девяти вечера.",
+      "meaning_tr": "O gün müze akşam dokuza kadar açık.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:c5e62148536be2377474",
+          "sense_id": "sense:5fb938ecbdb896e9423a",
+          "target_surface": "день"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-20",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: День",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%B5%D0%BD%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry lists день inflection and temporal constructions."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:21",
+      "candidate_id": "pilot-sentence:21",
+      "pilot_id": "pilot-21",
+      "expected_text": "После обеда начался дождь, и матч перенесли в спортивный зал.",
+      "meaning_tr": "Öğle yemeğinden sonra yağmur başladı ve maç spor salonuna alındı.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:96b37d402a0d633dee86",
+          "sense_id": "sense:44e9cb3a7c8adaf21e29",
+          "target_surface": "дождь"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-21",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Дождь",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%BE%D0%B6%D0%B4%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited dictionary identifies rain meaning and inflection."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:22",
+      "candidate_id": "pilot-sentence:22",
+      "pilot_id": "pilot-22",
+      "expected_text": "В объявлении сказано, что мастерской нужен электрик с опытом.",
+      "meaning_tr": "İlanda atölyenin deneyimli bir elektrikçiye ihtiyacı olduğu yazıyor.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:232bd0a9d19520d23451",
+          "sense_id": "sense:3b3030ddfc6f1ce777d3",
+          "target_surface": "объявлении"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-22",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Объявление",
+          "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&simple=0",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The linked Gramota entry defines an announcement as information made public; о вакансии supplies the specific topic in this original context."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:23",
+      "candidate_id": "pilot-sentence:23",
+      "pilot_id": "pilot-23",
+      "expected_text": "Собеседование в книжном магазине назначено на четверг.",
+      "meaning_tr": "Kitapçıdaki iş görüşmesi perşembe gününe planlandı.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:1aca27470fb9ecb98af8",
+          "sense_id": "sense:4d254b044997b1216559",
+          "target_surface": "Собеседование"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-23",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Собеседование",
+          "url": "https://gramota.ru/poisk?mode=all&query=%D1%81%D0%BE%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited Gramota search supports interview/discussion sense; job-interview restriction is established by local context."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:24",
+      "candidate_id": "pilot-sentence:24",
+      "pilot_id": "pilot-24",
+      "expected_text": "В машине аптечка лежит рядом с запасным колесом.",
+      "meaning_tr": "Arabada ilk yardım çantası yedek lastiğin yanında duruyor.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:8a413397bf5cf9117801",
+          "sense_id": "sense:dec0c4595159d4221cb6",
+          "target_surface": "аптечка"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-24",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Аптечка",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B0%D0%BF%D1%82%D0%B5%D1%87%D0%BA%D0%B0",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The linked Gramota entry gives аптечка as a feminine noun and defines the first-aid/medicine kit sense."
+        }
+      ]
+    },
+    {
+      "source_sentence_id": "pilot-sentence-source:25",
+      "candidate_id": "pilot-sentence:25",
+      "pilot_id": "pilot-25",
+      "expected_text": "Первого числа каждого месяца Павел оплачивает счёт за интернет через приложение.",
+      "meaning_tr": "Pavel her ayın birinde internet faturasını uygulamadan ödüyor.",
+      "targets": [
+        {
+          "lexical_unit_id": "lu:e8163642063eb813c5b9",
+          "sense_id": "sense:35fcdf0b39262e702e31",
+          "target_surface": "оплачивает"
+        }
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-25",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Оплачивать",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Большой универсальный словарь, оплатить, meaning 1.1: payment of an invoice; present imperfective forms and habitual use are shown."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "passage_id": "pilot-trki-reading-01",
+      "text": "В этот день в районном центре открыли временный пункт выдачи книг. Он будет работать до конца ремонта в библиотеке. Утром посетителей было мало, но после обеда пришли родители с детьми. Сотрудники попросили возвращать книги в тот же пункт.",
+      "meaning_tr": "O gün ilçe merkezinde geçici bir kitap teslim noktası açıldı. Kütüphanedeki tadilat bitene kadar çalışacak. Sabah az ziyaretçi vardı; öğleden sonra çocuklu aileler geldi. Çalışanlar kitapların aynı noktaya iade edilmesini istedi.",
+      "lexical_references": [
+        {
+          "lexical_unit_id": "lu:04e40af3c6d1a68f317b",
+          "sense_id": "sense:1aceba2a35bd84e5165e",
+          "pilot_id": "pilot-01",
+          "role": "target",
+          "target_meaning_tr": "Geçici",
+          "source_id": "src:gramota:pilot-01",
+          "source_url": "https://gramota.ru/meta/vremennyy"
+        },
+        {
+          "lexical_unit_id": "lu:c5e62148536be2377474",
+          "sense_id": "sense:5fb938ecbdb896e9423a",
+          "pilot_id": "pilot-20",
+          "role": "target",
+          "target_meaning_tr": "gün",
+          "source_id": "src:gramota:pilot-20",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%B5%D0%BD%D1%8C"
+        }
+      ]
+    },
+    {
+      "passage_id": "pilot-trki-reading-02",
+      "text": "В городском чате появилось объявление о вакансии помощника в книжном магазине. Дина отправила резюме и получила приглашение на собеседование. На встрече работодатель спросил её об опыте работы и графике. После разговора он попросил прислать рекомендации.",
+      "meaning_tr": "Şehir sohbet grubunda kitapçı için yardımcı aranmasına dair bir ilan çıktı. Dina özgeçmişini gönderdi ve iş görüşmesine davet aldı. Görüşmede işveren ona iş deneyimini ve çalışma saatlerini sordu. Sonra referanslarını göndermesini istedi.",
+      "lexical_references": [
+        {
+          "lexical_unit_id": "lu:232bd0a9d19520d23451",
+          "sense_id": "sense:3b3030ddfc6f1ce777d3",
+          "pilot_id": "pilot-22",
+          "role": "target",
+          "target_meaning_tr": "İş ilanı",
+          "source_id": "src:gramota:pilot-22",
+          "source_url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&simple=0"
+        },
+        {
+          "lexical_unit_id": "lu:1aca27470fb9ecb98af8",
+          "sense_id": "sense:4d254b044997b1216559",
+          "pilot_id": "pilot-23",
+          "role": "target",
+          "target_meaning_tr": "mülakat",
+          "source_id": "src:gramota:pilot-23",
+          "source_url": "https://gramota.ru/poisk?mode=all&query=%D1%81%D0%BE%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5"
+        }
+      ]
+    },
+    {
+      "passage_id": "pilot-trki-reading-03",
+      "text": "В субботу утром школьная команда поехала на автобусе в соседний район. Когда начался сильный дождь, организаторы перенесли игру в спортивный зал. Игроки ждали объявления о новом времени, а тренер попросил родителей не уезжать до сообщения в чате.",
+      "meaning_tr": "Cumartesi sabahı okul takımı otobüsle komşu ilçeye gitti. Şiddetli yağmur başlayınca düzenleyiciler oyunu spor salonuna taşıdı. Oyuncular yeni saat duyurusunu bekledi; antrenör velilerden sohbet grubundaki mesaj gelene kadar ayrılmamalarını istedi.",
+      "lexical_references": [
+        {
+          "lexical_unit_id": "lu:96b37d402a0d633dee86",
+          "sense_id": "sense:44e9cb3a7c8adaf21e29",
+          "pilot_id": "pilot-21",
+          "role": "target",
+          "target_meaning_tr": "Yağmur",
+          "source_id": "src:gramota:pilot-21",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%BE%D0%B6%D0%B4%D1%8C"
+        }
+      ]
+    },
+    {
+      "passage_id": "pilot-trki-reading-04",
+      "text": "Перед собеседованием Илья волновался и несколько раз проверил документы. Его друг Тимур позвонил ему утром и напомнил взять копию диплома. После встречи Илья написал другу, что разговор прошёл спокойно и теперь ему нужно дождаться ответа.",
+      "meaning_tr": "İş görüşmesinden önce İlya endişelendi ve belgelerini birkaç kez kontrol etti. Arkadaşı Timur sabah onu arayıp diploma kopyasını almasını hatırlattı. Görüşmeden sonra İlya, konuşmanın sakin geçtiğini ve şimdi yanıtı beklemesi gerektiğini arkadaşına yazdı.",
+      "lexical_references": [
+        {
+          "lexical_unit_id": "lu:c66df4fcc2eb3d3b92c9",
+          "sense_id": "sense:546fb437f9e5da3ad4ce",
+          "pilot_id": "pilot-17",
+          "role": "target",
+          "target_meaning_tr": "endişelenmek",
+          "source_id": "src:gramota:pilot-17",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D0%BE%D0%BB%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F"
+        },
+        {
+          "lexical_unit_id": "lu:8bd649a5ac2532e8e446",
+          "sense_id": "sense:23a5f36c4b2bd02e61f9",
+          "pilot_id": "pilot-19",
+          "role": "target",
+          "target_meaning_tr": "arkadaş",
+          "source_id": "src:gramota:pilot-19",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D1%80%D1%83%D0%B3"
+        },
+        {
+          "lexical_unit_id": "lu:4a3aee5465364fd600ab",
+          "sense_id": "sense:9ad3d46556986d623c6e",
+          "pilot_id": "pilot-13",
+          "role": "context",
+          "target_meaning_tr": "yazmak",
+          "source_id": "src:gramota:pilot-13",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C"
+        },
+        {
+          "lexical_unit_id": "lu:4240e4c87d47c3899f27",
+          "sense_id": "sense:7c847eebe396fd8fb8d3",
+          "pilot_id": "pilot-15",
+          "role": "context",
+          "target_meaning_tr": "Olana kadar beklemek",
+          "source_id": "src:gramota:pilot-15",
+          "source_url": "https://gramota.ru/poisk?mode=all&query=%D0%B4%D0%BE%D0%B6%D0%B4%D0%B0%D1%82%D1%8C%D1%81%D1%8F"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "source_question_id": "pilot-trki-reading-01-q1",
+      "prompt": "До какого события будет работать временный пункт выдачи книг?",
+      "options": [
+        {
+          "option_id": "pilot-trki-reading-01-q1:o1",
+          "text": "До конца ремонта в библиотеке."
+        },
+        {
+          "option_id": "pilot-trki-reading-01-q1:o2",
+          "text": "До конца лета."
+        },
+        {
+          "option_id": "pilot-trki-reading-01-q1:o3",
+          "text": "До возвращения всех книг."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-reading-01-q1:o1"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-reading-01-q2",
+      "prompt": "Когда в пункт пришли родители с детьми?",
+      "options": [
+        {
+          "option_id": "pilot-trki-reading-01-q2:o1",
+          "text": "Утром."
+        },
+        {
+          "option_id": "pilot-trki-reading-01-q2:o2",
+          "text": "После обеда."
+        },
+        {
+          "option_id": "pilot-trki-reading-01-q2:o3",
+          "text": "До открытия."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-reading-01-q2:o2"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-reading-02-q1",
+      "prompt": "О какой вакансии было объявление?",
+      "options": [
+        {
+          "option_id": "pilot-trki-reading-02-q1:o1",
+          "text": "Помощника в книжном магазине."
+        },
+        {
+          "option_id": "pilot-trki-reading-02-q1:o2",
+          "text": "Преподавателя в колледже."
+        },
+        {
+          "option_id": "pilot-trki-reading-02-q1:o3",
+          "text": "Водителя автобуса."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-reading-02-q1:o1"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-reading-02-q2",
+      "prompt": "О чём работодатель спросил Дину?",
+      "options": [
+        {
+          "option_id": "pilot-trki-reading-02-q2:o1",
+          "text": "Об опыте работы и графике."
+        },
+        {
+          "option_id": "pilot-trki-reading-02-q2:o2",
+          "text": "О её поездке в другой город."
+        },
+        {
+          "option_id": "pilot-trki-reading-02-q2:o3",
+          "text": "О расписании занятий в колледже."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-reading-02-q2:o1"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-reading-03-q1",
+      "prompt": "Почему игру перенесли в спортивный зал?",
+      "options": [
+        {
+          "option_id": "pilot-trki-reading-03-q1:o1",
+          "text": "Начался сильный дождь."
+        },
+        {
+          "option_id": "pilot-trki-reading-03-q1:o2",
+          "text": "Автобус опоздал."
+        },
+        {
+          "option_id": "pilot-trki-reading-03-q1:o3",
+          "text": "Команда попросила отменить игру."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-reading-03-q1:o1"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-reading-03-q2",
+      "prompt": "Чего ждали игроки?",
+      "options": [
+        {
+          "option_id": "pilot-trki-reading-03-q2:o1",
+          "text": "Нового автобуса."
+        },
+        {
+          "option_id": "pilot-trki-reading-03-q2:o2",
+          "text": "Объявления о новом времени."
+        },
+        {
+          "option_id": "pilot-trki-reading-03-q2:o3",
+          "text": "Окончания тренировки."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-reading-03-q2:o2"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-reading-04-q1",
+      "prompt": "Что напомнил Илье Тимур?",
+      "options": [
+        {
+          "option_id": "pilot-trki-reading-04-q1:o1",
+          "text": "Взять копию диплома."
+        },
+        {
+          "option_id": "pilot-trki-reading-04-q1:o2",
+          "text": "Оплатить поездку."
+        },
+        {
+          "option_id": "pilot-trki-reading-04-q1:o3",
+          "text": "Остаться в офисе."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-reading-04-q1:o1"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-reading-04-q2",
+      "prompt": "Что Илья должен сделать после разговора?",
+      "options": [
+        {
+          "option_id": "pilot-trki-reading-04-q2:o1",
+          "text": "Написать резюме."
+        },
+        {
+          "option_id": "pilot-trki-reading-04-q2:o2",
+          "text": "Дождаться ответа."
+        },
+        {
+          "option_id": "pilot-trki-reading-04-q2:o3",
+          "text": "Поехать в колледж."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-reading-04-q2:o2"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-grammar-01",
+      "prompt": "Лейла учится ___ медицинском колледже.",
+      "options": [
+        {
+          "option_id": "pilot-trki-grammar-01:o1",
+          "text": "в"
+        },
+        {
+          "option_id": "pilot-trki-grammar-01:o2",
+          "text": "на"
+        },
+        {
+          "option_id": "pilot-trki-grammar-01:o3",
+          "text": "из"
+        },
+        {
+          "option_id": "pilot-trki-grammar-01:o4",
+          "text": "к"
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-grammar-01:o1"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-grammar-02",
+      "prompt": "Мы долго ждали и наконец дождались ___.",
+      "options": [
+        {
+          "option_id": "pilot-trki-grammar-02:o1",
+          "text": "автобуса"
+        },
+        {
+          "option_id": "pilot-trki-grammar-02:o2",
+          "text": "автобус"
+        },
+        {
+          "option_id": "pilot-trki-grammar-02:o3",
+          "text": "автобусу"
+        },
+        {
+          "option_id": "pilot-trki-grammar-02:o4",
+          "text": "автобусом"
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-grammar-02:o1"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-grammar-03",
+      "prompt": "Родители радуются ___ дочери.",
+      "options": [
+        {
+          "option_id": "pilot-trki-grammar-03:o1",
+          "text": "успеху"
+        },
+        {
+          "option_id": "pilot-trki-grammar-03:o2",
+          "text": "успех"
+        },
+        {
+          "option_id": "pilot-trki-grammar-03:o3",
+          "text": "успехом"
+        },
+        {
+          "option_id": "pilot-trki-grammar-03:o4",
+          "text": "успеха"
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-grammar-03:o1"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-grammar-04",
+      "prompt": "Обычно Сергей каждый месяц ___ счёт за интернет через приложение.",
+      "options": [
+        {
+          "option_id": "pilot-trki-grammar-04:o1",
+          "text": "оплачивает"
+        },
+        {
+          "option_id": "pilot-trki-grammar-04:o2",
+          "text": "оплатил"
+        },
+        {
+          "option_id": "pilot-trki-grammar-04:o3",
+          "text": "оплачивать"
+        },
+        {
+          "option_id": "pilot-trki-grammar-04:o4",
+          "text": "оплате"
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-grammar-04:o1"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-lexicon-01",
+      "prompt": "Пункт выдачи будет работать только до конца ремонта, а затем закроется. Какой это пункт?",
+      "options": [
+        {
+          "option_id": "pilot-trki-lexicon-01:o1",
+          "text": "временный"
+        },
+        {
+          "option_id": "pilot-trki-lexicon-01:o2",
+          "text": "постоянный"
+        },
+        {
+          "option_id": "pilot-trki-lexicon-01:o3",
+          "text": "бессрочный"
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-lexicon-01:o1"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-lexicon-02",
+      "prompt": "Как называется размещённое для всеобщего ознакомления сообщение о наборе сотрудника?",
+      "options": [
+        {
+          "option_id": "pilot-trki-lexicon-02:o1",
+          "text": "Объявление."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-02:o2",
+          "text": "Расписание."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-02:o3",
+          "text": "Заявление."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-lexicon-02:o1"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-lexicon-03",
+      "prompt": "В коробке лежат бинт, пластыри и антисептик на случай небольшой травмы. Что это?",
+      "options": [
+        {
+          "option_id": "pilot-trki-lexicon-03:o1",
+          "text": "Аптечка."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-03:o2",
+          "text": "Паспорт."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-03:o3",
+          "text": "Кошелёк."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-lexicon-03:o1"
+      ]
+    },
+    {
+      "source_question_id": "pilot-trki-lexicon-04",
+      "prompt": "Как называется специальная беседа работодателя с кандидатом для оценки его соответствия должности?",
+      "options": [
+        {
+          "option_id": "pilot-trki-lexicon-04:o1",
+          "text": "Собеседование."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-04:o2",
+          "text": "Совещание."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-04:o3",
+          "text": "Лекция."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-lexicon-04:o1"
+      ]
+    }
+  ]
+}

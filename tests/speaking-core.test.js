@@ -135,3 +135,38 @@ test('transitions through speaking lifecycle states', () => {
     assert.equal(core.transition('result', 'RESET'), 'idle');
     assert.throws(() => core.transition('idle', 'FINAL_RESULT'), /invalid speaking transition/);
 });
+
+test('evaluates read aloud success based on 80% accuracy threshold', () => {
+    const core = loadCore();
+
+    // 5 words, 4 matched = 80% -> successful
+    const successResult = core.alignTranscript('раз два три четыре пять', 'раз два три четыре шесть', {
+        transcriptState: 'final_result'
+    });
+    assert.equal(successResult.matched_count, 4);
+    assert.equal(successResult.match_ratio, 0.8);
+    assert.equal(successResult.is_successful, true);
+
+    // 5 words, 3 matched = 60% -> not successful
+    const failResult = core.alignTranscript('раз два три четыре пять', 'раз два три семь восемь', {
+        transcriptState: 'final_result'
+    });
+    assert.equal(failResult.matched_count, 3);
+    assert.equal(failResult.match_ratio, 0.6);
+    assert.equal(failResult.is_successful, false);
+});
+
+test('extra tokens in transcript do not penalize match_ratio denominator', () => {
+    const core = loadCore();
+
+    // 5 expected words, all matched + 3 extra inserted words in transcript
+    const extraTokensResult = core.alignTranscript(
+        'раз два три четыре пять',
+        'раз два три четыре пять шесть семь восемь',
+        { transcriptState: 'final_result' }
+    );
+    assert.equal(extraTokensResult.matched_count, 5);
+    assert.equal(extraTokensResult.match_ratio, 1.0);
+    assert.equal(extraTokensResult.is_successful, true);
+    assert.equal(extraTokensResult.extra_tokens.length, 3);
+});

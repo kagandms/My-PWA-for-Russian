@@ -1,0 +1,1337 @@
+{
+  "schema_version": 1,
+  "artifact_type": "content-coverage-pilot-lexical-review",
+  "artifact_version": "pilot-lexical-review-v1",
+  "editorial_review_pass": 2,
+  "review_notice": "AI-assisted editorial review only; not independent expert or human approval. Source-specific claims are limited to linked dictionary evidence; unresolved claims remain pending.",
+  "source_artifacts": [
+    {
+      "path": "data/content-coverage/pilot-selection.v1.json",
+      "sha256": "c44067f13745e3a08459b44bf547e606816736d2a1924580e88070dce8217c37"
+    },
+    {
+      "path": "data/vocabulary/lexical-units.v1.json",
+      "sha256": "6e5ea3130286e641eefc0464a20a197aab011255f752c82b1d228ddc92cf9a08"
+    }
+  ],
+  "candidate_count": 25,
+  "entries": [
+    {
+      "pilot_id": "pilot-01",
+      "lexical_unit_id": "lu:04e40af3c6d1a68f317b",
+      "sense_id": "sense:1aceba2a35bd84e5165e",
+      "russian_surface": "Временный",
+      "target_meaning_tr": "Geçici",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "adjective",
+        "structure_and_government": "full adjective; agrees in gender/number/case with noun",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "Entry defines temporary-duration sense and lists inflection.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-01",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Временный",
+          "url": "https://gramota.ru/meta/vremennyy",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Entry defines temporary-duration sense and lists inflection."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-01",
+      "gramota_url": "https://gramota.ru/meta/vremennyy",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-02",
+      "lexical_unit_id": "lu:1c33c7a37e1bffd771f4",
+      "sense_id": "sense:f7afeaa5598fcd79fe79",
+      "russian_surface": "Учиться",
+      "target_meaning_tr": "Öğrenmek; okumak/eğitim görmek",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "imperfective, reflexive, intransitive; educational institution commonly with в + prepositional",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "Entry distinguishes acquiring skills from attending/studying at an institution.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-02",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Учиться",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Entry distinguishes acquiring skills from attending/studying at an institution."
+        },
+        {
+          "source_id": "src:gramota:context-kolledzh",
+          "institution": "Gramota.ru",
+          "title": "колледж — Большой толковый словарь / метасловарь",
+          "url": "https://gramota.ru/meta/kolledzh",
+          "source_type": "dictionary_entry",
+          "source_role": "context-language review only; no lexical identity assignment",
+          "usage_role": "explains country-dependent institution meaning; does not validate the Turkish institutional translation",
+          "observed_claim": "The entry distinguishes educational institutions in Russia from English-speaking-country usage; the original sentence does not state a country.",
+          "license_status": "reference-only; no open redistribution license identified",
+          "redistribution": "link and paraphrased claim metadata only",
+          "accessed_on": "2026-10-14"
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-02",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-03",
+      "lexical_unit_id": "lu:1c33c7a37e1bffd771f4",
+      "sense_id": "sense:5f0c09c9aca0c9e9fda1",
+      "russian_surface": "Учиться",
+      "target_meaning_tr": "Bir şeyi yapmayı öğrenmek",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "imperfective, reflexive, intransitive; учиться + infinitive or dative skill",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "Entry supports the skill-acquisition meaning; do not merge this sense with institutional attendance.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-03",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Учиться",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Entry supports the skill-acquisition meaning; do not merge this sense with institutional attendance."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-03",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-04",
+      "lexical_unit_id": "lu:5051c1e35edc166676c4",
+      "sense_id": "sense:7418b5b8cd05117193dd",
+      "russian_surface": "Научиться",
+      "target_meaning_tr": "Bir şeyi yapmayı öğrenmek",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "perfective, reflexive, intransitive; научиться + infinitive / dative skill",
+        "aspect_or_relation_note": "aspect pair candidate with учиться only for the skill sense; keep distinct lexical identities",
+        "evidence_summary": "Cited dictionary gives perfective and skill-acquisition meaning.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-04",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Научиться",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited dictionary gives perfective and skill-acquisition meaning."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-04",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-05",
+      "lexical_unit_id": "lu:17c7e1c9a7d177c55779",
+      "sense_id": "sense:3588257e6a859cbb2d34",
+      "russian_surface": "Зарабатывать",
+      "target_meaning_tr": "Para kazanmak",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "imperfective; зарабатывать чем, here instrumental частными уроками; recurring earnings",
+        "aspect_or_relation_note": "aspect relation to заработать does not merge lexical identities",
+        "evidence_summary": "Большой толковый словарь русского языка, зарабатывать, meaning 2: earning pay from work; instrumental lesson-based earnings is explicitly illustrated.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-05",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Зарабатывать",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B7%D0%B0%D1%80%D0%B0%D0%B1%D0%B0%D1%82%D1%8B%D0%B2%D0%B0%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Большой толковый словарь русского языка, зарабатывать, meaning 2: earning pay from work; instrumental lesson-based earnings is explicitly illustrated."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-05",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B7%D0%B0%D1%80%D0%B0%D0%B1%D0%B0%D1%82%D1%8B%D0%B2%D0%B0%D1%82%D1%8C",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-06",
+      "lexical_unit_id": "lu:a48da6910369d5aa5e83",
+      "sense_id": "sense:834ab6f4d06d4afb963a",
+      "russian_surface": "Заработать",
+      "target_meaning_tr": "Para kazanmak",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "perfective; acquire/earn a stated result or amount",
+        "aspect_or_relation_note": "aspect relation to зарабатывать is dictionary-backed; identities and meanings remain distinct",
+        "evidence_summary": "Gramota marks заработать perfective and describes receiving money for work; the new sentence places the earning during the internship.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-06",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Заработать",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B7%D0%B0%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Gramota marks заработать perfective and describes receiving money for work; the new sentence places the earning during the internship."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-06",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B7%D0%B0%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%82%D1%8C",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-07",
+      "lexical_unit_id": "lu:ea0d3f259798337e7c7b",
+      "sense_id": "sense:0a9ebf35c1d446c549fc",
+      "russian_surface": "Ездить",
+      "target_meaning_tr": "Araçla gidip gelmek; seyahat etmek",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "imperfective, intransitive; repeated trips / habitual motion",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "Cited dictionary labels repeated or non-single movement and travel.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-07",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Ездить",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B5%D0%B7%D0%B4%D0%B8%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited dictionary labels repeated or non-single movement and travel."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-07",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B5%D0%B7%D0%B4%D0%B8%D1%82%D1%8C",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-08",
+      "lexical_unit_id": "lu:c13649ebc357d7e8764b",
+      "sense_id": "sense:4cf1251482d007386a63",
+      "russian_surface": "Утро",
+      "target_meaning_tr": "Sabah",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "noun",
+        "structure_and_government": "neuter, inanimate; time-of-day noun",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "Cited dictionary labels утро as a neuter noun and gives the morning-time meaning.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-08",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Утро",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%82%D1%80%D0%BE",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited dictionary labels утро as a neuter noun and gives the morning-time meaning."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-08",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%82%D1%80%D0%BE",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-09",
+      "lexical_unit_id": "lu:fba2e3431597f02051a8",
+      "sense_id": "sense:f90dab71b8816643c11b",
+      "russian_surface": "днём",
+      "target_meaning_tr": "Gündüz",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "adverb",
+        "structure_and_government": "днём is an adverb meaning during daytime; historically related to день, but use this surface as an adverb",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "Cited entry labels днём as an adverb and describes daytime use.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-09",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: днём",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%BD%D1%91%D0%BC",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry labels днём as an adverb and describes daytime use."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-09",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%BD%D1%91%D0%BC",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-10",
+      "lexical_unit_id": "lu:18aa713bc7fbd04d1c13",
+      "sense_id": "sense:f4e85487aa5cffe04911",
+      "russian_surface": "вечером",
+      "target_meaning_tr": "Akşam",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "adverbial form",
+        "structure_and_government": "вечером functions adverbially as “in the evening”; source surface is not a nominative noun form",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "Cited Gramota entry for вечер lists вечером as adverbial use.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-10",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: вечером",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%BE%D0%BC",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited Gramota entry for вечер lists вечером as adverbial use."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-10",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%BE%D0%BC",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-11",
+      "lexical_unit_id": "lu:94ad6bca5694d8c17f39",
+      "sense_id": "sense:bdfc8599940634ac118d",
+      "russian_surface": "Оставаться",
+      "target_meaning_tr": "Kalmak",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "imperfective, reflexive, intransitive; remain/stay; location complement commonly в/на + prepositional",
+        "aspect_or_relation_note": "aspect pair candidate with остаться; no equivalence inference",
+        "evidence_summary": "Cited entry marks imperfective and gives remain-in-place usage.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-11",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Оставаться",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry marks imperfective and gives remain-in-place usage."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-11",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-12",
+      "lexical_unit_id": "lu:ff42b8338bde59a252ed",
+      "sense_id": "sense:ff7f5cb08958c3b218c4",
+      "russian_surface": "Остаться",
+      "target_meaning_tr": "Kalmak",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "perfective, reflexive, intransitive; remain/stay as bounded outcome; location complement",
+        "aspect_or_relation_note": "aspect pair candidate with оставаться; keep target identity and event view distinct",
+        "evidence_summary": "Cited entry marks perfective and gives stay/remain meaning.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-12",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Остаться",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry marks perfective and gives stay/remain meaning."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-12",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-13",
+      "lexical_unit_id": "lu:4a3aee5465364fd600ab",
+      "sense_id": "sense:9ad3d46556986d623c6e",
+      "russian_surface": "Написать",
+      "target_meaning_tr": "yazmak",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "perfective, transitive; write something/to someone",
+        "aspect_or_relation_note": "aspect pair candidate with писать; not interchangeable without context",
+        "evidence_summary": "Cited entry marks perfective transitive and exposes its paradigm.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-13",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Написать",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry marks perfective transitive and exposes its paradigm."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-13",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-14",
+      "lexical_unit_id": "lu:95fbe46cefda4cf31034",
+      "sense_id": "sense:81d063baa1f75f92e30c",
+      "russian_surface": "Успевать",
+      "target_meaning_tr": "Yetişmek",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "imperfective, intransitive; have time/manage to arrive or do; к чему / на что for arrival deadline",
+        "aspect_or_relation_note": "aspect relation to успеть is a dictionary-backed candidate only",
+        "evidence_summary": "Cited entry distinguishes arrive in time for/on an event and provides usage patterns.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-14",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Успевать",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%81%D0%BF%D0%B5%D0%B2%D0%B0%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry distinguishes arrive in time for/on an event and provides usage patterns."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-14",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%81%D0%BF%D0%B5%D0%B2%D0%B0%D1%82%D1%8C",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-15",
+      "lexical_unit_id": "lu:4240e4c87d47c3899f27",
+      "sense_id": "sense:7c847eebe396fd8fb8d3",
+      "russian_surface": "Дождаться",
+      "target_meaning_tr": "Olana kadar beklemek",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "perfective, reflexive; дождаться чего/кого; автобуса is genitive singular for the inanimate noun автобус",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "The sentence means wait until bus 12 arrives; Turkish no longer claims they caught it. The linked Gramota usage reference explicitly includes дождаться автобуса.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "evidence_locator": "Большой универсальный словарь: дождаться 1.0; Gramota reference answer №260462",
+        "access_note": "Dictionary and reference-answer contents were read on Gramota result pages. Direct Q&A URL https://gramota.ru/spravka/vopros/260462 returned 403 in this tool; the link alone is not treated as evidence.",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-15",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Дождаться",
+          "url": "https://gramota.ru/poisk?mode=all&query=%D0%B4%D0%BE%D0%B6%D0%B4%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The sentence means wait until bus 12 arrives; Turkish no longer claims they caught it. The linked Gramota usage reference explicitly includes дождаться автобуса.",
+          "access_note": "Dictionary and reference-answer contents were read on Gramota result pages. Direct Q&A URL https://gramota.ru/spravka/vopros/260462 returned 403 in this tool; the link alone is not treated as evidence.",
+          "evidence_locator": "Большой универсальный словарь: дождаться 1.0; Gramota reference answer №260462"
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-15",
+      "gramota_url": "https://gramota.ru/poisk?mode=all&query=%D0%B4%D0%BE%D0%B6%D0%B4%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-16",
+      "lexical_unit_id": "lu:2621b4db7654a1ae9479",
+      "sense_id": "sense:80a51b34ff25193794d8",
+      "russian_surface": "Извините",
+      "target_meaning_tr": "Affedersiniz",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb form",
+        "structure_and_government": "извините is a polite plural/formal imperative of извинить; pragmatic formula, not a new POS claim",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "Gramota shows both the plural/formal imperative and softening a question as an etiquette formula.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-16",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Извините",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B8%D0%B7%D0%B2%D0%B8%D0%BD%D0%B8%D1%82%D0%B5",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Gramota shows both the plural/formal imperative and softening a question as an etiquette formula."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-16",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B8%D0%B7%D0%B2%D0%B8%D0%BD%D0%B8%D1%82%D0%B5",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-17",
+      "lexical_unit_id": "lu:c66df4fcc2eb3d3b92c9",
+      "sense_id": "sense:546fb437f9e5da3ad4ce",
+      "russian_surface": "Волноваться",
+      "target_meaning_tr": "endişelenmek",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "imperfective, reflexive; волноваться о ком/чём, за кого/что, перед чем; choose complement by meaning",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "Cited entry shows перед exam/event and из-за reason patterns.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-17",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Волноваться",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D0%BE%D0%BB%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry shows перед exam/event and из-за reason patterns."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-17",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D0%BE%D0%BB%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-18",
+      "lexical_unit_id": "lu:cd347581c3bbe2db308d",
+      "sense_id": "sense:2487bdffa69d53acb292",
+      "russian_surface": "Радоваться",
+      "target_meaning_tr": "Sevinmek",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "imperfective, reflexive; радоваться чему + dative, including тому, что clause",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "The linked Gramota dictionary entry gives dative complements including успеху and also permits a что-clause.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-18",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Радоваться",
+          "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F&simple=0",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The linked Gramota dictionary entry gives dative complements including успеху and also permits a что-clause."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-18",
+      "gramota_url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F&simple=0",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-19",
+      "lexical_unit_id": "lu:8bd649a5ac2532e8e446",
+      "sense_id": "sense:23a5f36c4b2bd02e61f9",
+      "russian_surface": "Друг",
+      "target_meaning_tr": "arkadaş",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "noun",
+        "structure_and_government": "masculine, animate; plural друзья, genitive друзей",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "Cited dictionary entry distinguishes friend meaning and gives inflection.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-19",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Друг",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D1%80%D1%83%D0%B3",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited dictionary entry distinguishes friend meaning and gives inflection."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-19",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D1%80%D1%83%D0%B3",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-20",
+      "lexical_unit_id": "lu:c5e62148536be2377474",
+      "sense_id": "sense:5fb938ecbdb896e9423a",
+      "russian_surface": "День",
+      "target_meaning_tr": "gün",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "noun",
+        "structure_and_government": "masculine, inanimate; temporal accusative in в этот день",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "Cited entry lists день inflection and temporal constructions.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-20",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: День",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%B5%D0%BD%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited entry lists день inflection and temporal constructions."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-20",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%B5%D0%BD%D1%8C",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-21",
+      "lexical_unit_id": "lu:96b37d402a0d633dee86",
+      "sense_id": "sense:44e9cb3a7c8adaf21e29",
+      "russian_surface": "Дождь",
+      "target_meaning_tr": "Yağmur",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "noun",
+        "structure_and_government": "masculine, inanimate; weather event; genitive после дождя",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "Cited dictionary identifies rain meaning and inflection.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-21",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Дождь",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%BE%D0%B6%D0%B4%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited dictionary identifies rain meaning and inflection."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-21",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%BE%D0%B6%D0%B4%D1%8C",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-22",
+      "lexical_unit_id": "lu:232bd0a9d19520d23451",
+      "sense_id": "sense:3b3030ddfc6f1ce777d3",
+      "russian_surface": "Объявление",
+      "target_meaning_tr": "İş ilanı",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "noun",
+        "structure_and_government": "neuter, inanimate; a notice/announcement; the vacancy topic is stated separately with о вакансии",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "The linked Gramota entry defines an announcement as information made public; о вакансии supplies the specific topic in this original context.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-22",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Объявление",
+          "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&simple=0",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The linked Gramota entry defines an announcement as information made public; о вакансии supplies the specific topic in this original context."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-22",
+      "gramota_url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&simple=0",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-23",
+      "lexical_unit_id": "lu:1aca27470fb9ecb98af8",
+      "sense_id": "sense:4d254b044997b1216559",
+      "russian_surface": "Собеседование",
+      "target_meaning_tr": "mülakat",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "noun",
+        "structure_and_government": "neuter, inanimate; meeting/interview; собеседование с кем / о чём is context dependent",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "Cited Gramota search supports interview/discussion sense; job-interview restriction is established by local context.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-23",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Собеседование",
+          "url": "https://gramota.ru/poisk?mode=all&query=%D1%81%D0%BE%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited Gramota search supports interview/discussion sense; job-interview restriction is established by local context."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-23",
+      "gramota_url": "https://gramota.ru/poisk?mode=all&query=%D1%81%D0%BE%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-24",
+      "lexical_unit_id": "lu:8a413397bf5cf9117801",
+      "sense_id": "sense:dec0c4595159d4221cb6",
+      "russian_surface": "Аптечка",
+      "target_meaning_tr": "İlk yardım kiti",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "noun",
+        "structure_and_government": "feminine, inanimate; first-aid kit, often аптечка в машине",
+        "aspect_or_relation_note": "not applicable",
+        "evidence_summary": "The linked Gramota entry gives аптечка as a feminine noun and defines the first-aid/medicine kit sense.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-24",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Аптечка",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B0%D0%BF%D1%82%D0%B5%D1%87%D0%BA%D0%B0",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The linked Gramota entry gives аптечка as a feminine noun and defines the first-aid/medicine kit sense."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-24",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B0%D0%BF%D1%82%D0%B5%D1%87%D0%BA%D0%B0",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "pilot_id": "pilot-25",
+      "lexical_unit_id": "lu:e8163642063eb813c5b9",
+      "sense_id": "sense:35fcdf0b39262e702e31",
+      "russian_surface": "Оплачивать",
+      "target_meaning_tr": "Ödemek",
+      "canonical_word_id": null,
+      "dictionary_status": {
+        "unit": "reviewed",
+        "sense": "reviewed",
+        "unit_eligible": true,
+        "sense_eligible": true
+      },
+      "grammatical_review": {
+        "part_of_speech_claim": "verb",
+        "structure_and_government": "imperfective, transitive; оплачивать счёт is a direct-object construction",
+        "aspect_or_relation_note": "Source lists оплатить/оплачивать as aspect-related forms; pilot keeps the imperfective identity",
+        "evidence_summary": "Большой универсальный словарь, оплатить, meaning 1.1: payment of an invoice; present imperfective forms and habitual use are shown.",
+        "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+        "status": "source_claim_supported_by_linked_dictionary",
+        "pending_claims": [
+          "independent human linguistic review",
+          "pilot Turkish gloss is not independently bilingual-verified"
+        ],
+        "note": "These fields live only in pilot review metadata. They do not amend the canonical lexical-unit schema."
+      },
+      "sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-25",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Оплачивать",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Большой универсальный словарь, оплатить, meaning 1.1: payment of an invoice; present imperfective forms and habitual use are shown."
+        }
+      ],
+      "gramota_source_id": "src:gramota:pilot-25",
+      "gramota_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    }
+  ]
+}

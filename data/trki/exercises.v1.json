@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "artifact": "trki-exercises",
-  "artifact_version": "trki-exercises-v1",
-  "content_policy": "synthetic-fixture-only",
+  "artifact_version": "trki-exercises-v4",
+  "content_policy": "original-authored-and-synthetic-fixtures",
   "exercises": [
     {
       "exercise_id": "trki:b1:grammar:genitive-1",
@@ -10,9 +10,19 @@
       "section": "grammar",
       "exercise_type": "multiple_choice",
       "prompt": "У меня нет ___ сегодня.",
-      "options": ["времени", "время", "времена", "времению"],
-      "answer_key": { "option_index": 0 },
-      "numbering": { "section_number": 1, "item_number": 1 },
+      "options": [
+        "времени",
+        "время",
+        "времена",
+        "времению"
+      ],
+      "answer_key": {
+        "option_index": 0
+      },
+      "numbering": {
+        "section_number": 1,
+        "item_number": 1
+      },
       "source_reference": {
         "source_id": "src:synthetic-trki-b1-b2",
         "document_id": "doc:synthetic-trki-b1-b2",
@@ -21,8 +31,14 @@
       },
       "verification_status": "verified",
       "exercise_eligible": true,
-      "scoring": { "mode": "objective", "points": 1 },
-      "error_mapping": { "error_type": "trki.grammar.case.genitive", "error_subtype": "absence-negation" }
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      },
+      "error_mapping": {
+        "error_type": "trki.grammar.case.genitive",
+        "error_subtype": "absence-negation"
+      }
     },
     {
       "exercise_id": "trki:b2:grammar:aspect-1",
@@ -30,9 +46,19 @@
       "section": "grammar",
       "exercise_type": "multiple_choice",
       "prompt": "Когда он ___ работу, мы обсудим результат.",
-      "options": ["закончит", "заканчивал", "заканчивает", "закончить"],
-      "answer_key": { "option_index": 0 },
-      "numbering": { "section_number": 1, "item_number": 2 },
+      "options": [
+        "закончит",
+        "заканчивал",
+        "заканчивает",
+        "закончить"
+      ],
+      "answer_key": {
+        "option_index": 0
+      },
+      "numbering": {
+        "section_number": 1,
+        "item_number": 2
+      },
       "source_reference": {
         "source_id": "src:synthetic-trki-b1-b2",
         "document_id": "doc:synthetic-trki-b1-b2",
@@ -41,8 +67,14 @@
       },
       "verification_status": "verified",
       "exercise_eligible": true,
-      "scoring": { "mode": "objective", "points": 1 },
-      "error_mapping": { "error_type": "trki.grammar.aspect", "error_subtype": "future-completion" }
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      },
+      "error_mapping": {
+        "error_type": "trki.grammar.aspect",
+        "error_subtype": "future-completion"
+      }
     },
     {
       "exercise_id": "trki:b1:lexicon:choice-1",
@@ -50,9 +82,19 @@
       "section": "lexicon",
       "exercise_type": "multiple_choice",
       "prompt": "Выберите слово: человек, который учит студентов.",
-      "options": ["учитель", "ученик", "учёба", "учиться"],
-      "answer_key": { "option_index": 0 },
-      "numbering": { "section_number": 2, "item_number": 1 },
+      "options": [
+        "учитель",
+        "ученик",
+        "учёба",
+        "учиться"
+      ],
+      "answer_key": {
+        "option_index": 0
+      },
+      "numbering": {
+        "section_number": 2,
+        "item_number": 1
+      },
       "source_reference": {
         "source_id": "src:synthetic-trki-b1-b2",
         "document_id": "doc:synthetic-trki-b1-b2",
@@ -61,8 +103,14 @@
       },
       "verification_status": "verified",
       "exercise_eligible": true,
-      "scoring": { "mode": "objective", "points": 1 },
-      "error_mapping": { "error_type": "trki.lexicon.choice", "error_subtype": "derivational-choice" }
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      },
+      "error_mapping": {
+        "error_type": "trki.lexicon.choice",
+        "error_subtype": "derivational-choice"
+      }
     },
     {
       "exercise_id": "trki:b2:lexicon:candidate-1",
@@ -70,9 +118,19 @@
       "section": "lexicon",
       "exercise_type": "multiple_choice",
       "prompt": "Выберите наиболее точное слово для официального обсуждения.",
-      "options": ["переговоры", "разговор", "болтовня", "встреча"],
-      "answer_key": { "option_index": 0 },
-      "numbering": { "section_number": 2, "item_number": 2 },
+      "options": [
+        "переговоры",
+        "разговор",
+        "болтовня",
+        "встреча"
+      ],
+      "answer_key": {
+        "option_index": 0
+      },
+      "numbering": {
+        "section_number": 2,
+        "item_number": 2
+      },
       "source_reference": {
         "source_id": "src:synthetic-trki-b1-b2",
         "document_id": "doc:synthetic-trki-b1-b2",
@@ -81,7 +139,10 @@
       },
       "verification_status": "candidate",
       "exercise_eligible": false,
-      "scoring": { "mode": "objective", "points": 1 }
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      }
     },
     {
       "exercise_id": "trki:b1:reading:1",
@@ -90,10 +151,25 @@
       "exercise_type": "multiple_choice",
       "prompt": "Почему Анна пошла в библиотеку?",
       "passage": "Анна готовилась к экзамену и искала тихое место для работы. Поэтому она пошла в библиотеку после занятий.",
-      "options": ["Чтобы встретить друга", "Чтобы подготовиться к экзамену", "Чтобы купить книгу", "Чтобы пообедать"],
-      "answer_key": { "option_index": 1 },
-      "numbering": { "section_number": 3, "item_number": 1 },
-      "passage_alignment": { "passage_id": "passage:b1-library", "paragraph_ids": ["p1"] },
+      "options": [
+        "Чтобы встретить друга",
+        "Чтобы подготовиться к экзамену",
+        "Чтобы купить книгу",
+        "Чтобы пообедать"
+      ],
+      "answer_key": {
+        "option_index": 1
+      },
+      "numbering": {
+        "section_number": 3,
+        "item_number": 1
+      },
+      "passage_alignment": {
+        "passage_id": "passage:b1-library",
+        "paragraph_ids": [
+          "p1"
+        ]
+      },
       "source_reference": {
         "source_id": "src:synthetic-trki-b1-b2",
         "document_id": "doc:synthetic-trki-b1-b2",
@@ -102,8 +178,14 @@
       },
       "verification_status": "verified",
       "exercise_eligible": true,
-      "scoring": { "mode": "objective", "points": 1 },
-      "error_mapping": { "error_type": "trki.reading.inference", "error_subtype": "explicit-cause" }
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      },
+      "error_mapping": {
+        "error_type": "trki.reading.inference",
+        "error_subtype": "explicit-cause"
+      }
     },
     {
       "exercise_id": "trki:b2:reading:1",
@@ -112,10 +194,25 @@
       "exercise_type": "multiple_choice",
       "prompt": "Какой вывод можно сделать из текста?",
       "passage": "Небольшая команда изменила расписание встреч, чтобы участники могли заранее подготовить вопросы. Через месяц обсуждения стали короче, а решения — яснее.",
-      "options": ["Встречи отменили", "Подготовка улучшила результат обсуждений", "Команда стала больше", "Вопросы перестали быть важными"],
-      "answer_key": { "option_index": 1 },
-      "numbering": { "section_number": 3, "item_number": 2 },
-      "passage_alignment": { "passage_id": "passage:b2-team", "paragraph_ids": ["p1"] },
+      "options": [
+        "Встречи отменили",
+        "Подготовка улучшила результат обсуждений",
+        "Команда стала больше",
+        "Вопросы перестали быть важными"
+      ],
+      "answer_key": {
+        "option_index": 1
+      },
+      "numbering": {
+        "section_number": 3,
+        "item_number": 2
+      },
+      "passage_alignment": {
+        "passage_id": "passage:b2-team",
+        "paragraph_ids": [
+          "p1"
+        ]
+      },
       "source_reference": {
         "source_id": "src:synthetic-trki-b1-b2",
         "document_id": "doc:synthetic-trki-b1-b2",
@@ -124,8 +221,14 @@
       },
       "verification_status": "verified",
       "exercise_eligible": true,
-      "scoring": { "mode": "objective", "points": 1 },
-      "error_mapping": { "error_type": "trki.reading.inference", "error_subtype": "conclusion" }
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      },
+      "error_mapping": {
+        "error_type": "trki.reading.inference",
+        "error_subtype": "conclusion"
+      }
     },
     {
       "exercise_id": "trki:b1:writing:1",
@@ -141,7 +244,9 @@
       },
       "verification_status": "candidate",
       "exercise_eligible": false,
-      "scoring": { "mode": "practice_only" },
+      "scoring": {
+        "mode": "practice_only"
+      },
       "ai_candidate": true
     },
     {
@@ -158,8 +263,2590 @@
       },
       "verification_status": "candidate",
       "exercise_eligible": false,
-      "scoring": { "mode": "practice_only" },
+      "scoring": {
+        "mode": "practice_only"
+      },
       "ai_candidate": true
+    },
+    {
+      "exercise_id": "trki:b1:reading:original-city-library-001",
+      "level": "B1",
+      "section": "reading",
+      "exercise_type": "multiple_choice",
+      "prompt": "Зачем Ирина записалась на занятие в субботу?",
+      "passage": "В районной библиотеке начали проводить бесплатные встречи для жителей. Ирина давно хотела научиться пользоваться электронным каталогом, поэтому записалась на занятие в субботу. После занятия библиотекарь показал группе, как продлевать книги через сайт. Ирина решила приходить туда раз в неделю: ей удобно заниматься рядом с домом.",
+      "options": [
+        "Потому что она хотела научиться пользоваться каталогом.",
+        "Потому что библиотека переехала.",
+        "Потому что ей нужно было продлить все книги.",
+        "Потому что занятия проходили каждый день."
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "numbering": {
+        "section_number": 3,
+        "item_number": 1
+      },
+      "passage_alignment": {
+        "passage_id": "passage:original-city-library-001",
+        "paragraph_ids": [
+          "p1"
+        ]
+      },
+      "source_reference": {
+        "source_id": "src:authored:trki-reading-test-2026-10",
+        "document_id": "doc:authored:trki-reading-test-2026-10",
+        "version": "original-v1",
+        "locator": "original/reading/b1/city-library-001"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "The Institute identifies TRKI-I as B1 and lists Reading as a subtest."
+        },
+        {
+          "source_id": "src:official:pushkin-trki-b1-sample",
+          "claim": "The linked B1 sample confirms level-specific sample-test format; no text is reproduced."
+        }
+      ],
+      "skill_target": "B1 reading: explicit reason and retrieval of a stated detail.",
+      "answer_explanation": "Ирина прямо говорит, что давно хотела научиться пользоваться электронным каталогом. Удобство библиотеки рядом с домом объясняет её решение приходить туда каждую неделю, а не запись на это занятие.",
+      "accepted_answer_note": "Düzeltilmiş kök metindeki tek ve açık yanıtı sorar.",
+      "independent_linguistic_review": true,
+      "review_status": "independent_language_review_passed",
+      "verification_status": "verified",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      },
+      "language_review_sources": [
+        {
+          "publisher": "Грамота.ру, Большой толковый словарь глаголов",
+          "url": "https://gramota.ru/meta/polzovatsya",
+          "claim": "Пользоваться чем-либо управляет творительным падежом; подтверждает «пользоваться электронным каталогом».",
+          "access_date": "2026-10-14"
+        },
+        {
+          "publisher": "Грамота.ру, TRKI-I/B1 sample and overview",
+          "url": "https://www.pushkin.institute/certificates/trki/",
+          "claim": "B1 Reading is a TRKI subtest; used for level and skill alignment only.",
+          "access_date": "2026-10-14"
+        }
+      ],
+      "review": {
+        "reviewer_id": "codex-independent-russian-review-2026-10-14",
+        "decision": "verified",
+        "reviewed_at": "2026-10-14T12:00:00+03:00",
+        "scope": [
+          "naturalness",
+          "grammar",
+          "B1/B2 micro-skill fit",
+          "prompt clarity",
+          "option uniqueness",
+          "answer key",
+          "explanation consistency"
+        ],
+        "exam_eligible": false
+      }
+    },
+    {
+      "exercise_id": "trki:b1:reading:original-market-002",
+      "level": "B1",
+      "section": "reading",
+      "exercise_type": "multiple_choice",
+      "prompt": "Что посетителям стало легче найти благодаря новым указателям?",
+      "passage": "В прошлом году на городском рынке отремонтировали крышу и установили новые указатели. Теперь посетителям легче найти молочный отдел и выход к остановке. Продавцы отмечают, что зимой в павильоне стало теплее. При этом часы работы рынка остались прежними: он по-прежнему закрывается в шесть вечера.",
+      "options": [
+        "Часы работы рынка.",
+        "Молочный отдел и выход к остановке.",
+        "Новый павильон на другой улице.",
+        "Место, где раньше находился рынок."
+      ],
+      "answer_key": {
+        "option_index": 1,
+        "accepted_option_indices": [
+          1
+        ]
+      },
+      "numbering": {
+        "section_number": 3,
+        "item_number": 2
+      },
+      "passage_alignment": {
+        "passage_id": "passage:original-market-002",
+        "paragraph_ids": [
+          "p1"
+        ]
+      },
+      "source_reference": {
+        "source_id": "src:authored:trki-reading-test-2026-10",
+        "document_id": "doc:authored:trki-reading-test-2026-10",
+        "version": "original-v1",
+        "locator": "original/reading/b1/market-002"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "The Institute identifies TRKI-I as B1 and lists Reading as a subtest."
+        },
+        {
+          "source_id": "src:official:pushkin-trki-b1-sample",
+          "claim": "The linked B1 sample confirms level-specific sample-test format; no text is reproduced."
+        }
+      ],
+      "skill_target": "B1 reading: explicit change and contrast it with unchanged details.",
+      "answer_explanation": "В тексте прямо названы молочный отдел и выход к остановке: именно их теперь легче найти по новым указателям.",
+      "accepted_answer_note": "Düzeltilmiş kök metindeki tek ve açık yanıtı sorar.",
+      "independent_linguistic_review": true,
+      "review_status": "independent_language_review_passed",
+      "verification_status": "verified",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      },
+      "language_review_sources": [
+        {
+          "publisher": "Грамота.ру, Большой толковый словарь русского языка",
+          "url": "https://gramota.ru/poisk?dicts%5B0%5D=71&dicts%5B1%5D=42&dicts%5B2%5D=30&mode=slovari&query=%D0%BE%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "claim": "«Ориентироваться» includes finding one’s way / understanding a location; supports the focused answer about locating places.",
+          "access_date": "2026-10-14"
+        },
+        {
+          "publisher": "Грамота.ру, справочная служба, ответ № 330320",
+          "url": "https://gramota.ru/spravka/vopros/330320",
+          "claim": "Plural «изменения в расписании» is grammatical when multiple schedule changes are meant.",
+          "access_date": "2026-10-14"
+        }
+      ],
+      "review": {
+        "reviewer_id": "codex-independent-russian-review-2026-10-14",
+        "decision": "verified",
+        "reviewed_at": "2026-10-14T12:00:00+03:00",
+        "scope": [
+          "naturalness",
+          "grammar",
+          "B1/B2 micro-skill fit",
+          "prompt clarity",
+          "option uniqueness",
+          "answer key",
+          "explanation consistency"
+        ],
+        "exam_eligible": false
+      }
+    },
+    {
+      "exercise_id": "trki:b2:reading:original-urban-garden-001",
+      "level": "B2",
+      "section": "reading",
+      "exercise_type": "multiple_choice",
+      "prompt": "Какова основная мысль текста?",
+      "passage": "В нескольких районах города появились общественные огороды. Сначала организаторы рассчитывали, что жители будут приходить только за овощами. Однако большинство участников заинтересовалось совместной работой: люди распределили обязанности, составили график полива и начали обмениваться семенами. Через год число добровольцев выросло, хотя урожай оказался скромнее ожидаемого. Для участников возможность регулярно общаться с соседями и вместе заботиться о дворе стала важнее, чем количество собранных овощей.",
+      "options": [
+        "Общественные огороды прежде всего обеспечивают город овощами.",
+        "Совместные огороды стали для жителей способом сотрудничества и общения.",
+        "Организаторы отказались от огородов из-за небольшого урожая.",
+        "Жители предпочитают работать в одиночку."
+      ],
+      "answer_key": {
+        "option_index": 1,
+        "accepted_option_indices": [
+          1
+        ]
+      },
+      "numbering": {
+        "section_number": 3,
+        "item_number": 3
+      },
+      "passage_alignment": {
+        "passage_id": "passage:original-urban-garden-001",
+        "paragraph_ids": [
+          "p1"
+        ]
+      },
+      "source_reference": {
+        "source_id": "src:authored:trki-reading-test-2026-10",
+        "document_id": "doc:authored:trki-reading-test-2026-10",
+        "version": "original-v1",
+        "locator": "original/reading/b2/urban-garden-001"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "The Institute identifies TRKI-II as B2 and lists Reading as a subtest."
+        },
+        {
+          "source_id": "src:official:pushkin-trki-b2-sample",
+          "claim": "The linked B2 sample informs gist, detail, and organization targets; no text or item is reproduced."
+        }
+      ],
+      "skill_target": "B2 reading: infer the central idea across the passage, not one detail.",
+      "answer_explanation": "Последнее предложение формулирует главный сдвиг: социальное взаимодействие оказалось важнее объёма урожая.",
+      "accepted_answer_note": "Düzeltilmiş kök metindeki tek ve açık yanıtı sorar.",
+      "independent_linguistic_review": true,
+      "review_status": "independent_language_review_passed",
+      "verification_status": "verified",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      },
+      "language_review_sources": [
+        {
+          "publisher": "Грамота.ру, Большой толковый словарь русских глаголов",
+          "url": "https://gramota.ru/poisk?mode=all&query=%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "claim": "«Интересоваться кем-чем» supports «заинтересовались совместной работой».",
+          "access_date": "2026-10-14"
+        },
+        {
+          "publisher": "A.S. Pushkin State Russian Language Institute, TRKI-II/B2 sample",
+          "url": "https://www.pushkin.institute/wp-content/uploads/2022/11/%D0%A2%D0%A0%D0%9A%D0%98-II.pdf",
+          "claim": "B2 sample defines gist, main idea, and organization reading targets; passage is original and shorter than official test texts.",
+          "access_date": "2026-10-14"
+        }
+      ],
+      "review": {
+        "reviewer_id": "codex-independent-russian-review-2026-10-14",
+        "decision": "verified",
+        "reviewed_at": "2026-10-14T12:00:00+03:00",
+        "scope": [
+          "naturalness",
+          "grammar",
+          "B1/B2 micro-skill fit",
+          "prompt clarity",
+          "option uniqueness",
+          "answer key",
+          "explanation consistency"
+        ],
+        "exam_eligible": false
+      }
+    },
+    {
+      "exercise_id": "trki:b2:reading:original-remote-work-002",
+      "level": "B2",
+      "section": "reading",
+      "exercise_type": "multiple_choice",
+      "prompt": "Как автор объясняет улучшение работы команды?",
+      "passage": "После перехода на гибридный график сотрудники одной проектной группы стали реже встречаться лично. Руководитель опасался, что это замедлит обмен информацией, и ввёл короткие еженедельные встречи. Но вскоре выяснилось, что решающим было другое изменение: команда стала записывать решения и назначать ответственных за каждый следующий шаг. Через два месяца задачи стали реже возвращаться на доработку. Автор связывает результат с ясной фиксацией договорённостей, а не с количеством встреч.",
+      "options": [
+        "Команда увеличила число личных встреч.",
+        "Сотрудники перестали работать удалённо.",
+        "Участники стали письменно фиксировать решения и ответственность.",
+        "Руководитель отменил еженедельные встречи."
+      ],
+      "answer_key": {
+        "option_index": 2,
+        "accepted_option_indices": [
+          2
+        ]
+      },
+      "numbering": {
+        "section_number": 3,
+        "item_number": 4
+      },
+      "passage_alignment": {
+        "passage_id": "passage:original-remote-work-002",
+        "paragraph_ids": [
+          "p1"
+        ]
+      },
+      "source_reference": {
+        "source_id": "src:authored:trki-reading-test-2026-10",
+        "document_id": "doc:authored:trki-reading-test-2026-10",
+        "version": "original-v1",
+        "locator": "original/reading/b2/remote-team-002"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "The Institute identifies TRKI-II as B2 and lists Reading as a subtest."
+        },
+        {
+          "source_id": "src:official:pushkin-trki-b2-sample",
+          "claim": "The linked B2 sample informs gist, detail, and organization targets; no text or item is reproduced."
+        }
+      ],
+      "skill_target": "B2 reading: follow contrast and identify the author’s stated explanation.",
+      "answer_explanation": "Автор противопоставляет первоначальное предположение и результат, указывая на фиксацию решений как объяснение.",
+      "accepted_answer_note": "Düzeltilmiş kök metindeki tek ve açık yanıtı sorar.",
+      "independent_linguistic_review": true,
+      "review_status": "independent_language_review_passed",
+      "verification_status": "verified",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      },
+      "language_review_sources": [
+        {
+          "publisher": "Грамота.ру, Большой толковый словарь русского языка",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%BC",
+          "claim": "«Ответственный за что» is supported by dictionary government examples; used in «назначать ответственных за каждый следующий шаг».",
+          "access_date": "2026-10-14"
+        },
+        {
+          "publisher": "A.S. Pushkin State Russian Language Institute, TRKI-II/B2 sample",
+          "url": "https://www.pushkin.institute/wp-content/uploads/2022/11/%D0%A2%D0%A0%D0%9A%D0%98-II.pdf",
+          "claim": "B2 reading targets include tracking the text’s logical development and author’s explicitly stated position.",
+          "access_date": "2026-10-14"
+        }
+      ],
+      "review": {
+        "reviewer_id": "codex-independent-russian-review-2026-10-14",
+        "decision": "verified",
+        "reviewed_at": "2026-10-14T12:00:00+03:00",
+        "scope": [
+          "naturalness",
+          "grammar",
+          "B1/B2 micro-skill fit",
+          "prompt clarity",
+          "option uniqueness",
+          "answer key",
+          "explanation consistency"
+        ],
+        "exam_eligible": false
+      }
+    },
+    {
+      "exercise_id": "trki:b1:grammar:original-relative-pronoun-001",
+      "level": "B1",
+      "section": "grammar",
+      "exercise_type": "multiple_choice",
+      "prompt": "Вчера я встретил коллегу, ___ переехал в Казань в прошлом месяце.",
+      "options": [
+        "который",
+        "которая",
+        "которые",
+        "которого"
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "numbering": {
+        "section_number": 1,
+        "item_number": 1
+      },
+      "source_reference": {
+        "source_id": "src:authored:trki-reading-test-2026-10",
+        "document_id": "doc:authored:trki-reading-test-2026-10",
+        "version": "original-v1",
+        "locator": "original/test/b1/grammar/relative-pronoun-001"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "TRKI has Reading and Lexicon/Grammar subtests; these originals target objective language-use practice."
+        }
+      ],
+      "skill_target": "B1 grammar: agreement and nominative relative pronoun in a defining clause.",
+      "answer_explanation": "İlgi zamiri, erkek meslektaşı eril biçimde niteler ve «переехал» fiilinin öznesi olduğu için yalın hâldedir.",
+      "accepted_answer_note": "Düzeltilmiş kök metindeki tek ve açık yanıtı sorar.",
+      "independent_linguistic_review": true,
+      "review_status": "independent_language_review_passed",
+      "verification_status": "verified",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      },
+      "language_review_sources": [
+        {
+          "publisher": "Грамота.ру, справочная служба, ответ № 287546",
+          "url": "https://gramota.ru/spravka/vopros/287546",
+          "claim": "Relative «который» replaces a nearby antecedent with matching gender and number; nominative here is determined by its subject role with «переехал».",
+          "access_date": "2026-10-14"
+        }
+      ],
+      "review": {
+        "reviewer_id": "codex-independent-russian-review-2026-10-14",
+        "decision": "verified",
+        "reviewed_at": "2026-10-14T12:00:00+03:00",
+        "scope": [
+          "naturalness",
+          "grammar",
+          "B1/B2 micro-skill fit",
+          "prompt clarity",
+          "option uniqueness",
+          "answer key",
+          "explanation consistency"
+        ],
+        "exam_eligible": false
+      }
+    },
+    {
+      "exercise_id": "trki:b2:grammar:original-aspect-sequence-001",
+      "level": "B2",
+      "section": "grammar",
+      "exercise_type": "multiple_choice",
+      "prompt": "К началу заседания Алексей уже ___ все документы, поэтому комиссия сразу приступила к работе.",
+      "options": [
+        "подготовил",
+        "подготавливал",
+        "подготовит",
+        "подготовить"
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "numbering": {
+        "section_number": 1,
+        "item_number": 2
+      },
+      "source_reference": {
+        "source_id": "src:authored:trki-reading-test-2026-10",
+        "document_id": "doc:authored:trki-reading-test-2026-10",
+        "version": "original-v1",
+        "locator": "original/test/b2/grammar/aspect-sequence-001"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "TRKI has Reading and Lexicon/Grammar subtests; these originals target objective language-use practice."
+        }
+      ],
+      "skill_target": "B2 grammar: aspect and anterior completed action in a past-time frame.",
+      "answer_explanation": "Bitmiş görünüşün geçmiş biçimi, toplantı başlamadan önce tamamlanmış sonucu bildirir.",
+      "accepted_answer_note": "Düzeltilmiş kök metindeki tek ve açık yanıtı sorar.",
+      "independent_linguistic_review": true,
+      "review_status": "independent_language_review_passed",
+      "verification_status": "verified",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      },
+      "language_review_sources": [
+        {
+          "publisher": "Грамота.ру, Большой толковый словарь русского языка",
+          "url": "https://gramota.ru/meta/podgotovit",
+          "claim": "«Подготовить» is perfective and its masculine past form is «подготовил»; the context requires the completed result before the meeting.",
+          "access_date": "2026-10-14"
+        },
+        {
+          "publisher": "A.S. Pushkin State Russian Language Institute, TRKI-II/B2 sample",
+          "url": "https://www.pushkin.institute/wp-content/uploads/2022/11/%D0%A2%D0%A0%D0%9A%D0%98-II.pdf",
+          "claim": "TRKI-II includes a separate Lexicon/Grammar subtest; used for skill and level alignment only.",
+          "access_date": "2026-10-14"
+        }
+      ],
+      "review": {
+        "reviewer_id": "codex-independent-russian-review-2026-10-14",
+        "decision": "verified",
+        "reviewed_at": "2026-10-14T12:00:00+03:00",
+        "scope": [
+          "naturalness",
+          "grammar",
+          "B1/B2 micro-skill fit",
+          "prompt clarity",
+          "option uniqueness",
+          "answer key",
+          "explanation consistency"
+        ],
+        "exam_eligible": false
+      }
+    },
+    {
+      "exercise_id": "trki:b1:lexicon:original-collocation-001",
+      "level": "B1",
+      "section": "lexicon",
+      "exercise_type": "multiple_choice",
+      "prompt": "Перед поездкой диспетчер сообщил об ___ в расписании автобусов.",
+      "options": [
+        "изменениях",
+        "измерениях",
+        "изданиях",
+        "изображениях"
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "numbering": {
+        "section_number": 2,
+        "item_number": 3
+      },
+      "source_reference": {
+        "source_id": "src:authored:trki-reading-test-2026-10",
+        "document_id": "doc:authored:trki-reading-test-2026-10",
+        "version": "original-v1",
+        "locator": "original/test/b1/lexicon/schedule-collocation-001"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "TRKI has Reading and Lexicon/Grammar subtests; these originals target objective language-use practice."
+        }
+      ],
+      "skill_target": "B1 lexicon: distinguish near-form nouns by contextual meaning and collocation.",
+      "answer_explanation": "«Изменения в расписании» zaman çizelgesindeki değişiklikleri anlatır; diğer isimler bağlam ve anlam bakımından uymaz.",
+      "accepted_answer_note": "Düzeltilmiş kök metindeki tek ve açık yanıtı sorar.",
+      "independent_linguistic_review": true,
+      "review_status": "independent_language_review_passed",
+      "verification_status": "verified",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      },
+      "language_review_sources": [
+        {
+          "publisher": "Грамота.ру, справочная служба, ответ № 330320",
+          "url": "https://gramota.ru/spravka/vopros/330320",
+          "claim": "The reference confirms «изменения в расписании» as a correct plural phrase when more than one change is meant.",
+          "access_date": "2026-10-14"
+        }
+      ],
+      "review": {
+        "reviewer_id": "codex-independent-russian-review-2026-10-14",
+        "decision": "verified",
+        "reviewed_at": "2026-10-14T12:00:00+03:00",
+        "scope": [
+          "naturalness",
+          "grammar",
+          "B1/B2 micro-skill fit",
+          "prompt clarity",
+          "option uniqueness",
+          "answer key",
+          "explanation consistency"
+        ],
+        "exam_eligible": false
+      }
+    },
+    {
+      "exercise_id": "trki:b2:lexicon:original-agreement-001",
+      "level": "B2",
+      "section": "lexicon",
+      "exercise_type": "multiple_choice",
+      "prompt": "После обсуждения стороны ___ по всем пунктам и подписали протокол.",
+      "options": [
+        "достигли согласия",
+        "пришли к согласию",
+        "достигли согласие",
+        "пришли на согласие"
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0,
+          1
+        ]
+      },
+      "numbering": {
+        "section_number": 2,
+        "item_number": 4
+      },
+      "source_reference": {
+        "source_id": "src:authored:trki-reading-test-2026-10",
+        "document_id": "doc:authored:trki-reading-test-2026-10",
+        "version": "original-v1",
+        "locator": "original/test/b2/lexicon/agreement-collocation-001"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "TRKI has Reading and Lexicon/Grammar subtests; these originals target objective language-use practice."
+        }
+      ],
+      "skill_target": "B2 lexicon: select contextually valid collocations and accept standard lexical alternatives.",
+      "answer_explanation": "Оба первых сочетания нормативны и естественны: «достичь согласия» и «прийти к согласию». В третьем нарушено управление глагола «достичь» (нужен родительный падеж), в четвёртом неверно управление глагола «прийти».",
+      "accepted_answer_note": "Listelenen iki seçenek de standart ve doğaldır; ikisi de kabul edilir.",
+      "independent_linguistic_review": true,
+      "review_status": "independent_language_review_passed",
+      "verification_status": "verified",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "objective",
+        "points": 1
+      },
+      "language_review_sources": [
+        {
+          "publisher": "Грамота.ру, Большой универсальный словарь русского языка",
+          "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D0%B4%D0%BE%D1%81%D1%82%D0%B8%D0%B3%D0%BD%D1%83%D1%82%D1%8C+%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D1%8F",
+          "claim": "The entry records «достичь согласия» and «достичь соглашения» as standard combinations.",
+          "access_date": "2026-10-14"
+        },
+        {
+          "publisher": "Грамота.ру, Большой толковый словарь русского языка",
+          "url": "https://gramota.ru/poisk?dicts%5B0%5D=42&mode=slovari&query=%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&simple=0",
+          "claim": "«Соглашение» means mutual agreement/arrangement; supports the second accepted phrase.",
+          "access_date": "2026-10-14"
+        }
+      ],
+      "review": {
+        "reviewer_id": "codex-independent-russian-review-2026-10-14",
+        "decision": "verified",
+        "reviewed_at": "2026-10-14T12:00:00+03:00",
+        "scope": [
+          "naturalness",
+          "grammar",
+          "B1/B2 micro-skill fit",
+          "prompt clarity",
+          "option uniqueness",
+          "answer key",
+          "explanation consistency"
+        ],
+        "exam_eligible": false
+      }
+    },
+    {
+      "exercise_id": "trki:b1:reading:pilot-study-01-q1",
+      "candidate_id": "pilot-trki-reading-01-q1",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Çalışma süresinin bitiş olayı metindeki ikinci cümlede açık: kütüphanedeki tadilatın bitmesi.",
+        "correction": "Çıkarım gerektiren neden sorusu açık bitiş olayını soracak biçimde yazıldı; üç seçenek aynı süre yapısında.",
+        "remaining_uncertainty": "Somut metin/anahtar belirsizliği saptanmadı.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "reading",
+      "exercise_type": "multiple_choice",
+      "prompt": "До какого события будет работать временный пункт выдачи книг?",
+      "options": [
+        "До конца ремонта в библиотеке.",
+        "До конца лета.",
+        "До возвращения всех книг."
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "answer_explanation": "Çalışma süresinin bitiş olayı metindeki ikinci cümlede açık: kütüphanedeki tadilatın bitmesi.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-reading-01-q1"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "reading_for_explicit_details",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-reading-01-q1:o1",
+          "disposition": "accepted",
+          "rationale": "Tadilatın sonu metindeki açık kapanış olayıdır."
+        },
+        {
+          "option_id": "pilot-trki-reading-01-q1:o2",
+          "disposition": "not_accepted",
+          "rationale": "Yaz sonu bilgisi verilmemiştir."
+        },
+        {
+          "option_id": "pilot-trki-reading-01-q1:o3",
+          "disposition": "not_accepted",
+          "rationale": "Bütün kitapların dönüşü süre sınırı değildir."
+        }
+      ],
+      "passage": "В этот день в районном центре открыли временный пункт выдачи книг. Он будет работать до конца ремонта в библиотеке. Утром посетителей было мало, но после обеда пришли родители с детьми. Сотрудники попросили возвращать книги в тот же пункт.",
+      "passage_meaning_tr": "O gün ilçe merkezinde geçici bir kitap teslim noktası açıldı. Kütüphanedeki tadilat bitene kadar çalışacak. Sabah az ziyaretçi vardı; öğleden sonra çocuklu aileler geldi. Çalışanlar kitapların aynı noktaya iade edilmesini istedi.",
+      "passage_alignment": {
+        "passage_id": "trki:passage:pilot-study-01",
+        "paragraph_ids": [
+          "paragraph-1"
+        ]
+      },
+      "context_references": [
+        {
+          "lexical_unit_id": "lu:04e40af3c6d1a68f317b",
+          "sense_id": "sense:1aceba2a35bd84e5165e",
+          "pilot_id": "pilot-01",
+          "role": "context",
+          "target_meaning_tr": "Geçici",
+          "source_id": "src:gramota:pilot-01",
+          "source_url": "https://gramota.ru/meta/vremennyy",
+          "usage": "context"
+        },
+        {
+          "lexical_unit_id": "lu:c5e62148536be2377474",
+          "sense_id": "sense:5fb938ecbdb896e9423a",
+          "pilot_id": "pilot-20",
+          "role": "context",
+          "target_meaning_tr": "gün",
+          "source_id": "src:gramota:pilot-20",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%B5%D0%BD%D1%8C",
+          "usage": "context"
+        }
+      ],
+      "lexical_measurement": "reading_comprehension_only; no lexical mastery inference"
+    },
+    {
+      "exercise_id": "trki:b1:reading:pilot-study-01-q2",
+      "candidate_id": "pilot-trki-reading-01-q2",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Ailelerin geliş zamanı metinde açıkça öğleden sonra olarak veriliyor.",
+        "correction": "Metnin vermediği ziyaretçi sayısı karşılaştırması kaldırıldı; ailelerin geliş zamanı soruldu.",
+        "remaining_uncertainty": "Somut metin/anahtar belirsizliği saptanmadı.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "reading",
+      "exercise_type": "multiple_choice",
+      "prompt": "Когда в пункт пришли родители с детьми?",
+      "options": [
+        "Утром.",
+        "После обеда.",
+        "До открытия."
+      ],
+      "answer_key": {
+        "option_index": 1,
+        "accepted_option_indices": [
+          1
+        ]
+      },
+      "answer_explanation": "Ailelerin geliş zamanı metinde açıkça öğleden sonra olarak veriliyor.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-reading-01-q2"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "reading_for_explicit_details",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-reading-01-q2:o1",
+          "disposition": "not_accepted",
+          "rationale": "Ailelerin sabah geldiği söylenmez."
+        },
+        {
+          "option_id": "pilot-trki-reading-01-q2:o2",
+          "disposition": "accepted",
+          "rationale": "Aileler öğleden sonra gelmiştir."
+        },
+        {
+          "option_id": "pilot-trki-reading-01-q2:o3",
+          "disposition": "not_accepted",
+          "rationale": "Punktun açılışından önce geliş bilgisi yoktur."
+        }
+      ],
+      "passage": "В этот день в районном центре открыли временный пункт выдачи книг. Он будет работать до конца ремонта в библиотеке. Утром посетителей было мало, но после обеда пришли родители с детьми. Сотрудники попросили возвращать книги в тот же пункт.",
+      "passage_meaning_tr": "O gün ilçe merkezinde geçici bir kitap teslim noktası açıldı. Kütüphanedeki tadilat bitene kadar çalışacak. Sabah az ziyaretçi vardı; öğleden sonra çocuklu aileler geldi. Çalışanlar kitapların aynı noktaya iade edilmesini istedi.",
+      "passage_alignment": {
+        "passage_id": "trki:passage:pilot-study-01",
+        "paragraph_ids": [
+          "paragraph-1"
+        ]
+      },
+      "context_references": [
+        {
+          "lexical_unit_id": "lu:04e40af3c6d1a68f317b",
+          "sense_id": "sense:1aceba2a35bd84e5165e",
+          "pilot_id": "pilot-01",
+          "role": "context",
+          "target_meaning_tr": "Geçici",
+          "source_id": "src:gramota:pilot-01",
+          "source_url": "https://gramota.ru/meta/vremennyy",
+          "usage": "context"
+        },
+        {
+          "lexical_unit_id": "lu:c5e62148536be2377474",
+          "sense_id": "sense:5fb938ecbdb896e9423a",
+          "pilot_id": "pilot-20",
+          "role": "context",
+          "target_meaning_tr": "gün",
+          "source_id": "src:gramota:pilot-20",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%B5%D0%BD%D1%8C",
+          "usage": "context"
+        }
+      ],
+      "lexical_measurement": "reading_comprehension_only; no lexical mastery inference"
+    },
+    {
+      "exercise_id": "trki:b1:reading:pilot-study-02-q1",
+      "candidate_id": "pilot-trki-reading-02-q1",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "İlk cümlede kitapçı yardımcısı pozisyonu doğrudan yazılı.",
+        "correction": "Dina’nın ilana yanıt verdiği çıkarımı yerine ilanın hangi pozisyona ait olduğu soruldu.",
+        "remaining_uncertainty": "Somut metin/anahtar belirsizliği saptanmadı.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "reading",
+      "exercise_type": "multiple_choice",
+      "prompt": "О какой вакансии было объявление?",
+      "options": [
+        "Помощника в книжном магазине.",
+        "Преподавателя в колледже.",
+        "Водителя автобуса."
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "answer_explanation": "İlk cümlede kitapçı yardımcısı pozisyonu doğrudan yazılı.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-reading-02-q1"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "reading_for_purpose_and_outcome",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-reading-02-q1:o1",
+          "disposition": "accepted",
+          "rationale": "İlan edilen pozisyon budur."
+        },
+        {
+          "option_id": "pilot-trki-reading-02-q1:o2",
+          "disposition": "not_accepted",
+          "rationale": "Kolejde öğretmen pozisyonu geçmez."
+        },
+        {
+          "option_id": "pilot-trki-reading-02-q1:o3",
+          "disposition": "not_accepted",
+          "rationale": "Otobüs şoförlüğü geçmez."
+        }
+      ],
+      "passage": "В городском чате появилось объявление о вакансии помощника в книжном магазине. Дина отправила резюме и получила приглашение на собеседование. На встрече работодатель спросил её об опыте работы и графике. После разговора он попросил прислать рекомендации.",
+      "passage_meaning_tr": "Şehir sohbet grubunda kitapçı için yardımcı aranmasına dair bir ilan çıktı. Dina özgeçmişini gönderdi ve iş görüşmesine davet aldı. Görüşmede işveren ona iş deneyimini ve çalışma saatlerini sordu. Sonra referanslarını göndermesini istedi.",
+      "passage_alignment": {
+        "passage_id": "trki:passage:pilot-study-02",
+        "paragraph_ids": [
+          "paragraph-1"
+        ]
+      },
+      "context_references": [
+        {
+          "lexical_unit_id": "lu:232bd0a9d19520d23451",
+          "sense_id": "sense:3b3030ddfc6f1ce777d3",
+          "pilot_id": "pilot-22",
+          "role": "context",
+          "target_meaning_tr": "İş ilanı",
+          "source_id": "src:gramota:pilot-22",
+          "source_url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&simple=0",
+          "usage": "context"
+        },
+        {
+          "lexical_unit_id": "lu:1aca27470fb9ecb98af8",
+          "sense_id": "sense:4d254b044997b1216559",
+          "pilot_id": "pilot-23",
+          "role": "context",
+          "target_meaning_tr": "mülakat",
+          "source_id": "src:gramota:pilot-23",
+          "source_url": "https://gramota.ru/poisk?mode=all&query=%D1%81%D0%BE%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+          "usage": "context"
+        }
+      ],
+      "lexical_measurement": "reading_comprehension_only; no lexical mastery inference"
+    },
+    {
+      "exercise_id": "trki:b1:reading:pilot-study-02-q2",
+      "candidate_id": "pilot-trki-reading-02-q2",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "İşverenin deneyim ve çalışma takvimini sorması pasajda açıkça yer alır.",
+        "correction": "Önceki turdaki açık bilgi sorusu korundu; bu tur sözcük anlamı ölçümü iddiası kaldırıldı.",
+        "remaining_uncertainty": "Somut metin/anahtar belirsizliği saptanmadı.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "reading",
+      "exercise_type": "multiple_choice",
+      "prompt": "О чём работодатель спросил Дину?",
+      "options": [
+        "Об опыте работы и графике.",
+        "О её поездке в другой город.",
+        "О расписании занятий в колледже."
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "answer_explanation": "İşverenin deneyim ve çalışma takvimini sorması pasajda açıkça yer alır.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-reading-02-q2"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "reading_for_purpose_and_outcome",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-reading-02-q2:o1",
+          "disposition": "accepted",
+          "rationale": "İşveren bu iki konuyu sordu."
+        },
+        {
+          "option_id": "pilot-trki-reading-02-q2:o2",
+          "disposition": "not_accepted",
+          "rationale": "Başka şehre yolculuk sorulmadı."
+        },
+        {
+          "option_id": "pilot-trki-reading-02-q2:o3",
+          "disposition": "not_accepted",
+          "rationale": "Kolej ders takvimi pasajda yok."
+        }
+      ],
+      "passage": "В городском чате появилось объявление о вакансии помощника в книжном магазине. Дина отправила резюме и получила приглашение на собеседование. На встрече работодатель спросил её об опыте работы и графике. После разговора он попросил прислать рекомендации.",
+      "passage_meaning_tr": "Şehir sohbet grubunda kitapçı için yardımcı aranmasına dair bir ilan çıktı. Dina özgeçmişini gönderdi ve iş görüşmesine davet aldı. Görüşmede işveren ona iş deneyimini ve çalışma saatlerini sordu. Sonra referanslarını göndermesini istedi.",
+      "passage_alignment": {
+        "passage_id": "trki:passage:pilot-study-02",
+        "paragraph_ids": [
+          "paragraph-1"
+        ]
+      },
+      "context_references": [
+        {
+          "lexical_unit_id": "lu:232bd0a9d19520d23451",
+          "sense_id": "sense:3b3030ddfc6f1ce777d3",
+          "pilot_id": "pilot-22",
+          "role": "context",
+          "target_meaning_tr": "İş ilanı",
+          "source_id": "src:gramota:pilot-22",
+          "source_url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&simple=0",
+          "usage": "context"
+        },
+        {
+          "lexical_unit_id": "lu:1aca27470fb9ecb98af8",
+          "sense_id": "sense:4d254b044997b1216559",
+          "pilot_id": "pilot-23",
+          "role": "context",
+          "target_meaning_tr": "mülakat",
+          "source_id": "src:gramota:pilot-23",
+          "source_url": "https://gramota.ru/poisk?mode=all&query=%D1%81%D0%BE%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+          "usage": "context"
+        }
+      ],
+      "lexical_measurement": "reading_comprehension_only; no lexical mastery inference"
+    },
+    {
+      "exercise_id": "trki:b1:reading:pilot-study-03-q1",
+      "candidate_id": "pilot-trki-reading-03-q1",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Şiddetli yağmurla oyun yerinin değiştirilmesi metinde açık bir olay dizisi oluşturuyor.",
+        "correction": "Anahtar ve seçenekler korundu; neden açıklaması ve üç seçenek ayrı incelendi.",
+        "remaining_uncertainty": "Metin doğal nedensellik okumasını destekliyor; oyun türü belirtilmiyor, soru bunu gerektirmiyor.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "reading",
+      "exercise_type": "multiple_choice",
+      "prompt": "Почему игру перенесли в спортивный зал?",
+      "options": [
+        "Начался сильный дождь.",
+        "Автобус опоздал.",
+        "Команда попросила отменить игру."
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "answer_explanation": "Şiddetli yağmurla oyun yerinin değiştirilmesi metinde açık bir olay dizisi oluşturuyor.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-reading-03-q1"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "reading_for_cause_and_sequence",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-reading-03-q1:o1",
+          "disposition": "accepted",
+          "rationale": "Yağmur oyun yerinin değiştirilmesinden önce başlar ve sebep olarak verilir."
+        },
+        {
+          "option_id": "pilot-trki-reading-03-q1:o2",
+          "disposition": "not_accepted",
+          "rationale": "Otobüsün geciktiği söylenmez."
+        },
+        {
+          "option_id": "pilot-trki-reading-03-q1:o3",
+          "disposition": "not_accepted",
+          "rationale": "Takım iptal istememiştir."
+        }
+      ],
+      "passage": "В субботу утром школьная команда поехала на автобусе в соседний район. Когда начался сильный дождь, организаторы перенесли игру в спортивный зал. Игроки ждали объявления о новом времени, а тренер попросил родителей не уезжать до сообщения в чате.",
+      "passage_meaning_tr": "Cumartesi sabahı okul takımı otobüsle komşu ilçeye gitti. Şiddetli yağmur başlayınca düzenleyiciler oyunu spor salonuna taşıdı. Oyuncular yeni saat duyurusunu bekledi; antrenör velilerden sohbet grubundaki mesaj gelene kadar ayrılmamalarını istedi.",
+      "passage_alignment": {
+        "passage_id": "trki:passage:pilot-study-03",
+        "paragraph_ids": [
+          "paragraph-1"
+        ]
+      },
+      "context_references": [
+        {
+          "lexical_unit_id": "lu:96b37d402a0d633dee86",
+          "sense_id": "sense:44e9cb3a7c8adaf21e29",
+          "pilot_id": "pilot-21",
+          "role": "context",
+          "target_meaning_tr": "Yağmur",
+          "source_id": "src:gramota:pilot-21",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%BE%D0%B6%D0%B4%D1%8C",
+          "usage": "context"
+        }
+      ],
+      "lexical_measurement": "reading_comprehension_only; no lexical mastery inference"
+    },
+    {
+      "exercise_id": "trki:b1:reading:pilot-study-03-q2",
+      "candidate_id": "pilot-trki-reading-03-q2",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Oyuncuların yeni saat duyurusunu beklediği üçüncü cümlede yazılı.",
+        "correction": "Чего sorusuna verilen üç yanıt da genitif biçime getirildi.",
+        "remaining_uncertainty": "Somut hâl/metin/anahtar belirsizliği saptanmadı.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "reading",
+      "exercise_type": "multiple_choice",
+      "prompt": "Чего ждали игроки?",
+      "options": [
+        "Нового автобуса.",
+        "Объявления о новом времени.",
+        "Окончания тренировки."
+      ],
+      "answer_key": {
+        "option_index": 1,
+        "accepted_option_indices": [
+          1
+        ]
+      },
+      "answer_explanation": "Oyuncuların yeni saat duyurusunu beklediği üçüncü cümlede yazılı.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-reading-03-q2"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "reading_for_cause_and_sequence",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-reading-03-q2:o1",
+          "disposition": "not_accepted",
+          "rationale": "Otobüs beklediklerine dair ifade yoktur."
+        },
+        {
+          "option_id": "pilot-trki-reading-03-q2:o2",
+          "disposition": "accepted",
+          "rationale": "Oyuncular yeni saat duyurusunu bekler."
+        },
+        {
+          "option_id": "pilot-trki-reading-03-q2:o3",
+          "disposition": "not_accepted",
+          "rationale": "Antrenmanın bitişi konu edilmez."
+        }
+      ],
+      "passage": "В субботу утром школьная команда поехала на автобусе в соседний район. Когда начался сильный дождь, организаторы перенесли игру в спортивный зал. Игроки ждали объявления о новом времени, а тренер попросил родителей не уезжать до сообщения в чате.",
+      "passage_meaning_tr": "Cumartesi sabahı okul takımı otobüsle komşu ilçeye gitti. Şiddetli yağmur başlayınca düzenleyiciler oyunu spor salonuna taşıdı. Oyuncular yeni saat duyurusunu bekledi; antrenör velilerden sohbet grubundaki mesaj gelene kadar ayrılmamalarını istedi.",
+      "passage_alignment": {
+        "passage_id": "trki:passage:pilot-study-03",
+        "paragraph_ids": [
+          "paragraph-1"
+        ]
+      },
+      "context_references": [
+        {
+          "lexical_unit_id": "lu:96b37d402a0d633dee86",
+          "sense_id": "sense:44e9cb3a7c8adaf21e29",
+          "pilot_id": "pilot-21",
+          "role": "context",
+          "target_meaning_tr": "Yağmur",
+          "source_id": "src:gramota:pilot-21",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%BE%D0%B6%D0%B4%D1%8C",
+          "usage": "context"
+        }
+      ],
+      "lexical_measurement": "reading_comprehension_only; no lexical mastery inference"
+    },
+    {
+      "exercise_id": "trki:b1:reading:pilot-study-04-q1",
+      "candidate_id": "pilot-trki-reading-04-q1",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Timur diploma kopyasını almasını hatırlatıyor; diğer iki eylem pasajda yok.",
+        "correction": "Kök ve anahtar korundu; sözlük anlamını ölçüyor iddiası kaldırıldı.",
+        "remaining_uncertainty": "Somut metin/anahtar belirsizliği saptanmadı.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "reading",
+      "exercise_type": "multiple_choice",
+      "prompt": "Что напомнил Илье Тимур?",
+      "options": [
+        "Взять копию диплома.",
+        "Оплатить поездку.",
+        "Остаться в офисе."
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "answer_explanation": "Timur diploma kopyasını almasını hatırlatıyor; diğer iki eylem pasajda yok.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-reading-04-q1"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "reading_for_explicit_details_and_intention",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-reading-04-q1:o1",
+          "disposition": "accepted",
+          "rationale": "Timur diploma kopyasını almasını hatırlatır."
+        },
+        {
+          "option_id": "pilot-trki-reading-04-q1:o2",
+          "disposition": "not_accepted",
+          "rationale": "Yolculuk ödeme bilgisi yoktur."
+        },
+        {
+          "option_id": "pilot-trki-reading-04-q1:o3",
+          "disposition": "not_accepted",
+          "rationale": "Ofiste kalma bilgisi yoktur."
+        }
+      ],
+      "passage": "Перед собеседованием Илья волновался и несколько раз проверил документы. Его друг Тимур позвонил ему утром и напомнил взять копию диплома. После встречи Илья написал другу, что разговор прошёл спокойно и теперь ему нужно дождаться ответа.",
+      "passage_meaning_tr": "İş görüşmesinden önce İlya endişelendi ve belgelerini birkaç kez kontrol etti. Arkadaşı Timur sabah onu arayıp diploma kopyasını almasını hatırlattı. Görüşmeden sonra İlya, konuşmanın sakin geçtiğini ve şimdi yanıtı beklemesi gerektiğini arkadaşına yazdı.",
+      "passage_alignment": {
+        "passage_id": "trki:passage:pilot-study-04",
+        "paragraph_ids": [
+          "paragraph-1"
+        ]
+      },
+      "context_references": [
+        {
+          "lexical_unit_id": "lu:c66df4fcc2eb3d3b92c9",
+          "sense_id": "sense:546fb437f9e5da3ad4ce",
+          "pilot_id": "pilot-17",
+          "role": "context",
+          "target_meaning_tr": "endişelenmek",
+          "source_id": "src:gramota:pilot-17",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D0%BE%D0%BB%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "usage": "context"
+        },
+        {
+          "lexical_unit_id": "lu:8bd649a5ac2532e8e446",
+          "sense_id": "sense:23a5f36c4b2bd02e61f9",
+          "pilot_id": "pilot-19",
+          "role": "context",
+          "target_meaning_tr": "arkadaş",
+          "source_id": "src:gramota:pilot-19",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D1%80%D1%83%D0%B3",
+          "usage": "context"
+        },
+        {
+          "lexical_unit_id": "lu:4a3aee5465364fd600ab",
+          "sense_id": "sense:9ad3d46556986d623c6e",
+          "pilot_id": "pilot-13",
+          "role": "context",
+          "target_meaning_tr": "yazmak",
+          "source_id": "src:gramota:pilot-13",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "usage": "context"
+        },
+        {
+          "lexical_unit_id": "lu:4240e4c87d47c3899f27",
+          "sense_id": "sense:7c847eebe396fd8fb8d3",
+          "pilot_id": "pilot-15",
+          "role": "context",
+          "target_meaning_tr": "Olana kadar beklemek",
+          "source_id": "src:gramota:pilot-15",
+          "source_url": "https://gramota.ru/poisk?mode=all&query=%D0%B4%D0%BE%D0%B6%D0%B4%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "usage": "context"
+        }
+      ],
+      "lexical_measurement": "reading_comprehension_only; no lexical mastery inference"
+    },
+    {
+      "exercise_id": "trki:b1:reading:pilot-study-04-q2",
+      "candidate_id": "pilot-trki-reading-04-q2",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "İlya’nın görüşmeden sonra yanıtı beklemesi gerektiği son cümlede açık.",
+        "correction": "Pasaja ему eklendi; bekleyecek kişinin İlya olduğu açıklaştırıldı.",
+        "remaining_uncertainty": "Somut özne/metin/anahtar belirsizliği saptanmadı.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "reading",
+      "exercise_type": "multiple_choice",
+      "prompt": "Что Илья должен сделать после разговора?",
+      "options": [
+        "Написать резюме.",
+        "Дождаться ответа.",
+        "Поехать в колледж."
+      ],
+      "answer_key": {
+        "option_index": 1,
+        "accepted_option_indices": [
+          1
+        ]
+      },
+      "answer_explanation": "İlya’nın görüşmeden sonra yanıtı beklemesi gerektiği son cümlede açık.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-reading-04-q2"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "reading_for_explicit_details_and_intention",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-reading-04-q2:o1",
+          "disposition": "not_accepted",
+          "rationale": "Özgeçmiş yazması gerektiği söylenmez."
+        },
+        {
+          "option_id": "pilot-trki-reading-04-q2:o2",
+          "disposition": "accepted",
+          "rationale": "Pasaj açıkça yanıtı beklemesini söyler."
+        },
+        {
+          "option_id": "pilot-trki-reading-04-q2:o3",
+          "disposition": "not_accepted",
+          "rationale": "Koleje gitmesi gerektiği söylenmez."
+        }
+      ],
+      "passage": "Перед собеседованием Илья волновался и несколько раз проверил документы. Его друг Тимур позвонил ему утром и напомнил взять копию диплома. После встречи Илья написал другу, что разговор прошёл спокойно и теперь ему нужно дождаться ответа.",
+      "passage_meaning_tr": "İş görüşmesinden önce İlya endişelendi ve belgelerini birkaç kez kontrol etti. Arkadaşı Timur sabah onu arayıp diploma kopyasını almasını hatırlattı. Görüşmeden sonra İlya, konuşmanın sakin geçtiğini ve şimdi yanıtı beklemesi gerektiğini arkadaşına yazdı.",
+      "passage_alignment": {
+        "passage_id": "trki:passage:pilot-study-04",
+        "paragraph_ids": [
+          "paragraph-1"
+        ]
+      },
+      "context_references": [
+        {
+          "lexical_unit_id": "lu:c66df4fcc2eb3d3b92c9",
+          "sense_id": "sense:546fb437f9e5da3ad4ce",
+          "pilot_id": "pilot-17",
+          "role": "context",
+          "target_meaning_tr": "endişelenmek",
+          "source_id": "src:gramota:pilot-17",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D0%BE%D0%BB%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "usage": "context"
+        },
+        {
+          "lexical_unit_id": "lu:8bd649a5ac2532e8e446",
+          "sense_id": "sense:23a5f36c4b2bd02e61f9",
+          "pilot_id": "pilot-19",
+          "role": "context",
+          "target_meaning_tr": "arkadaş",
+          "source_id": "src:gramota:pilot-19",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D1%80%D1%83%D0%B3",
+          "usage": "context"
+        },
+        {
+          "lexical_unit_id": "lu:4a3aee5465364fd600ab",
+          "sense_id": "sense:9ad3d46556986d623c6e",
+          "pilot_id": "pilot-13",
+          "role": "context",
+          "target_meaning_tr": "yazmak",
+          "source_id": "src:gramota:pilot-13",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "usage": "context"
+        },
+        {
+          "lexical_unit_id": "lu:4240e4c87d47c3899f27",
+          "sense_id": "sense:7c847eebe396fd8fb8d3",
+          "pilot_id": "pilot-15",
+          "role": "context",
+          "target_meaning_tr": "Olana kadar beklemek",
+          "source_id": "src:gramota:pilot-15",
+          "source_url": "https://gramota.ru/poisk?mode=all&query=%D0%B4%D0%BE%D0%B6%D0%B4%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "usage": "context"
+        }
+      ],
+      "lexical_measurement": "reading_comprehension_only; no lexical mastery inference"
+    },
+    {
+      "exercise_id": "trki:b1:grammar:pilot-study-01",
+      "candidate_id": "pilot-trki-grammar-01",
+      "pilot_id": "pilot-02",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Kurum konumu учиться в + предложный; diğer edatlar bu isim biçimiyle ve bu fiille doğru yuva oluşturmaz.",
+        "correction": "Kök, seçenekler ve tek anahtar korundu; yönetim kanıtı ve her seçenek gerekçesi eklendi.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı; kolej kurum çevirisi bu Rusça hâl sorusunda ölçülmez.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "grammar",
+      "exercise_type": "multiple_choice",
+      "prompt": "Лейла учится ___ медицинском колледже.",
+      "options": [
+        "в",
+        "на",
+        "из",
+        "к"
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "answer_explanation": "Kurum konumu учиться в + предложный; diğer edatlar bu isim biçimiyle ve bu fiille doğru yuva oluşturmaz.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-grammar-01"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "в учебном заведении",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-grammar-01:o1",
+          "disposition": "accepted",
+          "rationale": "В + предложный: в медицинском колледже doğru kurum yerleşimidir."
+        },
+        {
+          "option_id": "pilot-trki-grammar-01:o2",
+          "disposition": "not_accepted",
+          "rationale": "На медицинском колледже bu isimle doğru değildir; на употребление başka bağlamlarda mümkün olsa da burada değil."
+        },
+        {
+          "option_id": "pilot-trki-grammar-01:o3",
+          "disposition": "not_accepted",
+          "rationale": "Из yön/çıkış anlamı verir ve bu yükleme uymaz."
+        },
+        {
+          "option_id": "pilot-trki-grammar-01:o4",
+          "disposition": "not_accepted",
+          "rationale": "К yönelme/kişiye yaklaşma bildirir; lokatif cümleye uymaz."
+        }
+      ],
+      "lexical_unit_id": "lu:1c33c7a37e1bffd771f4",
+      "sense_id": "sense:f7afeaa5598fcd79fe79",
+      "language_review_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-02",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Учиться",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Entry distinguishes acquiring skills from attending/studying at an institution."
+        },
+        {
+          "source_id": "src:gramota:context-kolledzh",
+          "institution": "Gramota.ru",
+          "title": "колледж — Большой толковый словарь / метасловарь",
+          "url": "https://gramota.ru/meta/kolledzh",
+          "source_type": "dictionary_entry",
+          "source_role": "context-language review only; no lexical identity assignment",
+          "usage_role": "explains country-dependent institution meaning; does not validate the Turkish institutional translation",
+          "observed_claim": "The entry distinguishes educational institutions in Russia from English-speaking-country usage; the original sentence does not state a country.",
+          "license_status": "reference-only; no open redistribution license identified",
+          "redistribution": "link and paraphrased claim metadata only",
+          "accessed_on": "2026-10-14"
+        }
+      ]
+    },
+    {
+      "exercise_id": "trki:b1:grammar:pilot-study-02",
+      "candidate_id": "pilot-trki-grammar-02",
+      "pilot_id": "pilot-15",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Gramota cevabı №260462 cansız автобус için genitifi açıkça doğrular; diğer üç hâl burada kabul edilmez.",
+        "correction": "Anahtar korundu; genel genitif iddiası bu cansız isim bağlamıyla sınırlandı.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı; canlı nesnelerin yönetimi için genelleme yapılmaz.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "grammar",
+      "exercise_type": "multiple_choice",
+      "prompt": "Мы долго ждали и наконец дождались ___.",
+      "options": [
+        "автобуса",
+        "автобус",
+        "автобусу",
+        "автобусом"
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "answer_explanation": "Gramota cevabı №260462 cansız автобус için genitifi açıkça doğrular; diğer üç hâl burada kabul edilmez.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-grammar-02"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "дождаться + родительный падеж",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-grammar-02:o1",
+          "disposition": "accepted",
+          "rationale": "Дождаться автобуса: родительный; inanimate автобус genitive."
+        },
+        {
+          "option_id": "pilot-trki-grammar-02:o2",
+          "disposition": "not_accepted",
+          "rationale": "Düz nesne gibi yalın/accusative biçim bu nötr normdaki fiil yönetimi değildir."
+        },
+        {
+          "option_id": "pilot-trki-grammar-02:o3",
+          "disposition": "not_accepted",
+          "rationale": "Dative bu fiilin tamamlayıcısı değil."
+        },
+        {
+          "option_id": "pilot-trki-grammar-02:o4",
+          "disposition": "not_accepted",
+          "rationale": "Instrumental bu yapı için gerekli değil."
+        }
+      ],
+      "lexical_unit_id": "lu:4240e4c87d47c3899f27",
+      "sense_id": "sense:7c847eebe396fd8fb8d3",
+      "language_review_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-15",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Дождаться",
+          "url": "https://gramota.ru/poisk?mode=all&query=%D0%B4%D0%BE%D0%B6%D0%B4%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The sentence means wait until bus 12 arrives; Turkish no longer claims they caught it. The linked Gramota usage reference explicitly includes дождаться автобуса.",
+          "access_note": "Dictionary and reference-answer contents were read on Gramota result pages. Direct Q&A URL https://gramota.ru/spravka/vopros/260462 returned 403 in this tool; the link alone is not treated as evidence.",
+          "evidence_locator": "Большой универсальный словарь: дождаться 1.0; Gramota reference answer №260462"
+        }
+      ]
+    },
+    {
+      "exercise_id": "trki:b1:grammar:pilot-study-03",
+      "candidate_id": "pilot-trki-grammar-03",
+      "pilot_id": "pilot-18",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Радоваться успеху sözlükte datif yönetiminde yer alıyor; diğer üç hâl bu tamamlayıcı yuvasına uymaz.",
+        "correction": "Kök ve anahtar korundu; dört seçenek ayrı gerekçelendirildi.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "grammar",
+      "exercise_type": "multiple_choice",
+      "prompt": "Родители радуются ___ дочери.",
+      "options": [
+        "успеху",
+        "успех",
+        "успехом",
+        "успеха"
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "answer_explanation": "Радоваться успеху sözlükte datif yönetiminde yer alıyor; diğer üç hâl bu tamamlayıcı yuvasına uymaz.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-grammar-03"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "радоваться + дательный падеж",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-grammar-03:o1",
+          "disposition": "accepted",
+          "rationale": "Радоваться чему? Успеху: dative."
+        },
+        {
+          "option_id": "pilot-trki-grammar-03:o2",
+          "disposition": "not_accepted",
+          "rationale": "Yalın biçim yüklemin istediği hâl değil."
+        },
+        {
+          "option_id": "pilot-trki-grammar-03:o3",
+          "disposition": "not_accepted",
+          "rationale": "Instrumental bu yönetimde doğru değil."
+        },
+        {
+          "option_id": "pilot-trki-grammar-03:o4",
+          "disposition": "not_accepted",
+          "rationale": "Genitive bu yönetimde doğru değil."
+        }
+      ],
+      "lexical_unit_id": "lu:cd347581c3bbe2db308d",
+      "sense_id": "sense:2487bdffa69d53acb292",
+      "language_review_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-18",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Радоваться",
+          "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F&simple=0",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The linked Gramota dictionary entry gives dative complements including успеху and also permits a что-clause."
+        }
+      ]
+    },
+    {
+      "exercise_id": "trki:b1:grammar:pilot-study-04",
+      "candidate_id": "pilot-trki-grammar-04",
+      "pilot_id": "pilot-25",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Обычно ve каждый месяц düzenli şimdiki zaman bağlamını sabitliyor; Сергей ile оплачивает uyumlu.",
+        "correction": "Köke Обычно eklendi; geçmişte bir kez tamamlanmış ödeme okuması dışlandı.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı; soru görünüş çiftlerinin genel eşdeğerliğini onaylamaz.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "grammar",
+      "exercise_type": "multiple_choice",
+      "prompt": "Обычно Сергей каждый месяц ___ счёт за интернет через приложение.",
+      "options": [
+        "оплачивает",
+        "оплатил",
+        "оплачивать",
+        "оплате"
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "answer_explanation": "Обычно ve каждый месяц düzenli şimdiki zaman bağlamını sabitliyor; Сергей ile оплачивает uyumlu.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-grammar-04"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "оплачивать что-либо",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-grammar-04:o1",
+          "disposition": "accepted",
+          "rationale": "Обычно и каждый месяц habitual third-person present singular gerektirir."
+        },
+        {
+          "option_id": "pilot-trki-grammar-04:o2",
+          "disposition": "not_accepted",
+          "rationale": "Past perfective, обычно ile genel alışkanlığı ifade etmez."
+        },
+        {
+          "option_id": "pilot-trki-grammar-04:o3",
+          "disposition": "not_accepted",
+          "rationale": "Infinitive, finite yüklem olarak Сергей ile kullanılamaz."
+        },
+        {
+          "option_id": "pilot-trki-grammar-04:o4",
+          "disposition": "not_accepted",
+          "rationale": "İsim hâli/edat formu fiil yuvasını doldurmaz."
+        }
+      ],
+      "lexical_unit_id": "lu:e8163642063eb813c5b9",
+      "sense_id": "sense:35fcdf0b39262e702e31",
+      "language_review_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-25",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Оплачивать",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Большой универсальный словарь, оплатить, meaning 1.1: payment of an invoice; present imperfective forms and habitual use are shown."
+        }
+      ]
+    },
+    {
+      "exercise_id": "trki:b1:lexicon:pilot-study-01",
+      "candidate_id": "pilot-trki-lexicon-01",
+      "pilot_id": "pilot-01",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Geçici noktanın tadilat sonunda kapanması временный süre anlamını doğrudan gerektirir.",
+        "correction": "Hukuki sözleşme türü yorumu kaldırıldı; süreyle çelişmeyen günlük sıklık çeldiricisi çıkarıldı; nokta ve iki zıt süre seçeneği kullanıldı.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı; hukuki sözleşme sınıflaması ölçülmez.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "lexicon",
+      "exercise_type": "multiple_choice",
+      "prompt": "Пункт выдачи будет работать только до конца ремонта, а затем закроется. Какой это пункт?",
+      "options": [
+        "временный",
+        "постоянный",
+        "бессрочный"
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "answer_explanation": "Geçici noktanın tadilat sonunda kapanması временный süre anlamını doğrudan gerektirir.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-lexicon-01"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "временный",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-lexicon-01:o1",
+          "disposition": "accepted",
+          "rationale": "Noktanın tadilat sonunda kapanması ограниченный срок olan временный anlamını destekler."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-01:o2",
+          "disposition": "not_accepted",
+          "rationale": "Постоянный, açıkça belirtilen kapanışla çelişir."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-01:o3",
+          "disposition": "not_accepted",
+          "rationale": "Бессрочный, belirtilen bitiş olayıyla çelişir."
+        }
+      ],
+      "lexical_unit_id": "lu:04e40af3c6d1a68f317b",
+      "sense_id": "sense:1aceba2a35bd84e5165e",
+      "language_review_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-01",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Временный",
+          "url": "https://gramota.ru/meta/vremennyy",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Entry defines temporary-duration sense and lists inflection."
+        }
+      ]
+    },
+    {
+      "exercise_id": "trki:b1:lexicon:pilot-study-02",
+      "candidate_id": "pilot-trki-lexicon-02",
+      "pilot_id": "pilot-22",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Halka açık işe alım duyurusu hem объявление hem pilotun iş ilanı anlamıyla eşleşir.",
+        "correction": "Yer tahmini sorusu, kamuya duyurulan işe alım mesajının adını soran köke dönüştürüldü.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı; заявление burada adayın başvurusudur ve ilan değildir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "lexicon",
+      "exercise_type": "multiple_choice",
+      "prompt": "Как называется размещённое для всеобщего ознакомления сообщение о наборе сотрудника?",
+      "options": [
+        "Объявление.",
+        "Расписание.",
+        "Заявление."
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "answer_explanation": "Halka açık işe alım duyurusu hem объявление hem pilotun iş ilanı anlamıyla eşleşir.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-lexicon-02"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "объявление",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-lexicon-02:o1",
+          "disposition": "accepted",
+          "rationale": "Genel inceleme için yayımlanan işe alım mesajı объявление olarak adlandırılır."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-02:o2",
+          "disposition": "not_accepted",
+          "rationale": "Расписание zaman çizelgesidir, duyuru türü değildir."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-02:o3",
+          "disposition": "not_accepted",
+          "rationale": "Заявление kişinin kuruma sunduğu başvurudur; ilan edilen mesaj değildir."
+        }
+      ],
+      "lexical_unit_id": "lu:232bd0a9d19520d23451",
+      "sense_id": "sense:3b3030ddfc6f1ce777d3",
+      "language_review_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-22",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Объявление",
+          "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&simple=0",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The linked Gramota entry defines an announcement as information made public; о вакансии supplies the specific topic in this original context."
+        }
+      ]
+    },
+    {
+      "exercise_id": "trki:b1:lexicon:pilot-study-03",
+      "candidate_id": "pilot-trki-lexicon-03",
+      "pilot_id": "pilot-24",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Yaralanma için bandaj, yara bandı ve antiseptik içeren set ilk yardım kitidir.",
+        "correction": "Kök ve anahtar korundu; pasaport ve cüzdan seçenekleri ayrı gerekçelendirildi.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı; kitin resmî tıbbi içeriği veya yeterliliği değerlendirilmez.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "lexicon",
+      "exercise_type": "multiple_choice",
+      "prompt": "В коробке лежат бинт, пластыри и антисептик на случай небольшой травмы. Что это?",
+      "options": [
+        "Аптечка.",
+        "Паспорт.",
+        "Кошелёк."
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "answer_explanation": "Yaralanma için bandaj, yara bandı ve antiseptik içeren set ilk yardım kitidir.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-lexicon-03"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "аптечка",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-lexicon-03:o1",
+          "disposition": "accepted",
+          "rationale": "İlk yardım malzemeleri bulunan аптечка."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-03:o2",
+          "disposition": "not_accepted",
+          "rationale": "Паспорт kimlik belgesidir."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-03:o3",
+          "disposition": "not_accepted",
+          "rationale": "Кошелёк para/kart taşıma eşyasıdır."
+        }
+      ],
+      "lexical_unit_id": "lu:8a413397bf5cf9117801",
+      "sense_id": "sense:dec0c4595159d4221cb6",
+      "language_review_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-24",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Аптечка",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B0%D0%BF%D1%82%D0%B5%D1%87%D0%BA%D0%B0",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The linked Gramota entry gives аптечка as a feminine noun and defines the first-aid/medicine kit sense."
+        }
+      ]
+    },
+    {
+      "exercise_id": "trki:b1:lexicon:pilot-study-04",
+      "candidate_id": "pilot-trki-lexicon-04",
+      "pilot_id": "pilot-23",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "İşverenin adayın pozisyona uygunluğunu değerlendirdiği görüşme собеседование iş bağlamıyla örtüşür.",
+        "correction": "Kök amaç bakımından netleştirildi; совещание ve лекция çeldiricilerinin anlam farkları kaydedildi.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "level": "B1",
+      "level_basis": "editorial_estimate_not_official_CEFR",
+      "section": "lexicon",
+      "exercise_type": "multiple_choice",
+      "prompt": "Как называется специальная беседа работодателя с кандидатом для оценки его соответствия должности?",
+      "options": [
+        "Собеседование.",
+        "Совещание.",
+        "Лекция."
+      ],
+      "answer_key": {
+        "option_index": 0,
+        "accepted_option_indices": [
+          0
+        ]
+      },
+      "answer_explanation": "İşverenin adayın pozisyona uygunluğunu değerlendirdiği görüşme собеседование iş bağlamıyla örtüşür.",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-lexicon-04"
+      },
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      },
+      "content_origin": "original_authored",
+      "source_text_reproduced": false,
+      "official_exam_question": false,
+      "source_basis": [
+        {
+          "source_id": "src:official:pushkin-trki-overview",
+          "claim": "Task-format reference only; these microtexts and questions are original practice content."
+        }
+      ],
+      "skill_target": "собеседование",
+      "independent_linguistic_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "scoring": {
+        "mode": "practice_only",
+        "points": 0
+      },
+      "exam_eligible": false,
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-lexicon-04:o1",
+          "disposition": "accepted",
+          "rationale": "İş adayı ile işverenin pozisyon için yaptığı görüşme собеседование."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-04:o2",
+          "disposition": "not_accepted",
+          "rationale": "Совещание iş adayını değerlendirme görüşmesi değil, iş toplantısıdır."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-04:o3",
+          "disposition": "not_accepted",
+          "rationale": "Лекция ders anlatımıdır."
+        }
+      ],
+      "lexical_unit_id": "lu:1aca27470fb9ecb98af8",
+      "sense_id": "sense:4d254b044997b1216559",
+      "language_review_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-23",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Собеседование",
+          "url": "https://gramota.ru/poisk?mode=all&query=%D1%81%D0%BE%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited Gramota search supports interview/discussion sense; job-interview restriction is established by local context."
+        }
+      ]
     }
   ]
 }

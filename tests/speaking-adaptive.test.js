@@ -51,6 +51,17 @@ function createSpeakingExercise(overrides = {}) {
     };
 }
 
+test('keeps the owner-published personal Study pilot out of adaptive selection', () => {
+    const provider = loadProvider();
+    const candidates = provider.buildSpeakingAdaptiveCandidates({
+        includeSpeaking: true,
+        exercises: [createSpeakingExercise(), createSpeakingExercise({ exercise_id: 'speaking:pilot', publication: { scope: 'personal-study-only' } })]
+    });
+
+    assert.equal(candidates.length, 1);
+    assert.equal(candidates[0].exercise_id, 'speaking:read:1');
+});
+
 test('keeps Speaking out of the planner unless includeSpeaking is explicitly enabled', () => {
     const provider = loadProvider();
     const { buildAdaptivePlan } = loadPlannerAndEngine({ speakingProvider: provider });

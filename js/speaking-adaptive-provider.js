@@ -10,6 +10,7 @@
         return ['read_aloud', 'prompted_speech'].includes(exercise?.exercise_type)
             && exercise.verification_status === 'verified'
             && exercise.exercise_eligible === true
+            && exercise.publication?.scope !== 'personal-study-only'
             && Array.isArray(exercise.targets)
             && exercise.targets.every(target => target?.lexical_unit_id && target.sense_id && target.target_surface);
     }

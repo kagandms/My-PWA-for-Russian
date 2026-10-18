@@ -9,6 +9,7 @@ class App {
         this.pendingMode = null;
         this.pendingSessionOptions = this.normalizeSessionOptions();
         this.selectedQuestionCount = null;
+        this.wordsLoaded = false;
         this.stats = this.loadStats();
         this.init();
     }
@@ -18,8 +19,9 @@ class App {
 
         // Önce kelimeleri yükle
         if (typeof loadWords === 'function') {
-            await loadWords();
+            this.wordsLoaded = await loadWords();
         }
+        this.updateWordCountDisplay();
 
         try {
             await window.grammarRepository?.load?.();
@@ -37,6 +39,18 @@ class App {
             await window.trkiListeningRepository?.load?.();
         } catch (error) {
             console.error('TRKI Listening artifacts could not be loaded.', error);
+        }
+
+        try {
+            await window.sentenceRepository?.load?.();
+        } catch (error) {
+            console.error('Sentence artifacts could not be loaded.', error);
+        }
+
+        try {
+            await window.conjunctionRepository?.load?.();
+        } catch (error) {
+            console.error('Conjunction artifacts could not be loaded.', error);
         }
 
         window.storageManager?.migrateUserData();
@@ -472,6 +486,7 @@ class App {
     async reloadWordsAfterUserChange() {
         const loaded = typeof loadWords === 'function' ? await loadWords() : false;
         if (!loaded) throw new Error('Kelime havuzu yenilenemedi.');
+        this.wordsLoaded = true;
 
         window.storageManager?.migrateUserData();
         this.reloadUserDataManagers();
@@ -590,12 +605,20 @@ class App {
 
     async importUserData(file) {
         try {
-            await window.storageManager?.importUserDataBackup(file);
+            const result = await window.storageManager?.importUserDataBackup(file);
+            if (result && result.reloaded === false) {
+                const failedNames = (result.failedStores || []).map(s => s.name).join(', ');
+                this.setSettingsStatus(`Резервная копия сохранена в хранилище, но некоторые компоненты не обновились (${failedNames || 'ошибка обновления'}). Приложение перезапускается для применения изменений.`, 'warning');
+                window.setTimeout(() => window.location.reload(), 500);
+                return result;
+            }
             this.setSettingsStatus('Резервная копия восстановлена. Приложение перезапускается.', 'success');
             window.setTimeout(() => window.location.reload(), 500);
+            return result;
         } catch (error) {
             console.error('Yedek geri yüklenemedi', error);
             this.setSettingsStatus('Не удалось прочитать файл резервной копии.', 'error');
+            throw error;
         }
     }
 
@@ -612,7 +635,7 @@ class App {
         }
 
         const sourceIndependentModes = ['errorNotebook', 'grammarLab', 'analytics', 'speaking'];
-        const contentIndependentModes = [...sourceIndependentModes, 'trkiHub', 'trki', 'trkiListening', 'trkiSpeaking'];
+        const contentIndependentModes = [...sourceIndependentModes, 'trkiHub', 'trki', 'trkiListening', 'trkiSpeaking', 'sentencePractice', 'conjunctions'];
         if (WORDS.length === 0 && !contentIndependentModes.includes(mode)) {
             this.showNoWords();
             return;
@@ -733,6 +756,15 @@ class App {
                 case 'reader':
                     window.readerMode?.init();
                     break;
+                case 'sentencePractice':
+                    if (window.sentenceMode) {
+                        window.sentenceMode.onExit = () => this.closeMode();
+                        window.sentenceMode.init();
+                    }
+                    break;
+                case 'conjunctions':
+                    window.conjunctionMode?.init({ onExit: () => this.closeMode() });
+                    break;
             }
         }
     }
@@ -815,8 +847,7 @@ class App {
     updateStatsDisplay() {
         if (!this.stats) return; // Koruma
 
-        const totalWordsEl = document.getElementById('totalWords');
-        if (totalWordsEl) totalWordsEl.textContent = WORDS.length;
+        this.updateWordCountDisplay();
 
         const masteredWordsEl = document.getElementById('masteredWords');
         if (masteredWordsEl) masteredWordsEl.textContent = this.stats.masteredWords ? this.stats.masteredWords.length : 0;
@@ -826,6 +857,14 @@ class App {
         
         const accuracyEl = document.getElementById('accuracy');
         if (accuracyEl) accuracyEl.textContent = `%${accuracy}`;
+    }
+
+    updateWordCountDisplay() {
+        const totalWordsEl = document.getElementById('totalWords');
+        if (!totalWordsEl) return;
+
+        totalWordsEl.textContent = this.wordsLoaded ? WORDS.length.toLocaleString('tr-TR') : '—';
+        totalWordsEl.setAttribute('aria-label', this.wordsLoaded ? `${WORDS.length} kelime` : 'Kelime sayısı yüklenemedi');
     }
 
     getWordStorageKey(wordId) {

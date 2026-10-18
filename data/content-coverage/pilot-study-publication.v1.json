@@ -1,0 +1,829 @@
+{
+  "schema_version": 1,
+  "artifact_type": "personal-study-publication-manifest",
+  "manifest_id": "publication:pilot-study-2026-10-14-v1",
+  "allowlist_source": {
+    "path": "docs/content-coverage-pilot-review-2026-10-14.md",
+    "sha256": "fe37f7ee6e73d2f94cfbe655a48fc5cbebfb13f404b953e9ba2bebe3db95d62a",
+    "heading": "Study’ye önerilen kesin aday listesi (64)"
+  },
+  "owner_publication_decision": {
+    "decision": "approved_for_personal_study",
+    "decided_on": "2026-10-14",
+    "authority": "explicit_content_owner_instruction_in_this_task",
+    "independent_human_review": false
+  },
+  "independent_human_review": false,
+  "ai_editorial_review": {
+    "pass": 2,
+    "path": "docs/content-coverage-pilot-review-2026-10-14.md",
+    "independent_human_review": false
+  },
+  "counts": {
+    "sentence": 24,
+    "speaking": 24,
+    "reading": 8,
+    "grammar": 4,
+    "lexicon": 4
+  },
+  "candidate_count": 64,
+  "excluded_candidate_ids": [
+    "pilot-sentence:02",
+    "pilot-speaking:02"
+  ],
+  "runtime_source": {
+    "source_id": "src:pilot-study-2026-10-14",
+    "document_id": "doc:pilot-study-2026-10-14",
+    "version": "pilot-study-sources-v1",
+    "source_path": "data/study/pilot-sources.v1.json",
+    "source_sha256": "6cc7dcf8e7a1f46d4f433740434e2859ed34e0165a20f959941e5a25c4b60df7"
+  },
+  "entries": [
+    {
+      "candidate_id": "pilot-sentence:01",
+      "pilot_id": "pilot-01",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:01",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:03",
+      "pilot_id": "pilot-03",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:03",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:04",
+      "pilot_id": "pilot-04",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:04",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:05",
+      "pilot_id": "pilot-05",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:05",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:06",
+      "pilot_id": "pilot-06",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:06",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:07",
+      "pilot_id": "pilot-07",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:07",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:08",
+      "pilot_id": "pilot-08",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:08",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:09",
+      "pilot_id": "pilot-09",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:09",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:10",
+      "pilot_id": "pilot-10",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:10",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:11",
+      "pilot_id": "pilot-11",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:11",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:12",
+      "pilot_id": "pilot-12",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:12",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:13",
+      "pilot_id": "pilot-13",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:13",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:14",
+      "pilot_id": "pilot-14",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:14",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:15",
+      "pilot_id": "pilot-15",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:15",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:16",
+      "pilot_id": "pilot-16",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:16",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:17",
+      "pilot_id": "pilot-17",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:17",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:18",
+      "pilot_id": "pilot-18",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:18",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:19",
+      "pilot_id": "pilot-19",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:19",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:20",
+      "pilot_id": "pilot-20",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:20",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:21",
+      "pilot_id": "pilot-21",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:21",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:22",
+      "pilot_id": "pilot-22",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:22",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:23",
+      "pilot_id": "pilot-23",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:23",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:24",
+      "pilot_id": "pilot-24",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:24",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-sentence:25",
+      "pilot_id": "pilot-25",
+      "mode": "sentence",
+      "exercise_id": "sentence:pilot-study:25",
+      "artifact_path": "data/sentences/sentence-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+        "version": "sentence-practice-candidates-v1",
+        "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:01",
+      "pilot_id": "pilot-01",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:01",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:03",
+      "pilot_id": "pilot-03",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:03",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:04",
+      "pilot_id": "pilot-04",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:04",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:05",
+      "pilot_id": "pilot-05",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:05",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:06",
+      "pilot_id": "pilot-06",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:06",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:07",
+      "pilot_id": "pilot-07",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:07",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:08",
+      "pilot_id": "pilot-08",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:08",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:09",
+      "pilot_id": "pilot-09",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:09",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:10",
+      "pilot_id": "pilot-10",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:10",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:11",
+      "pilot_id": "pilot-11",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:11",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:12",
+      "pilot_id": "pilot-12",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:12",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:13",
+      "pilot_id": "pilot-13",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:13",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:14",
+      "pilot_id": "pilot-14",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:14",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:15",
+      "pilot_id": "pilot-15",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:15",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:16",
+      "pilot_id": "pilot-16",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:16",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:17",
+      "pilot_id": "pilot-17",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:17",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:18",
+      "pilot_id": "pilot-18",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:18",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:19",
+      "pilot_id": "pilot-19",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:19",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:20",
+      "pilot_id": "pilot-20",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:20",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:21",
+      "pilot_id": "pilot-21",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:21",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:22",
+      "pilot_id": "pilot-22",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:22",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:23",
+      "pilot_id": "pilot-23",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:23",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:24",
+      "pilot_id": "pilot-24",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:24",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-speaking:25",
+      "pilot_id": "pilot-25",
+      "mode": "speaking",
+      "exercise_id": "speaking:read-aloud:pilot-study:25",
+      "artifact_path": "data/speaking/read-aloud-exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/speaking-candidates.v1.json",
+        "version": "speaking-read-aloud-candidates-v1",
+        "sha256": "e762a04500173eeff99a5779b15a0ac689d09957233bef4c42e9aed8862b8e8a"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-reading-01-q1",
+      "pilot_id": null,
+      "mode": "reading",
+      "exercise_id": "trki:b1:reading:pilot-study-01-q1",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-reading-01-q2",
+      "pilot_id": null,
+      "mode": "reading",
+      "exercise_id": "trki:b1:reading:pilot-study-01-q2",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-reading-02-q1",
+      "pilot_id": null,
+      "mode": "reading",
+      "exercise_id": "trki:b1:reading:pilot-study-02-q1",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-reading-02-q2",
+      "pilot_id": null,
+      "mode": "reading",
+      "exercise_id": "trki:b1:reading:pilot-study-02-q2",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-reading-03-q1",
+      "pilot_id": null,
+      "mode": "reading",
+      "exercise_id": "trki:b1:reading:pilot-study-03-q1",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-reading-03-q2",
+      "pilot_id": null,
+      "mode": "reading",
+      "exercise_id": "trki:b1:reading:pilot-study-03-q2",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-reading-04-q1",
+      "pilot_id": null,
+      "mode": "reading",
+      "exercise_id": "trki:b1:reading:pilot-study-04-q1",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-reading-04-q2",
+      "pilot_id": null,
+      "mode": "reading",
+      "exercise_id": "trki:b1:reading:pilot-study-04-q2",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-reading-candidates.v1.json",
+        "version": "trki-reading-candidates-v1",
+        "sha256": "5097d731a0176a9d248fe1d3f1998acde7aa281c102f811bf1a0cc5e0462b480"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-grammar-01",
+      "pilot_id": "pilot-02",
+      "mode": "grammar",
+      "exercise_id": "trki:b1:grammar:pilot-study-01",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-grammar-02",
+      "pilot_id": "pilot-15",
+      "mode": "grammar",
+      "exercise_id": "trki:b1:grammar:pilot-study-02",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-grammar-03",
+      "pilot_id": "pilot-18",
+      "mode": "grammar",
+      "exercise_id": "trki:b1:grammar:pilot-study-03",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-grammar-04",
+      "pilot_id": "pilot-25",
+      "mode": "grammar",
+      "exercise_id": "trki:b1:grammar:pilot-study-04",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-lexicon-01",
+      "pilot_id": "pilot-01",
+      "mode": "lexicon",
+      "exercise_id": "trki:b1:lexicon:pilot-study-01",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-lexicon-02",
+      "pilot_id": "pilot-22",
+      "mode": "lexicon",
+      "exercise_id": "trki:b1:lexicon:pilot-study-02",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-lexicon-03",
+      "pilot_id": "pilot-24",
+      "mode": "lexicon",
+      "exercise_id": "trki:b1:lexicon:pilot-study-03",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      }
+    },
+    {
+      "candidate_id": "pilot-trki-lexicon-04",
+      "pilot_id": "pilot-23",
+      "mode": "lexicon",
+      "exercise_id": "trki:b1:lexicon:pilot-study-04",
+      "artifact_path": "data/trki/exercises.v1.json",
+      "candidate_source": {
+        "path": "data/content-coverage/candidates/trki-test-candidates.v1.json",
+        "version": "trki-test-candidates-v1",
+        "sha256": "456e1b7bac68958658fbd01186b8bd517a615267be3eda4e2bc9792a88e5b5a7"
+      }
+    }
+  ],
+  "preserved_records": {
+    "sentence": {
+      "count": 29,
+      "sha256": "dc262ac27ee70e519b2745ba85b2c1eb404962b9b2bca361bfbdeb0cb30e4cd1"
+    },
+    "speaking": {
+      "count": 300,
+      "sha256": "06dc38970142555789ed508102306d9b2ce2a9d8c944ec9988b59f0197c06189"
+    },
+    "trki": {
+      "count": 16,
+      "sha256": "b36cbba802c0789b02ead4e1daa71b1c0be08d6d9f7b354f4a157f5de66069aa"
+    },
+    "sources": {
+      "count": 7,
+      "sha256": "6cf39d4e2f02091bbe9a32bb3ece63d1ad29c36269c33bab6136fa7e33937605"
+    }
+  }
+}

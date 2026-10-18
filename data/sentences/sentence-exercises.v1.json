@@ -1,0 +1,3850 @@
+{
+  "schema_version": 1,
+  "artifact_type": "sentence-exercises",
+  "artifact_version": "sentence-exercises-v2",
+  "content_version": "2.0",
+  "generated_at": "2026-10-14T11:47:31Z",
+  "publication_scope": "sentence-study-only",
+  "exercises": [
+    {
+      "exercise_id": "sentence:lu-04e40af3c6d1:sense-1ace:01",
+      "candidate_id": "candidate:lu-04e40af3c6d1:sense-1ace:01",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:04e40af3c6d1a68f317b",
+      "sense_id": "sense:1aceba2a35bd84e5165e",
+      "target_surface_in_prompt": "Временный",
+      "direction": "tr->ru",
+      "prompt": "Bu geçici bir çözüm.",
+      "target_tokens": [
+        "Это",
+        "временное",
+        "решение."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Это",
+          "временное",
+          "решение."
+        ],
+        [
+          "Это",
+          "решение",
+          "временное."
+        ]
+      ],
+      "distractors": [
+        "постоянное",
+        "сложное"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "Cümle nesnel durum bildirmektedir; zamir veya cinsiyet belirsizliği içermez.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-1c33c7a37e1b:sense-f7af:02",
+      "candidate_id": "candidate:lu-1c33c7a37e1b:sense-f7af:02",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:1c33c7a37e1bffd771f4",
+      "sense_id": "sense:f7afeaa5598fcd79fe79",
+      "target_surface_in_prompt": "Учиться",
+      "direction": "tr->ru",
+      "prompt": "Erkek kardeşim üniversitede okuyor.",
+      "target_tokens": [
+        "Мой",
+        "брат",
+        "учится",
+        "в",
+        "университете."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Мой",
+          "брат",
+          "учится",
+          "в",
+          "университете."
+        ],
+        [
+          "В",
+          "университете",
+          "учится",
+          "мой",
+          "брат."
+        ]
+      ],
+      "distractors": [
+        "сестра",
+        "учит",
+        "школе"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "'Erkek kardeşim' ifadesiyle Rusça 'мой брат' cinsiyet tercihi açıkça belirtilmiştir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-1c33c7a37e1b:sense-5f0c:03",
+      "candidate_id": "candidate:lu-1c33c7a37e1b:sense-5f0c:03",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:5051c1e35edc166676c4",
+      "sense_id": "sense:7418b5b8cd05117193dd",
+      "target_surface_in_prompt": "Научиться",
+      "direction": "tr->ru",
+      "prompt": "Araba sürmeyi öğrenmek istiyorum.",
+      "target_tokens": [
+        "Я",
+        "хочу",
+        "научиться",
+        "водить",
+        "машину."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Я",
+          "хочу",
+          "научиться",
+          "водить",
+          "машину."
+        ],
+        [
+          "Научиться",
+          "водить",
+          "машину",
+          "я",
+          "хочу."
+        ]
+      ],
+      "distractors": [
+        "он",
+        "хочет",
+        "учить"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "1. tekil şahıs şimdiki zaman kullanımı Rusça 'я хочу' ile tam örtüşür.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-952fa4dd0f64:sense-d781:04",
+      "candidate_id": "candidate:lu-952fa4dd0f64:sense-d781:04",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:952fa4dd0f6496f1821a",
+      "sense_id": "sense:d781f79956e4df2bd625",
+      "target_surface_in_prompt": "Учить",
+      "direction": "tr->ru",
+      "prompt": "Öğrenci şiiri ezberliyor [erkek öğrenci].",
+      "target_tokens": [
+        "Студент",
+        "учит",
+        "стихотворение",
+        "наизусть."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Студент",
+          "учит",
+          "стихотворение",
+          "наизусть."
+        ],
+        [
+          "Студент",
+          "наизусть",
+          "учит",
+          "стихотворение."
+        ]
+      ],
+      "distractors": [
+        "студентка",
+        "учат",
+        "песню"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "Öğrencinin erkek olduğu belirtilerek Rusça 'студент' ve eril çekim netleştirilmiştir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-952fa4dd0f64:sense-978c:05",
+      "candidate_id": "candidate:lu-952fa4dd0f64:sense-978c:05",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:952fa4dd0f6496f1821a",
+      "sense_id": "sense:978c55bbc81a6b6e24c1",
+      "target_surface_in_prompt": "Учить",
+      "direction": "tr->ru",
+      "prompt": "Öğretmen çocuklara Rusça öğretiyor [kadın öğretmen].",
+      "target_tokens": [
+        "Учительница",
+        "учит",
+        "детей",
+        "русскому",
+        "языку."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Учительница",
+          "учит",
+          "детей",
+          "русскому",
+          "языку."
+        ]
+      ],
+      "distractors": [
+        "учитель",
+        "учат",
+        "детям"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "Kadın öğretmen belirtilerek 'учительница' formu hedeflenmiştir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-d2367f6eb773:sense-11ca:06",
+      "candidate_id": "candidate:lu-d2367f6eb773:sense-11ca:06",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:d2367f6eb7735d692b4a",
+      "sense_id": "sense:11cabaad3f2eb393e0bd",
+      "target_surface_in_prompt": "Выучить",
+      "direction": "tr->ru",
+      "prompt": "Yeni kelimeleri ezberledim [konuşan erkek].",
+      "target_tokens": [
+        "Я",
+        "выучил",
+        "новые",
+        "слова."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Я",
+          "выучил",
+          "новые",
+          "слова."
+        ],
+        [
+          "Новые",
+          "слова",
+          "я",
+          "выучил."
+        ]
+      ],
+      "distractors": [
+        "выучила",
+        "старые",
+        "он"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "Geçmiş zaman eril formu 'я выучил' için konuşanın erkek olduğu açıkça belirtilmiştir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-a9f3b513c00d:sense-d211:07",
+      "candidate_id": "candidate:lu-a9f3b513c00d:sense-d211:07",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:a9f3b513c00d87503457",
+      "sense_id": "sense:d2112139de6b93290746",
+      "target_surface_in_prompt": "Научить",
+      "direction": "tr->ru",
+      "prompt": "Babam bana yüzmeyi öğretti.",
+      "target_tokens": [
+        "Отец",
+        "научил",
+        "меня",
+        "плавать.",
+        "Папа"
+      ],
+      "accepted_token_sequences": [
+        [
+          "Отец",
+          "научил",
+          "меня",
+          "плавать."
+        ],
+        [
+          "Папа",
+          "научил",
+          "меня",
+          "плавать."
+        ]
+      ],
+      "distractors": [
+        "мать",
+        "научила",
+        "тебя"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "'Baba' eril özne olduğu için Rusça fiil 'научил' eril biçimdedir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-5051c1e35edc:sense-7418:08",
+      "candidate_id": "candidate:lu-5051c1e35edc:sense-7418:08",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:5051c1e35edc166676c4",
+      "sense_id": "sense:7418b5b8cd05117193dd",
+      "target_surface_in_prompt": "Научиться",
+      "direction": "tr->ru",
+      "prompt": "Hızlı okumayı öğrendi [erkek].",
+      "target_tokens": [
+        "Он",
+        "научился",
+        "быстро",
+        "читать."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Он",
+          "научился",
+          "быстро",
+          "читать."
+        ],
+        [
+          "Быстро",
+          "читать",
+          "он",
+          "научился."
+        ]
+      ],
+      "distractors": [
+        "она",
+        "научилась",
+        "медленно"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "Türkçe 3. tekil şahıs belirsizliği [erkek] etiketiyle çözülmüş, 'он научился' hedeflenmiştir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-98b3cb267d55:sense-51bb:09",
+      "candidate_id": "candidate:lu-98b3cb267d55:sense-51bb:09",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:98b3cb267d5577c7b2c4",
+      "sense_id": "sense:51bba9d8dc3a6f6cd336",
+      "target_surface_in_prompt": "Права",
+      "direction": "tr->ru",
+      "prompt": "Sürücü ehliyetini aldı [erkek].",
+      "target_tokens": [
+        "Он",
+        "получил",
+        "водительские",
+        "права."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Он",
+          "получил",
+          "водительские",
+          "права."
+        ],
+        [
+          "Водительские",
+          "права",
+          "он",
+          "получил."
+        ]
+      ],
+      "distractors": [
+        "она",
+        "получила",
+        "паспорт"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "'[erkek]' eklenerek 'он получил' seçimi netleştirilmiştir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-5fd1386c9bef:sense-442f:11",
+      "candidate_id": "candidate:lu-5fd1386c9bef:sense-442f:11",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:5fd1386c9bef31f890e6",
+      "sense_id": "sense:442fe02cc2280713fd6c",
+      "target_surface_in_prompt": "Самостоятельно",
+      "direction": "tr->ru",
+      "prompt": "Ödevini kendi başına yaptı [kız öğrenci].",
+      "target_tokens": [
+        "Она",
+        "сделала",
+        "домашнее",
+        "задание",
+        "самостоятельно."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Она",
+          "сделала",
+          "домашнее",
+          "задание",
+          "самостоятельно."
+        ],
+        [
+          "Она",
+          "самостоятельно",
+          "сделала",
+          "домашнее",
+          "задание."
+        ]
+      ],
+      "distractors": [
+        "он",
+        "сделал",
+        "вместе"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "'[kız öğrenci]' ile 'она сделала' dişil biçimi belirlenmiştir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-3f2d2d25f328:sense-756a:12",
+      "candidate_id": "candidate:lu-3f2d2d25f328:sense-756a:12",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:3f2d2d25f328c7f17aea",
+      "sense_id": "sense:756a3cf3f020676e5e7c",
+      "target_surface_in_prompt": "Полтора",
+      "direction": "tr->ru",
+      "prompt": "Bir buçuk saat bekledik.",
+      "target_tokens": [
+        "Мы",
+        "ждали",
+        "полтора",
+        "часа."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Мы",
+          "ждали",
+          "полтора",
+          "часа."
+        ],
+        [
+          "Полтора",
+          "часа",
+          "мы",
+          "ждали."
+        ]
+      ],
+      "distractors": [
+        "они",
+        "два",
+        "минуты"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "1. çoğul şahıs geçmiş zaman Rusçada cinsiyet ayrımı içermez ('ждали').",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-0768ad9d1941:sense-d1b8:13",
+      "candidate_id": "candidate:lu-0768ad9d1941:sense-d1b8:13",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:0768ad9d1941daafdbcb",
+      "sense_id": "sense:d1b804e2f8ba7993f954",
+      "target_surface_in_prompt": "Престижный",
+      "direction": "tr->ru",
+      "prompt": "Bu çok prestijli bir üniversite.",
+      "target_tokens": [
+        "Это",
+        "очень",
+        "престижный",
+        "университет."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Это",
+          "очень",
+          "престижный",
+          "университет."
+        ]
+      ],
+      "distractors": [
+        "престижная",
+        "работа",
+        "мало"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "'Университет' eril isim olduğu için sıfat 'престижный' eril olmalıdır.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-36f613ba3ba4:sense-16ef:14",
+      "candidate_id": "candidate:lu-36f613ba3ba4:sense-16ef:14",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:36f613ba3ba4636860e6",
+      "sense_id": "sense:16efa3d61289ed427097",
+      "target_surface_in_prompt": "Вакансия",
+      "direction": "tr->ru",
+      "prompt": "Şirkette açık bir pozisyon var.",
+      "target_tokens": [
+        "В",
+        "компании",
+        "есть",
+        "открытая",
+        "вакансия."
+      ],
+      "accepted_token_sequences": [
+        [
+          "В",
+          "компании",
+          "есть",
+          "открытая",
+          "вакансия."
+        ],
+        [
+          "Открытая",
+          "вакансия",
+          "есть",
+          "в",
+          "компании."
+        ]
+      ],
+      "distractors": [
+        "был",
+        "закрытая",
+        "работник"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "Şimdiki zaman varlık cümlesidir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-17c7e1c9a7d1:sense-3588:15",
+      "candidate_id": "candidate:lu-17c7e1c9a7d1:sense-3588:15",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:17c7e1c9a7d177c55779",
+      "sense_id": "sense:3588257e6a859cbb2d34",
+      "target_surface_in_prompt": "Зарабатывать",
+      "direction": "tr->ru",
+      "prompt": "İyi para kazanmak istiyor [erkek].",
+      "target_tokens": [
+        "Он",
+        "хочет",
+        "хорошо",
+        "зарабатывать."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Он",
+          "хочет",
+          "хорошо",
+          "зарабатывать."
+        ],
+        [
+          "Хорошо",
+          "зарабатывать",
+          "он",
+          "хочет."
+        ]
+      ],
+      "distractors": [
+        "она",
+        "плохо",
+        "тратить"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "'[erkek]' ile 'он хочет' belirlenmiştir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-a48da6910369:sense-834a:16",
+      "candidate_id": "candidate:lu-a48da6910369:sense-834a:16",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:a48da6910369d5aa5e83",
+      "sense_id": "sense:834ab6f4d06d4afb963a",
+      "target_surface_in_prompt": "Заработать",
+      "direction": "tr->ru",
+      "prompt": "Yazın yeterince para kazandı [erkek].",
+      "target_tokens": [
+        "Летом",
+        "он",
+        "заработал",
+        "достаточно",
+        "денег."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Летом",
+          "он",
+          "заработал",
+          "достаточно",
+          "денег."
+        ],
+        [
+          "Он",
+          "заработал",
+          "достаточно",
+          "денег",
+          "летом."
+        ]
+      ],
+      "distractors": [
+        "она",
+        "зимой",
+        "мало"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "'[erkek]' ile geçmiş zaman eril 'заработал' belirlenmiştir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-9d52803d74b3:sense-7d91:17",
+      "candidate_id": "candidate:lu-9d52803d74b3:sense-7d91:17",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:9d52803d74b3b569c6fc",
+      "sense_id": "sense:7d91471a1a1fde78a33f",
+      "target_surface_in_prompt": "Подрабатывать",
+      "direction": "tr->ru",
+      "prompt": "Öğrenciler genellikle akşamları ek iş yapıyor.",
+      "target_tokens": [
+        "Студенты",
+        "обычно",
+        "подрабатывают",
+        "по",
+        "вечерам."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Студенты",
+          "обычно",
+          "подрабатывают",
+          "по",
+          "вечерам."
+        ],
+        [
+          "По",
+          "вечерам",
+          "студенты",
+          "обычно",
+          "подрабатывают."
+        ]
+      ],
+      "distractors": [
+        "студент",
+        "утром",
+        "отдыхают"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "Çoğul isim 'öğrenciler' Rusçada 'студенты' biçimine denk gelir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-b9a4ca7b4470:sense-f496:18",
+      "candidate_id": "candidate:lu-b9a4ca7b4470:sense-f496:18",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:b9a4ca7b4470c36cb36f",
+      "sense_id": "sense:f496138149b04047fdbf",
+      "target_surface_in_prompt": "Подработать",
+      "direction": "tr->ru",
+      "prompt": "Hafta sonu ek iş yapmaya karar verdi [kadın].",
+      "target_tokens": [
+        "Она",
+        "решила",
+        "подработать",
+        "на",
+        "выходных.",
+        "в",
+        "выходные."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Она",
+          "решила",
+          "подработать",
+          "на",
+          "выходных."
+        ],
+        [
+          "Она",
+          "решила",
+          "подработать",
+          "в",
+          "выходные."
+        ],
+        [
+          "На",
+          "выходных",
+          "она",
+          "решила",
+          "подработать."
+        ],
+        [
+          "В",
+          "выходные",
+          "она",
+          "решила",
+          "подработать."
+        ]
+      ],
+      "distractors": [
+        "он",
+        "решил",
+        "буднях"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "‘На выходных’ ve ‘в выходные’ doğal seçeneklerdir; Türkçe ‘hafta sonu’ belirli bir hafta sonunu şart koşmadığından iki ifade kabul edilir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-232bd0a9d195:sense-3b30:19",
+      "candidate_id": "candidate:lu-232bd0a9d195:sense-3b30:19",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:232bd0a9d19520d23451",
+      "sense_id": "sense:3b3030ddfc6f1ce777d3",
+      "target_surface_in_prompt": "Объявление",
+      "direction": "ru->tr",
+      "prompt": "Мы прочитали новое объявление о работе.",
+      "target_tokens": [
+        "Yeni",
+        "iş",
+        "ilanını",
+        "okuduk."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Yeni",
+          "iş",
+          "ilanını",
+          "okuduk."
+        ]
+      ],
+      "distractors": [
+        "eski",
+        "yazdık"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "Rusça 'мы прочитали' Türkçe 'okuduk' ile karşılanmıştır.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-8608d9b227b1:sense-108b:20",
+      "candidate_id": "candidate:lu-8608d9b227b1:sense-108b:20",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:8608d9b227b19f22e754",
+      "sense_id": "sense:108be02417536b5b6d77",
+      "target_surface_in_prompt": "Коллектив",
+      "direction": "ru->tr",
+      "prompt": "У нас очень дружный коллектив.",
+      "target_tokens": [
+        "Bizde",
+        "çok",
+        "uyumlu",
+        "bir",
+        "ekip",
+        "var.",
+        "Ekibimiz"
+      ],
+      "accepted_token_sequences": [
+        [
+          "Bizde",
+          "çok",
+          "uyumlu",
+          "bir",
+          "ekip",
+          "var."
+        ],
+        [
+          "Ekibimiz",
+          "çok",
+          "uyumlu."
+        ]
+      ],
+      "distractors": [
+        "soğuk",
+        "yok"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "‘Дружный коллектив’ burada birbirine uyumlu/iyi anlaşan ekip anlamındadır; iki Türkçe yapı aynı önermeyi verir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-c0c23b06e0a6:sense-c1f7:21",
+      "candidate_id": "candidate:lu-c0c23b06e0a6:sense-c1f7:21",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:c0c23b06e0a64cb25a15",
+      "sense_id": "sense:c1f714c1e70d6c7bde0c",
+      "target_surface_in_prompt": "Консультант",
+      "direction": "ru->tr",
+      "prompt": "Опытный консультант ответил на все вопросы.",
+      "target_tokens": [
+        "Deneyimli",
+        "danışman",
+        "tüm",
+        "soruları",
+        "yanıtladı.",
+        "bütün",
+        "cevapladı."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Deneyimli",
+          "danışman",
+          "tüm",
+          "soruları",
+          "yanıtladı."
+        ],
+        [
+          "Deneyimli",
+          "danışman",
+          "bütün",
+          "soruları",
+          "cevapladı."
+        ],
+        [
+          "Deneyimli",
+          "danışman",
+          "tüm",
+          "soruları",
+          "cevapladı."
+        ],
+        [
+          "Deneyimli",
+          "danışman",
+          "bütün",
+          "soruları",
+          "yanıtladı."
+        ]
+      ],
+      "distractors": [
+        "acemi",
+        "sordu"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "'Tüm/bütün' ve 'yanıtladı/cevapladı' alternatifleri kabul edilir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-6d8d9695d153:sense-cd60:22",
+      "candidate_id": "candidate:lu-6d8d9695d153:sense-cd60:22",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:6d8d9695d15334303c69",
+      "sense_id": "sense:cd601101bba2c9676813",
+      "target_surface_in_prompt": "Работник",
+      "direction": "ru->tr",
+      "prompt": "Каждый работник получил премию.",
+      "target_tokens": [
+        "Her",
+        "çalışan",
+        "ikramiye",
+        "aldı."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Her",
+          "çalışan",
+          "ikramiye",
+          "aldı."
+        ]
+      ],
+      "distractors": [
+        "hiçbiri",
+        "verdi"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "‘Работник’ genel çalışan/iş gören anlamında tutuldu; ‘işçi’ daha dar meslek çağrışımı nedeniyle kabul edilen varyant değildir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-0ee3b1ea6ee0:sense-ce9e:23",
+      "candidate_id": "candidate:lu-0ee3b1ea6ee0:sense-ce9e:23",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:0ee3b1ea6ee06bdee261",
+      "sense_id": "sense:ce9ef148741f7d422834",
+      "target_surface_in_prompt": "Уважать",
+      "direction": "ru->tr",
+      "prompt": "Коллеги уважают его за честность.",
+      "target_tokens": [
+        "Meslektaşlar",
+        "dürüstlüğü",
+        "için",
+        "ona",
+        "saygı",
+        "duyuyor.",
+        "İş",
+        "arkadaşları",
+        "dürüstlüğünden",
+        "ötürü"
+      ],
+      "accepted_token_sequences": [
+        [
+          "Meslektaşlar",
+          "dürüstlüğü",
+          "için",
+          "ona",
+          "saygı",
+          "duyuyor."
+        ],
+        [
+          "İş",
+          "arkadaşları",
+          "dürüstlüğünden",
+          "ötürü",
+          "ona",
+          "saygı",
+          "duyuyor."
+        ]
+      ],
+      "distractors": [
+        "kızıyor",
+        "yalan"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "Rusça özne ‘коллеги’ iyelik belirtmez; Türkçe ‘meslektaşlar’ biçimi de iyelik ekini kaldırarak bunu korur. İkinci kayıtlı biçim aynı gerekçe anlamını başka söz dizimiyle verir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-262016378602:sense-2c7f:24",
+      "candidate_id": "candidate:lu-262016378602:sense-2c7f:24",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:262016378602d4ef032e",
+      "sense_id": "sense:2c7f4965315212a941ac",
+      "target_surface_in_prompt": "Утомительный",
+      "direction": "ru->tr",
+      "prompt": "Это была долгая и утомительная поездка.",
+      "target_tokens": [
+        "Bu",
+        "uzun",
+        "ve",
+        "yorucu",
+        "bir",
+        "yolculuktu."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Bu",
+          "uzun",
+          "ve",
+          "yorucu",
+          "bir",
+          "yolculuktu."
+        ],
+        [
+          "Uzun",
+          "ve",
+          "yorucu",
+          "bir",
+          "yolculuktu."
+        ]
+      ],
+      "distractors": [
+        "kısa",
+        "kolay"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "Baştaki 'bu' sözcüğü isteğe bağlı alternatif olarak da desteklenir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-b3cf350bef92:sense-5ee1:25",
+      "candidate_id": "candidate:lu-b3cf350bef92:sense-5ee1:25",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:b3cf350bef928296dccb",
+      "sense_id": "sense:5ee160b6921bc3da81ba",
+      "target_surface_in_prompt": "Бухгалтер",
+      "direction": "ru->tr",
+      "prompt": "Главный бухгалтер проверяет годовой отчёт.",
+      "target_tokens": [
+        "Baş",
+        "muhasebeci",
+        "yıllık",
+        "raporu",
+        "kontrol",
+        "ediyor.",
+        "inceliyor."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Baş",
+          "muhasebeci",
+          "yıllık",
+          "raporu",
+          "kontrol",
+          "ediyor."
+        ],
+        [
+          "Baş",
+          "muhasebeci",
+          "yıllık",
+          "raporu",
+          "inceliyor."
+        ]
+      ],
+      "distractors": [
+        "aylık",
+        "siliyor"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "'Kontrol ediyor' ve 'inceliyor' kabul edilir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-ea0d3f259798:sense-0a9e:26",
+      "candidate_id": "candidate:lu-ea0d3f259798:sense-0a9e:26",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:ea0d3f259798337e7c7b",
+      "sense_id": "sense:0a9ebf35c1d446c549fc",
+      "target_surface_in_prompt": "Ездить",
+      "direction": "ru->tr",
+      "prompt": "Он каждый день ездит на работу на метро.",
+      "target_tokens": [
+        "O",
+        "her",
+        "gün",
+        "işe",
+        "metroyla",
+        "gidiyor."
+      ],
+      "accepted_token_sequences": [
+        [
+          "O",
+          "her",
+          "gün",
+          "işe",
+          "metroyla",
+          "gidiyor."
+        ],
+        [
+          "Her",
+          "gün",
+          "işe",
+          "metroyla",
+          "gidiyor."
+        ]
+      ],
+      "distractors": [
+        "otobüsle",
+        "yürüyor"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "Türkçede şahıs zamiri düşebildiği için 'O' ile veya 'O' olmadan iki dizi kabul edilir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-63727ff95490:sense-c823:27",
+      "candidate_id": "candidate:lu-63727ff95490:sense-c823:27",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:63727ff954905108beac",
+      "sense_id": "sense:c82332211db05c5fc9d5",
+      "target_surface_in_prompt": "Переход",
+      "direction": "ru->tr",
+      "prompt": "Безопасный подземный переход находится около станции.",
+      "target_tokens": [
+        "Güvenli",
+        "alt",
+        "geçit",
+        "istasyonun",
+        "yakınında",
+        "bulunuyor.",
+        "yakınındadır."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Güvenli",
+          "alt",
+          "geçit",
+          "istasyonun",
+          "yakınında",
+          "bulunuyor."
+        ],
+        [
+          "Güvenli",
+          "alt",
+          "geçit",
+          "istasyonun",
+          "yakınındadır."
+        ]
+      ],
+      "distractors": [
+        "tehlikeli",
+        "uzakta"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "‘Подземный’ bağlamı geçit türünü belirler; sözlükteki ‘alt geçit’ karşılığıyla eşleşir. ‘İstasyonun yakınında’ konumu verir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-6ac70477989e:sense-65b7:28",
+      "candidate_id": "candidate:lu-6ac70477989e:sense-65b7:28",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:6ac70477989ea43680c8",
+      "sense_id": "sense:65b74939b68355460b68",
+      "target_surface_in_prompt": "Реализировать",
+      "direction": "ru->tr",
+      "prompt": "Команда продолжает реализировать этот важный план.",
+      "target_tokens": [
+        "Ekip",
+        "bu",
+        "önemli",
+        "planı",
+        "gerçekleştirmeye",
+        "devam",
+        "ediyor."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Ekip",
+          "bu",
+          "önemli",
+          "planı",
+          "gerçekleştirmeye",
+          "devam",
+          "ediyor."
+        ]
+      ],
+      "distractors": [
+        "önemsiz",
+        "bırakıyor"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "Devam eden süreç bildiren 'devam ediyor' yapısı hedeflenmiştir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-028c83b043a5:sense-a725:29",
+      "candidate_id": "candidate:lu-028c83b043a5:sense-a725:29",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:028c83b043a5c9ae21b0",
+      "sense_id": "sense:a7255d2c8866cc7cfac5",
+      "target_surface_in_prompt": "Реализовать",
+      "direction": "ru->tr",
+      "prompt": "Мы успешно реализовали проект.",
+      "target_tokens": [
+        "Projeyi",
+        "başarıyla",
+        "gerçekleştirdik.",
+        "hayata",
+        "geçirdik."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Projeyi",
+          "başarıyla",
+          "gerçekleştirdik."
+        ],
+        [
+          "Projeyi",
+          "başarıyla",
+          "hayata",
+          "geçirdik."
+        ]
+      ],
+      "distractors": [
+        "başarısızlıkla",
+        "kaybettik"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "Yardımcı ‘смогли’ çıkarılarak hem ‘gerçekleştirdik’ hem ‘hayata geçirdik’ çevirilerindeki başarı/gerçekleşme önermesi eşitlendi.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:lu-61f627793d2e:sense-3ae7:30",
+      "candidate_id": "candidate:lu-61f627793d2e:sense-3ae7:30",
+      "content_version": "1.0",
+      "lexical_unit_id": "lu:61f627793d2e5ec14362",
+      "sense_id": "sense:3ae77e00751546f0ff03",
+      "target_surface_in_prompt": "Пословица",
+      "direction": "ru->tr",
+      "prompt": "Эта старая русская пословица учит терпению.",
+      "target_tokens": [
+        "Bu",
+        "eski",
+        "Rus",
+        "atasözü",
+        "sabırlı",
+        "olmayı",
+        "öğretir.",
+        "sabır"
+      ],
+      "accepted_token_sequences": [
+        [
+          "Bu",
+          "eski",
+          "Rus",
+          "atasözü",
+          "sabırlı",
+          "olmayı",
+          "öğretir."
+        ],
+        [
+          "Bu",
+          "eski",
+          "Rus",
+          "atasözü",
+          "sabır",
+          "öğretir."
+        ]
+      ],
+      "distractors": [
+        "yeni",
+        "öfke"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "'Sabırlı olmayı öğretir' ve 'sabır öğretir' kabul edilir.",
+      "provenance": {
+        "source": "curated_candidate_batch_1",
+        "method": "canonical_seed"
+      },
+      "review_reference": "docs/sentence-candidates-v1.review.md",
+      "review_status": "owner_approved_for_sentence_study",
+      "independent_human_linguistic_review": false,
+      "verification_status": "verified",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "sentence:pilot-study:01",
+      "candidate_id": "pilot-sentence:01",
+      "pilot_id": "pilot-01",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok.",
+        "rationale": "Sense, временное решение “geçici çözüm” olarak kullanılıyor; çeviri yeniden açılana kadar çalışma sonucunu koruyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:04e40af3c6d1a68f317b",
+      "sense_id": "sense:1aceba2a35bd84e5165e",
+      "target_surface_in_prompt": "временное",
+      "direction": "tr->ru",
+      "prompt": "Geçici çözüm, binanın yeniden açılmasına kadar çalışmamıza yardımcı olacak.",
+      "sentence_ru": "Временное решение поможет нам работать до повторного открытия здания.",
+      "sentence_tr": "Geçici çözüm, binanın yeniden açılmasına kadar çalışmamıza yardımcı olacak.",
+      "target_tokens": [
+        "Временное",
+        "решение",
+        "поможет",
+        "нам",
+        "работать",
+        "до",
+        "повторного",
+        "открытия",
+        "здания."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Временное",
+          "решение",
+          "поможет",
+          "нам",
+          "работать",
+          "до",
+          "повторного",
+          "открытия",
+          "здания."
+        ],
+        [
+          "До",
+          "повторного",
+          "открытия",
+          "здания",
+          "временное",
+          "решение",
+          "поможет",
+          "нам",
+          "работать."
+        ]
+      ],
+      "distractors": [
+        "долгое",
+        "вчера"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-01",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Временный",
+            "url": "https://gramota.ru/meta/vremennyy",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Entry defines temporary-duration sense and lists inflection."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:03",
+      "candidate_id": "pilot-sentence:03",
+      "pilot_id": "pilot-03",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok.",
+        "rationale": "Учиться водить машину beceri edinme anlamında ve mastar tamamlayıcılı doğal kullanım.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:1c33c7a37e1bffd771f4",
+      "sense_id": "sense:5f0c09c9aca0c9e9fda1",
+      "target_surface_in_prompt": "учится",
+      "direction": "tr->ru",
+      "prompt": "Deniz şu sıralar araba kullanmayı öğreniyor.",
+      "sentence_ru": "Дениз сейчас учится водить машину.",
+      "sentence_tr": "Deniz şu sıralar araba kullanmayı öğreniyor.",
+      "target_tokens": [
+        "Дениз",
+        "сейчас",
+        "учится",
+        "водить",
+        "машину."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Дениз",
+          "сейчас",
+          "учится",
+          "водить",
+          "машину."
+        ],
+        [
+          "Сейчас",
+          "Дениз",
+          "учится",
+          "водить",
+          "машину."
+        ]
+      ],
+      "distractors": [
+        "ездит",
+        "водит"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-03",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Учиться",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Entry supports the skill-acquisition meaning; do not merge this sense with institutional attendance."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:04",
+      "candidate_id": "pilot-sentence:04",
+      "pilot_id": "pilot-04",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok.",
+        "rationale": "Научился + mastar, yazın edinilmiş sonucu ifade ediyor; Türkçe geçmiş zamanla eşleşiyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:5051c1e35edc166676c4",
+      "sense_id": "sense:7418b5b8cd05117193dd",
+      "target_surface_in_prompt": "научился",
+      "direction": "tr->ru",
+      "prompt": "İlya yazın ekmek pişirmeyi öğrendi.",
+      "sentence_ru": "Илья летом научился печь хлеб.",
+      "sentence_tr": "İlya yazın ekmek pişirmeyi öğrendi.",
+      "target_tokens": [
+        "Илья",
+        "летом",
+        "научился",
+        "печь",
+        "хлеб."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Илья",
+          "летом",
+          "научился",
+          "печь",
+          "хлеб."
+        ],
+        [
+          "Летом",
+          "Илья",
+          "научился",
+          "печь",
+          "хлеб."
+        ]
+      ],
+      "distractors": [
+        "учился",
+        "печёт"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-04",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Научиться",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited dictionary gives perfective and skill-acquisition meaning."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:05",
+      "candidate_id": "pilot-sentence:05",
+      "pilot_id": "pilot-05",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Gereksiz деньги kaldırıldı; частными уроками yönetimi korundu. Önceki yapı dilbilgisi hatası sayılmadı.",
+        "rationale": "Kaynak зарабатывать уроками araç hâlini destekler. Düzenli para kazanma anlamı korunuyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:17c7e1c9a7d177c55779",
+      "sense_id": "sense:3588257e6a859cbb2d34",
+      "target_surface_in_prompt": "зарабатывает",
+      "direction": "tr->ru",
+      "prompt": "Timur hafta sonları özel ders vererek para kazanıyor.",
+      "sentence_ru": "По выходным Тимур зарабатывает частными уроками.",
+      "sentence_tr": "Timur hafta sonları özel ders vererek para kazanıyor.",
+      "target_tokens": [
+        "По",
+        "выходным",
+        "Тимур",
+        "зарабатывает",
+        "частными",
+        "уроками."
+      ],
+      "accepted_token_sequences": [
+        [
+          "По",
+          "выходным",
+          "Тимур",
+          "зарабатывает",
+          "частными",
+          "уроками."
+        ],
+        [
+          "Тимур",
+          "по",
+          "выходным",
+          "зарабатывает",
+          "частными",
+          "уроками."
+        ]
+      ],
+      "distractors": [
+        "теряет",
+        "регулярными"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-05",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Зарабатывать",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B7%D0%B0%D1%80%D0%B0%D0%B1%D0%B0%D1%82%D1%8B%D0%B2%D0%B0%D1%82%D1%8C",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Большой толковый словарь русского языка, зарабатывать, meaning 2: earning pay from work; instrumental lesson-based earnings is explicitly illustrated."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:06",
+      "candidate_id": "pilot-sentence:06",
+      "pilot_id": "pilot-06",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok.",
+        "rationale": "Заработал первую зарплату sonuç odaklı, staj sırasında gerçekleşmiş bir kazanımı anlatıyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:a48da6910369d5aa5e83",
+      "sense_id": "sense:834ab6f4d06d4afb963a",
+      "target_surface_in_prompt": "заработал",
+      "direction": "tr->ru",
+      "prompt": "Artem yaz stajında ilk maaşını kazandı.",
+      "sentence_ru": "На летней стажировке Артём заработал первую зарплату.",
+      "sentence_tr": "Artem yaz stajında ilk maaşını kazandı.",
+      "target_tokens": [
+        "На",
+        "летней",
+        "стажировке",
+        "Артём",
+        "заработал",
+        "первую",
+        "зарплату."
+      ],
+      "accepted_token_sequences": [
+        [
+          "На",
+          "летней",
+          "стажировке",
+          "Артём",
+          "заработал",
+          "первую",
+          "зарплату."
+        ],
+        [
+          "Артём",
+          "на",
+          "летней",
+          "стажировке",
+          "заработал",
+          "первую",
+          "зарплату."
+        ]
+      ],
+      "distractors": [
+        "зарабатывал",
+        "последнюю"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-06",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Заработать",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B7%D0%B0%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%82%D1%8C",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Gramota marks заработать perfective and describes receiving money for work; the new sentence places the earning during the internship."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:07",
+      "candidate_id": "pilot-sentence:07",
+      "pilot_id": "pilot-07",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok.",
+        "rationale": "Ездить на трамвае ve по средам alışkanlık için doğal; yön в архив.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:ea0d3f259798337e7c7b",
+      "sense_id": "sense:0a9ebf35c1d446c549fc",
+      "target_surface_in_prompt": "ездит",
+      "direction": "tr->ru",
+      "prompt": "Lena çarşamba günleri arşive tramvayla gider.",
+      "sentence_ru": "По средам Лена ездит в архив на трамвае.",
+      "sentence_tr": "Lena çarşamba günleri arşive tramvayla gider.",
+      "target_tokens": [
+        "По",
+        "средам",
+        "Лена",
+        "ездит",
+        "в",
+        "архив",
+        "на",
+        "трамвае."
+      ],
+      "accepted_token_sequences": [
+        [
+          "По",
+          "средам",
+          "Лена",
+          "ездит",
+          "в",
+          "архив",
+          "на",
+          "трамвае."
+        ],
+        [
+          "На",
+          "трамвае",
+          "Лена",
+          "по",
+          "средам",
+          "ездит",
+          "в",
+          "архив."
+        ]
+      ],
+      "distractors": [
+        "ходит",
+        "редко"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-07",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Ездить",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B5%D0%B7%D0%B4%D0%B8%D1%82%D1%8C",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited dictionary labels repeated or non-single movement and travel."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:08",
+      "candidate_id": "pilot-sentence:08",
+      "pilot_id": "pilot-08",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok.",
+        "rationale": "Ранним утром balıkçıların limana dönme zamanını doğal biçimde belirtiyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:c13649ebc357d7e8764b",
+      "sense_id": "sense:4cf1251482d007386a63",
+      "target_surface_in_prompt": "утром",
+      "direction": "tr->ru",
+      "prompt": "Sabah erkenden balıkçılar limana döndü.",
+      "sentence_ru": "Ранним утром рыбаки вернулись в порт.",
+      "sentence_tr": "Sabah erkenden balıkçılar limana döndü.",
+      "target_tokens": [
+        "Ранним",
+        "утром",
+        "рыбаки",
+        "вернулись",
+        "в",
+        "порт."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Ранним",
+          "утром",
+          "рыбаки",
+          "вернулись",
+          "в",
+          "порт."
+        ],
+        [
+          "Рыбаки",
+          "ранним",
+          "утром",
+          "вернулись",
+          "в",
+          "порт."
+        ]
+      ],
+      "distractors": [
+        "вечером",
+        "приехали"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-08",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Утро",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%82%D1%80%D0%BE",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited dictionary labels утро as a neuter noun and gives the morning-time meaning."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:09",
+      "candidate_id": "pilot-sentence:09",
+      "pilot_id": "pilot-09",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok.",
+        "rationale": "Днём ... закрыта, а ... заберу karşıt zamanlı iki bilgiyi doğal birleştiriyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:fba2e3431597f02051a8",
+      "sense_id": "sense:f90dab71b8816643c11b",
+      "target_surface_in_prompt": "Днём",
+      "direction": "tr->ru",
+      "prompt": "Atölye gündüz kapalıdır, siparişimi akşam alacağım.",
+      "sentence_ru": "Днём мастерская закрыта, а заказ я заберу вечером.",
+      "sentence_tr": "Atölye gündüz kapalıdır, siparişimi akşam alacağım.",
+      "target_tokens": [
+        "Днём",
+        "мастерская",
+        "закрыта,",
+        "а",
+        "заказ",
+        "я",
+        "заберу",
+        "вечером."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Днём",
+          "мастерская",
+          "закрыта,",
+          "а",
+          "заказ",
+          "я",
+          "заберу",
+          "вечером."
+        ],
+        [
+          "Мастерская",
+          "днём",
+          "закрыта,",
+          "а",
+          "вечером",
+          "я",
+          "заберу",
+          "заказ."
+        ]
+      ],
+      "distractors": [
+        "ночью",
+        "оставлю"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-09",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: днём",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%BD%D1%91%D0%BC",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited entry labels днём as an adverb and describes daytime use."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:10",
+      "candidate_id": "pilot-sentence:10",
+      "pilot_id": "pilot-10",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok.",
+        "rationale": "После тренировки ... готовит дома ужин doğal zaman dizimi; Türkçe alışkanlık geniş zamanını kullanıyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:18aa713bc7fbd04d1c13",
+      "sense_id": "sense:f4e85487aa5cffe04911",
+      "target_surface_in_prompt": "вечером",
+      "direction": "tr->ru",
+      "prompt": "Antrenmandan sonra Vera akşam evde yemek yapar.",
+      "sentence_ru": "После тренировки Вера вечером готовит дома ужин.",
+      "sentence_tr": "Antrenmandan sonra Vera akşam evde yemek yapar.",
+      "target_tokens": [
+        "После",
+        "тренировки",
+        "Вера",
+        "вечером",
+        "готовит",
+        "дома",
+        "ужин."
+      ],
+      "accepted_token_sequences": [
+        [
+          "После",
+          "тренировки",
+          "Вера",
+          "вечером",
+          "готовит",
+          "дома",
+          "ужин."
+        ],
+        [
+          "Вера",
+          "после",
+          "тренировки",
+          "вечером",
+          "готовит",
+          "дома",
+          "ужин."
+        ]
+      ],
+      "distractors": [
+        "утром",
+        "завтракает"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-10",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: вечером",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%BE%D0%BC",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited Gramota entry for вечер lists вечером as adverbial use."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:11",
+      "candidate_id": "pilot-sentence:11",
+      "pilot_id": "pilot-11",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok.",
+        "rationale": "Несмотря на поздний час ve всё ещё оставались süreklilik anlamını koruyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:94ad6bca5694d8c17f39",
+      "sense_id": "sense:bdfc8599940634ac118d",
+      "target_surface_in_prompt": "оставались",
+      "direction": "tr->ru",
+      "prompt": "Geç saate rağmen birkaç konuk kafede kalmaya devam etti.",
+      "sentence_ru": "Несмотря на поздний час, несколько гостей всё ещё оставались в кафе.",
+      "sentence_tr": "Geç saate rağmen birkaç konuk kafede kalmaya devam etti.",
+      "target_tokens": [
+        "Несмотря",
+        "на",
+        "поздний",
+        "час,",
+        "несколько",
+        "гостей",
+        "всё",
+        "ещё",
+        "оставались",
+        "в",
+        "кафе."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Несмотря",
+          "на",
+          "поздний",
+          "час,",
+          "несколько",
+          "гостей",
+          "всё",
+          "ещё",
+          "оставались",
+          "в",
+          "кафе."
+        ],
+        [
+          "Несколько",
+          "гостей",
+          "всё",
+          "ещё",
+          "оставались",
+          "в",
+          "кафе,",
+          "несмотря",
+          "на",
+          "поздний",
+          "час."
+        ]
+      ],
+      "distractors": [
+        "ушли",
+        "вокзале"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-11",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Оставаться",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited entry marks imperfective and gives remain-in-place usage."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:12",
+      "candidate_id": "pilot-sentence:12",
+      "pilot_id": "pilot-12",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Önceden mevcut “raporu bitirmek için” karşılığı korundu; yeni bir çeviri düzeltmesi yapılmadı.",
+        "rationale": "Чтобы закончить отчёт amaç ilişkisi Türkçede de eksiksiz veriliyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:ff42b8338bde59a252ed",
+      "sense_id": "sense:ff7f5cb08958c3b218c4",
+      "target_surface_in_prompt": "остаться",
+      "direction": "tr->ru",
+      "prompt": "Toplantıdan sonra Denis raporu bitirmek için ofiste kalmaya karar verdi.",
+      "sentence_ru": "После встречи Денис решил остаться в офисе, чтобы закончить отчёт.",
+      "sentence_tr": "Toplantıdan sonra Denis raporu bitirmek için ofiste kalmaya karar verdi.",
+      "target_tokens": [
+        "После",
+        "встречи",
+        "Денис",
+        "решил",
+        "остаться",
+        "в",
+        "офисе,",
+        "чтобы",
+        "закончить",
+        "отчёт."
+      ],
+      "accepted_token_sequences": [
+        [
+          "После",
+          "встречи",
+          "Денис",
+          "решил",
+          "остаться",
+          "в",
+          "офисе,",
+          "чтобы",
+          "закончить",
+          "отчёт."
+        ],
+        [
+          "Денис",
+          "после",
+          "встречи",
+          "решил",
+          "остаться",
+          "в",
+          "офисе,",
+          "чтобы",
+          "закончить",
+          "отчёт."
+        ]
+      ],
+      "distractors": [
+        "уехать",
+        "начать"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-12",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Остаться",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited entry marks perfective and gives stay/remain meaning."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:13",
+      "candidate_id": "pilot-sentence:13",
+      "pilot_id": "pilot-13",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok.",
+        "rationale": "Написала ... короткое сообщение, geçmişte tamamlanmış yazma olayını karşılıyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:4a3aee5465364fd600ab",
+      "sense_id": "sense:9ad3d46556986d623c6e",
+      "target_surface_in_prompt": "написала",
+      "direction": "tr->ru",
+      "prompt": "Dina görüşmeden önce organizatöre kısa bir mesaj yazdı.",
+      "sentence_ru": "Перед встречей Дина написала организатору короткое сообщение.",
+      "sentence_tr": "Dina görüşmeden önce organizatöre kısa bir mesaj yazdı.",
+      "target_tokens": [
+        "Перед",
+        "встречей",
+        "Дина",
+        "написала",
+        "организатору",
+        "короткое",
+        "сообщение."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Перед",
+          "встречей",
+          "Дина",
+          "написала",
+          "организатору",
+          "короткое",
+          "сообщение."
+        ],
+        [
+          "Дина",
+          "перед",
+          "встречей",
+          "написала",
+          "организатору",
+          "короткое",
+          "сообщение."
+        ]
+      ],
+      "distractors": [
+        "позвонила",
+        "длинное"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-13",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Написать",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited entry marks perfective transitive and exposes its paradigm."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:14",
+      "candidate_id": "pilot-sentence:14",
+      "pilot_id": "pilot-14",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok.",
+        "rationale": "Успевать на автобус kalıplaşmış kullanımda otobüse yetişmeyi ve sakin trafik koşulunu anlatıyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:95fbe46cefda4cf31034",
+      "sense_id": "sense:81d063baa1f75f92e30c",
+      "target_surface_in_prompt": "успевает",
+      "direction": "tr->ru",
+      "prompt": "Trafik sakinken Lena saat yedideki otobüse yetişiyor.",
+      "sentence_ru": "Когда на дорогах спокойно, Лена успевает на автобус в семь.",
+      "sentence_tr": "Trafik sakinken Lena saat yedideki otobüse yetişiyor.",
+      "target_tokens": [
+        "Когда",
+        "на",
+        "дорогах",
+        "спокойно,",
+        "Лена",
+        "успевает",
+        "на",
+        "автобус",
+        "в",
+        "семь."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Когда",
+          "на",
+          "дорогах",
+          "спокойно,",
+          "Лена",
+          "успевает",
+          "на",
+          "автобус",
+          "в",
+          "семь."
+        ],
+        [
+          "Лена",
+          "успевает",
+          "на",
+          "автобус",
+          "в",
+          "семь,",
+          "когда",
+          "на",
+          "дорогах",
+          "спокойно."
+        ]
+      ],
+      "distractors": [
+        "опаздывает",
+        "поезд"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-14",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Успевать",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%81%D0%BF%D0%B5%D0%B2%D0%B0%D1%82%D1%8C",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited entry distinguishes arrive in time for/on an event and provides usage patterns."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:15",
+      "candidate_id": "pilot-sentence:15",
+      "pilot_id": "pilot-15",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Türkçe “yakaladık” çıkarıldı; “otobüs gelene kadar bekledik” yapıldı.",
+        "rationale": "Дождаться автобуса 12 doğal genitif yönetimiyle otobüsün gelmesini bekleyip o ana erişmeyi bildirir; “yakalamak” anlamı içermez.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:4240e4c87d47c3899f27",
+      "sense_id": "sense:7c847eebe396fd8fb8d3",
+      "target_surface_in_prompt": "дождались",
+      "direction": "tr->ru",
+      "prompt": "Durakta on iki numaralı otobüs gelene kadar bekledik.",
+      "sentence_ru": "На остановке мы дождались автобуса номер двенадцать.",
+      "sentence_tr": "Durakta on iki numaralı otobüs gelene kadar bekledik.",
+      "target_tokens": [
+        "На",
+        "остановке",
+        "мы",
+        "дождались",
+        "автобуса",
+        "номер",
+        "двенадцать."
+      ],
+      "accepted_token_sequences": [
+        [
+          "На",
+          "остановке",
+          "мы",
+          "дождались",
+          "автобуса",
+          "номер",
+          "двенадцать."
+        ]
+      ],
+      "distractors": [
+        "автобус",
+        "пропустили"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-15",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Дождаться",
+            "url": "https://gramota.ru/poisk?mode=all&query=%D0%B4%D0%BE%D0%B6%D0%B4%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "The sentence means wait until bus 12 arrives; Turkish no longer claims they caught it. The linked Gramota usage reference explicitly includes дождаться автобуса.",
+            "access_note": "Dictionary and reference-answer contents were read on Gramota result pages. Direct Q&A URL https://gramota.ru/spravka/vopros/260462 returned 403 in this tool; the link alone is not treated as evidence.",
+            "evidence_locator": "Большой универсальный словарь: дождаться 1.0; Gramota reference answer №260462"
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:16",
+      "candidate_id": "pilot-sentence:16",
+      "pilot_id": "pilot-16",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Geçerli ek nezaket oluşturabilen lütfen çeldiricisi hangisi ile değiştirildi.",
+        "rationale": "Извините ve soru kalıbı nazik; Türkçe durağı sorma işlevini koruyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:2621b4db7654a1ae9479",
+      "sense_id": "sense:80a51b34ff25193794d8",
+      "target_surface_in_prompt": "Извините",
+      "direction": "ru->tr",
+      "prompt": "Извините, не подскажете, где находится ближайшая остановка?",
+      "sentence_ru": "Извините, не подскажете, где находится ближайшая остановка?",
+      "sentence_tr": "Affedersiniz, en yakın durağın nerede olduğunu söyler misiniz?",
+      "target_tokens": [
+        "Affedersiniz,",
+        "en",
+        "yakın",
+        "durağın",
+        "nerede",
+        "olduğunu",
+        "söyler",
+        "misiniz?"
+      ],
+      "accepted_token_sequences": [
+        [
+          "Affedersiniz,",
+          "en",
+          "yakın",
+          "durağın",
+          "nerede",
+          "olduğunu",
+          "söyler",
+          "misiniz?"
+        ]
+      ],
+      "distractors": [
+        "hangisi",
+        "istasyon"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-16",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Извините",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B8%D0%B7%D0%B2%D0%B8%D0%BD%D0%B8%D1%82%D0%B5",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Gramota shows both the plural/formal imperative and softening a question as an etiquette formula."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:17",
+      "candidate_id": "pilot-sentence:17",
+      "pilot_id": "pilot-17",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Перед собеседованием yerine На собеседовании; Türkçe görüşmesinde yapıldı. Yanıtların görüşmeden önce mi sırasında mı olduğu belirsizliği giderildi.",
+        "rationale": "Волноваться endişelenmek anlamında, sakin yanıt verme ile çelişmeden kullanılıyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:c66df4fcc2eb3d3b92c9",
+      "sense_id": "sense:546fb437f9e5da3ad4ce",
+      "target_surface_in_prompt": "волнуется",
+      "direction": "ru->tr",
+      "prompt": "На собеседовании Илья волнуется, но отвечает спокойно.",
+      "sentence_ru": "На собеседовании Илья волнуется, но отвечает спокойно.",
+      "sentence_tr": "İş görüşmesinde İlya endişeleniyor ama sakin cevap veriyor.",
+      "target_tokens": [
+        "İş",
+        "görüşmesinde",
+        "İlya",
+        "endişeleniyor",
+        "ama",
+        "sakin",
+        "cevap",
+        "veriyor."
+      ],
+      "accepted_token_sequences": [
+        [
+          "İş",
+          "görüşmesinde",
+          "İlya",
+          "endişeleniyor",
+          "ama",
+          "sakin",
+          "cevap",
+          "veriyor."
+        ]
+      ],
+      "distractors": [
+        "sonra",
+        "heyecanlı"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-17",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Волноваться",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D0%BE%D0%BB%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited entry shows перед exam/event and из-за reason patterns."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:18",
+      "candidate_id": "pilot-sentence:18",
+      "pilot_id": "pilot-18",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok.",
+        "rationale": "Радоваться + dative тому, что yapısı doğru; Türkçe -mesine sevinmek doğal karşılık.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:cd347581c3bbe2db308d",
+      "sense_id": "sense:2487bdffa69d53acb292",
+      "target_surface_in_prompt": "радуются",
+      "direction": "ru->tr",
+      "prompt": "Соседи радуются тому, что во дворе посадили новые деревья.",
+      "sentence_ru": "Соседи радуются тому, что во дворе посадили новые деревья.",
+      "sentence_tr": "Komşular avluya yeni ağaçlar dikilmesine seviniyor.",
+      "target_tokens": [
+        "Komşular",
+        "avluya",
+        "yeni",
+        "ağaçlar",
+        "dikilmesine",
+        "seviniyor."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Komşular",
+          "avluya",
+          "yeni",
+          "ağaçlar",
+          "dikilmesine",
+          "seviniyor."
+        ]
+      ],
+      "distractors": [
+        "üzülüyor",
+        "bahçede"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-18",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Радоваться",
+            "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F&simple=0",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "The linked Gramota dictionary entry gives dative complements including успеху and also permits a что-clause."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:19",
+      "candidate_id": "pilot-sentence:19",
+      "pilot_id": "pilot-19",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Türkçedeki “bisikletimi” varsayılan iyelik kaldırıldı.",
+        "rationale": "Помог мне починить управление ve mastar yapısı doğal; велосипед üzerinde iyelik belirtilmiyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:8bd649a5ac2532e8e446",
+      "sense_id": "sense:23a5f36c4b2bd02e61f9",
+      "target_surface_in_prompt": "друг",
+      "direction": "ru->tr",
+      "prompt": "Мой друг Игорь помог мне починить велосипед перед поездкой.",
+      "sentence_ru": "Мой друг Игорь помог мне починить велосипед перед поездкой.",
+      "sentence_tr": "Arkadaşım İgor yolculuktan önce bisikleti tamir etmeme yardım etti.",
+      "target_tokens": [
+        "Arkadaşım",
+        "İgor",
+        "yolculuktan",
+        "önce",
+        "bisikleti",
+        "tamir",
+        "etmeme",
+        "yardım",
+        "etti."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Arkadaşım",
+          "İgor",
+          "yolculuktan",
+          "önce",
+          "bisikleti",
+          "tamir",
+          "etmeme",
+          "yardım",
+          "etti."
+        ],
+        [
+          "Arkadaşım",
+          "İgor",
+          "bisikleti",
+          "yolculuktan",
+          "önce",
+          "tamir",
+          "etmeme",
+          "yardım",
+          "etti."
+        ]
+      ],
+      "distractors": [
+        "düşmanım",
+        "satın"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-19",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Друг",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D1%80%D1%83%D0%B3",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited dictionary entry distinguishes friend meaning and gives inflection."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:20",
+      "candidate_id": "pilot-sentence:20",
+      "pilot_id": "pilot-20",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok; “Müze o gün...” doğal alternatif eklendi.",
+        "rationale": "В этот день ... до девяти вечера açık olma saatini ifade ediyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:c5e62148536be2377474",
+      "sense_id": "sense:5fb938ecbdb896e9423a",
+      "target_surface_in_prompt": "день",
+      "direction": "ru->tr",
+      "prompt": "В этот день музей работает до девяти вечера.",
+      "sentence_ru": "В этот день музей работает до девяти вечера.",
+      "sentence_tr": "O gün müze akşam dokuza kadar açık.",
+      "target_tokens": [
+        "O",
+        "gün",
+        "müze",
+        "akşam",
+        "dokuza",
+        "kadar",
+        "açık."
+      ],
+      "accepted_token_sequences": [
+        [
+          "O",
+          "gün",
+          "müze",
+          "akşam",
+          "dokuza",
+          "kadar",
+          "açık."
+        ],
+        [
+          "Müze",
+          "o",
+          "gün",
+          "akşam",
+          "dokuza",
+          "kadar",
+          "açık."
+        ]
+      ],
+      "distractors": [
+        "her gün",
+        "kapalı"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-20",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: День",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%B5%D0%BD%D1%8C",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited entry lists день inflection and temporal constructions."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:21",
+      "candidate_id": "pilot-sentence:21",
+      "pilot_id": "pilot-21",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Türkçe “taşındı” yerine “alındı” kullanıldı.",
+        "rationale": "Перенесли в спортивный зал doğal mekân değişikliği; Türkçede “salona alındı” daha uygun.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:96b37d402a0d633dee86",
+      "sense_id": "sense:44e9cb3a7c8adaf21e29",
+      "target_surface_in_prompt": "дождь",
+      "direction": "ru->tr",
+      "prompt": "После обеда начался дождь, и матч перенесли в спортивный зал.",
+      "sentence_ru": "После обеда начался дождь, и матч перенесли в спортивный зал.",
+      "sentence_tr": "Öğle yemeğinden sonra yağmur başladı ve maç spor salonuna alındı.",
+      "target_tokens": [
+        "Öğle",
+        "yemeğinden",
+        "sonra",
+        "yağmur",
+        "başladı",
+        "ve",
+        "maç",
+        "spor",
+        "salonuna",
+        "alındı."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Öğle",
+          "yemeğinden",
+          "sonra",
+          "yağmur",
+          "başladı",
+          "ve",
+          "maç",
+          "spor",
+          "salonuna",
+          "alındı."
+        ]
+      ],
+      "distractors": [
+        "kar",
+        "iptal"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-21",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Дождь",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%BE%D0%B6%D0%B4%D1%8C",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited dictionary identifies rain meaning and inflection."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:22",
+      "candidate_id": "pilot-sentence:22",
+      "pilot_id": "pilot-22",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok; daha doğal Türkçe alternatif sıra kaydedildi.",
+        "rationale": "В объявлении сказано ve мастерской нужен, ilandaki iş ihtiyacını doğal ve açık aktarır.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:232bd0a9d19520d23451",
+      "sense_id": "sense:3b3030ddfc6f1ce777d3",
+      "target_surface_in_prompt": "объявлении",
+      "direction": "ru->tr",
+      "prompt": "В объявлении сказано, что мастерской нужен электрик с опытом.",
+      "sentence_ru": "В объявлении сказано, что мастерской нужен электрик с опытом.",
+      "sentence_tr": "İlanda atölyenin deneyimli bir elektrikçiye ihtiyacı olduğu yazıyor.",
+      "target_tokens": [
+        "İlanda",
+        "atölyenin",
+        "deneyimli",
+        "bir",
+        "elektrikçiye",
+        "ihtiyacı",
+        "olduğu",
+        "yazıyor."
+      ],
+      "accepted_token_sequences": [
+        [
+          "İlanda",
+          "atölyenin",
+          "deneyimli",
+          "bir",
+          "elektrikçiye",
+          "ihtiyacı",
+          "olduğu",
+          "yazıyor."
+        ],
+        [
+          "Atölyenin",
+          "deneyimli",
+          "bir",
+          "elektrikçiye",
+          "ihtiyacı",
+          "olduğu",
+          "ilanda",
+          "yazıyor."
+        ]
+      ],
+      "distractors": [
+        "sözleşmede",
+        "öğrenci"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-22",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Объявление",
+            "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&simple=0",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "The linked Gramota entry defines an announcement as information made public; о вакансии supplies the specific topic in this original context."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:23",
+      "candidate_id": "pilot-sentence:23",
+      "pilot_id": "pilot-23",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Türkçede “ayarlandı” yerine daha doğal “perşembe gününe planlandı” seçildi.",
+        "rationale": "Назначено на четверг randevu/tarih belirlenmesini anlatıyor.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:1aca27470fb9ecb98af8",
+      "sense_id": "sense:4d254b044997b1216559",
+      "target_surface_in_prompt": "Собеседование",
+      "direction": "ru->tr",
+      "prompt": "Собеседование в книжном магазине назначено на четверг.",
+      "sentence_ru": "Собеседование в книжном магазине назначено на четверг.",
+      "sentence_tr": "Kitapçıdaki iş görüşmesi perşembe gününe planlandı.",
+      "target_tokens": [
+        "Kitapçıdaki",
+        "iş",
+        "görüşmesi",
+        "perşembe",
+        "gününe",
+        "planlandı."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Kitapçıdaki",
+          "iş",
+          "görüşmesi",
+          "perşembe",
+          "gününe",
+          "planlandı."
+        ]
+      ],
+      "distractors": [
+        "ders",
+        "çarşamba"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-23",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Собеседование",
+            "url": "https://gramota.ru/poisk?mode=all&query=%D1%81%D0%BE%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Cited Gramota search supports interview/discussion sense; job-interview restriction is established by local context."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:24",
+      "candidate_id": "pilot-sentence:24",
+      "pilot_id": "pilot-24",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Düzeltme yok.",
+        "rationale": "Аптечка в машине ... рядом с запасным колесом konum cümlesi doğal.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:8a413397bf5cf9117801",
+      "sense_id": "sense:dec0c4595159d4221cb6",
+      "target_surface_in_prompt": "аптечка",
+      "direction": "ru->tr",
+      "prompt": "В машине аптечка лежит рядом с запасным колесом.",
+      "sentence_ru": "В машине аптечка лежит рядом с запасным колесом.",
+      "sentence_tr": "Arabada ilk yardım çantası yedek lastiğin yanında duruyor.",
+      "target_tokens": [
+        "Arabada",
+        "ilk",
+        "yardım",
+        "çantası",
+        "yedek",
+        "lastiğin",
+        "yanında",
+        "duruyor."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Arabada",
+          "ilk",
+          "yardım",
+          "çantası",
+          "yedek",
+          "lastiğin",
+          "yanında",
+          "duruyor."
+        ],
+        [
+          "Yedek",
+          "lastiğin",
+          "yanında",
+          "arabada",
+          "ilk",
+          "yardım",
+          "çantası",
+          "duruyor."
+        ]
+      ],
+      "distractors": [
+        "valiz",
+        "bagaj"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-24",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Аптечка",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B0%D0%BF%D1%82%D0%B5%D1%87%D0%BA%D0%B0",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "The linked Gramota entry gives аптечка as a feminine noun and defines the first-aid/medicine kit sense."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    },
+    {
+      "exercise_id": "sentence:pilot-study:25",
+      "candidate_id": "pilot-sentence:25",
+      "pilot_id": "pilot-25",
+      "content_version": "pilot-study-v1",
+      "publication": {
+        "manifest_id": "publication:pilot-study-2026-10-14-v1",
+        "scope": "personal-study-only",
+        "owner_decision": {
+          "decision": "approved_for_personal_study",
+          "decided_on": "2026-10-14",
+          "authority": "explicit_content_owner_instruction_in_this_task",
+          "independent_human_review": false
+        }
+      },
+      "ai_editorial_review": {
+        "result": "meaning_and_form_reviewed",
+        "correction": "Rusça “каждого первого числа” düzeltildi.",
+        "rationale": "Первого числа каждого месяца doğal tarih sırası; оплачивает habitual form ve direct-object счёт ile uyumlu.",
+        "remaining_uncertainty": "Somut engelleyici belirsizlik saptanmadı; liste dışı doğal sıralar needs_review gerektirir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "independent_human_review": false,
+      "independent_human_linguistic_review": false,
+      "review_reference": "docs/content-coverage-pilot-review-2026-10-14.md",
+      "review_status": "owner_approved_personal_study_after_ai_editorial_review",
+      "lexical_unit_id": "lu:e8163642063eb813c5b9",
+      "sense_id": "sense:35fcdf0b39262e702e31",
+      "target_surface_in_prompt": "оплачивает",
+      "direction": "ru->tr",
+      "prompt": "Первого числа каждого месяца Павел оплачивает счёт за интернет через приложение.",
+      "sentence_ru": "Первого числа каждого месяца Павел оплачивает счёт за интернет через приложение.",
+      "sentence_tr": "Pavel her ayın birinde internet faturasını uygulamadan ödüyor.",
+      "target_tokens": [
+        "Pavel",
+        "her",
+        "ayın",
+        "birinde",
+        "internet",
+        "faturasını",
+        "uygulamadan",
+        "ödüyor."
+      ],
+      "accepted_token_sequences": [
+        [
+          "Pavel",
+          "her",
+          "ayın",
+          "birinde",
+          "internet",
+          "faturasını",
+          "uygulamadan",
+          "ödüyor."
+        ],
+        [
+          "Her",
+          "ayın",
+          "birinde",
+          "Pavel",
+          "internet",
+          "faturasını",
+          "uygulamadan",
+          "ödüyor."
+        ]
+      ],
+      "distractors": [
+        "geciktiriyor",
+        "nakit"
+      ],
+      "constraints": [],
+      "ambiguity_notes": "One explicit situation and referent; morphology and word-order judgement remain candidate until human review.",
+      "all_known_natural_orders_reviewed": false,
+      "unlisted_answer_policy": "unrecognized_answer_needs_review",
+      "provenance": {
+        "source": "original_authored_pilot",
+        "candidate_source": {
+          "path": "data/content-coverage/candidates/sentence-candidates.v1.json",
+          "version": "sentence-practice-candidates-v1",
+          "sha256": "1cc920f180ab6db68df943cf14665ae63d41eac36a6ae272a031d942cad356db"
+        },
+        "language_sources": [
+          {
+            "source_id": "src:local-lexicon",
+            "institution": "Ru-Tr canonical vocabulary",
+            "title": "data/vocabulary/lexical-units.v1.json",
+            "url": null,
+            "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+            "evidence_claim": "identity_pair_and_definition"
+          },
+          {
+            "source_id": "src:gramota:pilot-25",
+            "institution": "Gramota.ru",
+            "title": "Dictionary entry/reference: Оплачивать",
+            "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+            "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+            "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+            "observed_claim": "Большой универсальный словарь, оплатить, meaning 1.1: payment of an invoice; present imperfective forms and habitual use are shown."
+          }
+        ]
+      },
+      "verification_status": "verified",
+      "exercise_eligible": true,
+      "verification_scope": "owner-approved Study publication and reviewed answer list; not independent expert approval"
+    }
+  ]
+}

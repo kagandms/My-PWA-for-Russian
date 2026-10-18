@@ -153,3 +153,26 @@ test('carries verified Recall alternatives into planned items without changing p
     assert.ok(Array.isArray(recall.verified_accepted_alternatives));
     assert.deepEqual(JSON.parse(JSON.stringify(recall.verified_accepted_alternatives)), [alternative]);
 });
+
+test('retains identity-bound Production morphology through planning and evaluation', () => {
+    const buildPlan = loadPlanner();
+    const artifact = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/vocabulary/production-verb-forms.v1.json'), 'utf8'));
+    const record = artifact.records.find(item => item.target_form === 'Учиться');
+    const exercise = { exercise_id: 'exercise:fixture:production', lexical_unit_id: record.lexical_unit_id,
+        sense_id: record.sense_ids[0], skill: 'production', exercise_type: 'target_word_sentence',
+        target_form: record.target_form, entry_type: 'lemma', prompt: 'öğrenmek',
+        verb_forms: { ...record, sense_id: record.sense_ids[0], data_version: artifact.data_version,
+            source_revision: artifact.source.revision } };
+    const window = {};
+    vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'js/production-core.js'), 'utf8'), { window });
+    vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'js/adaptive-mode.js'), 'utf8'), { window });
+
+    const plan = buildPlan({ durationMinutes: 5, repository: { getProductionExercises: () => [exercise] },
+        masteryReadModel: createMastery(), now: () => '2026-10-13T12:00:00.000Z' });
+    const plannedItem = plan.planned_items.find(item => item.module === 'production');
+    const result = window.adaptiveMode.evaluate(plannedItem, 'Я учусь каждый день.');
+
+    assert.equal(plannedItem.verb_forms.sense_id, plannedItem.sense_id);
+    assert.equal(result.result, 'completed');
+    assert.equal(result.matched_surface, 'учусь');
+});

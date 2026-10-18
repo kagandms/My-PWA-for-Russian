@@ -156,7 +156,7 @@
 
         evaluate(item, userAnswer) {
             if (item.module === 'recall') return root.TypedRecallCore.evaluateAnswer({ question: item, userAnswer });
-            if (item.module === 'production') return root.ProductionCore.evaluateTargetPresence({ targetForm: item.target_form, userAnswer });
+            if (item.module === 'production') return root.ProductionCore.evaluateTargetPresence({ targetForm: item.target_form, userAnswer, exercise: item });
             return root.GrammarLabCore.evaluateAnswer({ exercise: item, userAnswer });
         }
 
@@ -170,6 +170,7 @@
             if (item.module === 'production') {
                 attempt.exercise_id = item.exercise_id;
                 attempt.target_form = item.target_form;
+                attempt.target_observations = [result];
             }
             const stored = root.learningProgressStore?.recordAttempt?.(attempt) || attempt;
             if (item.module === 'recall') root.errorNotebookStore?.recordFromTypedRecall?.({ attempt: stored, result });
@@ -221,7 +222,7 @@
 
         getFeedback(item, result) {
             if (item.module === 'speaking') return result === 'speaking_event_recorded' ? 'Speaking olayı kaydedildi; akustik beceriler not_evaluated.' : `Speaking durumu: ${result}.`;
-            if (item.module === 'production') return result === 'completed' ? 'Canonical hedef gözlemi kaydedildi; bu production doğruluğu değildir.' : `Production gözlemi: ${result}.`;
+            if (item.module === 'production') return result === 'completed' ? 'Hedef biçim gözlemi kaydedildi; bu zaman, kişi, görünüş veya dil bilgisi onayı değildir.' : `Production gözlemi: ${result}.`;
             if (item.module === 'error_review') return 'Verified hata gözlemi incelendi.';
             return result === 'correct' ? 'Doğru.' : `Sonuç: ${result}.`;
         }

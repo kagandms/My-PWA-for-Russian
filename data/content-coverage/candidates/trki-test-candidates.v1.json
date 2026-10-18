@@ -1,0 +1,835 @@
+{
+  "schema_version": 1,
+  "artifact_type": "trki-test-candidate-content",
+  "artifact_version": "trki-test-candidates-v1",
+  "publication_scope": "study-practice-candidate-only",
+  "source_catalog": "source-catalog.v1.json",
+  "estimated_level_policy": "editorial_estimate_not_official_CEFR_or_TRKI_classification",
+  "grammar_count": 4,
+  "lexicon_count": 4,
+  "grammar_questions": [
+    {
+      "question_id": "pilot-trki-grammar-01",
+      "level": "B1_editorial_estimate",
+      "section": "grammar",
+      "exercise_type": "multiple_choice",
+      "pilot_id": "pilot-02",
+      "lexical_unit_id": "lu:1c33c7a37e1bffd771f4",
+      "sense_id": "sense:f7afeaa5598fcd79fe79",
+      "target_meaning_tr": "Öğrenmek; okumak/eğitim görmek",
+      "prompt": "Лейла учится ___ медицинском колледже.",
+      "options": [
+        {
+          "option_id": "pilot-trki-grammar-01:o1",
+          "text": "в"
+        },
+        {
+          "option_id": "pilot-trki-grammar-01:o2",
+          "text": "на"
+        },
+        {
+          "option_id": "pilot-trki-grammar-01:o3",
+          "text": "из"
+        },
+        {
+          "option_id": "pilot-trki-grammar-01:o4",
+          "text": "к"
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-grammar-01:o1"
+      ],
+      "answer_key": {
+        "option_id": "pilot-trki-grammar-01:o1"
+      },
+      "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+      "answer_rationale_ru": "Учиться в учебном заведении употреблено с предложным падежом: в колледже.",
+      "answer_rationale_tr": "Kurum konumu учиться в + предложный; diğer edatlar bu isim biçimiyle ve bu fiille doğru yuva oluşturmaz.",
+      "linguistic_target": [
+        "в учебном заведении"
+      ],
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-grammar-01:o1",
+          "disposition": "accepted",
+          "rationale": "В + предложный: в медицинском колледже doğru kurum yerleşimidir."
+        },
+        {
+          "option_id": "pilot-trki-grammar-01:o2",
+          "disposition": "not_accepted",
+          "rationale": "На медицинском колледже bu isimle doğru değildir; на употребление başka bağlamlarda mümkün olsa da burada değil."
+        },
+        {
+          "option_id": "pilot-trki-grammar-01:o3",
+          "disposition": "not_accepted",
+          "rationale": "Из yön/çıkış anlamı verir ve bu yükleme uymaz."
+        },
+        {
+          "option_id": "pilot-trki-grammar-01:o4",
+          "disposition": "not_accepted",
+          "rationale": "К yönelme/kişiye yaklaşma bildirir; lokatif cümleye uymaz."
+        }
+      ],
+      "editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Kurum konumu учиться в + предложный; diğer edatlar bu isim biçimiyle ve bu fiille doğru yuva oluşturmaz.",
+        "correction": "Kök, seçenekler ve tek anahtar korundu; yönetim kanıtı ve her seçenek gerekçesi eklendi.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı; kolej kurum çevirisi bu Rusça hâl sorusunda ölçülmez.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "source": {
+        "source_id": "src:trki-format-pushkin-2026",
+        "source_url": "https://www.pushkin.institute/certificates/trki/",
+        "source_role": "official subtest format only; this item and options are original"
+      },
+      "language_source_ids": [
+        "src:local-lexicon",
+        "src:gramota:pilot-02",
+        "src:gramota:context-kolledzh",
+        "src:authoring-and-lexical-review"
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-02",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Учиться",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D1%83%D1%87%D0%B8%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Entry distinguishes acquiring skills from attending/studying at an institution."
+        },
+        {
+          "source_id": "src:gramota:context-kolledzh",
+          "institution": "Gramota.ru",
+          "title": "колледж — Большой толковый словарь / метасловарь",
+          "url": "https://gramota.ru/meta/kolledzh",
+          "source_type": "dictionary_entry",
+          "source_role": "context-language review only; no lexical identity assignment",
+          "usage_role": "explains country-dependent institution meaning; does not validate the Turkish institutional translation",
+          "observed_claim": "The entry distinguishes educational institutions in Russia from English-speaking-country usage; the original sentence does not state a country.",
+          "license_status": "reference-only; no open redistribution license identified",
+          "redistribution": "link and paraphrased claim metadata only",
+          "accessed_on": "2026-10-14"
+        }
+      ],
+      "originality": "originally_authored_for_this_pilot; not an official TRKI question",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "question_id": "pilot-trki-grammar-02",
+      "level": "B1_editorial_estimate",
+      "section": "grammar",
+      "exercise_type": "multiple_choice",
+      "pilot_id": "pilot-15",
+      "lexical_unit_id": "lu:4240e4c87d47c3899f27",
+      "sense_id": "sense:7c847eebe396fd8fb8d3",
+      "target_meaning_tr": "Olana kadar beklemek",
+      "prompt": "Мы долго ждали и наконец дождались ___.",
+      "options": [
+        {
+          "option_id": "pilot-trki-grammar-02:o1",
+          "text": "автобуса"
+        },
+        {
+          "option_id": "pilot-trki-grammar-02:o2",
+          "text": "автобус"
+        },
+        {
+          "option_id": "pilot-trki-grammar-02:o3",
+          "text": "автобусу"
+        },
+        {
+          "option_id": "pilot-trki-grammar-02:o4",
+          "text": "автобусом"
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-grammar-02:o1"
+      ],
+      "answer_key": {
+        "option_id": "pilot-trki-grammar-02:o1"
+      },
+      "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+      "answer_rationale_ru": "С неодушевлённым существительным автобус здесь нужен родительный падеж: дождаться автобуса. Это не обобщение управления всех одушевлённых дополнений.",
+      "answer_rationale_tr": "Gramota cevabı №260462 cansız автобус için genitifi açıkça doğrular; diğer üç hâl burada kabul edilmez.",
+      "linguistic_target": [
+        "дождаться + родительный падеж"
+      ],
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-grammar-02:o1",
+          "disposition": "accepted",
+          "rationale": "Дождаться автобуса: родительный; inanimate автобус genitive."
+        },
+        {
+          "option_id": "pilot-trki-grammar-02:o2",
+          "disposition": "not_accepted",
+          "rationale": "Düz nesne gibi yalın/accusative biçim bu nötr normdaki fiil yönetimi değildir."
+        },
+        {
+          "option_id": "pilot-trki-grammar-02:o3",
+          "disposition": "not_accepted",
+          "rationale": "Dative bu fiilin tamamlayıcısı değil."
+        },
+        {
+          "option_id": "pilot-trki-grammar-02:o4",
+          "disposition": "not_accepted",
+          "rationale": "Instrumental bu yapı için gerekli değil."
+        }
+      ],
+      "editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Gramota cevabı №260462 cansız автобус için genitifi açıkça doğrular; diğer üç hâl burada kabul edilmez.",
+        "correction": "Anahtar korundu; genel genitif iddiası bu cansız isim bağlamıyla sınırlandı.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı; canlı nesnelerin yönetimi için genelleme yapılmaz.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "source": {
+        "source_id": "src:trki-format-pushkin-2026",
+        "source_url": "https://www.pushkin.institute/certificates/trki/",
+        "source_role": "official subtest format only; this item and options are original"
+      },
+      "language_source_ids": [
+        "src:local-lexicon",
+        "src:gramota:pilot-15",
+        "src:authoring-and-lexical-review"
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-15",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Дождаться",
+          "url": "https://gramota.ru/poisk?mode=all&query=%D0%B4%D0%BE%D0%B6%D0%B4%D0%B0%D1%82%D1%8C%D1%81%D1%8F",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The sentence means wait until bus 12 arrives; Turkish no longer claims they caught it. The linked Gramota usage reference explicitly includes дождаться автобуса.",
+          "access_note": "Dictionary and reference-answer contents were read on Gramota result pages. Direct Q&A URL https://gramota.ru/spravka/vopros/260462 returned 403 in this tool; the link alone is not treated as evidence.",
+          "evidence_locator": "Большой универсальный словарь: дождаться 1.0; Gramota reference answer №260462"
+        }
+      ],
+      "originality": "originally_authored_for_this_pilot; not an official TRKI question",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "question_id": "pilot-trki-grammar-03",
+      "level": "B1_editorial_estimate",
+      "section": "grammar",
+      "exercise_type": "multiple_choice",
+      "pilot_id": "pilot-18",
+      "lexical_unit_id": "lu:cd347581c3bbe2db308d",
+      "sense_id": "sense:2487bdffa69d53acb292",
+      "target_meaning_tr": "Sevinmek",
+      "prompt": "Родители радуются ___ дочери.",
+      "options": [
+        {
+          "option_id": "pilot-trki-grammar-03:o1",
+          "text": "успеху"
+        },
+        {
+          "option_id": "pilot-trki-grammar-03:o2",
+          "text": "успех"
+        },
+        {
+          "option_id": "pilot-trki-grammar-03:o3",
+          "text": "успехом"
+        },
+        {
+          "option_id": "pilot-trki-grammar-03:o4",
+          "text": "успеха"
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-grammar-03:o1"
+      ],
+      "answer_key": {
+        "option_id": "pilot-trki-grammar-03:o1"
+      },
+      "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+      "answer_rationale_ru": "Радоваться чему-либо требует дательного падежа: радоваться успеху.",
+      "answer_rationale_tr": "Радоваться успеху sözlükte datif yönetiminde yer alıyor; diğer üç hâl bu tamamlayıcı yuvasına uymaz.",
+      "linguistic_target": [
+        "радоваться + дательный падеж"
+      ],
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-grammar-03:o1",
+          "disposition": "accepted",
+          "rationale": "Радоваться чему? Успеху: dative."
+        },
+        {
+          "option_id": "pilot-trki-grammar-03:o2",
+          "disposition": "not_accepted",
+          "rationale": "Yalın biçim yüklemin istediği hâl değil."
+        },
+        {
+          "option_id": "pilot-trki-grammar-03:o3",
+          "disposition": "not_accepted",
+          "rationale": "Instrumental bu yönetimde doğru değil."
+        },
+        {
+          "option_id": "pilot-trki-grammar-03:o4",
+          "disposition": "not_accepted",
+          "rationale": "Genitive bu yönetimde doğru değil."
+        }
+      ],
+      "editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Радоваться успеху sözlükte datif yönetiminde yer alıyor; diğer üç hâl bu tamamlayıcı yuvasına uymaz.",
+        "correction": "Kök ve anahtar korundu; dört seçenek ayrı gerekçelendirildi.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "source": {
+        "source_id": "src:trki-format-pushkin-2026",
+        "source_url": "https://www.pushkin.institute/certificates/trki/",
+        "source_role": "official subtest format only; this item and options are original"
+      },
+      "language_source_ids": [
+        "src:local-lexicon",
+        "src:gramota:pilot-18",
+        "src:authoring-and-lexical-review"
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-18",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Радоваться",
+          "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F&simple=0",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The linked Gramota dictionary entry gives dative complements including успеху and also permits a что-clause."
+        }
+      ],
+      "originality": "originally_authored_for_this_pilot; not an official TRKI question",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "question_id": "pilot-trki-grammar-04",
+      "level": "B1_editorial_estimate",
+      "section": "grammar",
+      "exercise_type": "multiple_choice",
+      "pilot_id": "pilot-25",
+      "lexical_unit_id": "lu:e8163642063eb813c5b9",
+      "sense_id": "sense:35fcdf0b39262e702e31",
+      "target_meaning_tr": "Ödemek",
+      "prompt": "Обычно Сергей каждый месяц ___ счёт за интернет через приложение.",
+      "options": [
+        {
+          "option_id": "pilot-trki-grammar-04:o1",
+          "text": "оплачивает"
+        },
+        {
+          "option_id": "pilot-trki-grammar-04:o2",
+          "text": "оплатил"
+        },
+        {
+          "option_id": "pilot-trki-grammar-04:o3",
+          "text": "оплачивать"
+        },
+        {
+          "option_id": "pilot-trki-grammar-04:o4",
+          "text": "оплате"
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-grammar-04:o1"
+      ],
+      "answer_key": {
+        "option_id": "pilot-trki-grammar-04:o1"
+      },
+      "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+      "answer_rationale_ru": "Обычно и каждый месяц задают повторяющееся действие; нужна форма настоящего времени третьего лица единственного числа. Оплачивать употребляется с прямым дополнением счёт.",
+      "answer_rationale_tr": "Обычно ve каждый месяц düzenli şimdiki zaman bağlamını sabitliyor; Сергей ile оплачивает uyumlu.",
+      "linguistic_target": [
+        "оплачивать что-либо"
+      ],
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-grammar-04:o1",
+          "disposition": "accepted",
+          "rationale": "Обычно и каждый месяц habitual third-person present singular gerektirir."
+        },
+        {
+          "option_id": "pilot-trki-grammar-04:o2",
+          "disposition": "not_accepted",
+          "rationale": "Past perfective, обычно ile genel alışkanlığı ifade etmez."
+        },
+        {
+          "option_id": "pilot-trki-grammar-04:o3",
+          "disposition": "not_accepted",
+          "rationale": "Infinitive, finite yüklem olarak Сергей ile kullanılamaz."
+        },
+        {
+          "option_id": "pilot-trki-grammar-04:o4",
+          "disposition": "not_accepted",
+          "rationale": "İsim hâli/edat formu fiil yuvasını doldurmaz."
+        }
+      ],
+      "editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Обычно ve каждый месяц düzenli şimdiki zaman bağlamını sabitliyor; Сергей ile оплачивает uyumlu.",
+        "correction": "Köke Обычно eklendi; geçmişte bir kez tamamlanmış ödeme okuması dışlandı.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı; soru görünüş çiftlerinin genel eşdeğerliğini onaylamaz.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "source": {
+        "source_id": "src:trki-format-pushkin-2026",
+        "source_url": "https://www.pushkin.institute/certificates/trki/",
+        "source_role": "official subtest format only; this item and options are original"
+      },
+      "language_source_ids": [
+        "src:local-lexicon",
+        "src:gramota:pilot-25",
+        "src:authoring-and-lexical-review"
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-25",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Оплачивать",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Большой универсальный словарь, оплатить, meaning 1.1: payment of an invoice; present imperfective forms and habitual use are shown."
+        }
+      ],
+      "originality": "originally_authored_for_this_pilot; not an official TRKI question",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    }
+  ],
+  "lexicon_questions": [
+    {
+      "question_id": "pilot-trki-lexicon-01",
+      "level": "B1_editorial_estimate",
+      "section": "lexicon",
+      "exercise_type": "multiple_choice",
+      "pilot_id": "pilot-01",
+      "lexical_unit_id": "lu:04e40af3c6d1a68f317b",
+      "sense_id": "sense:1aceba2a35bd84e5165e",
+      "target_meaning_tr": "Geçici",
+      "prompt": "Пункт выдачи будет работать только до конца ремонта, а затем закроется. Какой это пункт?",
+      "options": [
+        {
+          "option_id": "pilot-trki-lexicon-01:o1",
+          "text": "временный"
+        },
+        {
+          "option_id": "pilot-trki-lexicon-01:o2",
+          "text": "постоянный"
+        },
+        {
+          "option_id": "pilot-trki-lexicon-01:o3",
+          "text": "бессрочный"
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-lexicon-01:o1"
+      ],
+      "answer_key": {
+        "option_id": "pilot-trki-lexicon-01:o1"
+      },
+      "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+      "answer_rationale_ru": "Ограниченный период работы соответствует значению «существующий только в течение какого-либо времени»; постоянный и бессрочный противоречат указанному сроку.",
+      "answer_rationale_tr": "Geçici noktanın tadilat sonunda kapanması временный süre anlamını doğrudan gerektirir.",
+      "linguistic_target": [
+        "временный"
+      ],
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-lexicon-01:o1",
+          "disposition": "accepted",
+          "rationale": "Noktanın tadilat sonunda kapanması ограниченный срок olan временный anlamını destekler."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-01:o2",
+          "disposition": "not_accepted",
+          "rationale": "Постоянный, açıkça belirtilen kapanışla çelişir."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-01:o3",
+          "disposition": "not_accepted",
+          "rationale": "Бессрочный, belirtilen bitiş olayıyla çelişir."
+        }
+      ],
+      "editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Geçici noktanın tadilat sonunda kapanması временный süre anlamını doğrudan gerektirir.",
+        "correction": "Hukuki sözleşme türü yorumu kaldırıldı; süreyle çelişmeyen günlük sıklık çeldiricisi çıkarıldı; nokta ve iki zıt süre seçeneği kullanıldı.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı; hukuki sözleşme sınıflaması ölçülmez.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "source": {
+        "source_id": "src:trki-format-pushkin-2026",
+        "source_url": "https://www.pushkin.institute/certificates/trki/",
+        "source_role": "official subtest format only; this item and options are original"
+      },
+      "language_source_ids": [
+        "src:local-lexicon",
+        "src:gramota:pilot-01",
+        "src:authoring-and-lexical-review"
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-01",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Временный",
+          "url": "https://gramota.ru/meta/vremennyy",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Entry defines temporary-duration sense and lists inflection."
+        }
+      ],
+      "originality": "originally_authored_for_this_pilot; not an official TRKI question",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "question_id": "pilot-trki-lexicon-02",
+      "level": "B1_editorial_estimate",
+      "section": "lexicon",
+      "exercise_type": "multiple_choice",
+      "pilot_id": "pilot-22",
+      "lexical_unit_id": "lu:232bd0a9d19520d23451",
+      "sense_id": "sense:3b3030ddfc6f1ce777d3",
+      "target_meaning_tr": "İş ilanı",
+      "prompt": "Как называется размещённое для всеобщего ознакомления сообщение о наборе сотрудника?",
+      "options": [
+        {
+          "option_id": "pilot-trki-lexicon-02:o1",
+          "text": "Объявление."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-02:o2",
+          "text": "Расписание."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-02:o3",
+          "text": "Заявление."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-lexicon-02:o1"
+      ],
+      "answer_key": {
+        "option_id": "pilot-trki-lexicon-02:o1"
+      },
+      "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+      "answer_rationale_ru": "Фраза сообщает о свободной должности; это содержание объявления о вакансии.",
+      "answer_rationale_tr": "Halka açık işe alım duyurusu hem объявление hem pilotun iş ilanı anlamıyla eşleşir.",
+      "linguistic_target": [
+        "объявление"
+      ],
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-lexicon-02:o1",
+          "disposition": "accepted",
+          "rationale": "Genel inceleme için yayımlanan işe alım mesajı объявление olarak adlandırılır."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-02:o2",
+          "disposition": "not_accepted",
+          "rationale": "Расписание zaman çizelgesidir, duyuru türü değildir."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-02:o3",
+          "disposition": "not_accepted",
+          "rationale": "Заявление kişinin kuruma sunduğu başvurudur; ilan edilen mesaj değildir."
+        }
+      ],
+      "editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Halka açık işe alım duyurusu hem объявление hem pilotun iş ilanı anlamıyla eşleşir.",
+        "correction": "Yer tahmini sorusu, kamuya duyurulan işe alım mesajının adını soran köke dönüştürüldü.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı; заявление burada adayın başvurusudur ve ilan değildir.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "source": {
+        "source_id": "src:trki-format-pushkin-2026",
+        "source_url": "https://www.pushkin.institute/certificates/trki/",
+        "source_role": "official subtest format only; this item and options are original"
+      },
+      "language_source_ids": [
+        "src:local-lexicon",
+        "src:gramota:pilot-22",
+        "src:authoring-and-lexical-review"
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-22",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Объявление",
+          "url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&simple=0",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The linked Gramota entry defines an announcement as information made public; о вакансии supplies the specific topic in this original context."
+        }
+      ],
+      "originality": "originally_authored_for_this_pilot; not an official TRKI question",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "question_id": "pilot-trki-lexicon-03",
+      "level": "B1_editorial_estimate",
+      "section": "lexicon",
+      "exercise_type": "multiple_choice",
+      "pilot_id": "pilot-24",
+      "lexical_unit_id": "lu:8a413397bf5cf9117801",
+      "sense_id": "sense:dec0c4595159d4221cb6",
+      "target_meaning_tr": "İlk yardım kiti",
+      "prompt": "В коробке лежат бинт, пластыри и антисептик на случай небольшой травмы. Что это?",
+      "options": [
+        {
+          "option_id": "pilot-trki-lexicon-03:o1",
+          "text": "Аптечка."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-03:o2",
+          "text": "Паспорт."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-03:o3",
+          "text": "Кошелёк."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-lexicon-03:o1"
+      ],
+      "answer_key": {
+        "option_id": "pilot-trki-lexicon-03:o1"
+      },
+      "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+      "answer_rationale_ru": "Бинт, пластыри и антисептик объединены назначением — оказанием первой помощи; паспорт и кошелёк к такому набору не относятся.",
+      "answer_rationale_tr": "Yaralanma için bandaj, yara bandı ve antiseptik içeren set ilk yardım kitidir.",
+      "linguistic_target": [
+        "аптечка"
+      ],
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-lexicon-03:o1",
+          "disposition": "accepted",
+          "rationale": "İlk yardım malzemeleri bulunan аптечка."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-03:o2",
+          "disposition": "not_accepted",
+          "rationale": "Паспорт kimlik belgesidir."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-03:o3",
+          "disposition": "not_accepted",
+          "rationale": "Кошелёк para/kart taşıma eşyasıdır."
+        }
+      ],
+      "editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "Yaralanma için bandaj, yara bandı ve antiseptik içeren set ilk yardım kitidir.",
+        "correction": "Kök ve anahtar korundu; pasaport ve cüzdan seçenekleri ayrı gerekçelendirildi.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı; kitin resmî tıbbi içeriği veya yeterliliği değerlendirilmez.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "source": {
+        "source_id": "src:trki-format-pushkin-2026",
+        "source_url": "https://www.pushkin.institute/certificates/trki/",
+        "source_role": "official subtest format only; this item and options are original"
+      },
+      "language_source_ids": [
+        "src:local-lexicon",
+        "src:gramota:pilot-24",
+        "src:authoring-and-lexical-review"
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-24",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Аптечка",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B0%D0%BF%D1%82%D0%B5%D1%87%D0%BA%D0%B0",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "The linked Gramota entry gives аптечка as a feminine noun and defines the first-aid/medicine kit sense."
+        }
+      ],
+      "originality": "originally_authored_for_this_pilot; not an official TRKI question",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "question_id": "pilot-trki-lexicon-04",
+      "level": "B1_editorial_estimate",
+      "section": "lexicon",
+      "exercise_type": "multiple_choice",
+      "pilot_id": "pilot-23",
+      "lexical_unit_id": "lu:1aca27470fb9ecb98af8",
+      "sense_id": "sense:4d254b044997b1216559",
+      "target_meaning_tr": "mülakat",
+      "prompt": "Как называется специальная беседа работодателя с кандидатом для оценки его соответствия должности?",
+      "options": [
+        {
+          "option_id": "pilot-trki-lexicon-04:o1",
+          "text": "Собеседование."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-04:o2",
+          "text": "Совещание."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-04:o3",
+          "text": "Лекция."
+        }
+      ],
+      "accepted_option_ids": [
+        "pilot-trki-lexicon-04:o1"
+      ],
+      "answer_key": {
+        "option_id": "pilot-trki-lexicon-04:o1"
+      },
+      "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+      "answer_rationale_ru": "Собеседование — беседа с кандидатом при приёме на работу; совещание проводится участниками для обсуждения дела, лекция — учебное выступление.",
+      "answer_rationale_tr": "İşverenin adayın pozisyona uygunluğunu değerlendirdiği görüşme собеседование iş bağlamıyla örtüşür.",
+      "linguistic_target": [
+        "собеседование"
+      ],
+      "option_reviews": [
+        {
+          "option_id": "pilot-trki-lexicon-04:o1",
+          "disposition": "accepted",
+          "rationale": "İş adayı ile işverenin pozisyon için yaptığı görüşme собеседование."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-04:o2",
+          "disposition": "not_accepted",
+          "rationale": "Совещание iş adayını değerlendirme görüşmesi değil, iş toplantısıdır."
+        },
+        {
+          "option_id": "pilot-trki-lexicon-04:o3",
+          "disposition": "not_accepted",
+          "rationale": "Лекция ders anlatımıdır."
+        }
+      ],
+      "editorial_review": {
+        "result": "reviewed_single_key_supported",
+        "rationale": "İşverenin adayın pozisyona uygunluğunu değerlendirdiği görüşme собеседование iş bağlamıyla örtüşür.",
+        "correction": "Kök amaç bakımından netleştirildi; совещание ve лекция çeldiricilerinin anlam farkları kaydedildi.",
+        "remaining_uncertainty": "Somut anahtar belirsizliği saptanmadı.",
+        "study_recommendation": "recommend_study",
+        "independent_human_review": false
+      },
+      "source": {
+        "source_id": "src:trki-format-pushkin-2026",
+        "source_url": "https://www.pushkin.institute/certificates/trki/",
+        "source_role": "official subtest format only; this item and options are original"
+      },
+      "language_source_ids": [
+        "src:local-lexicon",
+        "src:gramota:pilot-23",
+        "src:authoring-and-lexical-review"
+      ],
+      "language_sources": [
+        {
+          "source_id": "src:local-lexicon",
+          "institution": "Ru-Tr canonical vocabulary",
+          "title": "data/vocabulary/lexical-units.v1.json",
+          "url": null,
+          "source_role": "identity and Turkish target-meaning source; no independent bilingual cross-check",
+          "evidence_claim": "identity_pair_and_definition"
+        },
+        {
+          "source_id": "src:gramota:pilot-23",
+          "institution": "Gramota.ru",
+          "title": "Dictionary entry/reference: Собеседование",
+          "url": "https://gramota.ru/poisk?mode=all&query=%D1%81%D0%BE%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+          "source_role": "Russian lexical/morphological usage reference; not Turkish translation approval",
+          "evidence_claim": "dictionary POS/definition/inflection/aspect/government as stated in evidence_summary",
+          "observed_claim": "Cited Gramota search supports interview/discussion sense; job-interview restriction is established by local context."
+        }
+      ],
+      "originality": "originally_authored_for_this_pilot; not an official TRKI question",
+      "review_status": "candidate_ai_editorial_review",
+      "independent_human_review": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    }
+  ],
+  "editorial_review_pass": 2
+}

@@ -1,0 +1,50 @@
+{
+  "project": "ru-tr_kagan",
+  "project_id": "prj_zJfiPKr4HGpOvCruqDu7DYdmftJb",
+  "deployment_id": "dpl_BCcc1fhNfKBmxetsAfBy1zvCEXbW",
+  "state": "READY",
+  "target": "production",
+  "production_url": "https://moyslovar.vercel.app",
+  "deployment_url": "https://ru-trkagan-jf17obgmm-kagans-projects-ce31d7ff.vercel.app",
+  "head": "2d28a0b6c374d4b05094058073eaa26f47837e62",
+  "preflight_files_unchanged": 304,
+  "other_worktree_status_unchanged": true,
+  "tests": "existing 477/477; no code changes; not rerun",
+  "checks": {
+    "publication": "passed;64",
+    "coverage_registry": "passed",
+    "git_diff_check": "passed"
+  },
+  "live_assets": [
+    {
+      "path": "sw.js",
+      "http_status": 200,
+      "matches_local_bytes": true,
+      "sha256": "456aae50f0b94b3f2d28bd1f4f06166c251cd36f306c6b0da41eda1c11e2aea5"
+    },
+    {
+      "path": "data/sentences/sentence-exercises.v1.json",
+      "http_status": 200,
+      "matches_local_bytes": true,
+      "sha256": "da9ed43b5ea4ba386ae0364fb29761e953950a9edc29886d8495864939145169"
+    },
+    {
+      "path": "data/speaking/read-aloud-exercises.v1.json",
+      "http_status": 200,
+      "matches_local_bytes": true,
+      "sha256": "5f97bbf10248dc5d268e638cd56bca70583eab0febc1f54b2379d013feafe91d"
+    },
+    {
+      "path": "data/trki/exercises.v1.json",
+      "http_status": 200,
+      "matches_local_bytes": true,
+      "sha256": "b489c4ce489eebe23e9bd0be529adb3939435f088aab6c8658e366cc5d1b183e"
+    },
+    {
+      "path": "data/study/pilot-sources.v1.json",
+      "http_status": 200,
+      "matches_local_bytes": true,
+      "sha256": "6cc7dcf8e7a1f46d4f433740434e2859ed34e0165a20f959941e5a25c4b60df7"
+    }
+  ]
+}

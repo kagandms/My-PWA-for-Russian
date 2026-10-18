@@ -1,0 +1,1764 @@
+{
+  "schema_version": 1,
+  "artifact_type": "conjunction-candidate-content",
+  "artifact_version": "expansion02-conjunction-candidate-content-v1",
+  "verification_status": "candidate",
+  "exercise_eligible": false,
+  "runtime_loaded": false,
+  "independent_human_review": false,
+  "existing_distribution": {
+    "contrast": 0,
+    "cause": 3,
+    "result": 1,
+    "concession": 1,
+    "purpose": 1,
+    "condition": 1,
+    "addition-order": 0,
+    "example-summary": 0
+  },
+  "proposed_growth": {
+    "contrast": 3,
+    "cause": 0,
+    "result": 2,
+    "concession": 2,
+    "purpose": 2,
+    "condition": 2,
+    "addition-order": 3,
+    "example-summary": 3
+  },
+  "candidates": [
+    {
+      "candidate_id": "expansion02-conjunction:01",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "contrast",
+      "conjunction_id": "conj:contrast:01",
+      "lexical_unit_id": null,
+      "sense_id": null,
+      "canonical_word_id": null,
+      "grammatical_type": "coordinating_conjunction",
+      "structure_case": "İki cümleyi veya üyeyi karşıtlıkla bağlar; ardından noktalama bağlama göre değişir.",
+      "source_note_image": "Zıtlık: однако; тем не менее; в то время как / тогда как (zıtlık anlamında); напротив; в отличие от + родительный.",
+      "dictionary_status": "not_found",
+      "sentence_ru": "Мы рассчитывали закончить ремонт утром, ___ работа затянулась до вечера.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "однако"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "поскольку"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "чтобы"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1"
+      ],
+      "completed_sentence_ru": "Мы рассчитывали закончить ремонт утром, однако работа затянулась до вечера.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "Мы рассчитывали закончить ремонт утром, однако работа затянулась до вечера.",
+          "meaning_tr": "Onarımı sabah bitirmeyi umuyorduk; ancak iş akşama kadar uzadı.",
+          "nuance_tr": "Karşıt beklentiye uygun bağlaç.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Onarımı sabah bitirmeyi umuyorduk; ancak iş akşama kadar uzadı.",
+      "usage_note_tr": "Beklenen bitiş ile gerçekleşen uzama karşıtlık kurar; ardından giriş sözcüğü virgülü eklenmez.",
+      "answer_rationale_tr": "Beklenen bitiş ile gerçekleşen uzama karşıtlık kurar; ardından giriş sözcüğü virgülü eklenmez.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Karşıt beklentiye uygun bağlaç."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Neden okuması bu beklenti/sonuç ilişkisini karşılamaz; biçimsel bir gramer hatası iddia edilmiyor."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Gerçekleşen olayı amaç yapan okuma bu bağlamı karşılamaz."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:01",
+          "expression": "однако",
+          "title": "Однако (же / ж)|Справочник по пунктуации | Грамота.ру – справочный портал (https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/odnako-zhe-zh)",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/odnako-zhe-zh",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "punctuation_reference",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Bu bağlamda karşıtlık bağlacı; cümleler arasında önce virgül, ardından otomatik giriş virgülü yok."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "single_answer_editorial_review",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Beklenen bitiş ile gerçekleşen uzama karşıtlık kurar; ardından giriş sözcüğü virgülü eklenmez.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:02",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "contrast",
+      "conjunction_id": "conj:contrast:05",
+      "lexical_unit_id": null,
+      "sense_id": null,
+      "canonical_word_id": null,
+      "grammatical_type": "discourse_connector",
+      "structure_case": "Cümle/ifade bağlayıcısı; genellikle ardından virgül gelir.",
+      "source_note_image": "Zıtlık: однако; тем не менее; в то время как / тогда как (zıtlık anlamında); напротив; в отличие от + родительный.",
+      "dictionary_status": "not_found",
+      "sentence_ru": "Этот район не стал тише после ремонта дороги. ___, движение здесь усилилось.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "Напротив"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "Благодаря тому что"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "В отличие от"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1"
+      ],
+      "completed_sentence_ru": "Этот район не стал тише после ремонта дороги. Напротив, движение здесь усилилось.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "Этот район не стал тише после ремонта дороги. Напротив, движение здесь усилилось.",
+          "meaning_tr": "Yol onarımından sonra bu semt sessizleşmedi. Tersine, trafik burada arttı.",
+          "nuance_tr": "Tersini gösteren sonraki cümleye uygundur.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Yol onarımından sonra bu semt sessizleşmedi. Tersine, trafik burada arttı.",
+      "usage_note_tr": "Önceki beklentinin tersini bildirir; burada giriş ifadesinden sonra virgül vardır.",
+      "answer_rationale_tr": "Önceki beklentinin tersini bildirir; burada giriş ifadesinden sonra virgül vardır.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Tersini gösteren sonraki cümleye uygundur."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Neden yan cümlesi bekler; bu virgül ve bağımsız cümleyle tamamlanmaz."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Karşılaştırılan genitif isim grubu yok."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:02",
+          "expression": "напротив",
+          "title": "Напротив|Справочник по пунктуации | Грамота.ру – справочный портал (https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/naprotiv)",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/naprotiv",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "punctuation_reference",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Önceki sözün tersini bildiren giriş sözcüğü; bu kullanımda ayrılır."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "single_answer_editorial_review",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Önceki beklentinin tersini bildirir; burada giriş ifadesinden sonra virgül vardır.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:03",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "contrast",
+      "conjunction_id": "conj:contrast:06",
+      "lexical_unit_id": null,
+      "sense_id": null,
+      "canonical_word_id": null,
+      "grammatical_type": "prepositional_construction",
+      "structure_case": "в отличие от + родительный падеж.",
+      "source_note_image": "Zıtlık: однако; тем не менее; в то время как / тогда как (zıtlık anlamında); напротив; в отличие от + родительный.",
+      "dictionary_status": "not_found",
+      "sentence_ru": "___ старого здания, новый корпус оборудован лифтом.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "В отличие от"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "Невзирая на"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "Благодаря тому что"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1"
+      ],
+      "completed_sentence_ru": "В отличие от старого здания, новый корпус оборудован лифтом.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "В отличие от старого здания, новый корпус оборудован лифтом.",
+          "meaning_tr": "Eski binanın aksine yeni blokta asansör bulunuyor.",
+          "nuance_tr": "Genitif старого здания ile karşılaştırma.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Eski binanın aksine yeni blokta asansör bulunuyor.",
+      "usage_note_tr": "Karşılaştırılan eski bina genitiftir; baştaki karşılaştırma öbeği burada virgülle ayrılmıştır.",
+      "answer_rationale_tr": "Karşılaştırılan eski bina genitiftir; baştaki karşılaştırma öbeği burada virgülle ayrılmıştır.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Genitif старого здания ile karşılaştırma."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Bu isim grubunun belirtme hâlini ister; verilen genitif uygun değil."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Sonrasında çekimli bir yan cümle bekler."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:03",
+          "expression": "в отличие от",
+          "title": "В отличие от (кого, чего)|Справочник по пунктуации | Грамота.ру – справочный портал (https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/v-otlichie-ot-kogo-chego)",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/v-otlichie-ot-kogo-chego",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "punctuation_reference",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Karşılaştırma edatı; genitif tamamlayıcı; öbeğin ayrılması bağlama bağlı olabilir."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "single_answer_editorial_review",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Karşılaştırılan eski bina genitiftir; baştaki karşılaştırma öbeği burada virgülle ayrılmıştır.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:04",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "result",
+      "conjunction_id": "conj:result:05",
+      "lexical_unit_id": null,
+      "sense_id": null,
+      "canonical_word_id": null,
+      "grammatical_type": "pronominal_adverb_connector",
+      "structure_case": "Genellikle önceki cümleyle nedensel-sonuç ilişkisi kurar; ardından yeni cümle veya bölüm gelir.",
+      "source_note_image": "Sonuç: следовательно; таким образом; в результате + родительный; вследствие этого; поэтому.",
+      "dictionary_status": "not_found",
+      "sentence_ru": "Касса сегодня закрыта. ___ билеты нужно покупать онлайн.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "Поэтому"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "Вследствие этого"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "Чтобы"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1",
+        "option-2"
+      ],
+      "completed_sentence_ru": "Касса сегодня закрыта. Поэтому билеты нужно покупать онлайн.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "Касса сегодня закрыта. Поэтому билеты нужно покупать онлайн.",
+          "meaning_tr": "Gişe bugün kapalı. Bu nedenle biletleri internetten almak gerekiyor.",
+          "nuance_tr": "Nedeni önceki cümlede verilen sonuç.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        },
+        {
+          "option_id": "option-2",
+          "sentence_ru": "Касса сегодня закрыта. Вследствие этого билеты нужно покупать онлайн.",
+          "meaning_tr": "Gişe bugün kapalı. Bu nedenle biletleri internetten almak gerekiyor.",
+          "nuance_tr": "Aynı sonuç bağı burada doğaldır, daha resmî üsluptadır.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Gişe bugün kapalı. Bu nedenle biletleri internetten almak gerekiyor.",
+      "usage_note_tr": "Önceki durumun sonucu; iki kabul edilen ifade de ardından giriş sözcüğü virgülü almaz.",
+      "answer_rationale_tr": "Önceki durumun sonucu; iki kabul edilen ifade de ardından giriş sözcüğü virgülü almaz.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Nedeni önceki cümlede verilen sonuç."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "accept",
+          "rationale_tr": "Aynı sonuç bağı burada doğaldır, daha resmî üsluptadır."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Bu tam cümleyi amaç yan cümlesine dönüştürecek yapı yok."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:04",
+          "expression": "поэтому",
+          "title": "«поэтому» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/poetomu)",
+          "url": "https://gramota.ru/meta/poetomu",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "dictionary_or_advisory_entry",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Önceki nedene bağlı sonuç bildiren gösterme zarfı/bağlayıcı; ardından giriş virgülü yok."
+        },
+        {
+          "source_id": "src:expansion02:conjunction:18",
+          "expression": "вследствие этого",
+          "title": "Ответы справочной службы | Поиск по Грамоте Все ответы справочной службы по запросу «вследствие этого запятая» | Поиск по Грамоте (https://gramota.ru/poisk?mode=spravka&query=%D0%B2%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B8%D0%B5+%D1%8D%D1%82%D0%BE%D0%B3%D0%BE+%D0%B7%D0%B0%D0%BF%D1%8F%D1%82%D0%B0%D1%8F)",
+          "url": "https://gramota.ru/poisk?mode=spravka&query=%D0%B2%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B8%D0%B5+%D1%8D%D1%82%D0%BE%D0%B3%D0%BE+%D0%B7%D0%B0%D0%BF%D1%8F%D1%82%D0%B0%D1%8F",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "dictionary_or_advisory_entry",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Вследствие этого giriş ifadesi olarak virgüllenmez; вследствие bitişik yazılır."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "multiple_valid_options_explicitly_accepted",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Önceki durumun sonucu; iki kabul edilen ifade de ardından giriş sözcüğü virgülü almaz.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:05",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "result",
+      "conjunction_id": "conj:result:03",
+      "lexical_unit_id": null,
+      "sense_id": null,
+      "canonical_word_id": null,
+      "grammatical_type": "prepositional_construction",
+      "structure_case": "в результате + родительный падеж.",
+      "source_note_image": "Sonuç: следовательно; таким образом; в результате + родительный; вследствие этого; поэтому.",
+      "dictionary_status": "not_found",
+      "sentence_ru": "___ аварии движение на мосту остановилось.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "В результате"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "А также"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "Чтобы"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1"
+      ],
+      "completed_sentence_ru": "В результате аварии движение на мосту остановилось.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "В результате аварии движение на мосту остановилось.",
+          "meaning_tr": "Kaza sonucunda köprüde trafik durdu.",
+          "nuance_tr": "Genitif isimle olayın sonucunu kurar.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Kaza sonucunda köprüde trafik durdu.",
+      "usage_note_tr": "Sonuç/neden öbeği genitif аварии ile kurulur; bu kısa öbek ayrı virgül istemez.",
+      "answer_rationale_tr": "Sonuç/neden öbeği genitif аварии ile kurulur; bu kısa öbek ayrı virgül istemez.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Genitif isimle olayın sonucunu kurar."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Başta eklenebilecek eş görevli öncül yok."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Genitif isim tek başına amaç yan cümlesi olamaz."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:05",
+          "expression": "в результате",
+          "title": "В результате (чего)|Справочник по пунктуации | Грамота.ру – справочный портал (https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/v-rezultate-chego)",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/v-rezultate-chego",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "punctuation_reference",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Genitif alan edat; kısa sonuç/neden öbeği genellikle ayrılmaz."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "single_answer_editorial_review",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Sonuç/neden öbeği genitif аварии ile kurulur; bu kısa öbek ayrı virgül istemez.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:06",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "concession",
+      "conjunction_id": "conj:concession:01",
+      "lexical_unit_id": "lu:40831c4daddff9d1b22c",
+      "sense_id": "sense:f2301d670510952e9775",
+      "canonical_word_id": "147",
+      "grammatical_type": "subordinating_conjunction",
+      "structure_case": "Ulaç yan cümlesi başlatır; ana cümleyle birlikte kullanılır.",
+      "source_note_image": "Taviz: хотя; несмотря на то, что; невзирая на + винительный; как бы ни + geçmiş biçim; при всём этом.",
+      "dictionary_status": {
+        "verification_status": "reviewed",
+        "exercise_eligible": true
+      },
+      "sentence_ru": "___ на улице холодно, дети продолжают играть во дворе.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "Хотя"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "Несмотря на то что"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "В целях"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1",
+        "option-2"
+      ],
+      "completed_sentence_ru": "Хотя на улице холодно, дети продолжают играть во дворе.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "Хотя на улице холодно, дети продолжают играть во дворе.",
+          "meaning_tr": "Dışarısı soğuk olmasına rağmen çocuklar avluda oynamayı sürdürüyor.",
+          "nuance_tr": "Soğuğa rağmen devam eden eylem.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        },
+        {
+          "option_id": "option-2",
+          "sentence_ru": "Несмотря на то что на улице холодно, дети продолжают играть во дворе.",
+          "meaning_tr": "Dışarısı soğuk olmasına rağmen çocuklar avluda oynamayı sürdürüyor.",
+          "nuance_tr": "Aynı taviz anlamında geçerli alternatif; iç virgül bu bölünmemiş kullanımda zorlanmaz.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Dışarısı soğuk olmasına rağmen çocuklar avluda oynamayı sürdürüyor.",
+      "usage_note_tr": "İki seçenek de taviz yan cümlesi kurar; tüm yan cümlenin sonunda virgül var.",
+      "answer_rationale_tr": "İki seçenek de taviz yan cümlesi kurar; tüm yan cümlenin sonunda virgül var.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Soğuğa rağmen devam eden eylem."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "accept",
+          "rationale_tr": "Aynı taviz anlamında geçerli alternatif; iç virgül bu bölünmemiş kullanımda zorlanmaz."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Genitif isim grubu yerine çekimli yan cümle verilmiş."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:06",
+          "expression": "хотя",
+          "title": "«хотя» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/khotya)",
+          "url": "https://gramota.ru/meta/khotya",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "dictionary_or_advisory_entry",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Taviz yan cümlesi bağlacı; yan cümle ana cümleden virgülle ayrılır."
+        },
+        {
+          "source_id": "src:expansion02:conjunction:07",
+          "expression": "несмотря на то что",
+          "title": "«несмотря» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/nesmotrya)",
+          "url": "https://gramota.ru/meta/nesmotrya",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "dictionary_or_advisory_entry",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Taviz bildiren birleşik bağlaç; bölünmüş ve bölünmemiş noktalama kullanımına sözlük örnekleri verir."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "multiple_valid_options_explicitly_accepted",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "İki seçenek de taviz yan cümlesi kurar; tüm yan cümlenin sonunda virgül var.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:07",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "concession",
+      "conjunction_id": "conj:concession:03",
+      "lexical_unit_id": null,
+      "sense_id": null,
+      "canonical_word_id": null,
+      "grammatical_type": "prepositional_construction",
+      "structure_case": "невзирая на + винительный падеж; isim/iyelik öbeği ister.",
+      "source_note_image": "Taviz: хотя; несмотря на то, что; невзирая на + винительный; как бы ни + geçmiş biçim; при всём этом.",
+      "dictionary_status": "not_found",
+      "sentence_ru": "___ сильный ветер, паром вышел из порта по расписанию.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "Невзирая на"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "В отличие от"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "Чтобы"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1"
+      ],
+      "completed_sentence_ru": "Невзирая на сильный ветер, паром вышел из порта по расписанию.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "Невзирая на сильный ветер, паром вышел из порта по расписанию.",
+          "meaning_tr": "Şiddetli rüzgâra rağmen feribot limandan tarifesine uygun olarak ayrıldı.",
+          "nuance_tr": "Engelleyici duruma rağmen eylem; daha kitabi üslup.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Şiddetli rüzgâra rağmen feribot limandan tarifesine uygun olarak ayrıldı.",
+      "usage_note_tr": "Taviz bildiren edat сильный ветер belirtme hâlini alır; öbek virgülle ayrılır.",
+      "answer_rationale_tr": "Taviz bildiren edat сильный ветер belirtme hâlini alır; öbek virgülle ayrılır.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Engelleyici duruma rağmen eylem; daha kitabi üslup."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Genitif сильного ветра gerekir; ayrıca karşılaştırma hedeflenmiyor."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "İsim grubu amaç yan cümlesi değildir."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:08",
+          "expression": "невзирая на",
+          "title": "Невзирая на (что)|Справочник по пунктуации | Грамота.ру – справочный портал (https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/nevziraya-na-chto)",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/nevziraya-na-chto",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "punctuation_reference",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Belirtme hâlli isim alan taviz edatı; öbek genellikle virgülle ayrılır."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "single_answer_editorial_review",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Taviz bildiren edat сильный ветер belirtme hâlini alır; öbek virgülle ayrılır.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:08",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "purpose",
+      "conjunction_id": "conj:purpose:01",
+      "lexical_unit_id": null,
+      "sense_id": null,
+      "canonical_word_id": null,
+      "grammatical_type": "subordinating_conjunction",
+      "structure_case": "Amaç yan cümlesi başlatır; yan cümlede çoğunlukla geçmiş zaman biçimli fiil kullanılır.",
+      "source_note_image": "Amaç: чтобы; для того, чтобы; с тем, чтобы; с целью + родительный; в целях + родительный.",
+      "dictionary_status": "not_found",
+      "sentence_ru": "___ никто не пропустил встречу, организатор отправил напоминание.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "Чтобы"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "Для того чтобы"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "В целях"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1",
+        "option-2"
+      ],
+      "completed_sentence_ru": "Чтобы никто не пропустил встречу, организатор отправил напоминание.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "Чтобы никто не пропустил встречу, организатор отправил напоминание.",
+          "meaning_tr": "Kimse buluşmayı kaçırmasın diye düzenleyici bir hatırlatma gönderdi.",
+          "nuance_tr": "Amaç yan cümlesi.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        },
+        {
+          "option_id": "option-2",
+          "sentence_ru": "Для того чтобы никто не пропустил встречу, организатор отправил напоминание.",
+          "meaning_tr": "Kimse buluşmayı kaçırmasın diye düzenleyici bir hatırlatma gönderdi.",
+          "nuance_tr": "Aynı amaç; bağlaç bölünmeden kullanılmıştır.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Kimse buluşmayı kaçırmasın diye düzenleyici bir hatırlatma gönderdi.",
+      "usage_note_tr": "Olumsuz istenen amaç; прошедшая форма пропустил burada geçmişte tamamlanmış olay iddiası değildir.",
+      "answer_rationale_tr": "Olumsuz istenen amaç; прошедшая форма пропустил burada geçmişte tamamlanmış olay iddiası değildir.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Amaç yan cümlesi."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "accept",
+          "rationale_tr": "Aynı amaç; bağlaç bölünmeden kullanılmıştır."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Genitif isim grubu bekler."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:09",
+          "expression": "чтобы",
+          "title": "Ответы справочной службы | Поиск по Грамоте Все ответы справочной службы по запросу «С той целью, чтобы.» | Поиск по Грамоте (https://gramota.ru/poisk?mode=spravka&query=%D0%A1+%D1%82%D0%BE%D0%B9+%D1%86%D0%B5%D0%BB%D1%8C%D1%8E%2C+%D1%87%D1%82%D0%BE%D0%B1%D1%8B.&simple=0)",
+          "url": "https://gramota.ru/poisk?mode=spravka&query=%D0%A1+%D1%82%D0%BE%D0%B9+%D1%86%D0%B5%D0%BB%D1%8C%D1%8E%2C+%D1%87%D1%82%D0%BE%D0%B1%D1%8B.&simple=0",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "dictionary_or_advisory_entry",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Amaç yan cümlesinde bağlaç; цели olduğunda virgül kaldırılmaz."
+        },
+        {
+          "source_id": "src:expansion02:conjunction:19",
+          "expression": "для того чтобы",
+          "title": "Для того(,) чтобы|Справочник по пунктуации | Грамота.ру – справочный портал (https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/dlya-togo-chtoby)",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/dlya-togo-chtoby",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "punctuation_reference",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Amaç birleşik bağlacı; bölünmeden yan cümle başında da kullanılabilir."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "multiple_valid_options_explicitly_accepted",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Olumsuz istenen amaç; прошедшая форма пропустил burada geçmişte tamamlanmış olay iddiası değildir.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:09",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "purpose",
+      "conjunction_id": "conj:purpose:05",
+      "lexical_unit_id": null,
+      "sense_id": null,
+      "canonical_word_id": null,
+      "grammatical_type": "prepositional_construction",
+      "structure_case": "в целях + родительный падеж; çoğunlukla resmî çoğul kalıp.",
+      "source_note_image": "Amaç: чтобы; для того, чтобы; с тем, чтобы; с целью + родительный; в целях + родительный.",
+      "dictionary_status": "not_found",
+      "sentence_ru": "___ экономии бумаги мы печатаем документы с двух сторон.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "В целях"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "Чтобы"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "А также"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1"
+      ],
+      "completed_sentence_ru": "В целях экономии бумаги мы печатаем документы с двух сторон.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "В целях экономии бумаги мы печатаем документы с двух сторон.",
+          "meaning_tr": "Kâğıttan tasarruf etmek amacıyla belgeleri çift taraflı basıyoruz.",
+          "nuance_tr": "Genitif adlaştırmayla amaç bildirir.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Kâğıttan tasarruf etmek amacıyla belgeleri çift taraflı basıyoruz.",
+      "usage_note_tr": "Daha resmî amaç kalıbı; genitif экономии, nesne bağı бумаги.",
+      "answer_rationale_tr": "Daha resmî amaç kalıbı; genitif экономии, nesne bağı бумаги.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Genitif adlaştırmayla amaç bildirir."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Bu isim grubu çekimli amaç yan cümlesi değil."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Cümle başında ekleyeceği öncül eş görevli öğe yok."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:20",
+          "expression": "в целях",
+          "title": "Ответы справочной службы | Поиск по Грамоте Все ответы справочной службы по запросу «В целях» | Поиск по Грамоте (https://gramota.ru/poisk?mode=spravka&query=%D0%92+%D1%86%D0%B5%D0%BB%D1%8F%D1%85&simple=0)",
+          "url": "https://gramota.ru/poisk?mode=spravka&query=%D0%92+%D1%86%D0%B5%D0%BB%D1%8F%D1%85&simple=0",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "dictionary_or_advisory_entry",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Resmî amaç edatı; genitif adlaştırmayla kullanılabilir; с целью ile her yapı otomatik eşlenmez."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "single_answer_editorial_review",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Daha resmî amaç kalıbı; genitif экономии, nesne bağı бумаги.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:10",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "condition",
+      "conjunction_id": "conj:condition:02",
+      "lexical_unit_id": null,
+      "sense_id": null,
+      "canonical_word_id": null,
+      "grammatical_type": "counterfactual_conjunction",
+      "structure_case": "если бы + geçmiş zaman biçimi; varsayımsal koşul.",
+      "source_note_image": "Koşul: если; если бы; в случае, если; в случае + родительный; при условии, что; при отсутствии / наличии + родительный.",
+      "dictionary_status": "not_found",
+      "sentence_ru": "___ у меня было больше свободного времени, я записался бы на вечерние курсы.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "Если бы"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "При отсутствии"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1"
+      ],
+      "completed_sentence_ru": "Если бы у меня было больше свободного времени, я записался бы на вечерние курсы.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "Если бы у меня было больше свободного времени, я записался бы на вечерние курсы.",
+          "meaning_tr": "Daha fazla boş zamanım olsaydı akşam kurslarına yazılırdım.",
+          "nuance_tr": "Varsayımsal koşula uygundur.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Daha fazla boş zamanım olsaydı akşam kurslarına yazılırdım.",
+      "usage_note_tr": "Varsayımsal koşul; было ve ana cümlede бы birlikte, geçmiş zaman olayı olarak okunmaz.",
+      "answer_rationale_tr": "Varsayımsal koşul; было ve ana cümlede бы birlikte, geçmiş zaman olayı olarak okunmaz.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Varsayımsal koşula uygundur."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Genitif isim bekleyen edata çekimli yan cümle eklenemez."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:10",
+          "expression": "если бы",
+          "title": "«если» в словарях: написание, значение, ударение, словоизменение | Метасловарь Грамота.ру (https://gramota.ru/meta/esli)",
+          "url": "https://gramota.ru/meta/esli",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "dictionary_or_advisory_entry",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Если ile бы, varsayılan veya gerçeğe aykırı koşul bildirebilir; görünüş eşdeğerliği iddiası değil."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "single_answer_editorial_review",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Varsayımsal koşul; было ve ana cümlede бы birlikte, geçmiş zaman olayı olarak okunmaz.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:11",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "condition",
+      "conjunction_id": "conj:condition:06",
+      "lexical_unit_id": null,
+      "sense_id": null,
+      "canonical_word_id": null,
+      "grammatical_type": "prepositional_construction",
+      "structure_case": "при + предложный (отсутствии) + родительный падеж.",
+      "source_note_image": "Koşul: если; если бы; в случае, если; в случае + родительный; при условии, что; при отсутствии / наличии + родительный.",
+      "dictionary_status": "not_found",
+      "sentence_ru": "Паспорт обязателен: ___ паспорта получить посылку нельзя.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "при отсутствии"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "при наличии"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "а также"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1"
+      ],
+      "completed_sentence_ru": "Паспорт обязателен: при отсутствии паспорта получить посылку нельзя.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "Паспорт обязателен: при отсутствии паспорта получить посылку нельзя.",
+          "meaning_tr": "Pasaport zorunlu: pasaport yokken paketi almak mümkün değil.",
+          "nuance_tr": "Yokluk kuralıyla tutarlı.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Pasaport zorunlu: pasaport yokken paketi almak mümkün değil.",
+      "usage_note_tr": "Yokluk koşulu ve genitif паспорта; ilk cümlecik kuralı açıkça sabitler.",
+      "answer_rationale_tr": "Yokluk koşulu ve genitif паспорта; ilk cümlecik kuralı açıkça sabitler.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Yokluk kuralıyla tutarlı."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Pasaport varlığını yasak nedenine çevirir ve açık kuralla çelişir."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Koşul kurmaz ve genitif isim burada bağlı bir öğe oluşturmaz."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:11",
+          "expression": "при отсутствии",
+          "title": "Ответы справочной службы | Поиск по Грамоте Все ответы справочной службы по запросу «при отсутствии» | Поиск по Грамоте (https://gramota.ru/poisk?mode=spravka&query=%D0%BF%D1%80%D0%B8+%D0%BE%D1%82%D1%81%D1%83%D1%82%D1%81%D1%82%D0%B2%D0%B8%D0%B8&simple=0)",
+          "url": "https://gramota.ru/poisk?mode=spravka&query=%D0%BF%D1%80%D0%B8+%D0%BE%D1%82%D1%81%D1%83%D1%82%D1%81%D1%82%D0%B2%D0%B8%D0%B8&simple=0",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "dictionary_or_advisory_entry",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Yokluk koşulu ve ardından genitif isim kullanımına danışma yanıtları; bu örnekte паспорта."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "single_answer_editorial_review",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Yokluk koşulu ve genitif паспорта; ilk cümlecik kuralı açıkça sabitler.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:12",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "addition-order",
+      "conjunction_id": "conj:addition-order:01",
+      "lexical_unit_id": "lu:aa2894954d14ef3465ba",
+      "sense_id": "sense:5d29aa571724032df407",
+      "canonical_word_id": "471",
+      "grammatical_type": "discourse_connector",
+      "structure_case": "Cümle bağlayıcısı; çoğunlukla giriş ifadesi olarak virgülle ayrılır.",
+      "source_note_image": "Ekleme ve sıralama: кроме того; более того; к тому же; помимо этого / помимо + родительный; а также.",
+      "dictionary_status": {
+        "verification_status": "needs_review",
+        "exercise_eligible": false
+      },
+      "sentence_ru": "На курсе есть разговорная практика. ___, каждую неделю преподаватель проверяет письменную работу.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "Кроме того"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "Более того"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "В случае"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1",
+        "option-2"
+      ],
+      "completed_sentence_ru": "На курсе есть разговорная практика. Кроме того, каждую неделю преподаватель проверяет письменную работу.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "На курсе есть разговорная практика. Кроме того, каждую неделю преподаватель проверяет письменную работу.",
+          "meaning_tr": "Kursta konuşma pratiği var. Ayrıca öğretmen her hafta yazılı çalışmayı kontrol ediyor.",
+          "nuance_tr": "Bağımsız ek bilgi.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        },
+        {
+          "option_id": "option-2",
+          "sentence_ru": "На курсе есть разговорная практика. Более того, каждую неделю преподаватель проверяет письменную работу.",
+          "meaning_tr": "Kursta konuşma pratiği var. Ayrıca öğretmen her hafta yazılı çalışmayı kontrol ediyor.",
+          "nuance_tr": "Ek hizmeti güçlendiren okuma da mümkündür.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Kursta konuşma pratiği var. Ayrıca öğretmen her hafta yazılı çalışmayı kontrol ediyor.",
+      "usage_note_tr": "Ek özellik iki giriş ifadesiyle de doğaldır; daha güçlü ekleme de kabul edildi.",
+      "answer_rationale_tr": "Ek özellik iki giriş ifadesiyle de doğaldır; daha güçlü ekleme de kabul edildi.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Bağımsız ek bilgi."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "accept",
+          "rationale_tr": "Ek hizmeti güçlendiren okuma da mümkündür."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Genitif isim grubu yok; virgül ardından bağımsız cümle geliyor."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:12",
+          "expression": "кроме того",
+          "title": "Кроме того / этого|Справочник по пунктуации | Грамота.ру – справочный портал (https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/krome-togo-etogo)",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/krome-togo-etogo",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "punctuation_reference",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Ek bilgi veren giriş ifadesi; virgülle ayrılır. Кроме того что birleşik bağlacından ayrıdır."
+        },
+        {
+          "source_id": "src:expansion02:conjunction:13",
+          "expression": "более того",
+          "title": "Более / больше того|Справочник по пунктуации | Грамота.ру – справочный портал (https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/bolee-bolshe-togo)",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/bolee-bolshe-togo",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "punctuation_reference",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Daha güçlü sonraki önermeyi getiren giriş ifadesi; virgülle ayrılır."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "multiple_valid_options_explicitly_accepted",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Ek özellik iki giriş ifadesiyle de doğaldır; daha güçlü ekleme de kabul edildi.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:13",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "addition-order",
+      "conjunction_id": "conj:addition-order:02",
+      "lexical_unit_id": null,
+      "sense_id": null,
+      "canonical_word_id": null,
+      "grammatical_type": "discourse_connector",
+      "structure_case": "Cümle bağlayıcısı; çoğunlukla virgülle ayrılır.",
+      "source_note_image": "Ekleme ve sıralama: кроме того; более того; к тому же; помимо этого / помимо + родительный; а также.",
+      "dictionary_status": "not_found",
+      "sentence_ru": "Задание оказалось трудным. ___, никто из участников не успел выполнить его за час.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "Более того"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "Кроме того"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "В целях"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1",
+        "option-2"
+      ],
+      "completed_sentence_ru": "Задание оказалось трудным. Более того, никто из участников не успел выполнить его за час.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "Задание оказалось трудным. Более того, никто из участников не успел выполнить его за час.",
+          "meaning_tr": "Görev zor çıktı. Üstelik katılımcılardan hiçbiri onu bir saatte bitiremedi.",
+          "nuance_tr": "Önceki değerlendirmeyi güçlendirir.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        },
+        {
+          "option_id": "option-2",
+          "sentence_ru": "Задание оказалось трудным. Кроме того, никто из участников не успел выполнить его за час.",
+          "meaning_tr": "Görev zor çıktı. Üstelik katılımcılardan hiçbiri onu bir saatte bitiremedi.",
+          "nuance_tr": "Nötr ek bilgi olarak da doğaldır.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Görev zor çıktı. Üstelik katılımcılardan hiçbiri onu bir saatte bitiremedi.",
+      "usage_note_tr": "Güçlendiren ekleme ile nötr ekleme bu bağlamda dışlanamaz; ikisi de kabul edildi.",
+      "answer_rationale_tr": "Güçlendiren ekleme ile nötr ekleme bu bağlamda dışlanamaz; ikisi de kabul edildi.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Önceki değerlendirmeyi güçlendirir."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "accept",
+          "rationale_tr": "Nötr ek bilgi olarak da doğaldır."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Amaç isim grubu yok."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:13",
+          "expression": "более того",
+          "title": "Более / больше того|Справочник по пунктуации | Грамота.ру – справочный портал (https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/bolee-bolshe-togo)",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/bolee-bolshe-togo",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "punctuation_reference",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Daha güçlü sonraki önermeyi getiren giriş ifadesi; virgülle ayrılır."
+        },
+        {
+          "source_id": "src:expansion02:conjunction:12",
+          "expression": "кроме того",
+          "title": "Кроме того / этого|Справочник по пунктуации | Грамота.ру – справочный портал (https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/krome-togo-etogo)",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/krome-togo-etogo",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "punctuation_reference",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Ek bilgi veren giriş ifadesi; virgülle ayrılır. Кроме того что birleşik bağlacından ayrıdır."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "multiple_valid_options_explicitly_accepted",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Güçlendiren ekleme ile nötr ekleme bu bağlamda dışlanamaz; ikisi de kabul edildi.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:14",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "addition-order",
+      "conjunction_id": "conj:addition-order:06",
+      "lexical_unit_id": "lu:791d9d9d4b8a5f6cc86a",
+      "sense_id": "sense:e81d0c1c90fc03a9b4ba",
+      "canonical_word_id": "403",
+      "grammatical_type": "coordinating_conjunction",
+      "structure_case": "Eşdeğer sözcük/öbekleri veya yan cümleleri bağlar.",
+      "source_note_image": "Ekleme ve sıralama: кроме того; более того; к тому же; помимо этого / помимо + родительный; а также.",
+      "dictionary_status": {
+        "verification_status": "needs_review",
+        "exercise_eligible": false
+      },
+      "sentence_ru": "В программу входят экскурсия по музею, ___ прогулка по старому городу.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "а также"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "так как"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "чтобы"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1"
+      ],
+      "completed_sentence_ru": "В программу входят экскурсия по музею, а также прогулка по старому городу.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "В программу входят экскурсия по музею, а также прогулка по старому городу.",
+          "meaning_tr": "Programda müze gezisi ve ayrıca eski şehirde yürüyüş yer alıyor.",
+          "nuance_tr": "İsim gruplarını bağlar.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Programda müze gezisi ve ayrıca eski şehirde yürüyüş yer alıyor.",
+      "usage_note_tr": "Eş görevli iki isim grubunu ekleme bağıyla birleştirir; virgül а ayrıca bağlacından önce.",
+      "answer_rationale_tr": "Eş görevli iki isim grubunu ekleme bağıyla birleştirir; virgül а ayrıca bağlacından önce.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "İsim gruplarını bağlar."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Neden yan cümlesi bekler, burada yalnız isim grubu var."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Amaç yan cümlesi bekler."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:14",
+          "expression": "а также",
+          "title": "«а также» в словарях портала | Поиск по Грамоте (https://gramota.ru/poisk?mode=slovari&query=%D0%B0+%D1%82%D0%B0%D0%BA%D0%B6%D0%B5)",
+          "url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B0+%D1%82%D0%B0%D0%BA%D0%B6%D0%B5",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "dictionary_or_advisory_entry",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Eş görevli öğelere ekleme yapan bağlaç; normal kullanımda öncesinde virgül."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "single_answer_editorial_review",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Eş görevli iki isim grubunu ekleme bağıyla birleştirir; virgül а ayrıca bağlacından önce.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:15",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "example-summary",
+      "conjunction_id": "conj:example-summary:01",
+      "lexical_unit_id": "lu:9db690817ca29959a0bf",
+      "sense_id": "sense:53074ac39f39162d3ade",
+      "canonical_word_id": "1267",
+      "grammatical_type": "discourse_marker",
+      "structure_case": "Cümle/öbek içinde örnek veya alt kümeyi belirtir; noktalama bağlama bağlıdır.",
+      "source_note_image": "Örnekleme ve özetleme: в частности; а именно; к примеру; в заключение; подводя итог; в целом.",
+      "dictionary_status": {
+        "verification_status": "needs_review",
+        "exercise_eligible": false
+      },
+      "sentence_ru": "В центре проходят разные занятия, ___ курсы рисования и музыки.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "в частности"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "для того чтобы"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "при отсутствии"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1"
+      ],
+      "completed_sentence_ru": "В центре проходят разные занятия, в частности курсы рисования и музыки.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "В центре проходят разные занятия, в частности курсы рисования и музыки.",
+          "meaning_tr": "Merkezde çeşitli etkinlikler, özellikle resim ve müzik kursları düzenleniyor.",
+          "nuance_tr": "Kurslar genel etkinliklere somut örnek verir.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Merkezde çeşitli etkinlikler, özellikle resim ve müzik kursları düzenleniyor.",
+      "usage_note_tr": "Örnekleme ifadesi açıklayıcı isim grubunu başlatır; grubun başındaki ifadenin hemen ardından ek virgül konmaz.",
+      "answer_rationale_tr": "Örnekleme ifadesi açıklayıcı isim grubunu başlatır; grubun başındaki ifadenin hemen ardından ek virgül konmaz.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Kurslar genel etkinliklere somut örnek verir."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Amaç yan cümlesi veya mastar yapısı yok."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Sonraki yalın çoğul isimler genitif yokluk tamamlayıcısı değildir."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:15",
+          "expression": "в частности",
+          "title": "В частности|Справочник по пунктуации | Грамота.ру – справочный портал (https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/v-chastnosti)",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/v-chastnosti",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "punctuation_reference",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Örnekleme; açıklayıcı grubun başında bulunduğunda grubun kendisi ayrılır, hemen ardından ek virgül zorunlu değildir."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "single_answer_editorial_review",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Örnekleme ifadesi açıklayıcı isim grubunu başlatır; grubun başındaki ifadenin hemen ardından ek virgül konmaz.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:16",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "example-summary",
+      "conjunction_id": "conj:example-summary:02",
+      "lexical_unit_id": null,
+      "sense_id": null,
+      "canonical_word_id": null,
+      "grammatical_type": "explanatory_conjunction",
+      "structure_case": "Önceki genel ifadeyi açıklayan öğe veya yan cümleyi başlatır.",
+      "source_note_image": "Örnekleme ve özetleme: в частности; а именно; к примеру; в заключение; подводя итог; в целом.",
+      "dictionary_status": "not_found",
+      "sentence_ru": "Нам нужен один документ, ___ копия вашего паспорта.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "а именно"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "в отличие от"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "при условии что"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1"
+      ],
+      "completed_sentence_ru": "Нам нужен один документ, а именно копия вашего паспорта.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "Нам нужен один документ, а именно копия вашего паспорта.",
+          "meaning_tr": "Tek bir belgeye, yani pasaportunuzun bir kopyasına ihtiyacımız var.",
+          "nuance_tr": "Belgenin ne olduğunu açıklar.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Tek bir belgeye, yani pasaportunuzun bir kopyasına ihtiyacımız var.",
+      "usage_note_tr": "Tek öğeyi açıklayan ek; перечисление yok, açıklayıcı tek isim grubundan önce virgül var.",
+      "answer_rationale_tr": "Tek öğeyi açıklayan ek; перечисление yok, açıklayıcı tek isim grubundan önce virgül var.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Belgenin ne olduğunu açıklar."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Sonraki yalın isim, beklenen genitif tamamlayıcı değildir."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Çekimli koşul yan cümlesi yok."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:16",
+          "expression": "а именно",
+          "title": "Именно|Справочник по пунктуации | Грамота.ру – справочный портал (https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/imenno)",
+          "url": "https://gramota.ru/biblioteka/spravochniki/spravochnik-po-punktuatsii/imenno",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "punctuation_reference",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Açıklayan öğe getiren bağlaç; а именно giriş sözcüğü değildir. Tek öğe ile açılan liste noktalaması ayrı incelenir."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "single_answer_editorial_review",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Tek öğeyi açıklayan ek; перечисление yok, açıklayıcı tek isim grubundan önce virgül var.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    },
+    {
+      "candidate_id": "expansion02-conjunction:17",
+      "content_version": "expansion02-candidate-v1",
+      "group_id": "example-summary",
+      "conjunction_id": "conj:example-summary:06",
+      "lexical_unit_id": null,
+      "sense_id": null,
+      "canonical_word_id": null,
+      "grammatical_type": "adverbial_phrase",
+      "structure_case": "в + предложный (целом).",
+      "source_note_image": "Örnekleme ve özetleme: в частности; а именно; к примеру; в заключение; подводя итог; в целом.",
+      "dictionary_status": "not_found",
+      "sentence_ru": "Некоторые задания были сложными, но ___ группа справилась с работой.",
+      "options": [
+        {
+          "option_id": "option-1",
+          "text_ru": "в целом"
+        },
+        {
+          "option_id": "option-2",
+          "text_ru": "в отличие от"
+        },
+        {
+          "option_id": "option-3",
+          "text_ru": "в случае если"
+        }
+      ],
+      "accepted_option_ids": [
+        "option-1"
+      ],
+      "completed_sentence_ru": "Некоторые задания были сложными, но в целом группа справилась с работой.",
+      "accepted_completed_sentences": [
+        {
+          "option_id": "option-1",
+          "sentence_ru": "Некоторые задания были сложными, но в целом группа справилась с работой.",
+          "meaning_tr": "Bazı görevler zordu ama grup genel olarak işin üstesinden geldi.",
+          "nuance_tr": "Genel değerlendirme olarak uygundur.",
+          "grammar_review": "ai_editorial_no_mismatch_found",
+          "naturalness_review": "ai_editorial_plausible_in_context"
+        }
+      ],
+      "meaning_tr": "Bazı görevler zordu ama grup genel olarak işin üstesinden geldi.",
+      "usage_note_tr": "Zarf öbeği burada giriş sözcüğü değildir; çevresine ek virgül konmaz.",
+      "answer_rationale_tr": "Zarf öbeği burada giriş sözcüğü değildir; çevresine ek virgül konmaz.",
+      "option_reviews": [
+        {
+          "option_id": "option-1",
+          "decision": "accept",
+          "rationale_tr": "Genel değerlendirme olarak uygundur."
+        },
+        {
+          "option_id": "option-2",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Genitif karşılaştırma öğesi yok."
+        },
+        {
+          "option_id": "option-3",
+          "decision": "reject_in_this_context",
+          "rationale_tr": "Koşul yan cümlesini tamamlayacak ayrı ana cümle yok."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "src:expansion02:conjunction:17",
+          "expression": "в целом",
+          "title": "в целом | Справочники | Поиск по Грамоте (https://gramota.ru/poisk?mode=spravochniki&query=%D0%B2+%D1%86%D0%B5%D0%BB%D0%BE%D0%BC)",
+          "url": "https://gramota.ru/poisk?mode=spravochniki&query=%D0%B2+%D1%86%D0%B5%D0%BB%D0%BE%D0%BC",
+          "institution": "Gramota.ru",
+          "accessed_on": "2026-10-14",
+          "source_type": "punctuation_reference",
+          "license_status": "reference-only; no open redistribution permission established",
+          "redistribution": "URL and original paraphrased claim notes only; no source sentences copied",
+          "research_status": "source_content_retrieved",
+          "independent_human_review": false,
+          "claim_supported_tr": "Genel değerlendirme zarfı; bu kullanımda virgül istemez."
+        }
+      ],
+      "example_provenance": "Original AI-assisted sentence; references support construction/meaning/punctuation only, no source example copied.",
+      "assessment_status": "candidate",
+      "ambiguity_status": "single_answer_editorial_review",
+      "review": {
+        "reviewer_type": "ai_editorial",
+        "independent_human_review": false,
+        "review_status": "source_supported_candidate_review",
+        "review_notes_tr": "Zarf öbeği burada giriş sözcüğü değildir; çevresine ek virgül konmaz.",
+        "remaining_specific_issue_tr": "Somut bağlam/anlam uyuşmazlığı saptanmadı; yayın kararı bekleniyor.",
+        "owner_publication_decision": "not_requested_in_this_task",
+        "publication_recommendation": "propose_study_after_owner_review"
+      },
+      "content_origin": "original_authored",
+      "official_exam_question": false,
+      "source_text_reproduced": false,
+      "verification_status": "candidate",
+      "exercise_eligible": false
+    }
+  ]
+}

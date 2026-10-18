@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "artifact_type": "sentence-exercises-fixture",
+  "is_fixture": true,
+  "exercises": [
+    {
+      "exercise_id": "fixture:test-sentence-01",
+      "direction": "tr->ru",
+      "prompt": "Biz öğreniyoruz.",
+      "target_tokens": ["Мы", "учимся."],
+      "accepted_token_sequences": [
+        ["Мы", "учимся."]
+      ],
+      "distractors": ["они", "учат"],
+      "constraints": [
+        {
+          "constraint_id": "c:agreement-01",
+          "type": "forbidden_token",
+          "token": "учат",
+          "description": "Özne-yüklem uyumu: 'Мы' öznesi ile 3. çoğul şahıs 'учат' kullanılamaz.",
+          "feedback_message": "Özne-yüklem uyumu: 'Мы' öznesi ile 'учат' biçimi kullanılamaz."
+        }
+      ],
+      "verification_status": "fixture",
+      "exercise_eligible": true
+    },
+    {
+      "exercise_id": "fixture:test-sentence-02",
+      "direction": "ru->tr",
+      "prompt": "Они работают здесь.",
+      "target_tokens": ["Onlar", "burada", "çalışıyor."],
+      "accepted_token_sequences": [
+        ["Onlar", "burada", "çalışıyor."],
+        ["Burada", "çalışıyorlar."]
+      ],
+      "distractors": ["evde", "okuyor"],
+      "verification_status": "fixture",
+      "exercise_eligible": true
+    }
+  ]
+}

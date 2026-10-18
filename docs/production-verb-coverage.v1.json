@@ -1,0 +1,3686 @@
+{
+  "data_version": "production-verbs-v1-oc417150",
+  "base_units": 2136,
+  "supported_count": 602,
+  "unsupported_candidates_count": 4,
+  "excluded_targets_with_possible_verb_analysis": [
+    {
+      "lexical_unit_id": "lu:0d8f8e3d5fe81d740290",
+      "target_form": "Бегло говорить",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:5d79a9eb5a8f977e43ae",
+      "target_form": "Можно себе позволить",
+      "entry_type": "expression",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:8069686396f7db06b66b",
+      "target_form": "Придержи язык",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:5fce42c9e3fd2951f4bf",
+      "target_form": "Терпеть не могу",
+      "entry_type": "expression",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:da0deddd63af290f4c26",
+      "target_form": "Заболевать / Заболеть",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:aab29a697501fe929235",
+      "target_form": "Я промок до нитки",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:d0c478465d6505f2e0d3",
+      "target_form": "Дождь лил как из ведра",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:5f3577b5064647ed0bd2",
+      "target_form": "Затопило",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:5019c1d877e611ce56f0",
+      "target_form": "Наводить порядок",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:09d6274ec63a3bc10f67",
+      "target_form": "Много с кем дружить",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:5cb4f7fee0d2f455d3b2",
+      "target_form": "Он много где был",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:f55954db4741409c27e4",
+      "target_form": "День всех святых",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:6c04bce07b1b86b3b447",
+      "target_form": "Пять минут первого",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:d7a3c378a37324e5b1d5",
+      "target_form": "Десять минут второго",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:49ad84d232951dc63229",
+      "target_form": "Пятнадцать минут (или просто четверть) третьего",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:233bebe10f84ade6cca9",
+      "target_form": "Двадцать минут четвёртого",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:96374e94a9186fcf3dc7",
+      "target_form": "Двадцать пять минут пятого",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:112e85fe89b693cfd854",
+      "target_form": "Полшестого, половина шестого, тридцать минут шестого",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:ae5c2be2bf9112ce0c42",
+      "target_form": "Часы отстают",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:1168ec651324024e0427",
+      "target_form": "Часы спешат",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:bd3cba2ae2554e4c418a",
+      "target_form": "Часы стоят",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:7168d1a84597d2e8a7c5",
+      "target_form": "Потерять сознание",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:0866676c82d3ae3e61ca",
+      "target_form": "Время бежит",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:8ae13d96124e238b5f16",
+      "target_form": "летит",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:83d603870acb5e3ccf66",
+      "target_form": "Сверять время",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:8ba739b76ffcf7552fec",
+      "target_form": "Ни души",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:ecb28f9d7c8cfa0acee4",
+      "target_form": "Упасть в обморок",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:8f027adb2995dc638d86",
+      "target_form": "Мне не о чем говорить",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:74b0411b9f90f8156a37",
+      "target_form": "Пойдём лучше",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:1e4097c98cc1ee34aac4",
+      "target_form": "Почти выздоровел",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:2621b4db7654a1ae9479",
+      "target_form": "Извините",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:e3d90e700e9999d74725",
+      "target_form": "Благодарю",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:20ca30f4cc32957a97f8",
+      "target_form": "Разумеется",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:93a08c9bd86160ac7714",
+      "target_form": "Отмывать деньги",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:b3a00d5a168dfe5aff78",
+      "target_form": "Отбывать наказание",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:109ea3babace142bdf1f",
+      "target_form": "Кто не работает",
+      "entry_type": "proverb",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:28e029e7deb108df83be",
+      "target_form": "тот не ест",
+      "entry_type": "proverb",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:6a50c6fc0adf36c55b03",
+      "target_form": "Придаёт настроение",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:38a1ba466576cbbe3285",
+      "target_form": "Не отвлекаю тебя",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:9817971011ace72014a9",
+      "target_form": "Хорошей поездки",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:a3a2273302e3eb06c422",
+      "target_form": "Поправляйся",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:e7e70795ecb27b9ef775",
+      "target_form": "Мне становится",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:71f0a5fd06d60db23576",
+      "target_form": "Завтраками меня не корми",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:74b0ae7233dd9b7648b9",
+      "target_form": "То есть",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:b7c13820c97364d0fb47",
+      "target_form": "Тебе придётся",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:dbb71f23af23d77ee508",
+      "target_form": "Что касается",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:810d8311c49adbf7ba35",
+      "target_form": "Совершить преступление",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:e08d57e5acf998800d21",
+      "target_form": "Следует",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:243befc6a46510ae7fba",
+      "target_form": "Разрешается",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:268836b74140d59116cf",
+      "target_form": "Запрещается",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:632062845b79ff255445",
+      "target_form": "Расширяется",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:cccd116c2e80993a5544",
+      "target_form": "Сужается",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:4090ae8deb559dfc064f",
+      "target_form": "Означает",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:5a846892bbf5d76275e1",
+      "target_form": "Я считаю",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:77a8166f81a968d8a5d7",
+      "target_form": "На мой взгляд",
+      "entry_type": "expression",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:d18a6e3de32f3b1817f8",
+      "target_form": "Ум",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:211845b12e5c32a1aa94",
+      "target_form": "В тени",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:f6e3ddf7d8f06e734ed5",
+      "target_form": "Простой",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:008a459265f140713dca",
+      "target_form": "Вести себя",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:3eb1fb63f64242e44ae6",
+      "target_form": "Так оно и есть",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:abd6efd60f19e7d48142",
+      "target_form": "Великие умы думают одинаково",
+      "entry_type": "proverb",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:86501932fe78dbd567da",
+      "target_form": "Копейка рубль бережёт",
+      "entry_type": "proverb",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:c24c47a7502e7641f97e",
+      "target_form": "От души",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:2d30d12a631dc7402d08",
+      "target_form": "Жрать охота",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:3e0f1c8f29c8134140ac",
+      "target_form": "Развивать навыки",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:27991481c8dc6e52801f",
+      "target_form": "Один умножить на ноль равно ноль",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:5b94b58b2b879bd6ed2a",
+      "target_form": "Прикиньте",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:6585ed40e6d4e41ffd07",
+      "target_form": "Крутиться на языке",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:7f00cca8fc3000235985",
+      "target_form": "Положи руки в карман",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:122f17236e901dfdc469",
+      "target_form": "Нам нечего терять",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:c98a164ff8e80e72a2ce",
+      "target_form": "Легко запутаться",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:a67a912322ec2d64d6d9",
+      "target_form": "Допустим",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:cc284872afd7d4d16d26",
+      "target_form": "Выздоравливай",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:fb83b49ddd10e410b52e",
+      "target_form": "Сломался",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:e06643dc4fd7ad74cdee",
+      "target_form": "Ограничиться чем-либо",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:99319bcebe8c940ef484",
+      "target_form": "Оказывать что-либо",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:c5e62148536be2377474",
+      "target_form": "День",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:b90bedb6f187718f527d",
+      "target_form": "Чай",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:e71335f00d4ff7ff0233",
+      "target_form": "Лебяжий пух",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:afc6b9ac5288a508d217",
+      "target_form": "Пришить пуговицу",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:51f4bf7e8de8a69d8c53",
+      "target_form": "Приоткрыть окно",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:6aea0baa55ab5123cd07",
+      "target_form": "Прогулять урок",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:83d49ab0ec678c6d40a5",
+      "target_form": "Проконсультировать аспиранта",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:784a141dadce2d562453",
+      "target_form": "Уложить вещи",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:f716917fab52c54bb58e",
+      "target_form": "Сбрить усы",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:3540c04c180b444bc3d5",
+      "target_form": "Прожить два года",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:3c74c6ee92cf86f3c965",
+      "target_form": "Продемонстрировать свои знания",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:cc96298718728338e04f",
+      "target_form": "Укачать ребенка",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:81e90ab92e32efed7e7f",
+      "target_form": "Ушить брюки",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:bc05c5d93b79790d9316",
+      "target_form": "Развязать шнурки",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:f59b9eef7a4684cf0ab8",
+      "target_form": "Расплести косу",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:b85351e551897dedd346",
+      "target_form": "Разморозить овощи",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:233183f46c1ee9295fd2",
+      "target_form": "Разминировать поле",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:c0f2e1771e4c292d3044",
+      "target_form": "Распаковать вещи",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:763fa401cfcdf519cbb4",
+      "target_form": "Раскрошить хлеб",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:ffc36c1e1b9f2d9f76ef",
+      "target_form": "Скомкать бумагу",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:ce7b4e0b8b6f74c58716",
+      "target_form": "Утаить что-то",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:077f32bad87cc47b8d2d",
+      "target_form": "Мне вообще не заходит",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:cd8eee2bb09a9cc2c365",
+      "target_form": "Семь раз отмерь",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:6ccaef607955f0540ac0",
+      "target_form": "один раз отрежь",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:e5533c07d225ba4aa51f",
+      "target_form": "Оказывается",
+      "entry_type": "lemma",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:de567e35c59f1896e558",
+      "target_form": "он был болен",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:bea2a540ce994921a83f",
+      "target_form": "У меня взрывается мозг!",
+      "entry_type": "sentence",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    },
+    {
+      "lexical_unit_id": "lu:fe2811a4dcc778b0e2f4",
+      "target_form": "Мне не зашло",
+      "entry_type": "phrase",
+      "reason": "possible_verb_reading; multiword_or_non_infinitive_keeps_canonical_contract"
+    }
+  ],
+  "supported": [
+    {
+      "lexical_unit_id": "lu:1c33c7a37e1bffd771f4",
+      "target_form": "Учиться",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:952fa4dd0f6496f1821a",
+      "target_form": "Учить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:d2367f6eb7735d692b4a",
+      "target_form": "Выучить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a9f3b513c00d87503457",
+      "target_form": "Научить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:5051c1e35edc166676c4",
+      "target_form": "Научиться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:17c7e1c9a7d177c55779",
+      "target_form": "Зарабатывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a48da6910369d5aa5e83",
+      "target_form": "Заработать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:9d52803d74b3b569c6fc",
+      "target_form": "Подрабатывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b9a4ca7b4470c36cb36f",
+      "target_form": "Подработать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:0ee3b1ea6ee06bdee261",
+      "target_form": "Уважать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ea0d3f259798337e7c7b",
+      "target_form": "Ездить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:028c83b043a5c9ae21b0",
+      "target_form": "Реализовать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:04280ac68bfec08cbbd8",
+      "target_form": "Претендовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:c72599070fa6a10744fd",
+      "target_form": "Посетить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:44f6e55b4e3224b38f42",
+      "target_form": "Дуть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2a501927eba0babc1c81",
+      "target_form": "Появиться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:59ecb9063b7588437c47",
+      "target_form": "Высушить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:076b92fffab7568aff8c",
+      "target_form": "Провести",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:fee4968535aefab87029",
+      "target_form": "Скакать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:9299c6f7941d7f085e62",
+      "target_form": "Таять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:7c2d1513978ef6fbd15c",
+      "target_form": "Поразить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:8a74c7a03443ffc5f248",
+      "target_form": "Повалить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4aba81f5449a48b64bb3",
+      "target_form": "Сорвать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:544b743676a9bb9fa701",
+      "target_form": "Сушить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:daf6d3b435cdef9b3cfd",
+      "target_form": "Посушить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:0cc497b7e126c75e7b27",
+      "target_form": "Сохнуть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:68f0083893020fe95aa8",
+      "target_form": "Высохнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:fb850d9415b925bef172",
+      "target_form": "Мочить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:5cc69d0e8cfe0d97117d",
+      "target_form": "Намочить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ff7917766e424daaf3b1",
+      "target_form": "Мокнуть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ddc770b5b34b93fbec46",
+      "target_form": "Промокнуть",
+      "form_count": 22
+    },
+    {
+      "lexical_unit_id": "lu:58bafcdb2169a2d80555",
+      "target_form": "Развлекаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:94ad6bca5694d8c17f39",
+      "target_form": "Оставаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ff42b8338bde59a252ed",
+      "target_form": "Остаться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:815c5d3489f2e6ec4a48",
+      "target_form": "Перерывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f5c8aec0a31b06b9c9d3",
+      "target_form": "Растрогать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:12a68ea9e53837f2e443",
+      "target_form": "Расходиться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:9c3069e0e47c28987ec4",
+      "target_form": "Обрываться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:87a712a324329cd521f6",
+      "target_form": "Повышать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:1a4e1ca140c32fd9c257",
+      "target_form": "Заваливать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b0aa60d89179997e0f70",
+      "target_form": "Восхищаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f59d732427c091f5c1c8",
+      "target_form": "Располагаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a935dfc0985e079fcd42",
+      "target_form": "Ловить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:133095c5c0cc9c5dc139",
+      "target_form": "Опадать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:cc81b2668f65499939ef",
+      "target_form": "Желтеть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:7a3280a95a903f564a50",
+      "target_form": "Сообщать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:fd4e7155813f3f884084",
+      "target_form": "Сказать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:4a3aee5465364fd600ab",
+      "target_form": "Написать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:8ac65269f47325f348ef",
+      "target_form": "Гореть",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:95fbe46cefda4cf31034",
+      "target_form": "Успевать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:0b6641e9e2a0bd051a8e",
+      "target_form": "Выполнять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ed0810b31465f8b0edbf",
+      "target_form": "Поступить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:84a41a5789b4e4c902ca",
+      "target_form": "Холодать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4240e4c87d47c3899f27",
+      "target_form": "Дождаться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:271f1a57e126637cff88",
+      "target_form": "Занимать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4dfb3a4d5fcaf4ff6cac",
+      "target_form": "Занять",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:e0cfff2d7214af0db907",
+      "target_form": "Нанимать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a73e0df7d16ea3ffc0f2",
+      "target_form": "Кашлять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:c66df4fcc2eb3d3b92c9",
+      "target_form": "Волноваться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a1773cf22d586e177eb2",
+      "target_form": "Фотографировать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:943596a35b42d87af427",
+      "target_form": "Заметить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:e1892bd47efcce50f18f",
+      "target_form": "Спешить",
+      "form_count": 14
+    },
+    {
+      "lexical_unit_id": "lu:fa718d68e3a56f3c9103",
+      "target_form": "Выиграть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:11aa932bd39aac446362",
+      "target_form": "Разыскать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:bc856634b51c60dd1a76",
+      "target_form": "Прекратить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:953e256c349ebdfd9a56",
+      "target_form": "Вернуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:541b2c2575250f917108",
+      "target_form": "Опубликовать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:3f7aa81106ceb1ef9e2e",
+      "target_form": "Тратить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4bb5e97de360fff5b02b",
+      "target_form": "Умереть",
+      "form_count": 14
+    },
+    {
+      "lexical_unit_id": "lu:ac141207454f239f5092",
+      "target_form": "Применять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:7c4a428dd0b8ab46e243",
+      "target_form": "Праздновать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:5260953540a5cc92dbca",
+      "target_form": "Прогуливать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:182caf05f11d5a85a78a",
+      "target_form": "Ремонтировать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2aea64bc151ca1fe4d98",
+      "target_form": "Думать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2bf7632b40da0332d01e",
+      "target_form": "Ссориться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:cd6629414c0fa018f98f",
+      "target_form": "Сердиться",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:f0d585b329d45190a8b6",
+      "target_form": "Сожалеть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:78f330a7134b932d5704",
+      "target_form": "Сочувствовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:d1cf19cdde2d72ebbf9e",
+      "target_form": "Храпеть",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:95097700580a738aab62",
+      "target_form": "Драться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2af7385a4b294beb16ef",
+      "target_form": "Охотиться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:148cc3cc57289f69c00b",
+      "target_form": "Молиться",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:56a7d2468b21f94d0626",
+      "target_form": "Интриговать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:1b32003e9ccde30bfb3b",
+      "target_form": "Уточнить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:7f6d9e9c75bc9c27a9e2",
+      "target_form": "Соболезновать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a4fecbd52d4c5d6d5c06",
+      "target_form": "Тошнить",
+      "form_count": 2
+    },
+    {
+      "lexical_unit_id": "lu:3cb0480f2870a2b197eb",
+      "target_form": "Жаловаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:fb9b88dc5b90cd8d87ed",
+      "target_form": "Наладить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:cd347581c3bbe2db308d",
+      "target_form": "Радоваться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:738dfdbdc6fda694c202",
+      "target_form": "Заселиться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a4a9789de9679e61aceb",
+      "target_form": "Терпеть",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:16ee1f17f60ae30085f5",
+      "target_form": "Пропадать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2ed4210a086f934aa117",
+      "target_form": "Совершить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a452ca9f337785c89c91",
+      "target_form": "Существовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:9fdf84f0a387474ca0c0",
+      "target_form": "Выполнить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:24048e7f67d49e58869d",
+      "target_form": "Находиться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b7c9c1471f7ac2eafd30",
+      "target_form": "Приобрести",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:00bbe12a28315f378a5a",
+      "target_form": "Прибыть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:c9844a0762d6b00e0d6a",
+      "target_form": "Проживать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e8163642063eb813c5b9",
+      "target_form": "Оплачивать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:12533049174a1e0f138b",
+      "target_form": "Предъявлять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:219746bb4736200d3a72",
+      "target_form": "Предоставить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:243608635314e35effd0",
+      "target_form": "Присутствовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f7e2475d23739364fa03",
+      "target_form": "Отсутствовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e2ba8f68060f1b6e206a",
+      "target_form": "Иметь",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:0465a48ebc9cfe96a346",
+      "target_form": "Сопоставить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:3888aae365ad83dfc066",
+      "target_form": "Улучшать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:53f8fc7230ede9f659f7",
+      "target_form": "Ухудшать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a9a9ac3bd2d9023cabe6",
+      "target_form": "Усилить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:bb33c35aec194350681f",
+      "target_form": "Ослабить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:d823470a68fb94cc47ee",
+      "target_form": "Способствовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:6e4008199f925938580b",
+      "target_form": "Препятствовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f9cd1136c5081bb592f9",
+      "target_form": "Расходовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:0ab1ecf33103e6cf6f0b",
+      "target_form": "Происходить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:b4727c9170c1d93abf40",
+      "target_form": "Обнаружить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:2587024ef598a0397ab5",
+      "target_form": "Обеспечивать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:8e5f73cf3c313cc36ec9",
+      "target_form": "Осознавать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:52d95b69d75ac699fad7",
+      "target_form": "Разрешить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:3b82e56401c7c70cdb8b",
+      "target_form": "Позволить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:e965f383002a95f502b4",
+      "target_form": "Производить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:805b3897d7b2cdcda32a",
+      "target_form": "Изготовлять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a86e0b90e5fc58842b0e",
+      "target_form": "Вырабатывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a3434f3c3413b45fbbff",
+      "target_form": "Принадлежать",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:988506be13f3cf4d2a7f",
+      "target_form": "Владеть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b00e4490ebfc199c0fd3",
+      "target_form": "Осуществлять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:90d2ed8e9afec8324e65",
+      "target_form": "Разучиться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:56c94ae8e84700313e33",
+      "target_form": "Сомневаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:284442ac23dccfeef67a",
+      "target_form": "Отвыкнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:d41da313f493004b896b",
+      "target_form": "Отучить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:bd8c595dfebda0dec36e",
+      "target_form": "Приучить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2964f06737c418c44040",
+      "target_form": "Понизить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:85ef0e9a0c1efc7833cc",
+      "target_form": "Повысить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:ca3d51d12a15bc026217",
+      "target_form": "Обвинять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:77be371dc8ce2b2e83f4",
+      "target_form": "Пересекать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4d38068c9b0c951f1027",
+      "target_form": "Преобладать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:888c32964e58f60ee7f6",
+      "target_form": "Превышать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:1e56ad5abbb2ab7dbf27",
+      "target_form": "Заявлять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:11d86cc68bd02260e932",
+      "target_form": "Нарастать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:d3c0ef362f16bcbcc8b5",
+      "target_form": "Предусматривать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e1709e1d6224cecef435",
+      "target_form": "Согласиться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:c186ff5f9b24b0a5fac5",
+      "target_form": "Возразить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a55e3ce36bf8e301bca0",
+      "target_form": "Расстаться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:d6689e5f3af67ea5dbc8",
+      "target_form": "Нарушать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:83989f51452b1c9851ee",
+      "target_form": "Соблюдать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:46ad00202a316d29dd20",
+      "target_form": "Застегнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:8747a6e0836afa33fff2",
+      "target_form": "Расстегнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:0ed0abeeb05730e9be04",
+      "target_form": "Завернуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:f025f4407459e30a0079",
+      "target_form": "Развернуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:0744b141030341bdb100",
+      "target_form": "Подешеветь",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:1d59590d234db5a5e51b",
+      "target_form": "Подорожать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:bf412f67fa244608c267",
+      "target_form": "Хвалить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:a6c47596f6e1af430bb5",
+      "target_form": "Мириться",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:79d00877dad92a2b8389",
+      "target_form": "Опровергать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2f894dcdcfe333f47f24",
+      "target_form": "Подтверждать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f640955090bab6d3acc6",
+      "target_form": "Соединять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e0cd432dfe13994b5f07",
+      "target_form": "Разъединять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:8107f435719f9772184d",
+      "target_form": "Наступать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:d3de950d65a84a1e3567",
+      "target_form": "Отступать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:83068188e9671b8ce659",
+      "target_form": "Чистить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:861ca33313608185fcf0",
+      "target_form": "Пачкать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:1791eabbcf418bce40e4",
+      "target_form": "Проанализировать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:08c50289fc9247f96151",
+      "target_form": "Анализировать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:c561bf96ee4853c12913",
+      "target_form": "Беречь",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:69e3a7e8aa69de9597c1",
+      "target_form": "сберечь",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:ae3fc066cd57f664b53c",
+      "target_form": "Беспокоиться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:afe1d5161272e02a0672",
+      "target_form": "Бороться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:9e00dc5b3ab0136ed2eb",
+      "target_form": "Воевать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:0ee8522b04e07519292f",
+      "target_form": "Воспитывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:d4b23b5f58a20ea7d4e7",
+      "target_form": "Вызывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a26a1417777ec6476532",
+      "target_form": "вызвать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:c9bbae082f05a641f13d",
+      "target_form": "Выражать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b2d8f49c485e4a087919",
+      "target_form": "Представить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:08cb01139065a7aa1b56",
+      "target_form": "Предполагать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a44a2325cc00082df41e",
+      "target_form": "Предположить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:725e2825dbb3a5a12e10",
+      "target_form": "Избегать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:268cd1e2c44ffecf4b5d",
+      "target_form": "Отлежаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e5fa9574077692eb450a",
+      "target_form": "Разбираться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:5f2368383b4f519cc661",
+      "target_form": "Отличаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:3d590255e9e94f410421",
+      "target_form": "Переплатить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2e9db4488221a425b285",
+      "target_form": "Выспаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a57b96eb7fba0c155514",
+      "target_form": "Проспать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:94168595985920af1089",
+      "target_form": "Раздумать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:31ec6d95db45e2b4ef8b",
+      "target_form": "говорить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:5fbe08bcaea76265f3f6",
+      "target_form": "Беседовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f95753a6587816b6b5e6",
+      "target_form": "Бить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:6e45bb275edf09068876",
+      "target_form": "Бриться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:cc02e7ef25417a140790",
+      "target_form": "Бросать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:bd78f35ddf06d89a8401",
+      "target_form": "Бывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:74205e0ec4dd96158b30",
+      "target_form": "Возражать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:17663740780e471157a0",
+      "target_form": "Выбивать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e5081462500b9e905060",
+      "target_form": "Грустить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:2fecb89785649476ae6d",
+      "target_form": "Добавить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:030a05e8f41197424a22",
+      "target_form": "Доказать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:f6799fcc2d18337f9d08",
+      "target_form": "Забрать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:fea509d175b52a65b287",
+      "target_form": "Заважничать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:1c9071d1dea0e863317b",
+      "target_form": "Зависеть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:6addd46e4876e2f55de1",
+      "target_form": "Замедлять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f27673dfb51f7527803e",
+      "target_form": "Конвертировать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:16e2dc67d86c972d53c0",
+      "target_form": "Леденеть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:7b36c29962d88981d2cc",
+      "target_form": "Манить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:410c104cb3bc3f2c4fdc",
+      "target_form": "Надоедать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:60ad7692925dd784b4e6",
+      "target_form": "Намекать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:770b57892355c3a9ddfc",
+      "target_form": "Обижаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e0cbc98e802885a70cca",
+      "target_form": "Обмануть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:d2ac5f1d393d43a7d701",
+      "target_form": "обманывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b1de77322f5fa89395f6",
+      "target_form": "Обозначать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:49db09716f2ec38e70fc",
+      "target_form": "Одобрять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:33254fe05fbd9f5e93f5",
+      "target_form": "Организовать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:2954da8acc8771f4e4da",
+      "target_form": "Останавливать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:81a0512c5eef51227c54",
+      "target_form": "остановить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:53d52eb6004e7c79d6d7",
+      "target_form": "Отвыкать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:d57cc4c197c8b821b6d9",
+      "target_form": "Отказывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:6f554d35d79f2b30df42",
+      "target_form": "отказать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:f5b02cb3e3be6e9cd405",
+      "target_form": "Отпускать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:8a444986b047d5881893",
+      "target_form": "отпустить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:50795d5359a198998382",
+      "target_form": "Отражать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:de27ca00b10d0c0d0942",
+      "target_form": "Охладеть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:6655519a57b0f70daa35",
+      "target_form": "Ошибаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:c9b0bd3953e304ded577",
+      "target_form": "Переместить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:d2c505eff9c7574c34d8",
+      "target_form": "Побеждать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2c851836314cf2d2640c",
+      "target_form": "победить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:c1473b637ad60aef0e4c",
+      "target_form": "Поддерживать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:fa2d9ff2dbdc48320f79",
+      "target_form": "Подозревать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:766cb9e87122ce5034fa",
+      "target_form": "Покарать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:85ed3fc03cc0b07e1b89",
+      "target_form": "Покорять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:427cbcea03194a78ce86",
+      "target_form": "Посещать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:792cda645920bdb7ae8f",
+      "target_form": "Посоветовать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:ef50b6c9e6f610a05a50",
+      "target_form": "Потешить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:634dc9728d3d67626bf0",
+      "target_form": "Практиковать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:8bd70f6029684a0864ad",
+      "target_form": "Предлагать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:7ac444db7fe59e811025",
+      "target_form": "Прибывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:32d61cbe818cf0985cc3",
+      "target_form": "Привыкать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:0f3e136112560b1fa47d",
+      "target_form": "Приставать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:5158992ca9ae5b137cfc",
+      "target_form": "Приучать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b24b3d115a4508da8ae5",
+      "target_form": "Проснуться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:476264147d099b710ee6",
+      "target_form": "Прыгать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:71d767094562aab7afbc",
+      "target_form": "прыгнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:15c340e06669d6a4ff39",
+      "target_form": "Увеличивать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:fc67ce6fdd9b8e126200",
+      "target_form": "увеличить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:37326e45b5503b61291e",
+      "target_form": "Угощать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:31fd44aec62ed61840c0",
+      "target_form": "Уговорить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ba88941675c9e936b009",
+      "target_form": "Угрожать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:dcf9e9dd13cd68946a6d",
+      "target_form": "Ударить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:9ae61d590323dcc57b78",
+      "target_form": "Умолять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:9d477114cd012794d16a",
+      "target_form": "Уничтожить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:b43827c9c18a540848fb",
+      "target_form": "Упадать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:6da5736a5b00ebefdc81",
+      "target_form": "Упоминать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:560fa4808bceb44a8a0c",
+      "target_form": "Управлять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e2c814594c345049b07f",
+      "target_form": "Ускорять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:26e50d559a42a15dab13",
+      "target_form": "Уснуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:22660fc8cbb819b4025e",
+      "target_form": "Устраивать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:83ec7dfb743af1f97fbf",
+      "target_form": "Финансировать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:d2ae76dcb263c68ebe24",
+      "target_form": "Чихать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:5cd00bcdf808a5458a11",
+      "target_form": "Разбивать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:71a3d15bf8b6d45e7798",
+      "target_form": "Разбудить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f896c677f08fc6cb1c64",
+      "target_form": "Разделять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:d97ccca3083d2628559a",
+      "target_form": "Разрушать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e80dc7356d3a50b3bf66",
+      "target_form": "Распускать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b743f4e705d4deb834c6",
+      "target_form": "Рассмотреть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:699add4ec366d68f0ac7",
+      "target_form": "Расчувствоваться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:0874da0dcb1049eed019",
+      "target_form": "Связать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:7544f6af32d30bb0586b",
+      "target_form": "Скачать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:544ab7675e267ebbe391",
+      "target_form": "Следовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:249bb257fe6c463fd6e0",
+      "target_form": "Сокращать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:9b841d4c58fe424a1b41",
+      "target_form": "Суметь",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:624ed1822727979227be",
+      "target_form": "Соскучиться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:bd76adff428cc99ca463",
+      "target_form": "Состояться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:b269df0003d320335d6b",
+      "target_form": "Спорить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:768f8bce8419639a8393",
+      "target_form": "Справиться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:5c6c1e7608888831d252",
+      "target_form": "Строить",
+      "form_count": 14
+    },
+    {
+      "lexical_unit_id": "lu:8d9295aefca2b9cbc83d",
+      "target_form": "Тренироваться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:5bf58bff490f03b4396b",
+      "target_form": "Торговаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:0af290de9f4d8985a52d",
+      "target_form": "Пытаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:927d7b6fcb74a8efb48c",
+      "target_form": "Бросить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:de309af1d413074dcf2e",
+      "target_form": "Возникнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:dca9d704ace89b7962fd",
+      "target_form": "Красть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4b3e5e283ab26ed0f29e",
+      "target_form": "Скрываться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ec057047701bbc97c724",
+      "target_form": "Защищаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:6ca4d3676d8e84d8af5a",
+      "target_form": "Восторгаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:fb7bd88420be130c92be",
+      "target_form": "Страдать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:fdb3ec27bbaf7821fb02",
+      "target_form": "Ощущать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:512d7a7553215c1c9a88",
+      "target_form": "Хранить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:0fbed05948423ae69486",
+      "target_form": "Шалить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:54a28a4109910e9181a8",
+      "target_form": "Отнять",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:ff4066e146d986d7e5a9",
+      "target_form": "Поражаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:8d8b76bb91fd0025d05b",
+      "target_form": "Убавить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:4ed30b2b08f0eba5a61b",
+      "target_form": "Отремонтировать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:bb33c1b4bcab4976f2c0",
+      "target_form": "Подумать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:2a8206622ed35d0263bd",
+      "target_form": "Поссориться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:27641da460b166ee49ee",
+      "target_form": "Предпочитать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:020482876108abffa80a",
+      "target_form": "Лениться",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:542d0d3254024a48f881",
+      "target_form": "Навестить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:fabdb696fd3586fb57da",
+      "target_form": "Произойти",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:6d831e9e68734d0f9099",
+      "target_form": "щадить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:84f1dfd83f993e067430",
+      "target_form": "Оглянуться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:a1ee1db183487704ff68",
+      "target_form": "Изображать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:3c503a3376fc8aa4c71d",
+      "target_form": "Разрешать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:17744959ffff96212fac",
+      "target_form": "Остерегаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:d631e23192e881c91332",
+      "target_form": "Искоренить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:c2d696c894a794b971e9",
+      "target_form": "Похитить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:af757aede458df7cc5f5",
+      "target_form": "Отпирать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a18383e1129d8c8a667d",
+      "target_form": "Запирать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:d86cd5d62f9a38bf18da",
+      "target_form": "Бодрствовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:0811ad26ed70f397e34b",
+      "target_form": "Предугадать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:0babc1ef0c108cee106f",
+      "target_form": "Отвинтить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b255c6dae5b319147bff",
+      "target_form": "Наклониться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4e18cae48f9824c77319",
+      "target_form": "Перебинтовать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:149ecd4d5bef7c020d9e",
+      "target_form": "Крутить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:4d0e9c564baee45a0202",
+      "target_form": "Крутиться",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:4a6490dd743b39de0f01",
+      "target_form": "Погасить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:df031936e12be2f4874f",
+      "target_form": "Взобраться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:9691311034d8099d3fbc",
+      "target_form": "Сиять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:863f4ec746e7abea0cd0",
+      "target_form": "Набирать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:7b68b9f62f07ead18c1d",
+      "target_form": "Следить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:1020d46059d5d49c91df",
+      "target_form": "Разгадывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f8792975349c657b32b3",
+      "target_form": "Осуществиться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:adb6b632219c68834e06",
+      "target_form": "Испытывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2c6ebef9e159659f77ec",
+      "target_form": "Одолжить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:825de3955c1ff750927d",
+      "target_form": "Приветствовать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:79195553095990d8faff",
+      "target_form": "Миновать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:7531d8ed66c6cc564d86",
+      "target_form": "Раздувать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b2cf05c84a31044d0a8b",
+      "target_form": "Вырвать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:bddd7771a5832481c13f",
+      "target_form": "Поглощать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:919dc07fb7022633bd03",
+      "target_form": "Переборщить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:0d8283feda26e0417c6b",
+      "target_form": "Прикалываться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b3727bf84f2f31ace042",
+      "target_form": "Шептать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:c1677e26901cebd573a0",
+      "target_form": "Недолюбливать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:dee3cccd7d403464741c",
+      "target_form": "Напевать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:bbfe47ee063ca9fde145",
+      "target_form": "Просить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:6d17d978cb1bcbdeebb1",
+      "target_form": "Смеяться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:559641301b4d90beaeb8",
+      "target_form": "Плакать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:01301b1e33becde1d9ff",
+      "target_form": "Кричать",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:141db96286bcd0d22396",
+      "target_form": "Дремать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:646af5810f7bb20a632f",
+      "target_form": "Удивляться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f9cd397d098013d8672a",
+      "target_form": "Кидать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:c667dca47247aa41243e",
+      "target_form": "Изумляться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:38474317857ea6712009",
+      "target_form": "Схватить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2f1f66727ed1a4488f1b",
+      "target_form": "Взять",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:c3bad0cf5954c840da76",
+      "target_form": "Унывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ec6f720d09c354992634",
+      "target_form": "Печалиться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:1fa54002bd588d9717ab",
+      "target_form": "Сожрать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:0f9f9b76da9de5930101",
+      "target_form": "Съесть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:cd2dcdbc3e492287501a",
+      "target_form": "Свалиться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:506ae3135f2c28c93620",
+      "target_form": "Рухнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:52983476e22c1a6a9e95",
+      "target_form": "Упасть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:2d34dd41714734a3c548",
+      "target_form": "Вскочить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:26b27bad4efc3c1fdbf5",
+      "target_form": "Встать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:50785ea4fd05ac69370a",
+      "target_form": "Раболепствовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e066085d52d1731c8499",
+      "target_form": "Пресмыкаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a6cee6d4f3dbf0de4029",
+      "target_form": "Унижаться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:fb4969652651b8f28a95",
+      "target_form": "Заискивать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:1c12327ca8babd4d40b8",
+      "target_form": "Боготворить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:61c8d9caea6a5896170c",
+      "target_form": "Обожать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f5af66d67e1102f07fe5",
+      "target_form": "Обличать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:965c6478f4aaa002a82c",
+      "target_form": "Осуждать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:9ad0d77f6e36f0ff9fae",
+      "target_form": "Коллекционировать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:06cb4b71e6118069a14c",
+      "target_form": "Собирать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:defc703f99c449affea9",
+      "target_form": "Демонстрировать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ad6708c4695dd73431f4",
+      "target_form": "Показывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:730588f1448d72f5dfe9",
+      "target_form": "Суммировать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:a3fc9ae771da1a05c5fb",
+      "target_form": "Сложить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b695de1ba7509a291021",
+      "target_form": "Варьировать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e6378e3e99d513cf343a",
+      "target_form": "Компенсировать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:075dc92a91d78af31982",
+      "target_form": "Гарантироваться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:eb1d5f3c97a3df6746eb",
+      "target_form": "Утрировать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:6cfeac549c5cf89aa913",
+      "target_form": "Котироваться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2b3e7e349c97f9e4fddb",
+      "target_form": "Содержаться",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:db8f7d95bfaea5f5efb3",
+      "target_form": "Умнеть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:c51f26bd938f95af2dbf",
+      "target_form": "Удаться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:ac1600bf491e201ee50e",
+      "target_form": "Гордиться",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:5638fda8849d981b802e",
+      "target_form": "Понадобиться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:4b865d4cb8e3a3b4fd58",
+      "target_form": "Смеркаться",
+      "form_count": 2
+    },
+    {
+      "lexical_unit_id": "lu:d85ce418a0eb0e74133c",
+      "target_form": "Нездоровиться",
+      "form_count": 2
+    },
+    {
+      "lexical_unit_id": "lu:be3e13e59436dbc518ed",
+      "target_form": "Очистить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:8ad9f09e78554e294029",
+      "target_form": "Потребить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:25647c62c7e486c906cb",
+      "target_form": "Вредить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:8b730d3f556cf7ab228a",
+      "target_form": "Увлажнить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:9d17cb8b4b3593587e33",
+      "target_form": "Предохранить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:8a41ab2339536ec4345c",
+      "target_form": "Излучать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:715af11e0ac63cfc328d",
+      "target_form": "Рецензировать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:dc0cb5907d79d01dd679",
+      "target_form": "Послать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:ce39f3230647e2d63624",
+      "target_form": "Задуматься",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:98ae9918620c4c4fe026",
+      "target_form": "Разобраться",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:80fccbdc8d1c20642676",
+      "target_form": "Ревновать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:553ff088b3c97eab1e11",
+      "target_form": "Лгать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:1163a44724cac02c3634",
+      "target_form": "Выносить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4d16250f13c70fc8fcd6",
+      "target_form": "Крыть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b287975098b410ac9a44",
+      "target_form": "Рвать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:c019f0a2d5dffc1699f5",
+      "target_form": "Красить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f1a7d4e2844eaa578bea",
+      "target_form": "Солить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:d8822237e335ff9df04f",
+      "target_form": "Лечить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:03be5fb07adadb928996",
+      "target_form": "Шить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:68b35df7bbaf360f6ab7",
+      "target_form": "Очаровать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:f551ecd4e88a4b296208",
+      "target_form": "Повелеть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a7785cb51893b0fa7175",
+      "target_form": "Предусмотреть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:6fcd773afb60e25b959f",
+      "target_form": "Страховать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:5987f4ab4f8f1f84b851",
+      "target_form": "Торговать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:1370a2663cc50ea60ffb",
+      "target_form": "Гостить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:b7fb4ea097be04bed81f",
+      "target_form": "Перчить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:2c86db19527172ff19f2",
+      "target_form": "Смешить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:bb0b0abb9eee9c36065b",
+      "target_form": "Стыдить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:697a5e04e76ca2913145",
+      "target_form": "Мусорить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2665d5efbe782f7d72e5",
+      "target_form": "Рыбачить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2c0e57be7732229210cf",
+      "target_form": "Бомбить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:5e259c83bc0b3d13ee24",
+      "target_form": "Белить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:979c6bb894942170b29b",
+      "target_form": "Глупить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:c3fca8b49e4dde5dfe21",
+      "target_form": "Хитрить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:720251468d84b944c230",
+      "target_form": "Разнообразить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:619cc2f19ce6e06d27c5",
+      "target_form": "Холодить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:e9cd5d8ed6bbd09f9662",
+      "target_form": "Молодить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:4df84bcc202431ae6215",
+      "target_form": "Старить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ece4a2ff60d9efbbee01",
+      "target_form": "Бодрить",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:ad7ad0368131cc304a3d",
+      "target_form": "Фальшивить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:87f749fe5260d5e8ee92",
+      "target_form": "Ночевать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f6a365c5b6ee42a9a4e6",
+      "target_form": "Линять",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:48edf622baa5715128ea",
+      "target_form": "Зимовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:44684108f0467b980469",
+      "target_form": "Конспектировать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:c35fecb7352093410047",
+      "target_form": "Экранизировать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:0d5d51cfd58a64639ec8",
+      "target_form": "Группировать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:9b8ea930b4ea77f5474e",
+      "target_form": "Критиковать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:85673bf16a9224a1706d",
+      "target_form": "Пустовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:7540159727145f494276",
+      "target_form": "Адресовать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:0b85c3a92415ef05f7c0",
+      "target_form": "Маршировать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:9b7a04511fbdde3133ec",
+      "target_form": "Пломбировать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f0d4dbfeb770fc58acba",
+      "target_form": "Бездельничать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:1d9cca54a68a9e865f1d",
+      "target_form": "Секретничать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e42d9f617f0e1bff8554",
+      "target_form": "Осторожничать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b9dd1e2cbe28848e62c9",
+      "target_form": "Жадничать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:02317647e26bb2d8fa44",
+      "target_form": "Нервничать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ca343ca5a8477af58127",
+      "target_form": "Кокетничать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b02d2c3903e90b628d35",
+      "target_form": "Домовничать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:740c26ed2a2ef4138dab",
+      "target_form": "Безумствовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:efadf402b278e0a8f381",
+      "target_form": "Властвовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4b2def2b2f0aaefed080",
+      "target_form": "Геройствовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:88fcaedabaee320a3173",
+      "target_form": "Свидетельствовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ed962e99d3d61bd94b7a",
+      "target_form": "Мужествовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:c502f1b83a1eff221025",
+      "target_form": "Учительствовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:d2fb60432b731e7ff9e5",
+      "target_form": "Ахать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:369b9ec895eb54f07d75",
+      "target_form": "Ахнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:e8d38ca53ceb41afd82f",
+      "target_form": "Мяукать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:89d51d895d3a8fe79774",
+      "target_form": "Мяукнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:a45ab68eae83b8e1c3b4",
+      "target_form": "Крикнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:831550050226d215a292",
+      "target_form": "Глядеть",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:dbaaf374b3c16ab0cf4d",
+      "target_form": "Глянуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:e368a9724f2ccacdaf53",
+      "target_form": "Шепнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:dc5dfc82c0d257dd5295",
+      "target_form": "Чихнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:5ea22d8491ca9c8164d6",
+      "target_form": "Дунуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:e5b7fc4fa68385e20a00",
+      "target_form": "Совать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:6594aa9244c5eddc0649",
+      "target_form": "Сунуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:84b8871833c9ebcb8d1c",
+      "target_form": "Махать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:836c45bf20e053c53e89",
+      "target_form": "Махнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:304e593ea5136a1774e6",
+      "target_form": "Толкать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:32c5fb978c2814dc8a2a",
+      "target_form": "Толкнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:211ef7cd6b3e1f5a9664",
+      "target_form": "Рисковать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:0276416fb0118162b63e",
+      "target_form": "Рискнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:3af54aa8afe3792763c7",
+      "target_form": "Кинуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:c55cd61310aa7220dde0",
+      "target_form": "Трогать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:95ea7db20c4eef17167b",
+      "target_form": "Тронуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:471f4ad742331d2e07b0",
+      "target_form": "Зевать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e6455dec75912a20fc29",
+      "target_form": "Зевнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:cc8710e1ec14c89f651e",
+      "target_form": "Плевать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2bc877a93dbd25bb1248",
+      "target_form": "Плюнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:d1c9889cee4ac1e238da",
+      "target_form": "Трясти",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:00bba6c865baeedf8f7c",
+      "target_form": "Тряхнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:69b493b9bccded512596",
+      "target_form": "Выигрывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:72db1bad0bbd00dc6f9d",
+      "target_form": "Посылать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:bce30a3d882df4477ef2",
+      "target_form": "Забирать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:d4c1ef8210764798c585",
+      "target_form": "Отбирать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:37d2b84abe267251c4fd",
+      "target_form": "Отобрать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:5fc941a80408aec63202",
+      "target_form": "Загорать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:e972a2c4060260f347cb",
+      "target_form": "Загореть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4d25eeea607e2286a8da",
+      "target_form": "Отрывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:29f4001e71ab09fb164e",
+      "target_form": "Оторвать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:f2d0d39301757aa2952d",
+      "target_form": "Отрабатывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f6c77c02e2e7b03f5ebb",
+      "target_form": "Отработать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:032bf5667b23076ba2d3",
+      "target_form": "Высмеивать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:3af31e9eecf33e437079",
+      "target_form": "Высмеять",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:595a01da624af8fb30f8",
+      "target_form": "Влететь",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:322e41b86ff1630652c0",
+      "target_form": "Взлететь",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:802b3fbf1dd2b1856f25",
+      "target_form": "Вылечить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:36e847e63b1d75a5f045",
+      "target_form": "Вытащить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:1bc88a9d95e95c38b79f",
+      "target_form": "Выгнать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f6025a151f127ee45e36",
+      "target_form": "Забросить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:c67ab83fb292a659aa7e",
+      "target_form": "Дойти",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:1cb395a96c0a0c5da7db",
+      "target_form": "Довезти",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:c0f4cb370028415a4409",
+      "target_form": "Доплатить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:93b3cf37ccee4cf9a236",
+      "target_form": "Записать",
+      "form_count": 22
+    },
+    {
+      "lexical_unit_id": "lu:4f3dccd6587b73a1f60d",
+      "target_form": "Зарегистрировать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:b1af8c7d47a20bcffeab",
+      "target_form": "Законспектировать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:b0031e52bea689c00261",
+      "target_form": "Запить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:69a28fe019afca41c6bd",
+      "target_form": "Испечь",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:64435875f89a1b99ac15",
+      "target_form": "Истратить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:29efdb6afe08df0a0a5e",
+      "target_form": "Набросить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:4252f4e384b60e1b84c1",
+      "target_form": "Накинуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:24e88db912771d78c0fa",
+      "target_form": "Нажарить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:540d56c1a0a5951a632a",
+      "target_form": "Наготовить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:f966e0b6f9695755d3b7",
+      "target_form": "Напугать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:197819e63cbf62aa33c8",
+      "target_form": "Наклеить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:7f3a2d11ac0d42944cbc",
+      "target_form": "Насмешить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a897fc70ea9f32376940",
+      "target_form": "Напеть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:15530ac0878bb7247588",
+      "target_form": "Надстроить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:73057cac0f1c62734094",
+      "target_form": "Недоспать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:1511c2b9d2e6f8215764",
+      "target_form": "Недооценить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:d49730813353106b9ca2",
+      "target_form": "Обеднеть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:222b93fea7cf691e4d57",
+      "target_form": "Ослабеть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:952cef2d43a1dcb882ad",
+      "target_form": "Оштрафовать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:3db81492ca43e6b2701c",
+      "target_form": "Отломать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:592a38eff998242d2682",
+      "target_form": "Отойти",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:e17555ef179a11843c8c",
+      "target_form": "Отнести",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:f65256d92689e44a4745",
+      "target_form": "Переспорить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:57dc522ed8a17c4753cb",
+      "target_form": "Перекричать",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:7269b75534cda5bea27e",
+      "target_form": "Переделать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:c273e1cfc973f6fb530e",
+      "target_form": "Подрасти",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:346890476ccf88dd726e",
+      "target_form": "Побежать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:98e3a325addb53e9524e",
+      "target_form": "Подмести",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:460128e54b922df929f1",
+      "target_form": "Подсчитать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:78ddc82879c41b8a2615",
+      "target_form": "Подсказать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:35d9ac7eb88ee2ec697b",
+      "target_form": "Преувеличить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:f4a7cbe4dce4a5fbb032",
+      "target_form": "Помолчать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:8531004622d5a77d8898",
+      "target_form": "Предчувствовать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4a5557fca4c6325e1524",
+      "target_form": "Предвидеть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:74a62e7ad8054a19ce36",
+      "target_form": "Привезти",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:dae03e491a2fa8fd25c8",
+      "target_form": "Привести",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:a6cfaf887d6ac6c44a25",
+      "target_form": "Проехать",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:f3f2169487ffbd7c842b",
+      "target_form": "Продумать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:dd0da9918ce81536cf99",
+      "target_form": "Прогреть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:0c57751fe9f3f6a11601",
+      "target_form": "Прожарить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:31940e173fd8249e3def",
+      "target_form": "Разрезать",
+      "form_count": 21
+    },
+    {
+      "lexical_unit_id": "lu:b9baa7b63da78fe3c6db",
+      "target_form": "Разглядеть",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:a1ccaa1979e6512f065d",
+      "target_form": "Растолстеть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:96382376d1cb35cff47e",
+      "target_form": "Разбить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:f725ce74bacf9c57fbda",
+      "target_form": "Разорвать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:f8d7c31c3a79e6e0511b",
+      "target_form": "Сыграть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:9e4ae5d764d326aee85b",
+      "target_form": "Сходить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:6902e098535078797dab",
+      "target_form": "Развеселить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:f1fac65c12bd4a900622",
+      "target_form": "Обойти",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:9bfcb09d203f2cafd991",
+      "target_form": "Объехать",
+      "form_count": 11
+    },
+    {
+      "lexical_unit_id": "lu:efdcb8ac982ae97486cd",
+      "target_form": "Обучить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:5c5c24805fb0f0e6d3da",
+      "target_form": "Отвести",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:a08c1834972a123e0733",
+      "target_form": "Отвезти",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:822b9928ba43324ec378",
+      "target_form": "Перевезти",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:d6d27e2d9b164303a02b",
+      "target_form": "Перенести",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:f9a9a7bc307b1d135893",
+      "target_form": "Переболеть",
+      "form_count": 14
+    },
+    {
+      "lexical_unit_id": "lu:209dd2597ad8e7e33789",
+      "target_form": "Обыграть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:ba5d02cb2967f2f47e81",
+      "target_form": "Перезаниматься",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ef99284d620e51bff09f",
+      "target_form": "Отцвести",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:45544fb90a126a5e771e",
+      "target_form": "Отомстить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b53f43893bae1a2366e4",
+      "target_form": "Перехвалить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:8e832d92a50e2f40f7e3",
+      "target_form": "Перехитрить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:7b00b6fccef9b09e994d",
+      "target_form": "Перепробовать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:fe1369aaa78f1ccc8b1b",
+      "target_form": "Обделить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:016ef50267e4fde692c7",
+      "target_form": "Отстирать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:1f3de318e57300e7fc77",
+      "target_form": "Отблагодарить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:eb4d3f0085fa16be1eac",
+      "target_form": "Отговорить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:ee9821b9c9c15a25eb7d",
+      "target_form": "Выяснить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:75e5ae6c5faf92843d32",
+      "target_form": "Затруднить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2551c30ed9a685e6fc3c",
+      "target_form": "Засекретить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:b6cc8d8faa73d4730962",
+      "target_form": "Занизить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:a90d9721b0e3f750909a",
+      "target_form": "Завысить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:fca3dbdfd3ba8bb6216d",
+      "target_form": "Наполнить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:dc6af0b69f363b7446a2",
+      "target_form": "Насытить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:d3db6ed481a1136d9886",
+      "target_form": "Наскучить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:e4e80e56e3963d58ba17",
+      "target_form": "Озаглавить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:9b5d6882a61847b7fa06",
+      "target_form": "Оздоровить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:7d4e934fc6a55772531f",
+      "target_form": "Охладить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:9ed95e3767cf3af4aad6",
+      "target_form": "Осложнить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:281132c93e3cc4ed8d57",
+      "target_form": "Облегчить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:5ae58489b78b66aa8dcf",
+      "target_form": "Обновить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4b87ec6a524822c00fc0",
+      "target_form": "Обезглавить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:f7238de8cbf0df2d362c",
+      "target_form": "Отграничить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:71296439da6db5ed58fc",
+      "target_form": "Пояснить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:582f8274ab9bda2327a2",
+      "target_form": "Удлинить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:12fbbf3dec7e832be599",
+      "target_form": "Укоротить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4d192c7ee0b99678a30c",
+      "target_form": "Удвоить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:f7fbe2cc303e5bc65116",
+      "target_form": "Обнародовать",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:0dbbdfbfeece3e36cf7f",
+      "target_form": "Разъяснить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:71de5043e72dd137df84",
+      "target_form": "Снизить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:af1fb20a5840dc722d47",
+      "target_form": "Отсвечивать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:19b12c9364762fec8dec",
+      "target_form": "Распевать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:42171b3529af43c7eb7a",
+      "target_form": "Заменить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:69f9a80047fbce2e9a65",
+      "target_form": "Сменить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:bf368da961d1789145e1",
+      "target_form": "Выстрелить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:d79bd63e025e2146e895",
+      "target_form": "Пересадить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:14a63c35f6d4be487079",
+      "target_form": "Развесить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:ab81b36637148b368ae9",
+      "target_form": "Отменить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:8d7a4d51a85df3ded33e",
+      "target_form": "Сболтнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:a179babc73755e0dce95",
+      "target_form": "Вызванивать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:0184006e3505e5442091",
+      "target_form": "Взвесить",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:28ecb38f480530f60be0",
+      "target_form": "Покашливать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:2613e3e30d396e362e7e",
+      "target_form": "Названивать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:77908102b1d8ad8f3d94",
+      "target_form": "Закусить",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:dea312ed7314e87c3057",
+      "target_form": "Разгуливать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:4e290457ae78b68c25ba",
+      "target_form": "Раздумывать",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:1aa7f5ffccd24ffe7f53",
+      "target_form": "Всплакнуть",
+      "form_count": 13
+    },
+    {
+      "lexical_unit_id": "lu:dfe88b701c970ea5eada",
+      "target_form": "Обанкротиться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:be3a617be1fa5d55aebb",
+      "target_form": "Посчастливиться",
+      "form_count": 2
+    },
+    {
+      "lexical_unit_id": "lu:83d4da455f2c58a7203c",
+      "target_form": "Распогодиться",
+      "form_count": 2
+    },
+    {
+      "lexical_unit_id": "lu:d962b67866085b04e648",
+      "target_form": "Переговариваться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:76beb8a1cbaafcd0ddaa",
+      "target_form": "Перезваниваться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:1f11d9181963ed9f8b3d",
+      "target_form": "Перешучиваться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:dd3c7871a93fbf32f975",
+      "target_form": "Перешептываться",
+      "form_count": 12
+    },
+    {
+      "lexical_unit_id": "lu:20a8009b25e7f623ee00",
+      "target_form": "Заблудиться",
+      "form_count": 12
+    }
+  ],
+  "unsupported_candidates": [
+    {
+      "lexical_unit_id": "lu:6ac70477989ea43680c8",
+      "sense_ids": [
+        "sense:65b74939b68355460b68"
+      ],
+      "target_form": "Реализировать",
+      "verification_status": "unavailable",
+      "forms": [],
+      "dictionary_paradigm_ids": []
+    },
+    {
+      "lexical_unit_id": "lu:75b8555d4dfba18fa1da",
+      "sense_ids": [
+        "sense:bf6118670a75284977dd"
+      ],
+      "target_form": "Ебануть",
+      "verification_status": "unavailable",
+      "forms": [],
+      "dictionary_paradigm_ids": []
+    },
+    {
+      "lexical_unit_id": "lu:77c5dd12171149a9a184",
+      "sense_ids": [
+        "sense:4849333a789edf4c5d42"
+      ],
+      "target_form": "Лидерствовать",
+      "verification_status": "unavailable",
+      "forms": [],
+      "dictionary_paradigm_ids": []
+    },
+    {
+      "lexical_unit_id": "lu:a9baa8e32de0f4cde583",
+      "sense_ids": [
+        "sense:73f1ba9141f4e123d714"
+      ],
+      "target_form": "Вредничать",
+      "verification_status": "unavailable",
+      "forms": [],
+      "dictionary_paradigm_ids": []
+    }
+  ]
+}

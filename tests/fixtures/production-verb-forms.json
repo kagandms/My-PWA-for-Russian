@@ -1,0 +1,182 @@
+{
+  "fixture_only": true,
+  "source": {
+    "name": "OpenCorpora",
+    "url": "https://opencorpora.org/?page=downloads",
+    "format_url": "https://opencorpora.org/?page=export",
+    "license": "CC-BY-SA-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "revision": "417150",
+    "format_version": "0.92",
+    "compiled_at": "2022-01-08T22:09:24.565962",
+    "dictionary_sha256": "53d95893ba68e4dbcc5c301547d68168556671fbd45ac7a2574070fe23c7a2e5",
+    "distribution": "pymorphy3-dicts-ru==2.4.417150.4580142",
+    "extractor": "pymorphy3==2.0.6; DictionaryAnalyzer only; no predictions",
+    "selection": "exact INFN normal form; same lexeme VERB only; no relations or aspect partners",
+    "excluded_grammemes": [
+      "Arch",
+      "Dist",
+      "Erro",
+      "Infr",
+      "Slng",
+      "Vulg"
+    ]
+  },
+  "data_version": "production-verbs-v1-oc417150",
+  "records": [
+    {
+      "lexical_unit_id": "lu:fixture:читать",
+      "sense_ids": [
+        "sense:fixture:читать"
+      ],
+      "target_form": "читать",
+      "verification_status": "verified",
+      "forms": [
+        "читаем",
+        "читает",
+        "читаете",
+        "читаешь",
+        "читай",
+        "читайте",
+        "читал",
+        "читала",
+        "читали",
+        "читало",
+        "читаю",
+        "читают"
+      ],
+      "dictionary_paradigm_ids": [
+        321
+      ]
+    },
+    {
+      "lexical_unit_id": "lu:fixture:мыть",
+      "sense_ids": [
+        "sense:fixture:мыть"
+      ],
+      "target_form": "мыть",
+      "verification_status": "verified",
+      "forms": [
+        "моем",
+        "моет",
+        "моете",
+        "моешь",
+        "мой",
+        "мойте",
+        "мою",
+        "моют",
+        "мыл",
+        "мыла",
+        "мыли",
+        "мыло"
+      ],
+      "dictionary_paradigm_ids": [
+        2073
+      ]
+    },
+    {
+      "lexical_unit_id": "lu:fixture:мыться",
+      "sense_ids": [
+        "sense:fixture:мыться"
+      ],
+      "target_form": "мыться",
+      "verification_status": "verified",
+      "forms": [
+        "моемся",
+        "моетесь",
+        "моется",
+        "моешься",
+        "мойся",
+        "мойтесь",
+        "моюсь",
+        "моются",
+        "мылась",
+        "мылись",
+        "мылось",
+        "мылся"
+      ],
+      "dictionary_paradigm_ids": [
+        1892
+      ]
+    },
+    {
+      "lexical_unit_id": "lu:fixture:быть",
+      "sense_ids": [
+        "sense:fixture:быть"
+      ],
+      "target_form": "быть",
+      "verification_status": "verified",
+      "forms": [
+        "будем",
+        "будет",
+        "будете",
+        "будешь",
+        "буду",
+        "будут",
+        "будь",
+        "будьте",
+        "был",
+        "была",
+        "были",
+        "было",
+        "е",
+        "есть"
+      ],
+      "dictionary_paradigm_ids": [
+        620
+      ]
+    },
+    {
+      "lexical_unit_id": "lu:fixture:идти",
+      "sense_ids": [
+        "sense:fixture:идти"
+      ],
+      "target_form": "идти",
+      "verification_status": "verified",
+      "forms": [
+        "иди",
+        "идите",
+        "иду",
+        "идут",
+        "идём",
+        "идёмте",
+        "идёт",
+        "идёте",
+        "идёшь",
+        "шла",
+        "шли",
+        "шло",
+        "шёл"
+      ],
+      "dictionary_paradigm_ids": [
+        1696
+      ]
+    },
+    {
+      "lexical_unit_id": "lu:fixture:взять",
+      "sense_ids": [
+        "sense:fixture:взять"
+      ],
+      "target_form": "взять",
+      "verification_status": "verified",
+      "forms": [
+        "взял",
+        "взяла",
+        "взяли",
+        "взяло",
+        "возьми",
+        "возьмите",
+        "возьму",
+        "возьмут",
+        "возьмём",
+        "возьмёмте",
+        "возьмёт",
+        "возьмёте",
+        "возьмёшь"
+      ],
+      "dictionary_paradigm_ids": [
+        817
+      ]
+    }
+  ]
+}

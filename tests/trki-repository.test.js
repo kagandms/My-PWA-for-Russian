@@ -148,3 +148,18 @@ test('loads versioned source catalog and exercise artifacts through the bound fe
     assert.equal(result.source_count, 1);
     assert.deepEqual(Array.from(repository.getObjectiveExercises(), item => item.exercise_id), ['trki:b1:reading:1']);
 });
+
+test('loads the authored Reading and Test set as practice-only while preserving the existing scored pool', () => {
+    const Repository = loadRepository();
+    const repository = new Repository();
+    const sourceCatalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/trki/source-catalog.v1.json'), 'utf8'));
+    const exercises = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/trki/exercises.v1.json'), 'utf8'));
+
+    repository.loadFromArtifacts({ sourceCatalog: sourceCatalog.sources, exercises: exercises.exercises });
+
+    const authored = repository.getAllExercises().filter(exercise => exercise.source_reference?.source_id === 'src:authored:trki-reading-test-2026-10');
+    assert.equal(authored.length, 8);
+    assert.equal(authored.every(exercise => repository.isObjectiveScoreable(exercise) === false), true);
+    assert.equal(repository.getObjectiveExercises().length, 5);
+    assert.equal(authored.filter(exercise => exercise.section === 'reading').length, 4);
+});

@@ -1,0 +1,590 @@
+{
+  "schema_version": 1,
+  "artifact_type": "candidate-trki-expansion-authoring-seeds",
+  "artifact_version": "expansion02-trki-authoring-v1",
+  "passages": [
+    {
+      "number": 1,
+      "context_batch_numbers": [
+        19
+      ],
+      "text": "Во вторник в университете отключили отопление в старом корпусе. Занятие перенесли в новую аудиторию на первом этаже. На двери старого кабинета повесили записку с номером комнаты. Студентам предложили прийти на десять минут раньше, чтобы найти новое помещение.",
+      "meaning_tr": "Salı günü üniversitenin eski binasında ısıtma kapatıldı. Ders birinci kattaki yeni bir sınıfa taşındı. Eski dersliğin kapısına oda numarasını içeren bir not asıldı. Öğrencilere yeni yeri bulmak için on dakika erken gelmeleri önerildi.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Где будет проходить перенесённое занятие?",
+          "options": [
+            "В новой аудитории на первом этаже.",
+            "В старом кабинете.",
+            "В библиотеке."
+          ],
+          "accepted_option_indices": [
+            0
+          ],
+          "rationale_tr": "Metin yeni yerin birinci kattaki yeni sınıf olduğunu açıkça söylüyor.",
+          "option_rationales_tr": [
+            "İkinci cümlede doğrudan belirtilmiş.",
+            "Eski derslik terk edilen yer; kapısına yalnız not asılıyor.",
+            "Metinde kütüphane yok."
+          ],
+          "answer_support_span": "в новую аудиторию на первом этаже"
+        },
+        {
+          "number": 2,
+          "prompt": "Зачем студентам предложили прийти на десять минут раньше?",
+          "options": [
+            "Чтобы успеть найти новое помещение.",
+            "Чтобы включить отопление.",
+            "Чтобы встретиться с библиотекарем."
+          ],
+          "accepted_option_indices": [
+            0
+          ],
+          "rationale_tr": "Son cümlede erken geliş önerisinin amacı yeni odayı bulmak olarak açıklanıyor.",
+          "option_rationales_tr": [
+            "Son cümlenin açık amaç yan cümlesi.",
+            "Öğrencilere ısıtmayı açma görevi verilmemiş.",
+            "Kütüphaneci metinde yok."
+          ],
+          "answer_support_span": "чтобы найти новое помещение"
+        }
+      ],
+      "context_surfaces": [
+        "аудиторию"
+      ]
+    },
+    {
+      "number": 2,
+      "context_batch_numbers": [
+        20,
+        16,
+        17
+      ],
+      "text": "У музея появилась афиша вечерней встречи с фотографом. Вход на встречу бесплатный, но места нужно заранее забронировать на сайте. Фотограф покажет черновик будущей книги и расскажет, как отбирает снимки. В конце гости смогут задать вопросы.",
+      "meaning_tr": "Müzenin yanında fotoğrafçıyla yapılacak akşam buluşmasının afişi çıktı. Giriş ücretsiz, ancak yerlerin internet sitesinden önceden ayrılması gerekiyor. Fotoğrafçı gelecekteki kitabının taslağını gösterip fotoğrafları nasıl seçtiğini anlatacak. Sonunda konuklar soru sorabilecek.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Что нужно сделать заранее, чтобы попасть на встречу?",
+          "options": [
+            "Забронировать место на сайте.",
+            "Купить книгу фотографа.",
+            "Оплатить вход в кассе."
+          ],
+          "accepted_option_indices": [
+            0
+          ],
+          "rationale_tr": "Önceden yapılması gereken tek iş ikinci cümlede yer ayırmak.",
+          "option_rationales_tr": [
+            "Önceden rezervasyon açıkça isteniyor.",
+            "Kitap satın alma şartı yok.",
+            "Girişin ücretsiz olduğu açıkça belirtiliyor."
+          ],
+          "answer_support_span": "места нужно заранее забронировать на сайте"
+        },
+        {
+          "number": 2,
+          "prompt": "Когда гости смогут задать вопросы фотографу?",
+          "options": [
+            "В конце встречи.",
+            "Только до начала встречи.",
+            "Во время покупки билетов."
+          ],
+          "accepted_option_indices": [
+            0
+          ],
+          "rationale_tr": "Son cümlede soru sorma zamanı sonunda olarak veriliyor.",
+          "option_rationales_tr": [
+            "Son cümlenin doğrudan zamanı.",
+            "Sadece başlangıç öncesi sınırlaması yok ve son cümleyle çelişiyor.",
+            "Bilet satın alma olayı yok; giriş ücretsiz."
+          ],
+          "answer_support_span": "В конце гости смогут задать вопросы"
+        }
+      ],
+      "context_surfaces": [
+        "афиша",
+        "встречи",
+        "черновик"
+      ]
+    },
+    {
+      "number": 3,
+      "context_batch_numbers": [
+        25,
+        30,
+        29
+      ],
+      "text": "В пятницу Лена пришла на вокзал за час до отправления поезда. На табло было сообщение: продажа билетов на её рейс уже закончилась. Лена открыла приложение и нашла билет на более поздний поезд. Покупка заняла несколько минут, поэтому она успела спокойно пообедать перед дорогой.",
+      "meaning_tr": "Cuma günü Lena trenin kalkışından bir saat önce istasyona geldi. Ekranda onun seferi için bilet satışının bittiği yazıyordu. Lena uygulamayı açtı ve daha geç bir tren için bilet buldu. Satın alma birkaç dakika sürdü; bu nedenle yolculuktan önce rahatça öğle yemeği yiyebildi.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Почему Лена стала искать билет на более поздний поезд?",
+          "options": [
+            "Продажа билетов на её рейс закончилась.",
+            "Её поезд отменили.",
+            "Она забыла дома паспорт."
+          ],
+          "accepted_option_indices": [
+            0
+          ],
+          "rationale_tr": "Ekrandaki açık bildirim arama nedenini veriyor; sefer iptali veya pasaport kaybı çıkarılmıyor.",
+          "option_rationales_tr": [
+            "İkinci cümlede açık neden.",
+            "Seferin iptal edildiği söylenmiyor.",
+            "Pasaport hakkında bilgi yok."
+          ],
+          "answer_support_span": "продажа билетов на её рейс уже закончилась"
+        },
+        {
+          "number": 2,
+          "prompt": "Сколько времени заняла покупка нового билета?",
+          "options": [
+            "Несколько минут.",
+            "Один час.",
+            "Весь день."
+          ],
+          "accepted_option_indices": [
+            0
+          ],
+          "rationale_tr": "Soru yeni biletin satın alma süresini soruyor; erken gelişteki bir saatle karıştırılmıyor.",
+          "option_rationales_tr": [
+            "Son cümlede doğrudan süre.",
+            "Bir saat, istasyona kalkıştan ne kadar önce gelindiğidir.",
+            "Gün boyu süren alışveriş yok."
+          ],
+          "answer_support_span": "Покупка заняла несколько минут"
+        }
+      ],
+      "context_surfaces": [
+        "вокзал",
+        "продажа",
+        "Покупка"
+      ]
+    },
+    {
+      "number": 4,
+      "context_batch_numbers": [
+        31,
+        32,
+        35,
+        29
+      ],
+      "text": "После ремонта соседи обсуждали чистоту в общем коридоре. На полу снова появилась грязь, хотя уборка была утром. Игорь предложил положить у входа дополнительный коврик. Для покупки коврика он попросил согласие остальных жильцов; решение отложили до субботы.",
+      "meaning_tr": "Tadilattan sonra komşular ortak koridorun temizliğini konuşuyordu. Sabah temizlik yapılmış olmasına rağmen yerde yeniden kir oluştu. İgor girişe ek bir paspas konmasını önerdi. Paspası almak için diğer sakinlerin onayını istedi; karar cumartesiye ertelendi.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Что предложил Игорь?",
+          "options": [
+            "Положить у входа дополнительный коврик.",
+            "Отменить утреннюю уборку.",
+            "Закрыть коридор до субботы."
+          ],
+          "accepted_option_indices": [
+            0
+          ],
+          "rationale_tr": "Üçüncü cümle İgor’un önerisini doğrudan adlandırıyor.",
+          "option_rationales_tr": [
+            "Öneri üçüncü cümlede birebir olay olarak var.",
+            "Temizliği iptal etme önerisi yok.",
+            "Koridorun kapatılması söylenmiyor."
+          ],
+          "answer_support_span": "положить у входа дополнительный коврик"
+        },
+        {
+          "number": 2,
+          "prompt": "До какого дня отложили решение о покупке?",
+          "options": [
+            "До субботы.",
+            "До пятницы.",
+            "До вторника."
+          ],
+          "accepted_option_indices": [
+            0
+          ],
+          "rationale_tr": "Son cümlede kararın cumartesiye ertelendiği yazıyor.",
+          "option_rationales_tr": [
+            "Açık erteleme günü.",
+            "Bu metinde cuma yok; başka metinden taşınmamalı.",
+            "Bu metinde salı yok; ilk metinden taşınmamalı."
+          ],
+          "answer_support_span": "решение отложили до субботы"
+        }
+      ],
+      "context_surfaces": [
+        "чистоту",
+        "грязь",
+        "согласие",
+        "покупки"
+      ]
+    },
+    {
+      "number": 5,
+      "context_batch_numbers": [
+        1,
+        40,
+        15,
+        28,
+        24
+      ],
+      "text": "На даче у Ольги есть небольшая мастерская. Все инструменты принадлежат её отцу, поэтому перед работой она спрашивает у него разрешение. В прошлое воскресенье был дождливый день, и Ольга осталась в мастерской. Она открыла окно, чтобы в комнате был свежий воздух, и закончила собирать деревянную полку.",
+      "meaning_tr": "Olga’nın yazlığında küçük bir atölye var. Tüm aletler babasına ait; bu yüzden çalışmaya başlamadan önce ondan izin istiyor. Geçen pazar yağmurlu bir gündü ve Olga atölyede kaldı. Odada temiz hava olması için pencereyi açtı ve ahşap rafı monte etmeyi bitirdi.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Кому принадлежат инструменты в мастерской?",
+          "options": [
+            "Отцу Ольги.",
+            "Её соседу.",
+            "Преподавателю."
+          ],
+          "accepted_option_indices": [
+            0
+          ],
+          "rationale_tr": "İkinci cümlede aletlerin sahibinin Olga’nın babası olduğu açıkça veriliyor.",
+          "option_rationales_tr": [
+            "Sahip açıkça её отцу.",
+            "Komşu anılmıyor.",
+            "Öğretmen anılmıyor."
+          ],
+          "answer_support_span": "Все инструменты принадлежат её отцу"
+        },
+        {
+          "number": 2,
+          "prompt": "Зачем Ольга открыла окно?",
+          "options": [
+            "Чтобы в комнате был свежий воздух.",
+            "Чтобы передать инструменты соседу.",
+            "Чтобы посмотреть расписание поездов."
+          ],
+          "accepted_option_indices": [
+            0
+          ],
+          "rationale_tr": "Son cümle pencerenin açılma amacını doğrudan veriyor.",
+          "option_rationales_tr": [
+            "Açık amaç yan cümlesi.",
+            "Komşuya alet verme olayı yok.",
+            "Tren tarifesi bu metinde yok."
+          ],
+          "answer_support_span": "чтобы в комнате был свежий воздух"
+        }
+      ],
+      "context_surfaces": [
+        "даче",
+        "принадлежат",
+        "дождливый",
+        "разрешение",
+        "воздух"
+      ]
+    }
+  ],
+  "grammar": [
+    [
+      40,
+      "Эти ключи принадлежат ___.",
+      [
+        "учителю",
+        "учитель",
+        "учителя",
+        "учителем"
+      ],
+      [
+        "Sahip yönelme hâliyle verilir: учителю.",
+        "Yalın hâl sahip tamamlayıcısı olamaz.",
+        "Genitif/akuzatif biçim yönelme değildir.",
+        "Araç hâli yönelme değildir."
+      ]
+    ],
+    [
+      39,
+      "Я сомневаюсь ___ точности этой записи.",
+      [
+        "в",
+        "на",
+        "к",
+        "от"
+      ],
+      [
+        "Şüphe konusu в + bulunma hâliyle verilir.",
+        "Bu fiilin konu yönetimini karşılamaz.",
+        "Yönelme edatı burada bulunan biçimle uyuşmaz.",
+        "Kaynak edatı farklı anlam bağı ister."
+      ]
+    ],
+    [
+      38,
+      "Нина сердится ___ брата за опоздание.",
+      [
+        "на",
+        "к",
+        "у",
+        "с"
+      ],
+      [
+        "Kızılan kişi на + belirtme hâlindedir.",
+        "Yönelme брата biçimiyle uyuşmaz.",
+        "У брата yer/sahip anlamı kurar; kızılan kişiyi vermez.",
+        "С брата bu fiilin kişi tamamlayıcısı değildir."
+      ]
+    ],
+    [
+      45,
+      "В мастерской нужно соблюдать ___.",
+      [
+        "правила",
+        "правилам",
+        "правилами",
+        "правил"
+      ],
+      [
+        "Geçişli fiilin olumlu doğrudan nesnesi belirtme çoğul.",
+        "Yönelme çoğul bu nesne değildir.",
+        "Araç çoğul bu nesne değildir.",
+        "Olumsuzluk veya miktar yok; genitif burada doğrudan nesneyi karşılamaz."
+      ]
+    ],
+    [
+      36,
+      "На тренировке дети учатся ловить ___.",
+      [
+        "мяч",
+        "мяча",
+        "мячу",
+        "мячом"
+      ],
+      [
+        "Cansız tekil belirtme: мяч.",
+        "Bu olumlu cümlede genitif gerekmez.",
+        "Yönelme doğrudan nesne değildir.",
+        "Araç biçimi nesne değildir."
+      ]
+    ],
+    [
+      21,
+      "В шкафу нет чистой ___.",
+      [
+        "банки",
+        "банку",
+        "банке",
+        "банкой"
+      ],
+      [
+        "Нет ile tekil genitif банки; чистой tekilliği belirler.",
+        "Belirtme bu yokluk yapısına uymaz.",
+        "Yönelme/bulunma uymaz.",
+        "Araç uymaz."
+      ]
+    ],
+    [
+      19,
+      "После лекции мы остались в ___.",
+      [
+        "аудитории",
+        "аудиторию",
+        "аудиторией",
+        "аудитория"
+      ],
+      [
+        "Kalınan konum в + bulunma.",
+        "Yön bildiren belirtme hareket olmayan остались ile uymaz.",
+        "Araç biçimi в tamamlayıcısı olamaz.",
+        "Yalın hâl edat tamamlayıcısı olamaz."
+      ]
+    ],
+    [
+      6,
+      "На столе лежит ___ журнал.",
+      [
+        "толстый",
+        "толстая",
+        "толстое",
+        "толстые"
+      ],
+      [
+        "Журнал eril tekil yalın; толстый uyumlu.",
+        "Dişil biçim uymaz.",
+        "Nötr biçim uymaz.",
+        "Çoğul biçim uymaz."
+      ]
+    ],
+    [
+      9,
+      "Этот лимон слишком ___ для напитка.",
+      [
+        "кислый",
+        "кислая",
+        "кислое",
+        "кислые"
+      ],
+      [
+        "Лимон eril tekil; кислый uygun uzun biçim.",
+        "Dişil uymaz.",
+        "Nötr uymaz.",
+        "Çoğul uymaz."
+      ]
+    ],
+    [
+      10,
+      "Я купил ___ тетрадь.",
+      [
+        "тонкую",
+        "тонкая",
+        "тонкий",
+        "тонкое"
+      ],
+      [
+        "Тетрадь dişil tekil belirtme; тонкую.",
+        "Yalın dişil nesne hâline uymaz.",
+        "Eril biçim uymaz.",
+        "Nötr biçim uymaz."
+      ]
+    ]
+  ],
+  "lexicon": [
+    [
+      1,
+      "Как называется загородный дом, где семья проводит летние выходные?",
+      [
+        "Дача.",
+        "Вокзал.",
+        "Аудитория."
+      ],
+      [
+        "Yazlık ev bağlamı.",
+        "Ulaşım terminali; yazlık ev değil.",
+        "Derslik veya dinleyici grubu; yazlık değil."
+      ]
+    ],
+    [
+      17,
+      "Павел ещё меняет текст заявления. Как назвать этот незавершённый вариант?",
+      [
+        "Черновик.",
+        "Чистовик.",
+        "Афиша."
+      ],
+      [
+        "Henüz değiştirilen taslak.",
+        "Temiz son nüsha, незавершённый ile çelişir.",
+        "Etkinlik afişi; başvuru taslağı değil."
+      ]
+    ],
+    [
+      18,
+      "Все исправления внесены, текст аккуратно переписан. Как назвать готовый экземпляр?",
+      [
+        "Чистовик.",
+        "Черновик.",
+        "Бланк."
+      ],
+      [
+        "Düzeltilmiş temiz nüsha.",
+        "Son olmayan taslak; hazır temiz nüsha değil.",
+        "Doldurulacak şablon; verilen tamamlanmış nüsha niteliğini adlandırmaz."
+      ]
+    ],
+    [
+      20,
+      "Как называется вывешенное у театра красочное сообщение о спектакле?",
+      [
+        "Афиша.",
+        "Согласие.",
+        "Разрешение."
+      ],
+      [
+        "Gösteri afişi.",
+        "Onay anlamı; ilan nesnesini adlandırmaz.",
+        "İzin; afiş değil."
+      ]
+    ],
+    [
+      22,
+      "На листе уже напечатаны названия граф, но сведения нужно вписать самому. Что вы получили?",
+      [
+        "Бланк.",
+        "Чистовик.",
+        "Афиша."
+      ],
+      [
+        "Doldurulacak form.",
+        "Son nüsha değil; doldurulacak boş alanlar var.",
+        "Etkinlik ilanı değil."
+      ]
+    ],
+    [
+      25,
+      "Где пассажиры ждут поезд и покупают железнодорожные билеты?",
+      [
+        "На вокзале.",
+        "В аудитории.",
+        "На даче."
+      ],
+      [
+        "Tren bağlamı istasyonu seçer.",
+        "Derslik; normal bilet hizmet yeri değil.",
+        "Yazlık; normal istasyon değil."
+      ]
+    ],
+    [
+      2,
+      "Плащ промок под дождём. Каким он стал?",
+      [
+        "Мокрым.",
+        "Сытым.",
+        "Смелым."
+      ],
+      [
+        "Islanmış nesne.",
+        "Tokluk canlıyla ilgilidir.",
+        "Cesaret burada nesnenin ıslanmasını anlatmaz."
+      ]
+    ],
+    [
+      8,
+      "После обеда кот больше не хочет есть. Какой он?",
+      [
+        "Сытый.",
+        "Кислый.",
+        "Узкий."
+      ],
+      [
+        "Açlığı giderilmiş.",
+        "Tat veya mecazî yüz ifadesi tok olmayı anlatmaz.",
+        "Genişlik karşıtı; tokluk değil."
+      ]
+    ],
+    [
+      13,
+      "Администратор терпеливо выслушал гостя и ответил без грубости. Какой это человек?",
+      [
+        "Вежливый.",
+        "Кислый.",
+        "Дождливый."
+      ],
+      [
+        "Kibar davranış.",
+        "Asık yüzlü mecazı olabilir ama bu davranıştan çıkmaz.",
+        "Hava/dönem sıfatı; insanın kibarlığını anlatmaz."
+      ]
+    ],
+    [
+      35,
+      "Начальник ответил: «Да, я разрешаю изменить график». Что он дал?",
+      [
+        "Согласие.",
+        "Афишу.",
+        "Грязь."
+      ],
+      [
+        "Açık onay sözü.",
+        "Fiziksel ilan verilmedi.",
+        "Kir verme anlamı yok."
+      ]
+    ]
+  ],
+  "verification_status": "candidate",
+  "exercise_eligible": false
+}

@@ -1,0 +1,864 @@
+{
+  "schema_version": 1,
+  "artifact_type": "trki-reading-microtext-candidate-content",
+  "artifact_version": "trki-reading-candidates-v1",
+  "publication_scope": "study-practice-candidate-only",
+  "source_catalog": "source-catalog.v1.json",
+  "estimated_level_policy": "editorial_estimate_not_official_CEFR_or_TRKI_classification",
+  "passage_count": 4,
+  "question_count": 8,
+  "passages": [
+    {
+      "id": "pilot-trki-reading-01",
+      "level": "B1_editorial_estimate",
+      "skill": "reading_for_explicit_details",
+      "text": "В этот день в районном центре открыли временный пункт выдачи книг. Он будет работать до конца ремонта в библиотеке. Утром посетителей было мало, но после обеда пришли родители с детьми. Сотрудники попросили возвращать книги в тот же пункт.",
+      "tr": "O gün ilçe merkezinde geçici bir kitap teslim noktası açıldı. Kütüphanedeki tadilat bitene kadar çalışacak. Sabah az ziyaretçi vardı; öğleden sonra çocuklu aileler geldi. Çalışanlar kitapların aynı noktaya iade edilmesini istedi.",
+      "targets": [
+        "pilot-01",
+        "pilot-20"
+      ],
+      "context": [],
+      "questions": [
+        {
+          "question_id": "pilot-trki-reading-01-q1",
+          "prompt": "До какого события будет работать временный пункт выдачи книг?",
+          "options": [
+            {
+              "option_id": "pilot-trki-reading-01-q1:o1",
+              "text": "До конца ремонта в библиотеке."
+            },
+            {
+              "option_id": "pilot-trki-reading-01-q1:o2",
+              "text": "До конца лета."
+            },
+            {
+              "option_id": "pilot-trki-reading-01-q1:o3",
+              "text": "До возвращения всех книг."
+            }
+          ],
+          "answer_index": 0,
+          "rationale_ru": "Текст прямо устанавливает срок работы пункта: до конца ремонта в библиотеке.",
+          "target_pilot_ids": [],
+          "assessment_type": "single_best_answer_editorial_candidate",
+          "context_pilot_ids": [
+            "pilot-01",
+            "pilot-20"
+          ],
+          "question_scope": {
+            "target_pilot_ids": [],
+            "context_pilot_ids": [
+              "pilot-01",
+              "pilot-20"
+            ],
+            "lexical_measurement": "Reading comprehension only; passage vocabulary occurrence is not evidence that this question tests that lexical sense."
+          },
+          "rationale_tr": "Çalışma süresinin bitiş olayı metindeki ikinci cümlede açık: kütüphanedeki tadilatın bitmesi.",
+          "text_evidence": {
+            "passage_id": "pilot-trki-reading-01",
+            "sentence_indexes_one_based": [
+              2
+            ],
+            "source_role": "answer evidence from the original passage, not a dictionary-meaning assessment"
+          },
+          "option_reviews": [
+            {
+              "option_id": "pilot-trki-reading-01-q1:o1",
+              "disposition": "accepted",
+              "rationale": "Tadilatın sonu metindeki açık kapanış olayıdır."
+            },
+            {
+              "option_id": "pilot-trki-reading-01-q1:o2",
+              "disposition": "not_accepted",
+              "rationale": "Yaz sonu bilgisi verilmemiştir."
+            },
+            {
+              "option_id": "pilot-trki-reading-01-q1:o3",
+              "disposition": "not_accepted",
+              "rationale": "Bütün kitapların dönüşü süre sınırı değildir."
+            }
+          ],
+          "editorial_review": {
+            "result": "reviewed_single_key_supported",
+            "rationale": "Çalışma süresinin bitiş olayı metindeki ikinci cümlede açık: kütüphanedeki tadilatın bitmesi.",
+            "correction": "Çıkarım gerektiren neden sorusu açık bitiş olayını soracak biçimde yazıldı; üç seçenek aynı süre yapısında.",
+            "remaining_uncertainty": "Somut metin/anahtar belirsizliği saptanmadı.",
+            "study_recommendation": "recommend_study",
+            "independent_human_review": false
+          },
+          "source_id": "src:trki-format-pushkin-2026",
+          "source_url": "https://www.pushkin.institute/certificates/trki/",
+          "source_role": "reading subtest format reference only",
+          "accepted_option_ids": [
+            "pilot-trki-reading-01-q1:o1"
+          ],
+          "answer_key": {
+            "option_id": "pilot-trki-reading-01-q1:o1"
+          },
+          "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+          "all_valid_answers_recorded": true,
+          "review_status": "candidate_ai_editorial_review",
+          "independent_human_review": false,
+          "verification_status": "candidate",
+          "exercise_eligible": false
+        },
+        {
+          "question_id": "pilot-trki-reading-01-q2",
+          "prompt": "Когда в пункт пришли родители с детьми?",
+          "options": [
+            {
+              "option_id": "pilot-trki-reading-01-q2:o1",
+              "text": "Утром."
+            },
+            {
+              "option_id": "pilot-trki-reading-01-q2:o2",
+              "text": "После обеда."
+            },
+            {
+              "option_id": "pilot-trki-reading-01-q2:o3",
+              "text": "До открытия."
+            }
+          ],
+          "answer_index": 1,
+          "rationale_ru": "Текст прямо сообщает, что родители с детьми пришли после обеда.",
+          "target_pilot_ids": [],
+          "assessment_type": "single_best_answer_editorial_candidate",
+          "context_pilot_ids": [
+            "pilot-01",
+            "pilot-20"
+          ],
+          "question_scope": {
+            "target_pilot_ids": [],
+            "context_pilot_ids": [
+              "pilot-01",
+              "pilot-20"
+            ],
+            "lexical_measurement": "Reading comprehension only; passage vocabulary occurrence is not evidence that this question tests that lexical sense."
+          },
+          "rationale_tr": "Ailelerin geliş zamanı metinde açıkça öğleden sonra olarak veriliyor.",
+          "text_evidence": {
+            "passage_id": "pilot-trki-reading-01",
+            "sentence_indexes_one_based": [
+              3
+            ],
+            "source_role": "answer evidence from the original passage, not a dictionary-meaning assessment"
+          },
+          "option_reviews": [
+            {
+              "option_id": "pilot-trki-reading-01-q2:o1",
+              "disposition": "not_accepted",
+              "rationale": "Ailelerin sabah geldiği söylenmez."
+            },
+            {
+              "option_id": "pilot-trki-reading-01-q2:o2",
+              "disposition": "accepted",
+              "rationale": "Aileler öğleden sonra gelmiştir."
+            },
+            {
+              "option_id": "pilot-trki-reading-01-q2:o3",
+              "disposition": "not_accepted",
+              "rationale": "Punktun açılışından önce geliş bilgisi yoktur."
+            }
+          ],
+          "editorial_review": {
+            "result": "reviewed_single_key_supported",
+            "rationale": "Ailelerin geliş zamanı metinde açıkça öğleden sonra olarak veriliyor.",
+            "correction": "Metnin vermediği ziyaretçi sayısı karşılaştırması kaldırıldı; ailelerin geliş zamanı soruldu.",
+            "remaining_uncertainty": "Somut metin/anahtar belirsizliği saptanmadı.",
+            "study_recommendation": "recommend_study",
+            "independent_human_review": false
+          },
+          "source_id": "src:trki-format-pushkin-2026",
+          "source_url": "https://www.pushkin.institute/certificates/trki/",
+          "source_role": "reading subtest format reference only",
+          "accepted_option_ids": [
+            "pilot-trki-reading-01-q2:o2"
+          ],
+          "answer_key": {
+            "option_id": "pilot-trki-reading-01-q2:o2"
+          },
+          "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+          "all_valid_answers_recorded": true,
+          "review_status": "candidate_ai_editorial_review",
+          "independent_human_review": false,
+          "verification_status": "candidate",
+          "exercise_eligible": false
+        }
+      ],
+      "candidate_status": "candidate",
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "assessment_policy": "practice_only_unscored_until_owner_and_independent_review",
+      "source": {
+        "source_id": "src:authoring-and-lexical-review",
+        "source_role": "original-authored-microtext-and-question; Pushkin source supports task format only",
+        "source_url": "https://www.pushkin.institute/certificates/trki/",
+        "copyright_status": "no official passage copied",
+        "text_length_note": "Short micro-text, deliberately not presented as official exam-length passage."
+      },
+      "lexical_references": [
+        {
+          "lexical_unit_id": "lu:04e40af3c6d1a68f317b",
+          "sense_id": "sense:1aceba2a35bd84e5165e",
+          "pilot_id": "pilot-01",
+          "role": "target",
+          "target_meaning_tr": "Geçici",
+          "source_id": "src:gramota:pilot-01",
+          "source_url": "https://gramota.ru/meta/vremennyy"
+        },
+        {
+          "lexical_unit_id": "lu:c5e62148536be2377474",
+          "sense_id": "sense:5fb938ecbdb896e9423a",
+          "pilot_id": "pilot-20",
+          "role": "target",
+          "target_meaning_tr": "gün",
+          "source_id": "src:gramota:pilot-20",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%B5%D0%BD%D1%8C"
+        }
+      ]
+    },
+    {
+      "id": "pilot-trki-reading-02",
+      "level": "B1_editorial_estimate",
+      "skill": "reading_for_purpose_and_outcome",
+      "text": "В городском чате появилось объявление о вакансии помощника в книжном магазине. Дина отправила резюме и получила приглашение на собеседование. На встрече работодатель спросил её об опыте работы и графике. После разговора он попросил прислать рекомендации.",
+      "tr": "Şehir sohbet grubunda kitapçı için yardımcı aranmasına dair bir ilan çıktı. Dina özgeçmişini gönderdi ve iş görüşmesine davet aldı. Görüşmede işveren ona iş deneyimini ve çalışma saatlerini sordu. Sonra referanslarını göndermesini istedi.",
+      "targets": [
+        "pilot-22",
+        "pilot-23"
+      ],
+      "context": [],
+      "questions": [
+        {
+          "question_id": "pilot-trki-reading-02-q1",
+          "prompt": "О какой вакансии было объявление?",
+          "options": [
+            {
+              "option_id": "pilot-trki-reading-02-q1:o1",
+              "text": "Помощника в книжном магазине."
+            },
+            {
+              "option_id": "pilot-trki-reading-02-q1:o2",
+              "text": "Преподавателя в колледже."
+            },
+            {
+              "option_id": "pilot-trki-reading-02-q1:o3",
+              "text": "Водителя автобуса."
+            }
+          ],
+          "answer_index": 0,
+          "rationale_ru": "Название вакансии указано в первом предложении.",
+          "target_pilot_ids": [],
+          "assessment_type": "single_best_answer_editorial_candidate",
+          "context_pilot_ids": [
+            "pilot-22",
+            "pilot-23"
+          ],
+          "question_scope": {
+            "target_pilot_ids": [],
+            "context_pilot_ids": [
+              "pilot-22",
+              "pilot-23"
+            ],
+            "lexical_measurement": "Reading comprehension only; passage vocabulary occurrence is not evidence that this question tests that lexical sense."
+          },
+          "rationale_tr": "İlk cümlede kitapçı yardımcısı pozisyonu doğrudan yazılı.",
+          "text_evidence": {
+            "passage_id": "pilot-trki-reading-02",
+            "sentence_indexes_one_based": [
+              1
+            ],
+            "source_role": "answer evidence from the original passage, not a dictionary-meaning assessment"
+          },
+          "option_reviews": [
+            {
+              "option_id": "pilot-trki-reading-02-q1:o1",
+              "disposition": "accepted",
+              "rationale": "İlan edilen pozisyon budur."
+            },
+            {
+              "option_id": "pilot-trki-reading-02-q1:o2",
+              "disposition": "not_accepted",
+              "rationale": "Kolejde öğretmen pozisyonu geçmez."
+            },
+            {
+              "option_id": "pilot-trki-reading-02-q1:o3",
+              "disposition": "not_accepted",
+              "rationale": "Otobüs şoförlüğü geçmez."
+            }
+          ],
+          "editorial_review": {
+            "result": "reviewed_single_key_supported",
+            "rationale": "İlk cümlede kitapçı yardımcısı pozisyonu doğrudan yazılı.",
+            "correction": "Dina’nın ilana yanıt verdiği çıkarımı yerine ilanın hangi pozisyona ait olduğu soruldu.",
+            "remaining_uncertainty": "Somut metin/anahtar belirsizliği saptanmadı.",
+            "study_recommendation": "recommend_study",
+            "independent_human_review": false
+          },
+          "source_id": "src:trki-format-pushkin-2026",
+          "source_url": "https://www.pushkin.institute/certificates/trki/",
+          "source_role": "reading subtest format reference only",
+          "accepted_option_ids": [
+            "pilot-trki-reading-02-q1:o1"
+          ],
+          "answer_key": {
+            "option_id": "pilot-trki-reading-02-q1:o1"
+          },
+          "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+          "all_valid_answers_recorded": true,
+          "review_status": "candidate_ai_editorial_review",
+          "independent_human_review": false,
+          "verification_status": "candidate",
+          "exercise_eligible": false
+        },
+        {
+          "question_id": "pilot-trki-reading-02-q2",
+          "prompt": "О чём работодатель спросил Дину?",
+          "options": [
+            {
+              "option_id": "pilot-trki-reading-02-q2:o1",
+              "text": "Об опыте работы и графике."
+            },
+            {
+              "option_id": "pilot-trki-reading-02-q2:o2",
+              "text": "О её поездке в другой город."
+            },
+            {
+              "option_id": "pilot-trki-reading-02-q2:o3",
+              "text": "О расписании занятий в колледже."
+            }
+          ],
+          "answer_index": 0,
+          "rationale_ru": "В тексте прямо сказано, что работодатель спросил об опыте работы и графике.",
+          "target_pilot_ids": [],
+          "assessment_type": "single_best_answer_editorial_candidate",
+          "context_pilot_ids": [
+            "pilot-22",
+            "pilot-23"
+          ],
+          "question_scope": {
+            "target_pilot_ids": [],
+            "context_pilot_ids": [
+              "pilot-22",
+              "pilot-23"
+            ],
+            "lexical_measurement": "Reading comprehension only; passage vocabulary occurrence is not evidence that this question tests that lexical sense."
+          },
+          "rationale_tr": "İşverenin deneyim ve çalışma takvimini sorması pasajda açıkça yer alır.",
+          "text_evidence": {
+            "passage_id": "pilot-trki-reading-02",
+            "sentence_indexes_one_based": [
+              3
+            ],
+            "source_role": "answer evidence from the original passage, not a dictionary-meaning assessment"
+          },
+          "option_reviews": [
+            {
+              "option_id": "pilot-trki-reading-02-q2:o1",
+              "disposition": "accepted",
+              "rationale": "İşveren bu iki konuyu sordu."
+            },
+            {
+              "option_id": "pilot-trki-reading-02-q2:o2",
+              "disposition": "not_accepted",
+              "rationale": "Başka şehre yolculuk sorulmadı."
+            },
+            {
+              "option_id": "pilot-trki-reading-02-q2:o3",
+              "disposition": "not_accepted",
+              "rationale": "Kolej ders takvimi pasajda yok."
+            }
+          ],
+          "editorial_review": {
+            "result": "reviewed_single_key_supported",
+            "rationale": "İşverenin deneyim ve çalışma takvimini sorması pasajda açıkça yer alır.",
+            "correction": "Önceki turdaki açık bilgi sorusu korundu; bu tur sözcük anlamı ölçümü iddiası kaldırıldı.",
+            "remaining_uncertainty": "Somut metin/anahtar belirsizliği saptanmadı.",
+            "study_recommendation": "recommend_study",
+            "independent_human_review": false
+          },
+          "source_id": "src:trki-format-pushkin-2026",
+          "source_url": "https://www.pushkin.institute/certificates/trki/",
+          "source_role": "reading subtest format reference only",
+          "accepted_option_ids": [
+            "pilot-trki-reading-02-q2:o1"
+          ],
+          "answer_key": {
+            "option_id": "pilot-trki-reading-02-q2:o1"
+          },
+          "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+          "all_valid_answers_recorded": true,
+          "review_status": "candidate_ai_editorial_review",
+          "independent_human_review": false,
+          "verification_status": "candidate",
+          "exercise_eligible": false
+        }
+      ],
+      "candidate_status": "candidate",
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "assessment_policy": "practice_only_unscored_until_owner_and_independent_review",
+      "source": {
+        "source_id": "src:authoring-and-lexical-review",
+        "source_role": "original-authored-microtext-and-question; Pushkin source supports task format only",
+        "source_url": "https://www.pushkin.institute/certificates/trki/",
+        "copyright_status": "no official passage copied",
+        "text_length_note": "Short micro-text, deliberately not presented as official exam-length passage."
+      },
+      "lexical_references": [
+        {
+          "lexical_unit_id": "lu:232bd0a9d19520d23451",
+          "sense_id": "sense:3b3030ddfc6f1ce777d3",
+          "pilot_id": "pilot-22",
+          "role": "target",
+          "target_meaning_tr": "İş ilanı",
+          "source_id": "src:gramota:pilot-22",
+          "source_url": "https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&simple=0"
+        },
+        {
+          "lexical_unit_id": "lu:1aca27470fb9ecb98af8",
+          "sense_id": "sense:4d254b044997b1216559",
+          "pilot_id": "pilot-23",
+          "role": "target",
+          "target_meaning_tr": "mülakat",
+          "source_id": "src:gramota:pilot-23",
+          "source_url": "https://gramota.ru/poisk?mode=all&query=%D1%81%D0%BE%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5"
+        }
+      ]
+    },
+    {
+      "id": "pilot-trki-reading-03",
+      "level": "B1_editorial_estimate",
+      "skill": "reading_for_cause_and_sequence",
+      "text": "В субботу утром школьная команда поехала на автобусе в соседний район. Когда начался сильный дождь, организаторы перенесли игру в спортивный зал. Игроки ждали объявления о новом времени, а тренер попросил родителей не уезжать до сообщения в чате.",
+      "tr": "Cumartesi sabahı okul takımı otobüsle komşu ilçeye gitti. Şiddetli yağmur başlayınca düzenleyiciler oyunu spor salonuna taşıdı. Oyuncular yeni saat duyurusunu bekledi; antrenör velilerden sohbet grubundaki mesaj gelene kadar ayrılmamalarını istedi.",
+      "targets": [
+        "pilot-21"
+      ],
+      "context": [],
+      "questions": [
+        {
+          "question_id": "pilot-trki-reading-03-q1",
+          "prompt": "Почему игру перенесли в спортивный зал?",
+          "options": [
+            {
+              "option_id": "pilot-trki-reading-03-q1:o1",
+              "text": "Начался сильный дождь."
+            },
+            {
+              "option_id": "pilot-trki-reading-03-q1:o2",
+              "text": "Автобус опоздал."
+            },
+            {
+              "option_id": "pilot-trki-reading-03-q1:o3",
+              "text": "Команда попросила отменить игру."
+            }
+          ],
+          "answer_index": 0,
+          "rationale_ru": "Текст связывает перенос игры с начавшимся сильным дождём.",
+          "target_pilot_ids": [],
+          "assessment_type": "single_best_answer_editorial_candidate",
+          "context_pilot_ids": [
+            "pilot-21"
+          ],
+          "question_scope": {
+            "target_pilot_ids": [],
+            "context_pilot_ids": [
+              "pilot-21"
+            ],
+            "lexical_measurement": "Reading comprehension only; passage vocabulary occurrence is not evidence that this question tests that lexical sense."
+          },
+          "rationale_tr": "Şiddetli yağmurla oyun yerinin değiştirilmesi metinde açık bir olay dizisi oluşturuyor.",
+          "text_evidence": {
+            "passage_id": "pilot-trki-reading-03",
+            "sentence_indexes_one_based": [
+              2
+            ],
+            "source_role": "answer evidence from the original passage, not a dictionary-meaning assessment"
+          },
+          "option_reviews": [
+            {
+              "option_id": "pilot-trki-reading-03-q1:o1",
+              "disposition": "accepted",
+              "rationale": "Yağmur oyun yerinin değiştirilmesinden önce başlar ve sebep olarak verilir."
+            },
+            {
+              "option_id": "pilot-trki-reading-03-q1:o2",
+              "disposition": "not_accepted",
+              "rationale": "Otobüsün geciktiği söylenmez."
+            },
+            {
+              "option_id": "pilot-trki-reading-03-q1:o3",
+              "disposition": "not_accepted",
+              "rationale": "Takım iptal istememiştir."
+            }
+          ],
+          "editorial_review": {
+            "result": "reviewed_single_key_supported",
+            "rationale": "Şiddetli yağmurla oyun yerinin değiştirilmesi metinde açık bir olay dizisi oluşturuyor.",
+            "correction": "Anahtar ve seçenekler korundu; neden açıklaması ve üç seçenek ayrı incelendi.",
+            "remaining_uncertainty": "Metin doğal nedensellik okumasını destekliyor; oyun türü belirtilmiyor, soru bunu gerektirmiyor.",
+            "study_recommendation": "recommend_study",
+            "independent_human_review": false
+          },
+          "source_id": "src:trki-format-pushkin-2026",
+          "source_url": "https://www.pushkin.institute/certificates/trki/",
+          "source_role": "reading subtest format reference only",
+          "accepted_option_ids": [
+            "pilot-trki-reading-03-q1:o1"
+          ],
+          "answer_key": {
+            "option_id": "pilot-trki-reading-03-q1:o1"
+          },
+          "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+          "all_valid_answers_recorded": true,
+          "review_status": "candidate_ai_editorial_review",
+          "independent_human_review": false,
+          "verification_status": "candidate",
+          "exercise_eligible": false
+        },
+        {
+          "question_id": "pilot-trki-reading-03-q2",
+          "prompt": "Чего ждали игроки?",
+          "options": [
+            {
+              "option_id": "pilot-trki-reading-03-q2:o1",
+              "text": "Нового автобуса."
+            },
+            {
+              "option_id": "pilot-trki-reading-03-q2:o2",
+              "text": "Объявления о новом времени."
+            },
+            {
+              "option_id": "pilot-trki-reading-03-q2:o3",
+              "text": "Окончания тренировки."
+            }
+          ],
+          "answer_index": 1,
+          "rationale_ru": "Предмет ожидания назван непосредственно.",
+          "target_pilot_ids": [],
+          "assessment_type": "single_best_answer_editorial_candidate",
+          "context_pilot_ids": [
+            "pilot-21"
+          ],
+          "question_scope": {
+            "target_pilot_ids": [],
+            "context_pilot_ids": [
+              "pilot-21"
+            ],
+            "lexical_measurement": "Reading comprehension only; passage vocabulary occurrence is not evidence that this question tests that lexical sense."
+          },
+          "rationale_tr": "Oyuncuların yeni saat duyurusunu beklediği üçüncü cümlede yazılı.",
+          "text_evidence": {
+            "passage_id": "pilot-trki-reading-03",
+            "sentence_indexes_one_based": [
+              3
+            ],
+            "source_role": "answer evidence from the original passage, not a dictionary-meaning assessment"
+          },
+          "option_reviews": [
+            {
+              "option_id": "pilot-trki-reading-03-q2:o1",
+              "disposition": "not_accepted",
+              "rationale": "Otobüs beklediklerine dair ifade yoktur."
+            },
+            {
+              "option_id": "pilot-trki-reading-03-q2:o2",
+              "disposition": "accepted",
+              "rationale": "Oyuncular yeni saat duyurusunu bekler."
+            },
+            {
+              "option_id": "pilot-trki-reading-03-q2:o3",
+              "disposition": "not_accepted",
+              "rationale": "Antrenmanın bitişi konu edilmez."
+            }
+          ],
+          "editorial_review": {
+            "result": "reviewed_single_key_supported",
+            "rationale": "Oyuncuların yeni saat duyurusunu beklediği üçüncü cümlede yazılı.",
+            "correction": "Чего sorusuna verilen üç yanıt da genitif biçime getirildi.",
+            "remaining_uncertainty": "Somut hâl/metin/anahtar belirsizliği saptanmadı.",
+            "study_recommendation": "recommend_study",
+            "independent_human_review": false
+          },
+          "source_id": "src:trki-format-pushkin-2026",
+          "source_url": "https://www.pushkin.institute/certificates/trki/",
+          "source_role": "reading subtest format reference only",
+          "accepted_option_ids": [
+            "pilot-trki-reading-03-q2:o2"
+          ],
+          "answer_key": {
+            "option_id": "pilot-trki-reading-03-q2:o2"
+          },
+          "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+          "all_valid_answers_recorded": true,
+          "review_status": "candidate_ai_editorial_review",
+          "independent_human_review": false,
+          "verification_status": "candidate",
+          "exercise_eligible": false
+        }
+      ],
+      "candidate_status": "candidate",
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "assessment_policy": "practice_only_unscored_until_owner_and_independent_review",
+      "source": {
+        "source_id": "src:authoring-and-lexical-review",
+        "source_role": "original-authored-microtext-and-question; Pushkin source supports task format only",
+        "source_url": "https://www.pushkin.institute/certificates/trki/",
+        "copyright_status": "no official passage copied",
+        "text_length_note": "Short micro-text, deliberately not presented as official exam-length passage."
+      },
+      "lexical_references": [
+        {
+          "lexical_unit_id": "lu:96b37d402a0d633dee86",
+          "sense_id": "sense:44e9cb3a7c8adaf21e29",
+          "pilot_id": "pilot-21",
+          "role": "target",
+          "target_meaning_tr": "Yağmur",
+          "source_id": "src:gramota:pilot-21",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D0%BE%D0%B6%D0%B4%D1%8C"
+        }
+      ]
+    },
+    {
+      "id": "pilot-trki-reading-04",
+      "level": "B1_editorial_estimate",
+      "skill": "reading_for_explicit_details_and_intention",
+      "text": "Перед собеседованием Илья волновался и несколько раз проверил документы. Его друг Тимур позвонил ему утром и напомнил взять копию диплома. После встречи Илья написал другу, что разговор прошёл спокойно и теперь ему нужно дождаться ответа.",
+      "tr": "İş görüşmesinden önce İlya endişelendi ve belgelerini birkaç kez kontrol etti. Arkadaşı Timur sabah onu arayıp diploma kopyasını almasını hatırlattı. Görüşmeden sonra İlya, konuşmanın sakin geçtiğini ve şimdi yanıtı beklemesi gerektiğini arkadaşına yazdı.",
+      "targets": [
+        "pilot-17",
+        "pilot-19"
+      ],
+      "context": [
+        "pilot-13",
+        "pilot-15"
+      ],
+      "questions": [
+        {
+          "question_id": "pilot-trki-reading-04-q1",
+          "prompt": "Что напомнил Илье Тимур?",
+          "options": [
+            {
+              "option_id": "pilot-trki-reading-04-q1:o1",
+              "text": "Взять копию диплома."
+            },
+            {
+              "option_id": "pilot-trki-reading-04-q1:o2",
+              "text": "Оплатить поездку."
+            },
+            {
+              "option_id": "pilot-trki-reading-04-q1:o3",
+              "text": "Остаться в офисе."
+            }
+          ],
+          "answer_index": 0,
+          "rationale_ru": "В тексте прямо указан предмет напоминания.",
+          "target_pilot_ids": [],
+          "assessment_type": "single_best_answer_editorial_candidate",
+          "context_pilot_ids": [
+            "pilot-17",
+            "pilot-19",
+            "pilot-13",
+            "pilot-15"
+          ],
+          "question_scope": {
+            "target_pilot_ids": [],
+            "context_pilot_ids": [
+              "pilot-17",
+              "pilot-19",
+              "pilot-13",
+              "pilot-15"
+            ],
+            "lexical_measurement": "Reading comprehension only; passage vocabulary occurrence is not evidence that this question tests that lexical sense."
+          },
+          "rationale_tr": "Timur diploma kopyasını almasını hatırlatıyor; diğer iki eylem pasajda yok.",
+          "text_evidence": {
+            "passage_id": "pilot-trki-reading-04",
+            "sentence_indexes_one_based": [
+              2
+            ],
+            "source_role": "answer evidence from the original passage, not a dictionary-meaning assessment"
+          },
+          "option_reviews": [
+            {
+              "option_id": "pilot-trki-reading-04-q1:o1",
+              "disposition": "accepted",
+              "rationale": "Timur diploma kopyasını almasını hatırlatır."
+            },
+            {
+              "option_id": "pilot-trki-reading-04-q1:o2",
+              "disposition": "not_accepted",
+              "rationale": "Yolculuk ödeme bilgisi yoktur."
+            },
+            {
+              "option_id": "pilot-trki-reading-04-q1:o3",
+              "disposition": "not_accepted",
+              "rationale": "Ofiste kalma bilgisi yoktur."
+            }
+          ],
+          "editorial_review": {
+            "result": "reviewed_single_key_supported",
+            "rationale": "Timur diploma kopyasını almasını hatırlatıyor; diğer iki eylem pasajda yok.",
+            "correction": "Kök ve anahtar korundu; sözlük anlamını ölçüyor iddiası kaldırıldı.",
+            "remaining_uncertainty": "Somut metin/anahtar belirsizliği saptanmadı.",
+            "study_recommendation": "recommend_study",
+            "independent_human_review": false
+          },
+          "source_id": "src:trki-format-pushkin-2026",
+          "source_url": "https://www.pushkin.institute/certificates/trki/",
+          "source_role": "reading subtest format reference only",
+          "accepted_option_ids": [
+            "pilot-trki-reading-04-q1:o1"
+          ],
+          "answer_key": {
+            "option_id": "pilot-trki-reading-04-q1:o1"
+          },
+          "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+          "all_valid_answers_recorded": true,
+          "review_status": "candidate_ai_editorial_review",
+          "independent_human_review": false,
+          "verification_status": "candidate",
+          "exercise_eligible": false
+        },
+        {
+          "question_id": "pilot-trki-reading-04-q2",
+          "prompt": "Что Илья должен сделать после разговора?",
+          "options": [
+            {
+              "option_id": "pilot-trki-reading-04-q2:o1",
+              "text": "Написать резюме."
+            },
+            {
+              "option_id": "pilot-trki-reading-04-q2:o2",
+              "text": "Дождаться ответа."
+            },
+            {
+              "option_id": "pilot-trki-reading-04-q2:o3",
+              "text": "Поехать в колледж."
+            }
+          ],
+          "answer_index": 1,
+          "rationale_ru": "Финальная часть сообщает, что после встречи ему нужно ждать ответ.",
+          "target_pilot_ids": [],
+          "assessment_type": "single_best_answer_editorial_candidate",
+          "context_pilot_ids": [
+            "pilot-17",
+            "pilot-19",
+            "pilot-13",
+            "pilot-15"
+          ],
+          "question_scope": {
+            "target_pilot_ids": [],
+            "context_pilot_ids": [
+              "pilot-17",
+              "pilot-19",
+              "pilot-13",
+              "pilot-15"
+            ],
+            "lexical_measurement": "Reading comprehension only; passage vocabulary occurrence is not evidence that this question tests that lexical sense."
+          },
+          "rationale_tr": "İlya’nın görüşmeden sonra yanıtı beklemesi gerektiği son cümlede açık.",
+          "text_evidence": {
+            "passage_id": "pilot-trki-reading-04",
+            "sentence_indexes_one_based": [
+              3
+            ],
+            "source_role": "answer evidence from the original passage, not a dictionary-meaning assessment"
+          },
+          "option_reviews": [
+            {
+              "option_id": "pilot-trki-reading-04-q2:o1",
+              "disposition": "not_accepted",
+              "rationale": "Özgeçmiş yazması gerektiği söylenmez."
+            },
+            {
+              "option_id": "pilot-trki-reading-04-q2:o2",
+              "disposition": "accepted",
+              "rationale": "Pasaj açıkça yanıtı beklemesini söyler."
+            },
+            {
+              "option_id": "pilot-trki-reading-04-q2:o3",
+              "disposition": "not_accepted",
+              "rationale": "Koleje gitmesi gerektiği söylenmez."
+            }
+          ],
+          "editorial_review": {
+            "result": "reviewed_single_key_supported",
+            "rationale": "İlya’nın görüşmeden sonra yanıtı beklemesi gerektiği son cümlede açık.",
+            "correction": "Pasaja ему eklendi; bekleyecek kişinin İlya olduğu açıklaştırıldı.",
+            "remaining_uncertainty": "Somut özne/metin/anahtar belirsizliği saptanmadı.",
+            "study_recommendation": "recommend_study",
+            "independent_human_review": false
+          },
+          "source_id": "src:trki-format-pushkin-2026",
+          "source_url": "https://www.pushkin.institute/certificates/trki/",
+          "source_role": "reading subtest format reference only",
+          "accepted_option_ids": [
+            "pilot-trki-reading-04-q2:o2"
+          ],
+          "answer_key": {
+            "option_id": "pilot-trki-reading-04-q2:o2"
+          },
+          "answer_review_scope": "all supplied options; not an exhaustive free-response key",
+          "all_valid_answers_recorded": true,
+          "review_status": "candidate_ai_editorial_review",
+          "independent_human_review": false,
+          "verification_status": "candidate",
+          "exercise_eligible": false
+        }
+      ],
+      "candidate_status": "candidate",
+      "verification_status": "candidate",
+      "exercise_eligible": false,
+      "assessment_policy": "practice_only_unscored_until_owner_and_independent_review",
+      "source": {
+        "source_id": "src:authoring-and-lexical-review",
+        "source_role": "original-authored-microtext-and-question; Pushkin source supports task format only",
+        "source_url": "https://www.pushkin.institute/certificates/trki/",
+        "copyright_status": "no official passage copied",
+        "text_length_note": "Short micro-text, deliberately not presented as official exam-length passage."
+      },
+      "lexical_references": [
+        {
+          "lexical_unit_id": "lu:c66df4fcc2eb3d3b92c9",
+          "sense_id": "sense:546fb437f9e5da3ad4ce",
+          "pilot_id": "pilot-17",
+          "role": "target",
+          "target_meaning_tr": "endişelenmek",
+          "source_id": "src:gramota:pilot-17",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B2%D0%BE%D0%BB%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F"
+        },
+        {
+          "lexical_unit_id": "lu:8bd649a5ac2532e8e446",
+          "sense_id": "sense:23a5f36c4b2bd02e61f9",
+          "pilot_id": "pilot-19",
+          "role": "target",
+          "target_meaning_tr": "arkadaş",
+          "source_id": "src:gramota:pilot-19",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%B4%D1%80%D1%83%D0%B3"
+        },
+        {
+          "lexical_unit_id": "lu:4a3aee5465364fd600ab",
+          "sense_id": "sense:9ad3d46556986d623c6e",
+          "pilot_id": "pilot-13",
+          "role": "context",
+          "target_meaning_tr": "yazmak",
+          "source_id": "src:gramota:pilot-13",
+          "source_url": "https://gramota.ru/poisk?mode=slovari&query=%D0%BD%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C"
+        },
+        {
+          "lexical_unit_id": "lu:4240e4c87d47c3899f27",
+          "sense_id": "sense:7c847eebe396fd8fb8d3",
+          "pilot_id": "pilot-15",
+          "role": "context",
+          "target_meaning_tr": "Olana kadar beklemek",
+          "source_id": "src:gramota:pilot-15",
+          "source_url": "https://gramota.ru/poisk?mode=all&query=%D0%B4%D0%BE%D0%B6%D0%B4%D0%B0%D1%82%D1%8C%D1%81%D1%8F"
+        }
+      ]
+    }
+  ],
+  "editorial_review_pass": 2
+}

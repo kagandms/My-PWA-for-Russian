@@ -23,6 +23,16 @@
         return [...new Set((Array.isArray(answers) ? answers : []).map(String).map(answer => answer.trim()).filter(Boolean))];
     }
 
+    function buildTargetObservations(observations) {
+        return observations.map(observation => ({
+            result: observation.result,
+            matched_surface: observation.matched_surface || null,
+            match_type: observation.match_type || null,
+            form_data_version: observation.form_data_version || null,
+            form_source_revision: observation.form_source_revision || null
+        }));
+    }
+
     function buildProgressKey(lexicalUnitId, senseId, skill) {
         return `${lexicalUnitId}|${senseId || 'sense:unknown'}|${skill}`;
     }
@@ -100,6 +110,9 @@
                 event.hint_used = attempt.hint_used === true || event.hint_revealed_chars > 0;
                 event.mastery_eligible = attempt.mastery_eligible !== false && !event.hint_used;
                 event.outcome_category = attempt.outcome_category || null;
+                if (Array.isArray(attempt.target_observations)) {
+                    event.target_observations = buildTargetObservations(attempt.target_observations);
+                }
             }
             if (attempt.skill === 'recall' && (attempt.hint_used !== undefined
                 || attempt.hint_revealed_chars !== undefined || attempt.mastery_eligible !== undefined)) {

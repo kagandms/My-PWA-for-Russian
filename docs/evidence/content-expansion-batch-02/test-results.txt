@@ -1,0 +1,17 @@
+Command: npm test
+✔ builds a complete source-line identity map for the current corpus (40.38325ms)
+✔ dry-run progress mapping preserves ambiguous and unmapped records without mutation (0.578166ms)
+ℹ tests 490
+ℹ suites 0
+ℹ pass 490
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3081.360292
+
+New expansion tests: 13; all included in passing full suite.
+Candidate generator --check: passed
+Existing pilot publication --check: passed
+Coverage registry --check: passed
+git diff --check: passed

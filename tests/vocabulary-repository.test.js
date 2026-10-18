@@ -36,7 +36,8 @@ function readFixtures() {
         'data/vocabulary/enrichment.v1b.json',
         'data/vocabulary/enrichment-corpus.v1b.json',
         'data/vocabulary/enrichment-corpus-quality.v1b3.json',
-        'data/vocabulary/legacy-identity-map.v1.json'
+        'data/vocabulary/legacy-identity-map.v1.json',
+        'data/vocabulary/production-verb-forms.v1.json'
     ];
     const fixtures = Object.fromEntries(files.map(file => [file, JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8'))]));
     const acceptedPath = 'data/vocabulary/typed-recall-accepted-answers.v1.json';
@@ -383,4 +384,57 @@ test('legacy bridge reports the v1 failure and still loads the strict source', a
     assert.equal(window.WORDS[0].russian, 'Учиться');
     assert.equal(window.vocabularyRuntimeDiagnostics.mode, 'legacy');
     assert.equal(window.vocabularyRuntimeDiagnostics.fallback_error, 'artifact mismatch');
+});
+
+test('binds attested verb forms to existing unit and sense IDs without expanding Recall answers', async () => {
+    const repository = loadRepository(createFetch(readFixtures()));
+
+    await repository.load();
+    const exercises = repository.getProductionExercises().filter(item => item.target_form === 'Учиться');
+    const question = repository.getTypedRecallQuestions().find(item => item.lexical_unit_id === exercises[0].lexical_unit_id);
+
+    assert.equal(repository.getDiagnostics().production_verb_status, 'verified');
+    assert.equal(exercises.length, 2);
+    assert.ok(exercises.every(item => item.verb_forms.forms.includes('учусь')));
+    assert.ok(exercises.every(item => item.verb_forms.sense_id === item.sense_id));
+    assert.deepEqual(question.accepted_answers, ['Учиться']);
+    assert.equal('verb_forms' in question, false);
+});
+
+test('rejects mismatched, unverified or malformed morphology without disabling canonical exercises', async () => {
+    const mutations = [
+        artifact => { artifact.base_artifact.source_sha256 = 'wrong'; },
+        artifact => { artifact.records[0].lexical_unit_id = 'lu:unknown'; },
+        artifact => { artifact.records[0].sense_ids = ['sense:foreign']; },
+        artifact => { artifact.records[0].target_form = 'прочитать'; },
+        artifact => { artifact.records[0].verification_status = 'candidate'; },
+        artifact => { artifact.records[0].forms = ['not a Russian token']; },
+        artifact => { artifact.records[0].dictionary_paradigm_ids = []; },
+        artifact => { artifact.source.dictionary_sha256 = ''; },
+        artifact => { artifact.records.push(artifact.records[0]); }
+    ];
+    for (const mutate of mutations) {
+        const fixtures = readFixtures();
+        mutate(fixtures['data/vocabulary/production-verb-forms.v1.json']);
+        const repository = loadRepository(createFetch(fixtures));
+
+        const loaded = await repository.load();
+
+        assert.equal(loaded, true);
+        assert.equal(repository.getDiagnostics().production_verb_status, 'unavailable');
+        assert.ok(repository.getProductionExercises().every(item => !item.verb_forms));
+    }
+});
+
+test('missing optional morphology leaves nouns, phrases and the canonical Recall contract available', async () => {
+    const fixtures = readFixtures();
+    delete fixtures['data/vocabulary/production-verb-forms.v1.json'];
+    const repository = loadRepository(createFetch(fixtures));
+
+    const loaded = await repository.load();
+
+    assert.equal(loaded, true);
+    assert.equal(repository.getDiagnostics().production_verb_status, 'unavailable');
+    assert.equal(repository.getProductionExercises().length, 2011);
+    assert.ok(repository.getTypedRecallQuestions().every(question => !question.accepted_answers.includes('учусь')));
 });

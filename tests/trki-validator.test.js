@@ -125,3 +125,48 @@ test('never accepts a verified exercise whose source identity does not match the
     assert.equal(result.objective_scoreable, false);
     assert.deepEqual(Array.from(result.errors, error => error.code), ['source_not_catalogued']);
 });
+
+test('validates every accepted alternative against the available answer options', () => {
+    const Validator = loadValidator();
+    const validator = new Validator({ sourceCatalog: createSourceCatalog() });
+    const valid = validator.validateExercise(createObjectiveExercise({
+        verification_status: 'candidate',
+        exercise_eligible: false,
+        answer_key: { option_index: 0, accepted_option_indices: [0, 1] }
+    }));
+    const invalid = validator.validateExercise(createObjectiveExercise({
+        answer_key: { option_index: 0, accepted_option_indices: [0, 4] }
+    }));
+
+    assert.equal(valid.valid, true);
+    assert.equal(invalid.valid, false);
+    assert.equal(invalid.errors[0].code, 'accepted_options_invalid');
+});
+
+test('requires original-content provenance and independent review before scoring eligibility', () => {
+    const Validator = loadValidator();
+    const validator = new Validator({ sourceCatalog: createSourceCatalog() });
+    const candidate = createObjectiveExercise({
+        verification_status: 'candidate',
+        exercise_eligible: false,
+        content_origin: 'original_authored',
+        source_text_reproduced: false,
+        official_exam_question: false,
+        source_basis: [{ source_id: 'src:synthetic-trki-b1', claim: 'format only' }],
+        skill_target: 'reading detail',
+        answer_explanation: 'The answer is stated in the passage.',
+        review_status: 'pending_independent_linguistic_review'
+    });
+    const accepted = validator.validateExercise(candidate);
+    const rejected = validator.validateExercise({
+        ...candidate,
+        verification_status: 'verified',
+        exercise_eligible: true,
+        independent_linguistic_review: false
+    });
+
+    assert.equal(accepted.valid, true);
+    assert.equal(accepted.objective_scoreable, false);
+    assert.equal(rejected.valid, false);
+    assert.ok(Array.from(rejected.errors, error => error.code).includes('independent_review_required'));
+});

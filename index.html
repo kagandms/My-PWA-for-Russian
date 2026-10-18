@@ -40,13 +40,9 @@
             </div>
         </header>
 
-        <!-- Streak & Progress Bar -->
-        <div class="streak-bar">
-            <div class="streak-info">
-                <span class="streak-fire">🔥</span>
-                <span class="streak-count" id="streakCount">0</span>
-                <span class="streak-label">дней</span>
-            </div>
+        <!-- Daily Goal Progress -->
+        <div class="daily-goal-bar" aria-label="Günlük hedef ilerlemesi">
+            <span class="daily-goal-label">Hedef</span>
             <div class="progress-container">
                 <div class="progress-track">
                     <div class="progress-bar" id="progressBar"></div>
@@ -57,36 +53,9 @@
 
         <!-- Main Menu -->
         <main id="mainMenu" class="main-menu">
-
-
-            <div class="tracker-section" aria-label="Сводка ежедневной серии">
-                <div class="tracker-summary">
-                    <div>
-                        <span class="tracker-eyebrow">Ежедневная серия</span>
-                        <h3><span id="trackerCurrentStreak">0</span> дней</h3>
-                    </div>
-                    <div class="tracker-flame" aria-hidden="true">🔥</div>
-                </div>
-                <div class="tracker-metrics">
-                    <div class="tracker-metric">
-                        <span class="tracker-metric-value" id="trackerLatestStreak">0</span>
-                        <span class="tracker-metric-label">Последняя серия</span>
-                    </div>
-                    <div class="tracker-metric">
-                        <span class="tracker-metric-value" id="trackerBestStreak">0</span>
-                        <span class="tracker-metric-label">Самая длинная</span>
-                    </div>
-                    <div class="tracker-metric">
-                        <span class="tracker-metric-value" id="trackerWeekActive">0/7</span>
-                        <span class="tracker-metric-label">На этой неделе</span>
-                    </div>
-                </div>
-                <div class="heatmap-container" id="heatmapContainer" aria-label="График работы за последние 7 дней"></div>
-            </div>
-
             <div class="stats-bar">
                 <div class="stat" style="flex: 1; align-items: center; justify-content: center;">
-                    <span class="stat-value" id="totalWords">0</span>
+                    <span class="stat-value" id="totalWords" aria-live="polite">Yükleniyor…</span>
                     <span class="stat-label">Количество слов</span>
                 </div>
             </div>
@@ -138,6 +107,18 @@
                     <span class="mode-icon">🗂️</span>
                     <span class="mode-title">Категории</span>
                     <span class="mode-desc">Изучай слова по юнитам</span>
+                </button>
+
+                <button class="mode-card" data-mode="sentencePractice">
+                    <span class="mode-icon">🧩</span>
+                    <span class="mode-title">Cümle Kurma</span>
+                    <span class="mode-desc">Kelime taşlarıyla çeviri oluştur</span>
+                </button>
+
+                <button class="mode-card" data-mode="conjunctions">
+                    <span class="mode-icon">🔗</span>
+                    <span class="mode-title">Bağlaçlar</span>
+                    <span class="mode-desc">Rusça cümlede uygun bağlacı seç</span>
                 </button>
 
             </div>
@@ -255,6 +236,7 @@
                     <button id="speakingStart" class="next-btn" type="button" aria-pressed="false">Start</button>
                     <button id="speakingStop" class="next-btn" type="button" disabled hidden>Stop</button>
                     <button id="speakingCancel" class="modal-btn" type="button" disabled hidden>Cancel</button>
+                    <button id="speakingNext" class="next-btn hidden" type="button">Sonraki Cümle →</button>
                 </div>
                 <div id="speakingResult" class="quiz-feedback" role="status" aria-live="polite"></div>
                 <div id="speakingEvaluation" class="speaking-evaluation">
@@ -384,6 +366,7 @@
                 <div id="trkiExercisePanel" class="trki-exercise-panel hidden">
                     <p id="trkiSectionLabel" class="adaptive-module"></p>
                     <p id="trkiSourceMeta" class="trki-source-meta"></p>
+                    <a id="trkiSourceLink" class="trki-source-meta hidden" target="_blank" rel="noopener noreferrer"></a>
                     <p id="trkiPrompt" class="question-word"></p>
                     <p id="trkiPassage" class="trki-passage"></p>
                     <div id="trkiOptions" class="trki-options"></div>
@@ -484,6 +467,7 @@
                 <div class="quiz-question">
                     <p class="typed-recall-label">Türkçe anlam</p>
                     <p class="question-word" id="typedRecallPrompt"></p>
+                    <p class="production-instruction">Sözlükteki Rusça biçimi yaz. Fiillerde mastar, kalıplarda sözlükteki kalıp beklenir; çekimli bir cümle istenmez.</p>
                 </div>
                 <label class="typed-recall-label" for="typedRecallInput">Rusça cevabın</label>
                 <input id="typedRecallInput" class="word-form-input typed-recall-input" type="text" autocomplete="off" autocapitalize="none">
@@ -506,13 +490,25 @@
                 <div class="quiz-question">
                     <p class="typed-recall-label">Türkçe sense</p>
                     <p class="question-word" id="productionPrompt"></p>
-                    <p class="production-instruction">Bu anlamı kullanarak Rusça bir cümle yaz.</p>
+                    <p class="production-instruction">Bu anlamı kullanarak 3 ayrı Rusça cümle yaz.</p>
                 </div>
-                <label class="typed-recall-label" for="productionInput">Rusça cümlen</label>
-                <textarea id="productionInput" class="word-form-input production-input" rows="4" autocomplete="off" autocapitalize="none"></textarea>
+                <div class="production-inputs-group">
+                    <div class="production-field">
+                        <label class="typed-recall-label" for="productionInput">1. Cümle</label>
+                        <textarea id="productionInput" class="word-form-input production-input" rows="2" placeholder="1. Rusça cümlenizi yazın..." autocomplete="off" autocapitalize="none"></textarea>
+                    </div>
+                    <div class="production-field">
+                        <label class="typed-recall-label" for="productionInput2">2. Cümle</label>
+                        <textarea id="productionInput2" class="word-form-input production-input" rows="2" placeholder="2. Rusça cümlenizi yazın..." autocomplete="off" autocapitalize="none"></textarea>
+                    </div>
+                    <div class="production-field">
+                        <label class="typed-recall-label" for="productionInput3">3. Cümle</label>
+                        <textarea id="productionInput3" class="word-form-input production-input" rows="2" placeholder="3. Rusça cümlenizi yazın..." autocomplete="off" autocapitalize="none"></textarea>
+                    </div>
+                </div>
                 <button id="productionHint" class="progressive-hint-button" type="button">Harf göster</button>
                 <p id="productionHintTarget" class="progressive-hint-target hidden" role="status" aria-live="polite"></p>
-                <button id="productionSubmit" class="next-btn">Cümleyi kontrol et</button>
+                <button id="productionSubmit" class="next-btn">Cümleleri kontrol et</button>
                 <div id="productionFeedback" class="quiz-feedback hidden" role="status" aria-live="polite"></div>
                 <button id="productionNext" class="next-btn hidden">Sonraki soru →</button>
             </div>
@@ -769,6 +765,9 @@
             </div>
         </section>
 
+        <section id="sentencePracticeMode" class="mode-screen hidden"></section>
+        <section id="conjunctionsMode" class="mode-screen hidden"></section>
+
         <!-- Completion Modal -->
         <div id="completionModal" class="modal hidden">
             <div class="modal-content">
@@ -869,7 +868,6 @@
     <script src="js/ai.js"></script>
     <script src="js/speaking-mode.js"></script>
     <script src="js/trki-speaking-coordinator.js"></script>
-    <script src="js/app.js"></script>
     <script src="js/flashcard.js"></script>
     <script src="js/quiz.js"></script>
     <script src="js/progressive-hint.js"></script>
@@ -885,6 +883,15 @@
     <script src="js/torfl.js"></script>
     <script src="js/daily.js"></script>
     <script src="js/prefixes-mode.js"></script>
+    <script src="js/sentence-core.js"></script>
+    <script src="js/sentence-attempt-store.js"></script>
+    <script src="js/sentence-repository.js"></script>
+    <script src="js/sentence-mode.js"></script>
+    <script src="js/conjunction-repository.js"></script>
+    <script src="js/conjunction-attempt-store.js"></script>
+    <script src="js/conjunction-core.js"></script>
+    <script src="js/conjunction-mode.js"></script>
+    <script src="js/app.js"></script>
     <script>
         // Register Service Worker
         if ('serviceWorker' in navigator) {

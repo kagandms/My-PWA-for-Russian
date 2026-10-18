@@ -116,9 +116,18 @@
         if (mode.state === 'unsupported') return 'Bu tarayıcı konuşma tanımayı desteklemiyor; transcript üretilemedi.';
         if (mode.state === 'error') return 'Konuşma tanıma başlatılamadı. Yeniden deneyin.';
         if (mode.state === 'result') {
-            return transcriptState === 'final_result'
-                ? 'Final transcript eşleşmeleri kaydedildi.'
-                : 'Kullanılabilir bir final transcript alınmadı.';
+            if (transcriptState !== 'final_result') {
+                return 'Kullanılabilir bir final transcript alınmadı.';
+            }
+            const align = mode.lastObservation;
+            if (align && typeof align.match_ratio === 'number') {
+                const pct = Math.round(align.match_ratio * 100);
+                if (align.is_successful || align.match_ratio >= 0.8) {
+                    return `Konuşma tanıma metni hedef cümleyle %${pct} eşleşti (hedef eşik: %80 sağlandı).`;
+                }
+                return `Konuşma tanıma metni hedef cümleyle %${pct} eşleşti (hedef eşik: en az %80).`;
+            }
+            return 'Final transcript eşleşmeleri kaydedildi.';
         }
         return 'Cümleyi sesli okuyun; başlatmak için mikrofona dokunun.';
     }
@@ -175,6 +184,7 @@
                     targets: []
                 }))
             ];
+            this.exerciseIndex = 0;
             this.currentExercise = configuredTrkiExercise || this.exercisePool[0] || null;
             this.capabilities = this.capabilityDetector?.detect?.({
                 window: this.browserWindow,
@@ -186,12 +196,40 @@
             return this.getViewState();
         }
 
+        nextExercise() {
+            if (!this.exercisePool || !this.exercisePool.length) return;
+            this.attemptGeneration += 1;
+            if (this.speechAdapter || this.recorderAdapter) {
+                this.speechAdapter?.cancel?.();
+                this.speechAdapter?.dispose?.();
+                const recorderCancel = this.recorderAdapter?.cancel?.();
+                this.recorderAdapter?.release?.();
+                void Promise.resolve(recorderCancel);
+                this.speechAdapter = null;
+                this.recorderAdapter = null;
+            }
+            this.adapterAvailability = { speech: false, recorder: false };
+            this.startPromise = null;
+            this.stopPromise = null;
+            this.cancelPromise = null;
+            this.adaptiveCompletion = null;
+            this.exerciseIndex = ((this.exerciseIndex ?? 0) + 1) % this.exercisePool.length;
+            this.currentExercise = this.exercisePool[this.exerciseIndex];
+            this.state = 'idle';
+            this.attemptId = null;
+            this.startedAt = null;
+            this.lastStoredEvent = null;
+            this.lastObservation = null;
+            this.render();
+        }
+
         bindControls() {
             if (this.boundControls) return;
             this.boundControls = true;
             this.document.getElementById('speakingStart')?.addEventListener('click', () => this.toggleCapture());
             this.document.getElementById('speakingStop')?.addEventListener('click', () => { void this.stop(); });
             this.document.getElementById('speakingCancel')?.addEventListener('click', () => { void this.cancel(); });
+            this.document.getElementById('speakingNext')?.addEventListener('click', () => { this.nextExercise(); });
         }
 
         getViewState() {
@@ -352,6 +390,7 @@
             try {
                 const storedEvent = this.eventStore.recordEvent(event);
                 this.lastStoredEvent = storedEvent;
+                this.lastObservation = observation;
                 this.bridgeFinalObservation(observation);
                 const adaptiveCompletion = this.adaptiveCompletion;
                 this.adaptiveCompletion = null;
@@ -465,6 +504,13 @@
                     fluency: 'not_evaluated',
                     overall: 'insufficient_evidence'
                 },
+                ...(this.currentExercise.publication ? {
+                    exercise_id: this.currentExercise.exercise_id,
+                    content_version: this.currentExercise.content_version,
+                    candidate_id: this.currentExercise.candidate_id,
+                    pilot_id: this.currentExercise.pilot_id,
+                    source_reference: cloneValue(this.currentExercise.source)
+                } : {}),
                 ...(this.currentExercise?.trki_context ? { trki_context: cloneValue(this.currentExercise.trki_context) } : {})
             };
         }
@@ -602,6 +648,7 @@
             const startButton = this.document.getElementById('speakingStart');
             const stopButton = this.document.getElementById('speakingStop');
             const cancelButton = this.document.getElementById('speakingCancel');
+            const nextButton = this.document.getElementById('speakingNext');
             const isBusy = ['requesting_permission', 'processing'].includes(this.state);
             startButton.textContent = isReadAloud
                 ? this.getReadAloudButtonLabel()
@@ -611,6 +658,7 @@
             setHidden(startButton, false);
             setHidden(stopButton, isReadAloud);
             setHidden(cancelButton, isReadAloud);
+            if (nextButton) setHidden(nextButton, this.state !== 'result');
             stopButton.disabled = this.state !== 'recording';
             cancelButton.disabled = !['recording', 'processing', 'requesting_permission'].includes(this.state);
         }

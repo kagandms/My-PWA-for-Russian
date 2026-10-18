@@ -225,6 +225,7 @@
             getElement('trkiProgress').textContent = `${this.session.current_index + 1}/${this.queue.length}`;
             getElement('trkiSectionLabel').textContent = `${exercise.level} · ${exercise.section} · ${exercise.exercise_type}`;
             getElement('trkiSourceMeta').textContent = this.formatSourceMeta(exercise);
+            this.renderOfficialSourceLink(exercise);
             getElement('trkiPrompt').textContent = exercise.prompt;
             getElement('trkiPassage').textContent = exercise.passage || '';
             this.renderOptions(exercise);
@@ -276,6 +277,21 @@
             return `Kaynak referansı: ${sourceId} · Provenance: ${status} · ${scoring}`;
         }
 
+        renderOfficialSourceLink(exercise) {
+            const link = getElement('trkiSourceLink');
+            if (!link) return;
+            const basisIds = new Set((exercise.source_basis || []).map(item => item.source_id));
+            const source = (this.repository.getSourceCatalog?.() || []).find(item => basisIds.has(item.source_id)
+                && item.official_trki_provenance === true
+                && typeof item.url === 'string'
+                && item.url.startsWith('https://'));
+            link.classList.toggle('hidden', !source);
+            link.removeAttribute?.('href');
+            if (!source) return;
+            link.href = source.url;
+            link.textContent = `Resmî biçim kaynağı: ${source.title}`;
+        }
+
         submit() {
             if (this.hasSubmitted) return;
             const exercise = this.getCurrentExercise();
@@ -300,7 +316,8 @@
                 this.setStatus('Önce bir seçenek seçin.');
                 return null;
             }
-            const isCorrect = this.selectedOption === exercise.answer_key?.option_index;
+            const acceptedOptions = exercise.answer_key?.accepted_option_indices || [exercise.answer_key?.option_index];
+            const isCorrect = acceptedOptions.includes(this.selectedOption);
             const objectiveScoreable = exercise.verification_status === 'verified' && exercise.exercise_eligible === true;
             if (!objectiveScoreable) return this.createPracticeAttempt(exercise, attemptId, exercise.options[this.selectedOption]);
             return {
@@ -338,7 +355,11 @@
                 mastery_eligible: false,
                 error_notebook_eligible: false,
                 adaptive_eligible: false,
-                answered_at: new Date().toISOString()
+                answered_at: new Date().toISOString(),
+                ...(exercise.publication ? {
+                    content_version: exercise.content_version, candidate_id: exercise.candidate_id,
+                    source_reference: { ...exercise.source_reference }
+                } : {})
             };
         }
 
@@ -353,6 +374,10 @@
                 feedback.textContent = 'Yanıt kaydedildi. Sonuçlar oturum tamamlandığında gösterilir.';
             } else if (attempt.scoring_status === 'practice_only') {
                 feedback.textContent = 'Practice-only kayıt oluşturuldu; skor, mastery ve Error Notebook etkisi yok.';
+                if (exercise.publication?.scope === 'personal-study-only') {
+                    const accepted = exercise.answer_key.accepted_option_indices.map(index => exercise.options[index]);
+                    feedback.textContent += ` İncelenen yanıt: ${accepted.join(' / ')} Gerekçe: ${exercise.answer_explanation}`;
+                }
             } else {
                 feedback.textContent = attempt.result === 'correct' ? 'Doğru.' : `Yanlış. Doğru seçenek: ${exercise.options[exercise.answer_key.option_index]}`;
             }

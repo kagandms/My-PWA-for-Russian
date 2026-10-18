@@ -121,3 +121,20 @@ test('reports wrong answers with expected answers and user answer', () => {
     assert.equal(result.user_answer, 'говорить');
     assert.equal(result.target_sense_id, 'sense:target');
 });
+
+test('preserves infinitive and explicitly requested form contracts independently of Production', () => {
+    const core = loadCore();
+    const infinitiveQuestion = { lexical_unit_id: 'lu:fixture:читать', sense_id: 'sense:fixture:читать',
+        prompt: 'okumak', accepted_answers: ['читать'], other_senses: [] };
+    const specificQuestion = { ...infinitiveQuestion, prompt: 'birinci tekil kişi', accepted_answers: ['читаю'] };
+
+    const infinitive = core.evaluateAnswer({ question: infinitiveQuestion, userAnswer: 'читать' });
+    const conjugated = core.evaluateAnswer({ question: infinitiveQuestion, userAnswer: 'читаю' });
+    const requested = core.evaluateAnswer({ question: specificQuestion, userAnswer: 'читаю' });
+    const otherForm = core.evaluateAnswer({ question: specificQuestion, userAnswer: 'читают' });
+
+    assert.equal(infinitive.result, 'correct');
+    assert.equal(conjugated.isCorrect, false);
+    assert.equal(requested.isCorrect, true);
+    assert.equal(otherForm.isCorrect, false);
+});

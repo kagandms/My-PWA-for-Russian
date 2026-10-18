@@ -65,11 +65,39 @@
         return [];
     }
 
-    function validateAnswerKey(answerKey) {
+    function validateAnswerKey(answerKey, options) {
         const hasOption = Number.isInteger(answerKey?.option_index) && answerKey.option_index >= 0;
         const hasAnswers = Array.isArray(answerKey?.accepted_answers) && answerKey.accepted_answers.length > 0;
         if (!hasOption && !hasAnswers) return [createError('answer_key_required', 'Objective content requires an answer key.')];
+        if (Array.isArray(answerKey?.accepted_option_indices)) {
+            const accepted = answerKey.accepted_option_indices;
+            if (accepted.length === 0 || accepted.some(index => !Number.isInteger(index) || index < 0)
+                || new Set(accepted).size !== accepted.length
+                || accepted.some(index => index >= (Array.isArray(options) ? options.length : 0))
+                || (hasOption && !accepted.includes(answerKey.option_index))) {
+                return [createError('accepted_options_invalid', 'Accepted option indices must be unique and include the primary answer.')];
+            }
+        }
         return [];
+    }
+
+    function validateOriginalContent(exercise, sources) {
+        if (exercise?.content_origin !== 'original_authored') return [];
+        const errors = [];
+        if (exercise.source_text_reproduced !== false || exercise.official_exam_question !== false) {
+            errors.push(createError('original_content_claim_required', 'Original exercises must explicitly exclude reproduced official content.'));
+        }
+        if (!Array.isArray(exercise.source_basis) || exercise.source_basis.length === 0
+            || exercise.source_basis.some(item => !item.source_id || !item.claim || ![...sources.values()].some(source => source.source_id === item.source_id))) {
+            errors.push(createError('source_basis_required', 'Original exercises require source-basis claims.'));
+        }
+        if (!exercise.skill_target || !exercise.answer_explanation || !exercise.review_status) {
+            errors.push(createError('review_metadata_required', 'Original exercises require skill, rationale, and review metadata.'));
+        }
+        if (exercise.verification_status === 'verified' && exercise.independent_linguistic_review !== true) {
+            errors.push(createError('independent_review_required', 'Original objective content requires independent linguistic review.'));
+        }
+        return errors;
     }
 
     function validatePassageAlignment(alignment) {
@@ -104,13 +132,14 @@
             const errors = [
                 ...validateIdentity(exercise),
                 ...validateSource(exercise, this.sources),
-                ...validateWritingPolicy(exercise)
+                ...validateWritingPolicy(exercise),
+                ...validateOriginalContent(exercise, this.sources)
             ];
             const objective = isObjectiveExercise(exercise);
 
             if (objective) {
                 errors.push(...validateNumbering(exercise.numbering));
-                errors.push(...validateAnswerKey(exercise.answer_key));
+                errors.push(...validateAnswerKey(exercise.answer_key, exercise.options));
                 if (exercise.section === 'reading') errors.push(...validatePassageAlignment(exercise.passage_alignment));
             }
 

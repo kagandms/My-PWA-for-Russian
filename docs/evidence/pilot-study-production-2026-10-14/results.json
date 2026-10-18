@@ -1,0 +1,123 @@
+{
+  "url": "https://moyslovar.vercel.app/",
+  "isolated_profile": true,
+  "real_microphone_opened": false,
+  "before": {
+    "cache_keys": [
+      "rutr-v91"
+    ],
+    "sentence_count": 53,
+    "trki_count": 32
+  },
+  "after": {
+    "cache_keys": [
+      "rutr-v91"
+    ],
+    "sentinel": "v90-before-production",
+    "sentence_count": 53,
+    "trki_count": 32
+  },
+  "sentence_answer_id": "sentence:pilot-study:01",
+  "sentence_back_to_menu": true,
+  "speaking": {
+    "exercise_id": "speaking:read-aloud:pilot-study:01",
+    "source": {
+      "source_kind": "original_authored",
+      "source_id": "src:pilot-study-2026-10-14",
+      "document_id": "doc:pilot-study-2026-10-14",
+      "version": "pilot-study-sources-v1",
+      "source_path": "data/study/pilot-sources.v1.json",
+      "source_sha256": "6cc7dcf8e7a1f46d4f433740434e2859ed34e0165a20f959941e5a25c4b60df7",
+      "source_sentence_id": "pilot-sentence-source:01"
+    },
+    "count": 324,
+    "state": "idle"
+  },
+  "trki_reading": {
+    "exercise_id": "trki:b1:reading:pilot-study-01-q1",
+    "attempt": {
+      "attempt_id": "trki-attempt:trki-session:1791995558315:trki:b1:reading:pilot-study-01-q1:3",
+      "session_id": "trki-session:1791995558315",
+      "exercise_id": "trki:b1:reading:pilot-study-01-q1",
+      "level": "B1",
+      "section": "reading",
+      "exercise_type": "multiple_choice",
+      "user_answer": "До конца ремонта в библиотеке.",
+      "result": "practice_submitted",
+      "scoring_status": "practice_only",
+      "objective_scoreable": false,
+      "score": null,
+      "mastery_eligible": false,
+      "error_notebook_eligible": false,
+      "adaptive_eligible": false,
+      "answered_at": "2026-10-14T16:32:38.512Z",
+      "content_version": "pilot-study-v1",
+      "candidate_id": "pilot-trki-reading-01-q1",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-reading-01-q1"
+      },
+      "recorded_at": "2026-10-14T16:32:38.512Z"
+    }
+  },
+  "trki_test": {
+    "exercise_id": "trki:b1:grammar:pilot-study-01",
+    "attempt": {
+      "attempt_id": "trki-attempt:trki-session:1791995558680:trki:b1:grammar:pilot-study-01:4",
+      "session_id": "trki-session:1791995558680",
+      "exercise_id": "trki:b1:grammar:pilot-study-01",
+      "level": "B1",
+      "section": "grammar",
+      "exercise_type": "multiple_choice",
+      "user_answer": "в",
+      "result": "practice_submitted",
+      "scoring_status": "practice_only",
+      "objective_scoreable": false,
+      "score": null,
+      "mastery_eligible": false,
+      "error_notebook_eligible": false,
+      "adaptive_eligible": false,
+      "answered_at": "2026-10-14T16:32:38.912Z",
+      "content_version": "pilot-study-v1",
+      "candidate_id": "pilot-trki-grammar-01",
+      "source_reference": {
+        "source_id": "src:pilot-study-2026-10-14",
+        "document_id": "doc:pilot-study-2026-10-14",
+        "version": "pilot-study-sources-v1",
+        "locator": "questions/pilot-trki-grammar-01"
+      },
+      "recorded_at": "2026-10-14T16:32:38.912Z"
+    }
+  },
+  "actual_v90_to_v91_migration": {
+    "prior_isolated_run_asserted_v90_before": true,
+    "prior_isolated_run_asserted_v91_after": true,
+    "prior_isolated_localStorage_sentinel_preserved": true,
+    "prior_run_reached_sentence_and_speaking_screens": true
+  },
+  "live_validation": {
+    "sw": "rutr-v91",
+    "counts": {
+      "sentence": 53,
+      "speaking": 324,
+      "trki": 32
+    },
+    "source_sha256": "6cc7dcf8e7a1f46d4f433740434e2859ed34e0165a20f959941e5a25c4b60df7",
+    "source_version": "pilot-study-sources-v1",
+    "held_02_excluded": true,
+    "trki_new_16_practice_only": true
+  },
+  "offline_reopen": true,
+  "objective_exam_ids": [
+    "trki:b1:grammar:genitive-1",
+    "trki:b2:grammar:aspect-1",
+    "trki:b1:lexicon:choice-1",
+    "trki:b1:reading:1",
+    "trki:b2:reading:1"
+  ],
+  "page_errors": [],
+  "browser": "Chrome/152.0.7977.54",
+  "checked_at": "2026-10-14T16:32:40.665Z"
+}

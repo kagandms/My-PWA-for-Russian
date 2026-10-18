@@ -260,3 +260,23 @@ test('rejects malformed Recall hint counts and preserves legacy unassisted event
     assert.equal(Object.hasOwn(legacy, 'hint_revealed_chars'), false);
     assert.equal(store.getMastery({ lexicalUnitId: 'lu:legacy-recall', senseId: 'sense:legacy-recall', skill: 'recall' }).correct, 1);
 });
+
+test('persists optional sentence observations across reload without producing Production correctness', () => {
+    const storage = createStorage();
+    const store = createStore(storage);
+    const observation = { result: 'completed', matched_surface: 'учусь', match_type: 'verified_verb_form',
+        form_data_version: 'production-verbs-v1-oc417150', form_source_revision: '417150' };
+
+    const attempt = store.recordAttempt({ lexical_unit_id: 'lu:verb', sense_id: 'sense:verb', skill: 'production',
+        exercise_type: 'target_word_sentence', exercise_id: 'exercise:verb', target_form: 'учиться',
+        result: 'completed', target_observations: [observation, observation, observation] });
+    const reloaded = createStore(storage);
+    const mastery = reloaded.getMastery({ lexicalUnitId: 'lu:verb', senseId: 'sense:verb', skill: 'production' });
+
+    assert.equal(attempt.target_observations.length, 3);
+    assert.equal(reloaded.getSnapshot().attempts[0].target_observations[1].matched_surface, 'учусь');
+    assert.equal(mastery.completed, 1);
+    assert.equal(mastery.correct, 0);
+    assert.equal(mastery.incorrect, 0);
+    assert.equal('accuracy' in mastery, false);
+});

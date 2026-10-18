@@ -14,7 +14,7 @@ function getAssets(source) {
     return [...block.matchAll(/^\s*['"](\.\/[^'"]+)['"],?$/gm)].map(match => match[1]);
 }
 
-test('ships every Speaking runtime and versioned artifact in the v76 cache', () => {
+test('ships every Speaking runtime and versioned artifact in the current cache', () => {
     const source = readServiceWorker();
     const assets = getAssets(source);
     const expectedAssets = [
@@ -29,10 +29,11 @@ test('ships every Speaking runtime and versioned artifact in the v76 cache', () 
         './js/speaking-adaptive-provider.js',
         './js/speaking-mode.js',
         './data/speaking/read-aloud-exercises.v1.json',
+        './data/study/pilot-sources.v1.json',
         './data/speaking/free-speech-topics.v1.json'
     ];
 
-    assert.match(source, /rutr-v76/u);
+    assert.match(source, /rutr-v93/u);
     for (const asset of expectedAssets) {
         assert.ok(assets.includes(asset), `missing ${asset}`);
         assert.equal(fs.existsSync(path.join(ROOT, asset.slice(2))), true, `missing file ${asset}`);
@@ -50,5 +51,6 @@ test('keeps Speaking metadata network-first only through the static artifact req
 
     assert.match(networkFirst, /data\/speaking\/read-aloud-exercises\.v1\.json/u);
     assert.match(networkFirst, /data\/speaking\/free-speech-topics\.v1\.json/u);
+    assert.match(networkFirst, /data\/study\/pilot-sources\.v1\.json/u);
     assert.doesNotMatch(networkFirst, /audio|blob|media-stream/i);
 });
