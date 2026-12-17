@@ -27,7 +27,12 @@ test('ships sentence and conjunction practice runtimes and versioned content in 
         './js/conjunction-attempt-store.js',
         './js/conjunction-core.js',
         './js/conjunction-mode.js',
-        './data/conjunctions/conjunctions.v1.json'
+        './js/prefix-repository.js',
+        './js/prefix-attempt-store.js',
+        './js/prefix-core.js',
+        './js/prefix-mode.js',
+        './data/conjunctions/conjunctions.v1.json',
+        './data/prefix/prefixes.v1.json'
     ];
 
     for (const asset of expectedAssets) {
@@ -57,7 +62,7 @@ test('configures production sentence exercises as network-first', () => {
     assert.doesNotMatch(networkFirst, /fixture|candidate|harness/u);
 });
 
-test('bumps cache version to rutr-v93 for the published sentence practice set', () => {
+test('bumps cache version to rutr-v94 for the Önek Lab runtime and content', () => {
     const source = readServiceWorker();
-    assert.match(source, /const CACHE_NAME = 'rutr-v93';/u);
+    assert.match(source, /const CACHE_NAME = 'rutr-v94';/u);
 });

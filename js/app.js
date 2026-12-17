@@ -53,6 +53,12 @@ class App {
             console.error('Conjunction artifacts could not be loaded.', error);
         }
 
+        try {
+            await window.prefixLabRepository?.load?.();
+        } catch (error) {
+            console.error('Prefix artifacts could not be loaded.', error);
+        }
+
         window.storageManager?.migrateUserData();
         this.reloadUserDataManagers();
         this.setupNavigation();
@@ -635,7 +641,7 @@ class App {
         }
 
         const sourceIndependentModes = ['errorNotebook', 'grammarLab', 'analytics', 'speaking'];
-        const contentIndependentModes = [...sourceIndependentModes, 'trkiHub', 'trki', 'trkiListening', 'trkiSpeaking', 'sentencePractice', 'conjunctions'];
+        const contentIndependentModes = [...sourceIndependentModes, 'trkiHub', 'trki', 'trkiListening', 'trkiSpeaking', 'sentencePractice', 'conjunctions', 'prefixLab'];
         if (WORDS.length === 0 && !contentIndependentModes.includes(mode)) {
             this.showNoWords();
             return;
@@ -764,6 +770,9 @@ class App {
                     break;
                 case 'conjunctions':
                     window.conjunctionMode?.init({ onExit: () => this.closeMode() });
+                    break;
+                case 'prefixLab':
+                    window.prefixLabMode?.init({ onExit: () => this.closeMode() });
                     break;
             }
         }

@@ -2,7 +2,7 @@
  * Service Worker - Offline Desteği
  */
 
-const CACHE_NAME = 'rutr-v93';
+const CACHE_NAME = 'rutr-v94';
 // Refreshes the mobile home layout while retaining sentence mode assets.
 const ASSETS = [
     './',
@@ -29,6 +29,10 @@ const ASSETS = [
     './js/conjunction-attempt-store.js',
     './js/conjunction-core.js',
     './js/conjunction-mode.js',
+    './js/prefix-repository.js',
+    './js/prefix-attempt-store.js',
+    './js/prefix-core.js',
+    './js/prefix-mode.js',
     './js/study-selector.js',
     './js/favorites.js',
     './js/goals.js',
@@ -107,6 +111,7 @@ const ASSETS = [
     './data/trki/listening-packages.v1.json',
     './data/sentences/sentence-exercises.v1.json',
     './data/conjunctions/conjunctions.v1.json',
+    './data/prefix/prefixes.v1.json',
     './manifest.json',
     './icon-192.png',
     './icon-512.png'
@@ -135,6 +140,7 @@ const NETWORK_FIRST_PATHS = new Set([
     '/data/trki/listening-packages.v1.json',
     '/data/sentences/sentence-exercises.v1.json',
     '/data/conjunctions/conjunctions.v1.json',
+    '/data/prefix/prefixes.v1.json',
     '/manifest.json'
 ]);
 

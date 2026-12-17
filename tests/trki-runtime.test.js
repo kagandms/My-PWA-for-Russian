@@ -27,7 +27,7 @@ test('wires the TRKI mode, artifacts, persisted stores, and controller in depend
     assert.match(serviceWorker, /\.\/js\/trki-mode\.js/u);
     assert.match(serviceWorker, /\.\/data\/trki\/source-catalog\.v1\.json/u);
     assert.match(serviceWorker, /\.\/data\/trki\/exercises\.v1\.json/u);
-    assert.match(serviceWorker, /rutr-v93/u);
+    assert.match(serviceWorker, /rutr-v94/u);
 });
 
 test('TRKI artifacts keep official sources metadata-only and exercise records source-catalogued', () => {
@@ -78,7 +78,7 @@ test('TRKI source and exercise artifacts remain precached and refresh network-fi
         assert.match(networkFirst, new RegExp(asset.replace(/^\./u, '').replaceAll('.', '\\.'), 'u'));
         assert.equal(fs.existsSync(path.join(ROOT, asset.slice(2))), true);
     }
-    assert.match(serviceWorker, /rutr-v93/u);
+    assert.match(serviceWorker, /rutr-v94/u);
 });
 
 test('distinguishes the official TRKI-system source from Pushkin institutional testing blocks', () => {

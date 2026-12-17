@@ -1,0 +1,2546 @@
+{
+  "schema_version": 1,
+  "artifact_type": "prefix-lab-content",
+  "content_version": "1.0",
+  "source_provenance": "Kaynak: kasadaki 20_Wiki/Rusca-Onek-Lab-Veri.md (YouTube önek dersleri + ru.wiktionary doğrulaması, 17 Ara 2026). Türkçe karşılıklar ve cümle çevirileri editoryaldır, henüz doğrulanmadı (candidate).",
+  "groups": [
+    {
+      "id": "motion-self",
+      "label_tr": "Hareket: идти, ехать, лететь, плыть, бежать",
+      "prefixes": [
+        "при-",
+        "у-",
+        "в-",
+        "вы-"
+      ]
+    },
+    {
+      "id": "motion-carry",
+      "label_tr": "Taşıma: нести, везти, вести",
+      "prefixes": [
+        "при-",
+        "у-",
+        "в-",
+        "вы-"
+      ]
+    }
+  ],
+  "verbs": [
+    {
+      "verb_id": "prefix-verb:прийти",
+      "group_id": "motion-self",
+      "root": "идти",
+      "prefix": "при-",
+      "perfective": "прийти",
+      "imperfective": "приходить",
+      "turkish": "(yürüyerek) gelmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: прийти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B9%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:уйти",
+      "group_id": "motion-self",
+      "root": "идти",
+      "prefix": "у-",
+      "perfective": "уйти",
+      "imperfective": "уходить",
+      "turkish": "(yürüyerek) gitmek, uzaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: уйти",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B9%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:войти",
+      "group_id": "motion-self",
+      "root": "идти",
+      "prefix": "в-",
+      "perfective": "войти",
+      "imperfective": "входить",
+      "turkish": "(yürüyerek) içeri girmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: войти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BE%D0%B9%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:выйти",
+      "group_id": "motion-self",
+      "root": "идти",
+      "prefix": "вы-",
+      "perfective": "выйти",
+      "imperfective": "выходить",
+      "turkish": "(yürüyerek) dışarı çıkmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: выйти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B9%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:приехать",
+      "group_id": "motion-self",
+      "root": "ехать",
+      "prefix": "при-",
+      "perfective": "приехать",
+      "imperfective": "приезжать",
+      "turkish": "(araçla) gelmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: приехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:уехать",
+      "group_id": "motion-self",
+      "root": "ехать",
+      "prefix": "у-",
+      "perfective": "уехать",
+      "imperfective": "уезжать",
+      "turkish": "(araçla) gitmek, uzaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: уехать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:въехать",
+      "group_id": "motion-self",
+      "root": "ехать",
+      "prefix": "в-",
+      "perfective": "въехать",
+      "imperfective": "въезжать",
+      "turkish": "(araçla) içeri girmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: въехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8A%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:выехать",
+      "group_id": "motion-self",
+      "root": "ехать",
+      "prefix": "вы-",
+      "perfective": "выехать",
+      "imperfective": "выезжать",
+      "turkish": "(araçla) dışarı çıkmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: выехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:прилететь",
+      "group_id": "motion-self",
+      "root": "лететь",
+      "prefix": "при-",
+      "perfective": "прилететь",
+      "imperfective": "прилетать",
+      "turkish": "(uçarak) gelmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: прилететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:улететь",
+      "group_id": "motion-self",
+      "root": "лететь",
+      "prefix": "у-",
+      "perfective": "улететь",
+      "imperfective": "улетать",
+      "turkish": "(uçarak) gitmek, uzaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: улететь",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:влететь",
+      "group_id": "motion-self",
+      "root": "лететь",
+      "prefix": "в-",
+      "perfective": "влететь",
+      "imperfective": "влетать",
+      "turkish": "(uçarak) içeri girmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: влететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:вылететь",
+      "group_id": "motion-self",
+      "root": "лететь",
+      "prefix": "вы-",
+      "perfective": "вылететь",
+      "imperfective": "вылетать",
+      "turkish": "(uçarak) dışarı çıkmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: вылететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:приплыть",
+      "group_id": "motion-self",
+      "root": "плыть",
+      "prefix": "при-",
+      "perfective": "приплыть",
+      "imperfective": "приплывать",
+      "turkish": "(yüzerek veya gemiyle) gelmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: приплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:уплыть",
+      "group_id": "motion-self",
+      "root": "плыть",
+      "prefix": "у-",
+      "perfective": "уплыть",
+      "imperfective": "уплывать",
+      "turkish": "(yüzerek veya gemiyle) gitmek, uzaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: уплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:вплыть",
+      "group_id": "motion-self",
+      "root": "плыть",
+      "prefix": "в-",
+      "perfective": "вплыть",
+      "imperfective": "вплывать",
+      "turkish": "(yüzerek veya gemiyle) içeri girmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: вплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:выплыть",
+      "group_id": "motion-self",
+      "root": "плыть",
+      "prefix": "вы-",
+      "perfective": "выплыть",
+      "imperfective": "выплывать",
+      "turkish": "(yüzerek veya gemiyle) dışarı çıkmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: выплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:прибежать",
+      "group_id": "motion-self",
+      "root": "бежать",
+      "prefix": "при-",
+      "perfective": "прибежать",
+      "imperfective": "прибегать",
+      "turkish": "(koşarak) gelmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: прибежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:убежать",
+      "group_id": "motion-self",
+      "root": "бежать",
+      "prefix": "у-",
+      "perfective": "убежать",
+      "imperfective": "убегать",
+      "turkish": "(koşarak) gitmek, uzaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: убежать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:вбежать",
+      "group_id": "motion-self",
+      "root": "бежать",
+      "prefix": "в-",
+      "perfective": "вбежать",
+      "imperfective": "вбегать",
+      "turkish": "(koşarak) içeri girmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: вбежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:выбежать",
+      "group_id": "motion-self",
+      "root": "бежать",
+      "prefix": "вы-",
+      "perfective": "выбежать",
+      "imperfective": "выбегать",
+      "turkish": "(koşarak) dışarı çıkmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: выбежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:принести",
+      "group_id": "motion-carry",
+      "root": "нести",
+      "prefix": "при-",
+      "perfective": "принести",
+      "imperfective": "приносить",
+      "turkish": "(elle taşıyarak) getirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: принести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:унести",
+      "group_id": "motion-carry",
+      "root": "нести",
+      "prefix": "у-",
+      "perfective": "унести",
+      "imperfective": "уносить",
+      "turkish": "(elle taşıyarak) götürmek (uzaklaştırmak)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: унести",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:внести",
+      "group_id": "motion-carry",
+      "root": "нести",
+      "prefix": "в-",
+      "perfective": "внести",
+      "imperfective": "вносить",
+      "turkish": "(elle taşıyarak) içeri sokmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: внести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:вынести",
+      "group_id": "motion-carry",
+      "root": "нести",
+      "prefix": "вы-",
+      "perfective": "вынести",
+      "imperfective": "выносить",
+      "turkish": "(elle taşıyarak) dışarı çıkarmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: вынести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:привезти",
+      "group_id": "motion-carry",
+      "root": "везти",
+      "prefix": "при-",
+      "perfective": "привезти",
+      "imperfective": "привозить",
+      "turkish": "(araçla taşıyarak) getirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: привезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:увезти",
+      "group_id": "motion-carry",
+      "root": "везти",
+      "prefix": "у-",
+      "perfective": "увезти",
+      "imperfective": "увозить",
+      "turkish": "(araçla taşıyarak) götürmek (uzaklaştırmak)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: увезти",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:ввезти",
+      "group_id": "motion-carry",
+      "root": "везти",
+      "prefix": "в-",
+      "perfective": "ввезти",
+      "imperfective": "ввозить",
+      "turkish": "(araçla taşıyarak) içeri sokmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: ввезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:вывезти",
+      "group_id": "motion-carry",
+      "root": "везти",
+      "prefix": "вы-",
+      "perfective": "вывезти",
+      "imperfective": "вывозить",
+      "turkish": "(araçla taşıyarak) dışarı çıkarmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: вывезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:привести",
+      "group_id": "motion-carry",
+      "root": "вести",
+      "prefix": "при-",
+      "perfective": "привести",
+      "imperfective": "приводить",
+      "turkish": "(yürüterek götürerek) getirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: привести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:увести",
+      "group_id": "motion-carry",
+      "root": "вести",
+      "prefix": "у-",
+      "perfective": "увести",
+      "imperfective": "уводить",
+      "turkish": "(yürüterek götürerek) götürmek (uzaklaştırmak)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: увести",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:ввести",
+      "group_id": "motion-carry",
+      "root": "вести",
+      "prefix": "в-",
+      "perfective": "ввести",
+      "imperfective": "вводить",
+      "turkish": "(yürüterek götürerek) içeri sokmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: ввести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:вывести",
+      "group_id": "motion-carry",
+      "root": "вести",
+      "prefix": "вы-",
+      "perfective": "вывести",
+      "imperfective": "выводить",
+      "turkish": "(yürüterek götürerek) dışarı çıkarmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: вывести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_id": "prefix-ex:meaning:прийти",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüyerek) gelmek",
+      "completed_sentence_ru": "прийти",
+      "meaning_tr": "прийти — приходить",
+      "usage_note_tr": "при- varışı gösterir: hedefe ulaşma, yaklaşma. СВ прийти, НСВ приходить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "прийти",
+          "text_ru": "прийти"
+        },
+        {
+          "option_id": "уйти",
+          "text_ru": "уйти"
+        },
+        {
+          "option_id": "войти",
+          "text_ru": "войти"
+        },
+        {
+          "option_id": "выйти",
+          "text_ru": "выйти"
+        }
+      ],
+      "accepted_option_ids": [
+        "прийти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: прийти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:уйти",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüyerek) gitmek, uzaklaşmak",
+      "completed_sentence_ru": "уйти",
+      "meaning_tr": "уйти — уходить",
+      "usage_note_tr": "у- uzun süreli, uzağa uzaklaşmayı gösterir. СВ уйти, НСВ уходить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "прийти",
+          "text_ru": "прийти"
+        },
+        {
+          "option_id": "уйти",
+          "text_ru": "уйти"
+        },
+        {
+          "option_id": "войти",
+          "text_ru": "войти"
+        },
+        {
+          "option_id": "выйти",
+          "text_ru": "выйти"
+        }
+      ],
+      "accepted_option_ids": [
+        "уйти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: уйти",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:войти",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüyerek) içeri girmek",
+      "completed_sentence_ru": "войти",
+      "meaning_tr": "войти — входить",
+      "usage_note_tr": "в-/во- bir nesnenin içine girişi gösterir. СВ войти, НСВ входить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "прийти",
+          "text_ru": "прийти"
+        },
+        {
+          "option_id": "уйти",
+          "text_ru": "уйти"
+        },
+        {
+          "option_id": "войти",
+          "text_ru": "войти"
+        },
+        {
+          "option_id": "выйти",
+          "text_ru": "выйти"
+        }
+      ],
+      "accepted_option_ids": [
+        "войти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: войти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BE%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:выйти",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüyerek) dışarı çıkmak",
+      "completed_sentence_ru": "выйти",
+      "meaning_tr": "выйти — выходить",
+      "usage_note_tr": "вы- içeriden dışarıya çıkışı gösterir. СВ выйти, НСВ выходить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "прийти",
+          "text_ru": "прийти"
+        },
+        {
+          "option_id": "уйти",
+          "text_ru": "уйти"
+        },
+        {
+          "option_id": "войти",
+          "text_ru": "войти"
+        },
+        {
+          "option_id": "выйти",
+          "text_ru": "выйти"
+        }
+      ],
+      "accepted_option_ids": [
+        "выйти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: выйти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:приехать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla) gelmek",
+      "completed_sentence_ru": "приехать",
+      "meaning_tr": "приехать — приезжать",
+      "usage_note_tr": "при- varışı gösterir: hedefe ulaşma, yaklaşma. СВ приехать, НСВ приезжать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "приехать",
+          "text_ru": "приехать"
+        },
+        {
+          "option_id": "уехать",
+          "text_ru": "уехать"
+        },
+        {
+          "option_id": "въехать",
+          "text_ru": "въехать"
+        },
+        {
+          "option_id": "выехать",
+          "text_ru": "выехать"
+        }
+      ],
+      "accepted_option_ids": [
+        "приехать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: приехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:уехать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla) gitmek, uzaklaşmak",
+      "completed_sentence_ru": "уехать",
+      "meaning_tr": "уехать — уезжать",
+      "usage_note_tr": "у- uzun süreli, uzağa uzaklaşmayı gösterir. СВ уехать, НСВ уезжать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "приехать",
+          "text_ru": "приехать"
+        },
+        {
+          "option_id": "уехать",
+          "text_ru": "уехать"
+        },
+        {
+          "option_id": "въехать",
+          "text_ru": "въехать"
+        },
+        {
+          "option_id": "выехать",
+          "text_ru": "выехать"
+        }
+      ],
+      "accepted_option_ids": [
+        "уехать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: уехать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:въехать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla) içeri girmek",
+      "completed_sentence_ru": "въехать",
+      "meaning_tr": "въехать — въезжать",
+      "usage_note_tr": "в-/во- bir nesnenin içine girişi gösterir. СВ въехать, НСВ въезжать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "приехать",
+          "text_ru": "приехать"
+        },
+        {
+          "option_id": "уехать",
+          "text_ru": "уехать"
+        },
+        {
+          "option_id": "въехать",
+          "text_ru": "въехать"
+        },
+        {
+          "option_id": "выехать",
+          "text_ru": "выехать"
+        }
+      ],
+      "accepted_option_ids": [
+        "въехать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: въехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8A%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:выехать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla) dışarı çıkmak",
+      "completed_sentence_ru": "выехать",
+      "meaning_tr": "выехать — выезжать",
+      "usage_note_tr": "вы- içeriden dışarıya çıkışı gösterir. СВ выехать, НСВ выезжать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "приехать",
+          "text_ru": "приехать"
+        },
+        {
+          "option_id": "уехать",
+          "text_ru": "уехать"
+        },
+        {
+          "option_id": "въехать",
+          "text_ru": "въехать"
+        },
+        {
+          "option_id": "выехать",
+          "text_ru": "выехать"
+        }
+      ],
+      "accepted_option_ids": [
+        "выехать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: выехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:прилететь",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(uçarak) gelmek",
+      "completed_sentence_ru": "прилететь",
+      "meaning_tr": "прилететь — прилетать",
+      "usage_note_tr": "при- varışı gösterir: hedefe ulaşma, yaklaşma. СВ прилететь, НСВ прилетать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "прилететь",
+          "text_ru": "прилететь"
+        },
+        {
+          "option_id": "улететь",
+          "text_ru": "улететь"
+        },
+        {
+          "option_id": "влететь",
+          "text_ru": "влететь"
+        },
+        {
+          "option_id": "вылететь",
+          "text_ru": "вылететь"
+        }
+      ],
+      "accepted_option_ids": [
+        "прилететь"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: прилететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:улететь",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(uçarak) gitmek, uzaklaşmak",
+      "completed_sentence_ru": "улететь",
+      "meaning_tr": "улететь — улетать",
+      "usage_note_tr": "у- uzun süreli, uzağa uzaklaşmayı gösterir. СВ улететь, НСВ улетать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "прилететь",
+          "text_ru": "прилететь"
+        },
+        {
+          "option_id": "улететь",
+          "text_ru": "улететь"
+        },
+        {
+          "option_id": "влететь",
+          "text_ru": "влететь"
+        },
+        {
+          "option_id": "вылететь",
+          "text_ru": "вылететь"
+        }
+      ],
+      "accepted_option_ids": [
+        "улететь"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: улететь",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:влететь",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(uçarak) içeri girmek",
+      "completed_sentence_ru": "влететь",
+      "meaning_tr": "влететь — влетать",
+      "usage_note_tr": "в-/во- bir nesnenin içine girişi gösterir. СВ влететь, НСВ влетать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "прилететь",
+          "text_ru": "прилететь"
+        },
+        {
+          "option_id": "улететь",
+          "text_ru": "улететь"
+        },
+        {
+          "option_id": "влететь",
+          "text_ru": "влететь"
+        },
+        {
+          "option_id": "вылететь",
+          "text_ru": "вылететь"
+        }
+      ],
+      "accepted_option_ids": [
+        "влететь"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: влететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:вылететь",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(uçarak) dışarı çıkmak",
+      "completed_sentence_ru": "вылететь",
+      "meaning_tr": "вылететь — вылетать",
+      "usage_note_tr": "вы- içeriden dışarıya çıkışı gösterir. СВ вылететь, НСВ вылетать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "прилететь",
+          "text_ru": "прилететь"
+        },
+        {
+          "option_id": "улететь",
+          "text_ru": "улететь"
+        },
+        {
+          "option_id": "влететь",
+          "text_ru": "влететь"
+        },
+        {
+          "option_id": "вылететь",
+          "text_ru": "вылететь"
+        }
+      ],
+      "accepted_option_ids": [
+        "вылететь"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вылететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:приплыть",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yüzerek veya gemiyle) gelmek",
+      "completed_sentence_ru": "приплыть",
+      "meaning_tr": "приплыть — приплывать",
+      "usage_note_tr": "при- varışı gösterir: hedefe ulaşma, yaklaşma. СВ приплыть, НСВ приплывать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "приплыть",
+          "text_ru": "приплыть"
+        },
+        {
+          "option_id": "уплыть",
+          "text_ru": "уплыть"
+        },
+        {
+          "option_id": "вплыть",
+          "text_ru": "вплыть"
+        },
+        {
+          "option_id": "выплыть",
+          "text_ru": "выплыть"
+        }
+      ],
+      "accepted_option_ids": [
+        "приплыть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: приплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:уплыть",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yüzerek veya gemiyle) gitmek, uzaklaşmak",
+      "completed_sentence_ru": "уплыть",
+      "meaning_tr": "уплыть — уплывать",
+      "usage_note_tr": "у- uzun süreli, uzağa uzaklaşmayı gösterir. СВ уплыть, НСВ уплывать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "приплыть",
+          "text_ru": "приплыть"
+        },
+        {
+          "option_id": "уплыть",
+          "text_ru": "уплыть"
+        },
+        {
+          "option_id": "вплыть",
+          "text_ru": "вплыть"
+        },
+        {
+          "option_id": "выплыть",
+          "text_ru": "выплыть"
+        }
+      ],
+      "accepted_option_ids": [
+        "уплыть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: уплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:вплыть",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yüzerek veya gemiyle) içeri girmek",
+      "completed_sentence_ru": "вплыть",
+      "meaning_tr": "вплыть — вплывать",
+      "usage_note_tr": "в-/во- bir nesnenin içine girişi gösterir. СВ вплыть, НСВ вплывать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "приплыть",
+          "text_ru": "приплыть"
+        },
+        {
+          "option_id": "уплыть",
+          "text_ru": "уплыть"
+        },
+        {
+          "option_id": "вплыть",
+          "text_ru": "вплыть"
+        },
+        {
+          "option_id": "выплыть",
+          "text_ru": "выплыть"
+        }
+      ],
+      "accepted_option_ids": [
+        "вплыть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:выплыть",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yüzerek veya gemiyle) dışarı çıkmak",
+      "completed_sentence_ru": "выплыть",
+      "meaning_tr": "выплыть — выплывать",
+      "usage_note_tr": "вы- içeriden dışarıya çıkışı gösterir. СВ выплыть, НСВ выплывать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "приплыть",
+          "text_ru": "приплыть"
+        },
+        {
+          "option_id": "уплыть",
+          "text_ru": "уплыть"
+        },
+        {
+          "option_id": "вплыть",
+          "text_ru": "вплыть"
+        },
+        {
+          "option_id": "выплыть",
+          "text_ru": "выплыть"
+        }
+      ],
+      "accepted_option_ids": [
+        "выплыть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: выплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:прибежать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(koşarak) gelmek",
+      "completed_sentence_ru": "прибежать",
+      "meaning_tr": "прибежать — прибегать",
+      "usage_note_tr": "при- varışı gösterir: hedefe ulaşma, yaklaşma. СВ прибежать, НСВ прибегать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "прибежать",
+          "text_ru": "прибежать"
+        },
+        {
+          "option_id": "убежать",
+          "text_ru": "убежать"
+        },
+        {
+          "option_id": "вбежать",
+          "text_ru": "вбежать"
+        },
+        {
+          "option_id": "выбежать",
+          "text_ru": "выбежать"
+        }
+      ],
+      "accepted_option_ids": [
+        "прибежать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: прибежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:убежать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(koşarak) gitmek, uzaklaşmak",
+      "completed_sentence_ru": "убежать",
+      "meaning_tr": "убежать — убегать",
+      "usage_note_tr": "у- uzun süreli, uzağa uzaklaşmayı gösterir. СВ убежать, НСВ убегать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "прибежать",
+          "text_ru": "прибежать"
+        },
+        {
+          "option_id": "убежать",
+          "text_ru": "убежать"
+        },
+        {
+          "option_id": "вбежать",
+          "text_ru": "вбежать"
+        },
+        {
+          "option_id": "выбежать",
+          "text_ru": "выбежать"
+        }
+      ],
+      "accepted_option_ids": [
+        "убежать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: убежать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:вбежать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(koşarak) içeri girmek",
+      "completed_sentence_ru": "вбежать",
+      "meaning_tr": "вбежать — вбегать",
+      "usage_note_tr": "в-/во- bir nesnenin içine girişi gösterir. СВ вбежать, НСВ вбегать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "прибежать",
+          "text_ru": "прибежать"
+        },
+        {
+          "option_id": "убежать",
+          "text_ru": "убежать"
+        },
+        {
+          "option_id": "вбежать",
+          "text_ru": "вбежать"
+        },
+        {
+          "option_id": "выбежать",
+          "text_ru": "выбежать"
+        }
+      ],
+      "accepted_option_ids": [
+        "вбежать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вбежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:выбежать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(koşarak) dışarı çıkmak",
+      "completed_sentence_ru": "выбежать",
+      "meaning_tr": "выбежать — выбегать",
+      "usage_note_tr": "вы- içeriden dışarıya çıkışı gösterir. СВ выбежать, НСВ выбегать.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "прибежать",
+          "text_ru": "прибежать"
+        },
+        {
+          "option_id": "убежать",
+          "text_ru": "убежать"
+        },
+        {
+          "option_id": "вбежать",
+          "text_ru": "вбежать"
+        },
+        {
+          "option_id": "выбежать",
+          "text_ru": "выбежать"
+        }
+      ],
+      "accepted_option_ids": [
+        "выбежать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: выбежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:принести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(elle taşıyarak) getirmek",
+      "completed_sentence_ru": "принести",
+      "meaning_tr": "принести — приносить",
+      "usage_note_tr": "при- varışı gösterir: hedefe ulaşma, yaklaşma. СВ принести, НСВ приносить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "принести",
+          "text_ru": "принести"
+        },
+        {
+          "option_id": "унести",
+          "text_ru": "унести"
+        },
+        {
+          "option_id": "внести",
+          "text_ru": "внести"
+        },
+        {
+          "option_id": "вынести",
+          "text_ru": "вынести"
+        }
+      ],
+      "accepted_option_ids": [
+        "принести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: принести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:унести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(elle taşıyarak) götürmek (uzaklaştırmak)",
+      "completed_sentence_ru": "унести",
+      "meaning_tr": "унести — уносить",
+      "usage_note_tr": "у- uzun süreli, uzağa uzaklaşmayı gösterir. СВ унести, НСВ уносить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "принести",
+          "text_ru": "принести"
+        },
+        {
+          "option_id": "унести",
+          "text_ru": "унести"
+        },
+        {
+          "option_id": "внести",
+          "text_ru": "внести"
+        },
+        {
+          "option_id": "вынести",
+          "text_ru": "вынести"
+        }
+      ],
+      "accepted_option_ids": [
+        "унести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: унести",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:внести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(elle taşıyarak) içeri sokmak",
+      "completed_sentence_ru": "внести",
+      "meaning_tr": "внести — вносить",
+      "usage_note_tr": "в-/во- bir nesnenin içine girişi gösterir. СВ внести, НСВ вносить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "принести",
+          "text_ru": "принести"
+        },
+        {
+          "option_id": "унести",
+          "text_ru": "унести"
+        },
+        {
+          "option_id": "внести",
+          "text_ru": "внести"
+        },
+        {
+          "option_id": "вынести",
+          "text_ru": "вынести"
+        }
+      ],
+      "accepted_option_ids": [
+        "внести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: внести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:вынести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(elle taşıyarak) dışarı çıkarmak",
+      "completed_sentence_ru": "вынести",
+      "meaning_tr": "вынести — выносить",
+      "usage_note_tr": "вы- içeriden dışarıya çıkışı gösterir. СВ вынести, НСВ выносить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "принести",
+          "text_ru": "принести"
+        },
+        {
+          "option_id": "унести",
+          "text_ru": "унести"
+        },
+        {
+          "option_id": "внести",
+          "text_ru": "внести"
+        },
+        {
+          "option_id": "вынести",
+          "text_ru": "вынести"
+        }
+      ],
+      "accepted_option_ids": [
+        "вынести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вынести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:привезти",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla taşıyarak) getirmek",
+      "completed_sentence_ru": "привезти",
+      "meaning_tr": "привезти — привозить",
+      "usage_note_tr": "при- varışı gösterir: hedefe ulaşma, yaklaşma. СВ привезти, НСВ привозить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "привезти",
+          "text_ru": "привезти"
+        },
+        {
+          "option_id": "увезти",
+          "text_ru": "увезти"
+        },
+        {
+          "option_id": "ввезти",
+          "text_ru": "ввезти"
+        },
+        {
+          "option_id": "вывезти",
+          "text_ru": "вывезти"
+        }
+      ],
+      "accepted_option_ids": [
+        "привезти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: привезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:увезти",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla taşıyarak) götürmek (uzaklaştırmak)",
+      "completed_sentence_ru": "увезти",
+      "meaning_tr": "увезти — увозить",
+      "usage_note_tr": "у- uzun süreli, uzağa uzaklaşmayı gösterir. СВ увезти, НСВ увозить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "привезти",
+          "text_ru": "привезти"
+        },
+        {
+          "option_id": "увезти",
+          "text_ru": "увезти"
+        },
+        {
+          "option_id": "ввезти",
+          "text_ru": "ввезти"
+        },
+        {
+          "option_id": "вывезти",
+          "text_ru": "вывезти"
+        }
+      ],
+      "accepted_option_ids": [
+        "увезти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: увезти",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:ввезти",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla taşıyarak) içeri sokmak",
+      "completed_sentence_ru": "ввезти",
+      "meaning_tr": "ввезти — ввозить",
+      "usage_note_tr": "в-/во- bir nesnenin içine girişi gösterir. СВ ввезти, НСВ ввозить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "привезти",
+          "text_ru": "привезти"
+        },
+        {
+          "option_id": "увезти",
+          "text_ru": "увезти"
+        },
+        {
+          "option_id": "ввезти",
+          "text_ru": "ввезти"
+        },
+        {
+          "option_id": "вывезти",
+          "text_ru": "вывезти"
+        }
+      ],
+      "accepted_option_ids": [
+        "ввезти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: ввезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:вывезти",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla taşıyarak) dışarı çıkarmak",
+      "completed_sentence_ru": "вывезти",
+      "meaning_tr": "вывезти — вывозить",
+      "usage_note_tr": "вы- içeriden dışarıya çıkışı gösterir. СВ вывезти, НСВ вывозить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "привезти",
+          "text_ru": "привезти"
+        },
+        {
+          "option_id": "увезти",
+          "text_ru": "увезти"
+        },
+        {
+          "option_id": "ввезти",
+          "text_ru": "ввезти"
+        },
+        {
+          "option_id": "вывезти",
+          "text_ru": "вывезти"
+        }
+      ],
+      "accepted_option_ids": [
+        "вывезти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вывезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:привести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüterek götürerek) getirmek",
+      "completed_sentence_ru": "привести",
+      "meaning_tr": "привести — приводить",
+      "usage_note_tr": "при- varışı gösterir: hedefe ulaşma, yaklaşma. СВ привести, НСВ приводить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "привести",
+          "text_ru": "привести"
+        },
+        {
+          "option_id": "увести",
+          "text_ru": "увести"
+        },
+        {
+          "option_id": "ввести",
+          "text_ru": "ввести"
+        },
+        {
+          "option_id": "вывести",
+          "text_ru": "вывести"
+        }
+      ],
+      "accepted_option_ids": [
+        "привести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: привести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:увести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüterek götürerek) götürmek (uzaklaştırmak)",
+      "completed_sentence_ru": "увести",
+      "meaning_tr": "увести — уводить",
+      "usage_note_tr": "у- uzun süreli, uzağa uzaklaşmayı gösterir. СВ увести, НСВ уводить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "привести",
+          "text_ru": "привести"
+        },
+        {
+          "option_id": "увести",
+          "text_ru": "увести"
+        },
+        {
+          "option_id": "ввести",
+          "text_ru": "ввести"
+        },
+        {
+          "option_id": "вывести",
+          "text_ru": "вывести"
+        }
+      ],
+      "accepted_option_ids": [
+        "увести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: увести",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:ввести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüterek götürerek) içeri sokmak",
+      "completed_sentence_ru": "ввести",
+      "meaning_tr": "ввести — вводить",
+      "usage_note_tr": "в-/во- bir nesnenin içine girişi gösterir. СВ ввести, НСВ вводить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "привести",
+          "text_ru": "привести"
+        },
+        {
+          "option_id": "увести",
+          "text_ru": "увести"
+        },
+        {
+          "option_id": "ввести",
+          "text_ru": "ввести"
+        },
+        {
+          "option_id": "вывести",
+          "text_ru": "вывести"
+        }
+      ],
+      "accepted_option_ids": [
+        "ввести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: ввести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:вывести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüterek götürerek) dışarı çıkarmak",
+      "completed_sentence_ru": "вывести",
+      "meaning_tr": "вывести — выводить",
+      "usage_note_tr": "вы- içeriden dışarıya çıkışı gösterir. СВ вывести, НСВ выводить.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "привести",
+          "text_ru": "привести"
+        },
+        {
+          "option_id": "увести",
+          "text_ru": "увести"
+        },
+        {
+          "option_id": "ввести",
+          "text_ru": "ввести"
+        },
+        {
+          "option_id": "вывести",
+          "text_ru": "вывести"
+        }
+      ],
+      "accepted_option_ids": [
+        "вывести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вывести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:001",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Не ___, останься, мне без тебя тяжело.",
+      "completed_sentence_ru": "Не уходи, останься, мне без тебя тяжело.",
+      "meaning_tr": "Gitme, kal, sensiz zor.",
+      "usage_note_tr": "уходить: ayrılmak, uzaklaşmak (у- uzaklaşma).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "уходи",
+          "text_ru": "уходи"
+        },
+        {
+          "option_id": "приходи",
+          "text_ru": "приходи"
+        },
+        {
+          "option_id": "входи",
+          "text_ru": "входи"
+        }
+      ],
+      "accepted_option_ids": [
+        "уходи"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: уходи",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D1%85%D0%BE%D0%B4%D0%B8",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:002",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Дети становятся старше и ___ из дома.",
+      "completed_sentence_ru": "Дети становятся старше и уезжают из дома.",
+      "meaning_tr": "Çocuklar büyüyüp evden ayrılıyor.",
+      "usage_note_tr": "уезжать из дома: evden ayrılmak (у- uzaklaşma).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "уезжают",
+          "text_ru": "уезжают"
+        },
+        {
+          "option_id": "приезжают",
+          "text_ru": "приезжают"
+        },
+        {
+          "option_id": "въезжают",
+          "text_ru": "въезжают"
+        }
+      ],
+      "accepted_option_ids": [
+        "уезжают"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: уезжают",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B5%D0%B7%D0%B6%D0%B0%D1%8E%D1%82",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:003",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Самолёт уже ___, мы не успели.",
+      "completed_sentence_ru": "Самолёт уже улетел, мы не успели.",
+      "meaning_tr": "Uçak çoktan kalktı, yetişemedik.",
+      "usage_note_tr": "улететь: uçup gitmek (у- uzaklaşma).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "улетел",
+          "text_ru": "улетел"
+        },
+        {
+          "option_id": "прилетел",
+          "text_ru": "прилетел"
+        },
+        {
+          "option_id": "влетел",
+          "text_ru": "влетел"
+        }
+      ],
+      "accepted_option_ids": [
+        "улетел"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: улетел",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%BB%D0%B5%D1%82%D0%B5%D0%BB",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:004",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Птица ___ в нашу комнату.",
+      "completed_sentence_ru": "Птица влетела в нашу комнату.",
+      "meaning_tr": "Kuş odamıza uçarak girdi.",
+      "usage_note_tr": "влететь в + вин. п.: uçarak içeri girmek (в- içeri).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "влетела",
+          "text_ru": "влетела"
+        },
+        {
+          "option_id": "вылетела",
+          "text_ru": "вылетела"
+        },
+        {
+          "option_id": "улетела",
+          "text_ru": "улетела"
+        }
+      ],
+      "accepted_option_ids": [
+        "влетела"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: влетела",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BB%D0%B5%D1%82%D0%B5%D0%BB%D0%B0",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:005",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Смотри, корабль ___ в порт.",
+      "completed_sentence_ru": "Смотри, корабль вплыл в порт.",
+      "meaning_tr": "Bak, gemi limana girdi.",
+      "usage_note_tr": "вплыть в порт: limana girmek (в- içeri).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "вплыл",
+          "text_ru": "вплыл"
+        },
+        {
+          "option_id": "выплыл",
+          "text_ru": "выплыл"
+        },
+        {
+          "option_id": "уплыл",
+          "text_ru": "уплыл"
+        }
+      ],
+      "accepted_option_ids": [
+        "вплыл"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вплыл",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BF%D0%BB%D1%8B%D0%BB",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:006",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Кто это сейчас ___ из подъезда?",
+      "completed_sentence_ru": "Кто это сейчас выбежал из подъезда?",
+      "meaning_tr": "Az önce kim apartmandan koşarak çıktı?",
+      "usage_note_tr": "выбежать из + род. п.: koşarak çıkmak (вы- dışarı).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "выбежал",
+          "text_ru": "выбежал"
+        },
+        {
+          "option_id": "вбежал",
+          "text_ru": "вбежал"
+        },
+        {
+          "option_id": "прибежал",
+          "text_ru": "прибежал"
+        }
+      ],
+      "accepted_option_ids": [
+        "выбежал"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: выбежал",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D0%B5%D0%B6%D0%B0%D0%BB",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:007",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Курьер обещал ___ продукты до обеда.",
+      "completed_sentence_ru": "Курьер обещал привезти продукты до обеда.",
+      "meaning_tr": "Kurye yiyecekleri öğleye kadar getireceğine söz verdi.",
+      "usage_note_tr": "привезти: araçla getirmek (при- varış).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "привезти",
+          "text_ru": "привезти"
+        },
+        {
+          "option_id": "увезти",
+          "text_ru": "увезти"
+        },
+        {
+          "option_id": "ввезти",
+          "text_ru": "ввезти"
+        }
+      ],
+      "accepted_option_ids": [
+        "привезти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: привезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:008",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Антиквариат нельзя ___ за границу.",
+      "completed_sentence_ru": "Антиквариат нельзя вывозить за границу.",
+      "meaning_tr": "Antikalar yurt dışına çıkarılamaz.",
+      "usage_note_tr": "вывозить за границу: yurt dışına çıkarmak (вы- dışarı).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "вывозить",
+          "text_ru": "вывозить"
+        },
+        {
+          "option_id": "ввозить",
+          "text_ru": "ввозить"
+        }
+      ],
+      "accepted_option_ids": [
+        "вывозить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вывозить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B2%D0%BE%D0%B7%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:009",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Иностранные продукты нельзя ___ на территорию страны.",
+      "completed_sentence_ru": "Иностранные продукты нельзя ввозить на территорию страны.",
+      "meaning_tr": "Yabancı ürünler ülke topraklarına sokulamaz.",
+      "usage_note_tr": "ввозить на территорию: ülkeye sokmak (в- içeri).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "ввозить",
+          "text_ru": "ввозить"
+        },
+        {
+          "option_id": "вывозить",
+          "text_ru": "вывозить"
+        }
+      ],
+      "accepted_option_ids": [
+        "ввозить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: ввозить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B2%D0%BE%D0%B7%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:010",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Завтра рано утром мы ___ из города.",
+      "completed_sentence_ru": "Завтра рано утром мы выезжаем из города.",
+      "meaning_tr": "Yarın sabah erkenden şehirden çıkıyoruz.",
+      "usage_note_tr": "выезжать из + род. п.: (araçla) çıkmak (вы- dışarı).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "выезжаем",
+          "text_ru": "выезжаем"
+        },
+        {
+          "option_id": "въезжаем",
+          "text_ru": "въезжаем"
+        }
+      ],
+      "accepted_option_ids": [
+        "выезжаем"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: выезжаем",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B5%D0%B7%D0%B6%D0%B0%D0%B5%D0%BC",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:011",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Друзья не смогли ___ из-за плохой погоды.",
+      "completed_sentence_ru": "Друзья не смогли вылететь из-за плохой погоды.",
+      "meaning_tr": "Arkadaşlar kötü hava yüzünden uçamadı.",
+      "usage_note_tr": "вылететь: uçakla kalkmak, uçarak ayrılmak (вы- dışarı).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "вылететь",
+          "text_ru": "вылететь"
+        },
+        {
+          "option_id": "влететь",
+          "text_ru": "влететь"
+        }
+      ],
+      "accepted_option_ids": [
+        "вылететь"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вылететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:012",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Круизный лайнер уже ___, он будет в плавании три месяца.",
+      "completed_sentence_ru": "Круизный лайнер уже уплыл, он будет в плавании три месяца.",
+      "meaning_tr": "Yolcu gemisi çoktan yola çıktı, üç ay seyirde olacak.",
+      "usage_note_tr": "уплыть: uzaklaşmak (у- uzun süreli ve uzağa).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "уплыл",
+          "text_ru": "уплыл"
+        },
+        {
+          "option_id": "вплыл",
+          "text_ru": "вплыл"
+        }
+      ],
+      "accepted_option_ids": [
+        "уплыл"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: уплыл",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%BF%D0%BB%D1%8B%D0%BB",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:013",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Почему ты всегда ___ от меня?",
+      "completed_sentence_ru": "Почему ты всегда убегаешь от меня?",
+      "meaning_tr": "Neden hep benden kaçıyorsun?",
+      "usage_note_tr": "убегать от + род. п.: kaçıp uzaklaşmak (у- uzaklaşma).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "убегаешь",
+          "text_ru": "убегаешь"
+        },
+        {
+          "option_id": "прибегаешь",
+          "text_ru": "прибегаешь"
+        },
+        {
+          "option_id": "вбегаешь",
+          "text_ru": "вбегаешь"
+        }
+      ],
+      "accepted_option_ids": [
+        "убегаешь"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: убегаешь",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B1%D0%B5%D0%B3%D0%B0%D0%B5%D1%88%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:014",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Директор ___ из комнаты.",
+      "completed_sentence_ru": "Директор вышел из комнаты.",
+      "meaning_tr": "Müdür odadan çıktı.",
+      "usage_note_tr": "выйти из + род. п.: dışarı çıkmak (вы- dışarı); özne şu an yok, birazdan döner.",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "вышел",
+          "text_ru": "вышел"
+        },
+        {
+          "option_id": "вошёл",
+          "text_ru": "вошёл"
+        }
+      ],
+      "accepted_option_ids": [
+        "вышел"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вышел",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D1%88%D0%B5%D0%BB",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:015",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Он не ___ в комнату без приглашения.",
+      "completed_sentence_ru": "Он не входит в комнату без приглашения.",
+      "meaning_tr": "Davet edilmeden odaya girmez.",
+      "usage_note_tr": "входить в + вин. п.: içeri girmek (в- içeri).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "входит",
+          "text_ru": "входит"
+        },
+        {
+          "option_id": "выходит",
+          "text_ru": "выходит"
+        }
+      ],
+      "accepted_option_ids": [
+        "входит"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: входит",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%85%D0%BE%D0%B4%D0%B8%D1%82",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:016",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Мы ___ из дома за пять минут до приезда такси.",
+      "completed_sentence_ru": "Мы вышли из дома за пять минут до приезда такси.",
+      "meaning_tr": "Taksi gelmeden beş dakika önce evden çıktık.",
+      "usage_note_tr": "выйти из дома: evden çıkmak (вы- dışarı).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "вышли",
+          "text_ru": "вышли"
+        },
+        {
+          "option_id": "вошли",
+          "text_ru": "вошли"
+        }
+      ],
+      "accepted_option_ids": [
+        "вышли"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вышли",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D1%88%D0%BB%D0%B8",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:017",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Машина уже ___ на территорию.",
+      "completed_sentence_ru": "Машина уже въезжает на территорию.",
+      "meaning_tr": "Araba bölgeye girmek üzere.",
+      "usage_note_tr": "въезжать на территорию: araçla içeri girmek (в- içeri).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "въезжает",
+          "text_ru": "въезжает"
+        },
+        {
+          "option_id": "выезжает",
+          "text_ru": "выезжает"
+        }
+      ],
+      "accepted_option_ids": [
+        "въезжает"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: въезжает",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8A%D0%B5%D0%B7%D0%B6%D0%B0%D0%B5%D1%82",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze:018",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Он всегда так ___ в офис, как будто опаздывает.",
+      "completed_sentence_ru": "Он всегда так вбегает в офис, как будто опаздывает.",
+      "meaning_tr": "Ofise hep geç kalmış gibi koşarak giriyor.",
+      "usage_note_tr": "вбегать в + вин. п.: koşarak içeri girmek (в- içeri).",
+      "hint_tr": "Önek anlamına bak: при- gelmek, у- gitmek, в- içeri, вы- dışarı.",
+      "options": [
+        {
+          "option_id": "вбегает",
+          "text_ru": "вбегает"
+        },
+        {
+          "option_id": "выбегает",
+          "text_ru": "выбегает"
+        }
+      ],
+      "accepted_option_ids": [
+        "вбегает"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вбегает",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B1%D0%B5%D0%B3%D0%B0%D0%B5%D1%82",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    }
+  ]
+}

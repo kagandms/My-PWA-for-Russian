@@ -13,7 +13,7 @@ test('Home exposes only the approved practice cards and one TRKI hub', () => {
 
     assert.deepEqual(modes, [
         'quiz', 'typedRecall', 'production', 'speaking', 'analytics',
-        'errorNotebook', 'trkiHub', 'categories', 'sentencePractice', 'conjunctions'
+        'errorNotebook', 'trkiHub', 'categories', 'sentencePractice', 'conjunctions', 'prefixLab'
     ]);
     assert.equal((home.match(/data-mode="trkiHub"/gu) || []).length, 1);
     assert.doesNotMatch(home, /Grammar Lab|TRKI Listening|Префиксы|Bugünkü Çalışmam|TRKI B1\/B2|TRKI Speaking/u);

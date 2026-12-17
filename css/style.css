@@ -3294,6 +3294,119 @@ body {
     background: rgba(79, 70, 229, 0.08);
 }
 
+.prefix-header,
+.prefix-actions,
+.prefix-session-length {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.prefix-picker,
+.prefix-question,
+.prefix-summary {
+    max-width: 42rem;
+    margin: 1.5rem auto;
+    padding: 1.25rem;
+    border: 1px solid var(--border, #e5e5e5);
+    border-radius: 16px;
+    background: var(--bg-card, #ffffff);
+    color: var(--text-primary, #3c424d);
+}
+
+.prefix-picker select,
+.prefix-session-length button,
+.prefix-options button,
+.prefix-actions button,
+.prefix-summary button {
+    min-height: 48px;
+    font: inherit;
+}
+
+.prefix-actions button:not(.next-btn) {
+    background: var(--bg-card, #ffffff);
+    border: 1px solid var(--border, #cbd5e1);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.prefix-actions button {
+    color: var(--text-primary, #3c424d);
+    flex: 1 1 7rem;
+    min-width: 7rem;
+    padding: 0.65rem 1rem;
+}
+
+.prefix-picker select {
+    width: 100%;
+    background: var(--bg-card, #fff);
+    color: var(--text-primary, #3c424d);
+    border: 1px solid var(--border, #cbd5e1);
+    border-radius: 10px;
+    margin: 0.5rem 0 1rem;
+}
+
+.prefix-session-length {
+    flex-wrap: wrap;
+}
+
+.prefix-session-length button,
+.prefix-options button {
+    border: 1px solid var(--border, #cbd5e1);
+    border-radius: 10px;
+    background: var(--bg-card, #fff);
+    color: var(--text-primary, #3c424d);
+    cursor: pointer;
+}
+
+.prefix-session-length button {
+    flex: 1 1 6rem;
+}
+
+.prefix-empty,
+.prefix-hint {
+    color: var(--text-secondary, #778599);
+    line-height: 1.5;
+}
+
+.prefix-sentence {
+    font-size: 1.35rem;
+    line-height: 1.6;
+}
+
+.prefix-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+    gap: 0.75rem;
+}
+
+.prefix-options button.selected {
+    border-color: var(--primary-blue, #1cb0f6);
+    box-shadow: 0 0 0 2px var(--primary-blue, #1cb0f6);
+}
+
+.prefix-option:focus-visible,
+.prefix-session-length button:focus-visible,
+.prefix-actions button:focus-visible,
+.prefix-picker select:focus-visible {
+    outline: 3px solid var(--primary-blue, #1cb0f6);
+    outline-offset: 3px;
+}
+
+.prefix-feedback {
+    margin: 1rem 0;
+    padding: 1rem;
+    border-radius: 12px;
+    background: rgba(28, 176, 246, 0.12);
+}
+
+.prefix-candidate {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
 @media (max-width: 480px) {
     #app {
         display: flex;

@@ -286,7 +286,7 @@ test('all 147 candidate identities remain unique, ineligible, unpublished and ab
         assert.equal(text.includes('expansion-batch-02'), false, name);
         assert.equal(identities.some(id => text.includes(id)), false, name);
     }
-    assert.match(readText('sw.js'), /const CACHE_NAME = 'rutr-v93'/u);
+    assert.match(readText('sw.js'), /const CACHE_NAME = 'rutr-v94'/u);
 });
 
 test('candidate generation is repeatable and input-source hashes and 147 review entries are complete', () => {
