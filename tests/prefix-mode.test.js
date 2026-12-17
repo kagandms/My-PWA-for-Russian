@@ -153,28 +153,28 @@ test('exits to the application from the selection screen and the summary, but ba
     mode.init({ onExit: () => { closeCount += 1; } });
     mode.startSession(1);
     clickOption(document, 'in');
-    document.getElementById('prefixCheck').click();
     document.getElementById('prefixNext').click();
     document.getElementById('prefixSummaryExit').click();
 
     assert.equal(closeCount, 2);
 });
 
-test('allows selecting an option again after restarting a completed session', () => {
-    const { document, mode } = createHarness();
+test('answers immediately when an option is tapped, also after restarting a completed session', () => {
+    const { document, mode, attempts } = createHarness();
 
     mode.init({ onExit: () => {} });
     mode.startSession(1);
     clickOption(document, 'in');
-    document.getElementById('prefixCheck').click();
+    assert.equal(mode.state, 'answered');
+    assert.equal(attempts.length, 1);
     document.getElementById('prefixNext').click();
     document.getElementById('prefixRestart').click();
     const selectedOption = clickOption(document, 'out');
 
-    assert.equal(mode.state, 'active');
+    assert.equal(mode.state, 'answered');
     assert.equal(mode.selectedOptionId, 'out');
+    assert.equal(attempts.length, 2);
     assert.equal(selectedOption.attributes['aria-pressed'], 'true');
-    assert.equal(document.getElementById('prefixCheck').disabled, false);
 });
 
 test('records the prefix-choice error tag for a wrong answer and shows the candidate note', () => {
@@ -183,7 +183,6 @@ test('records the prefix-choice error tag for a wrong answer and shows the candi
     mode.init({ onExit: () => {} });
     mode.startSession(1);
     clickOption(document, 'out');
-    document.getElementById('prefixCheck').click();
 
     assert.equal(attempts.length, 1);
     assert.equal(attempts[0].outcome, 'incorrect');
@@ -198,7 +197,6 @@ test('marks the correct and wrong options, tracks the streak and reports the bes
     mode.init({ onExit: () => {} });
     mode.startSession(1);
     clickOption(document, 'in');
-    document.getElementById('prefixCheck').click();
     const container = document.getElementById('prefixLabMode');
     const options = container.querySelectorAll('[data-option-id]');
 
@@ -219,7 +217,6 @@ test('gives a wrong choice the wrong class and resets the streak', () => {
     mode.streak = 4;
     mode.bestStreak = 4;
     clickOption(document, 'out');
-    document.getElementById('prefixCheck').click();
     const options = document.getElementById('prefixLabMode').querySelectorAll('[data-option-id]');
 
     assert.ok(options.find(button => button.dataset.optionId === 'out').classes.has('wrong'));

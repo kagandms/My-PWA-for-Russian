@@ -90,13 +90,12 @@
                 <article class="prefix-question"><p class="prefix-sentence">${this.escapeHtml(this.promptFor(exercise))}</p>
                 <div class="prefix-options" role="group" aria-label="Rusça fiil seçenekleri">${options}</div>
                 <p id="prefixHint" class="prefix-hint hidden"></p>
-                <div class="prefix-actions"><button id="prefixHintButton" type="button">İpucu</button><button id="prefixCheck" class="next-btn" type="button" disabled>Kontrol et</button></div>
+                <div class="prefix-actions"><button id="prefixHintButton" type="button">İpucu</button></div>
                 <div id="prefixFeedback" class="prefix-feedback hidden" role="status" aria-live="polite"></div>
                 <button id="prefixNext" class="next-btn hidden" type="button">Sonraki →</button></article>`;
             this.document.getElementById('prefixExit')?.addEventListener('click', () => this.init());
             this.getContainer().querySelectorAll('[data-option-id]').forEach(button => button.addEventListener('click', () => this.selectOption(button.dataset.optionId)));
             this.document.getElementById('prefixHintButton')?.addEventListener('click', () => this.showHint());
-            this.document.getElementById('prefixCheck')?.addEventListener('click', () => this.checkAnswer());
             this.document.getElementById('prefixNext')?.addEventListener('click', () => this.nextQuestion());
         }
 
@@ -108,7 +107,7 @@
                 button.setAttribute('aria-pressed', String(selected));
                 button.classList.toggle('selected', selected);
             });
-            this.document.getElementById('prefixCheck').disabled = false;
+            this.checkAnswer();
         }
 
         showHint() {
@@ -157,11 +156,10 @@
             feedback.classList.add(outcome === 'correct' ? 'prefix-feedback-correct' : 'prefix-feedback-wrong');
             const label = outcome === 'correct' ? 'Doğru.' : outcome === 'incorrect' ? 'Yanlış seçim.' : 'Bu yanıt için sonuç belirlenemedi; içerik incelemesi gerekli.';
             const candidate = exercise.is_candidate ? `<p class="prefix-candidate">${CANDIDATE_NOTE}</p>` : '';
-            feedback.innerHTML = `<strong>${label}</strong><p>${this.escapeHtml(exercise.completed_sentence_ru)}</p><p><strong>Türkçesi:</strong> ${this.escapeHtml(exercise.meaning_tr)}</p><p>${this.escapeHtml(exercise.usage_note_tr)}</p>${candidate}`;
+            feedback.innerHTML = `<strong>${label}</strong><p>${this.escapeHtml(exercise.completed_sentence_ru)}</p>${exercise.type === 'meaning' ? '' : `<p><strong>Türkçesi:</strong> ${this.escapeHtml(exercise.meaning_tr)}</p>`}<p>${this.escapeHtml(exercise.usage_note_tr)}</p>${candidate}`;
             feedback.classList.remove('hidden');
             this.getContainer().querySelectorAll('[data-option-id]').forEach(button => { button.disabled = true; });
-            this.document.getElementById('prefixCheck').classList.add('hidden');
-            this.document.getElementById('prefixHintButton').disabled = true;
+            this.document.getElementById('prefixHintButton').classList.add('hidden');
             this.document.getElementById('prefixNext').classList.remove('hidden');
             this.document.getElementById('prefixNext').focus();
         }
