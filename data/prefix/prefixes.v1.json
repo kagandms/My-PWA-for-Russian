@@ -2901,7 +2901,9 @@
       ],
       "example_ru": "Он пришёл домой поздно.",
       "example_tr": "Eve geç geldi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Когда ты придёшь к нам в гости?",
+      "example2_tr": "Bize ne zaman misafirliğe geleceksin?"
     },
     {
       "exercise_id": "prefix-ex:meaning:уйти",
@@ -2945,7 +2947,9 @@
       ],
       "example_ru": "Она ушла из дома рано утром.",
       "example_tr": "Sabah erkenden evden çıkıp gitti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Не уходи, мне без тебя скучно.",
+      "example2_tr": "Gitme, sensiz sıkılıyorum."
     },
     {
       "exercise_id": "prefix-ex:meaning:войти",
@@ -2989,7 +2993,9 @@
       ],
       "example_ru": "Он вошёл в комнату и закрыл дверь.",
       "example_tr": "Odaya girip kapıyı kapattı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Можно войти?",
+      "example2_tr": "Girebilir miyim?"
     },
     {
       "exercise_id": "prefix-ex:meaning:выйти",
@@ -3033,7 +3039,9 @@
       ],
       "example_ru": "Мы вышли из дома в восемь.",
       "example_tr": "Saat sekizde evden çıktık.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Мне нужно выйти на следующей остановке.",
+      "example2_tr": "Bir sonraki durakta inmem gerekiyor."
     },
     {
       "exercise_id": "prefix-ex:meaning:приехать",
@@ -3077,7 +3085,9 @@
       ],
       "example_ru": "Мы приехали на вокзал вовремя.",
       "example_tr": "İstasyona zamanında geldik.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Завтра ко мне приедут друзья.",
+      "example2_tr": "Yarın bana arkadaşlarım gelecek."
     },
     {
       "exercise_id": "prefix-ex:meaning:уехать",
@@ -3121,7 +3131,9 @@
       ],
       "example_ru": "Дети уехали к бабушке.",
       "example_tr": "Çocuklar büyükanneye gitti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он уехал в командировку на неделю.",
+      "example2_tr": "Bir haftalığına iş seyahatine gitti."
     },
     {
       "exercise_id": "prefix-ex:meaning:въехать",
@@ -3165,7 +3177,9 @@
       ],
       "example_ru": "Машина въехала во двор.",
       "example_tr": "Araba avluya girdi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Грузовик въехал в ворота.",
+      "example2_tr": "Kamyon kapıdan içeri girdi."
     },
     {
       "exercise_id": "prefix-ex:meaning:выехать",
@@ -3209,7 +3223,9 @@
       ],
       "example_ru": "Поезд выехал из города.",
       "example_tr": "Tren şehirden ayrıldı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Мы выедем завтра рано утром.",
+      "example2_tr": "Yarın sabah erkenden yola çıkacağız."
     },
     {
       "exercise_id": "prefix-ex:meaning:прилететь",
@@ -3253,7 +3269,9 @@
       ],
       "example_ru": "Самолёт прилетел в Москву утром.",
       "example_tr": "Uçak sabah Moskova'ya geldi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Когда прилетает твой самолёт?",
+      "example2_tr": "Uçağın ne zaman geliyor?"
     },
     {
       "exercise_id": "prefix-ex:meaning:улететь",
@@ -3297,7 +3315,9 @@
       ],
       "example_ru": "Птицы улетели на юг.",
       "example_tr": "Kuşlar güneye uçup gitti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он улетел в Стамбул вчера вечером.",
+      "example2_tr": "Dün akşam İstanbul'a uçtu."
     },
     {
       "exercise_id": "prefix-ex:meaning:влететь",
@@ -3341,7 +3361,9 @@
       ],
       "example_ru": "Птица влетела в окно.",
       "example_tr": "Kuş pencereden içeri uçtu.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "В открытое окно влетела бабочка.",
+      "example2_tr": "Açık pencereden içeri bir kelebek uçtu."
     },
     {
       "exercise_id": "prefix-ex:meaning:вылететь",
@@ -3385,7 +3407,9 @@
       ],
       "example_ru": "Самолёт вылетел вовремя.",
       "example_tr": "Uçak zamanında kalktı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Мой рейс вылетает в шесть.",
+      "example2_tr": "Uçuşum altıda kalkıyor."
     },
     {
       "exercise_id": "prefix-ex:meaning:приплыть",
@@ -3429,7 +3453,9 @@
       ],
       "example_ru": "Корабль приплыл в порт.",
       "example_tr": "Gemi limana geldi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Паром приплывёт в порт через час.",
+      "example2_tr": "Vapur bir saat sonra limana gelecek."
     },
     {
       "exercise_id": "prefix-ex:meaning:уплыть",
@@ -3473,7 +3499,9 @@
       ],
       "example_ru": "Лодка уплыла далеко.",
       "example_tr": "Tekne uzaklara gitti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Лодка уплыла по течению.",
+      "example2_tr": "Tekne akıntıyla uzaklaştı."
     },
     {
       "exercise_id": "prefix-ex:meaning:вплыть",
@@ -3517,7 +3545,9 @@
       ],
       "example_ru": "Корабль вплыл в бухту.",
       "example_tr": "Gemi koya girdi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Яхта вплыла в гавань на закате.",
+      "example2_tr": "Yat gün batımında limana girdi."
     },
     {
       "exercise_id": "prefix-ex:meaning:выплыть",
@@ -3561,7 +3591,9 @@
       ],
       "example_ru": "Рыба выплыла из-под моста.",
       "example_tr": "Balık köprünün altından çıkıp yüzdü.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Из тумана выплыл корабль.",
+      "example2_tr": "Sisin içinden bir gemi çıktı."
     },
     {
       "exercise_id": "prefix-ex:meaning:прибежать",
@@ -3605,7 +3637,9 @@
       ],
       "example_ru": "Ребёнок прибежал к маме.",
       "example_tr": "Çocuk annesine koşup geldi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Дети прибежали на шум.",
+      "example2_tr": "Çocuklar gürültüye koşup geldi."
     },
     {
       "exercise_id": "prefix-ex:meaning:убежать",
@@ -3649,7 +3683,9 @@
       ],
       "example_ru": "Собака убежала со двора.",
       "example_tr": "Köpek avludan kaçtı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Кот убежал, когда открыли дверь.",
+      "example2_tr": "Kapı açılınca kedi kaçtı."
     },
     {
       "exercise_id": "prefix-ex:meaning:вбежать",
@@ -3693,7 +3729,9 @@
       ],
       "example_ru": "Мальчик вбежал в класс.",
       "example_tr": "Çocuk sınıfa koşarak girdi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он вбежал в вагон за минуту до отправления.",
+      "example2_tr": "Kalkıştan bir dakika önce vagona koşarak girdi."
     },
     {
       "exercise_id": "prefix-ex:meaning:выбежать",
@@ -3737,7 +3775,9 @@
       ],
       "example_ru": "Девочка выбежала на улицу.",
       "example_tr": "Kız sokağa koşarak çıktı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Она выбежала из дома без куртки.",
+      "example2_tr": "Ceketsiz evden koşarak çıktı."
     },
     {
       "exercise_id": "prefix-ex:meaning:принести",
@@ -3781,7 +3821,9 @@
       ],
       "example_ru": "Принеси мне воды, пожалуйста.",
       "example_tr": "Bana su getir, lütfen.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Официант принёс счёт.",
+      "example2_tr": "Garson hesabı getirdi."
     },
     {
       "exercise_id": "prefix-ex:meaning:унести",
@@ -3825,7 +3867,9 @@
       ],
       "example_ru": "Официант унёс тарелки.",
       "example_tr": "Garson tabakları götürdü.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Ветер унёс шляпу.",
+      "example2_tr": "Rüzgâr şapkayı uçurdu."
     },
     {
       "exercise_id": "prefix-ex:meaning:внести",
@@ -3869,7 +3913,9 @@
       ],
       "example_ru": "Рабочие внесли диван в комнату.",
       "example_tr": "İşçiler kanepeyi odaya getirdi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Внесите чемоданы в дом.",
+      "example2_tr": "Valizleri eve getirin."
     },
     {
       "exercise_id": "prefix-ex:meaning:вынести",
@@ -3913,7 +3959,9 @@
       ],
       "example_ru": "Он вынес мусор на улицу.",
       "example_tr": "Çöpü sokağa çıkardı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Помоги мне вынести шкаф на улицу.",
+      "example2_tr": "Dolabı dışarı çıkarmama yardım et."
     },
     {
       "exercise_id": "prefix-ex:meaning:привезти",
@@ -3957,7 +4005,9 @@
       ],
       "example_ru": "Курьер привёз заказ.",
       "example_tr": "Kurye siparişi getirdi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Я привезу тебе подарок из Москвы.",
+      "example2_tr": "Sana Moskova'dan hediye getireceğim."
     },
     {
       "exercise_id": "prefix-ex:meaning:увезти",
@@ -4001,7 +4051,9 @@
       ],
       "example_ru": "Они увезли вещи на дачу.",
       "example_tr": "Eşyaları yazlığa götürdüler.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Скорая помощь увезла больного.",
+      "example2_tr": "Ambulans hastayı götürdü."
     },
     {
       "exercise_id": "prefix-ex:meaning:ввезти",
@@ -4045,7 +4097,9 @@
       ],
       "example_ru": "Товары ввезли в страну.",
       "example_tr": "Mallar ülkeye sokuldu.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Эти машины ввезли из Германии.",
+      "example2_tr": "Bu arabalar Almanya'dan ithal edildi."
     },
     {
       "exercise_id": "prefix-ex:meaning:вывезти",
@@ -4089,7 +4143,9 @@
       ],
       "example_ru": "Мебель вывезли со склада.",
       "example_tr": "Mobilyalar depodan çıkarıldı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Мусор вывезут завтра утром.",
+      "example2_tr": "Çöp yarın sabah götürülecek."
     },
     {
       "exercise_id": "prefix-ex:meaning:привести",
@@ -4133,7 +4189,9 @@
       ],
       "example_ru": "Она привела ребёнка в школу.",
       "example_tr": "Çocuğu okula getirdi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Приведи друга на вечеринку.",
+      "example2_tr": "Arkadaşını partiye getir."
     },
     {
       "exercise_id": "prefix-ex:meaning:увести",
@@ -4177,7 +4235,9 @@
       ],
       "example_ru": "Охранник увёл посетителя.",
       "example_tr": "Güvenlik görevlisi ziyaretçiyi götürdü.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Мама увела ребёнка с площадки.",
+      "example2_tr": "Anne çocuğu oyun alanından götürdü."
     },
     {
       "exercise_id": "prefix-ex:meaning:ввести",
@@ -4221,7 +4281,9 @@
       ],
       "example_ru": "Он ввёл данные в компьютер.",
       "example_tr": "Verileri bilgisayara girdi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Введите пароль, пожалуйста.",
+      "example2_tr": "Lütfen şifreyi girin."
     },
     {
       "exercise_id": "prefix-ex:meaning:вывести",
@@ -4265,7 +4327,9 @@
       ],
       "example_ru": "Мама вывела детей на прогулку.",
       "example_tr": "Anne çocukları gezmeye çıkardı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он вывел собаку на прогулку.",
+      "example2_tr": "Köpeği gezmeye çıkardı."
     },
     {
       "exercise_id": "prefix-ex:cloze:001",
@@ -4935,7 +4999,9 @@
       ],
       "example_ru": "Он подошёл к двери и постучал.",
       "example_tr": "Kapıya yaklaşıp vurdu.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Подойдите ближе, я вас плохо слышу.",
+      "example2_tr": "Yaklaşın, sizi iyi duyamıyorum."
     },
     {
       "exercise_id": "prefix-ex:meaning:подъехать",
@@ -4979,7 +5045,9 @@
       ],
       "example_ru": "К дому подъехало такси.",
       "example_tr": "Eve bir taksi yaklaştı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Автобус подъехал к остановке.",
+      "example2_tr": "Otobüs durağa yaklaştı."
     },
     {
       "exercise_id": "prefix-ex:meaning:подлететь",
@@ -5023,7 +5091,9 @@
       ],
       "example_ru": "Самолёт подлетел к аэропорту.",
       "example_tr": "Uçak havalimanına yaklaştı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "К кормушке подлетела синица.",
+      "example2_tr": "Yemliğe bir baştankara yaklaştı."
     },
     {
       "exercise_id": "prefix-ex:meaning:подплыть",
@@ -5067,7 +5137,9 @@
       ],
       "example_ru": "Лодка подплыла к берегу.",
       "example_tr": "Tekne kıyıya yaklaştı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Лебедь подплыл к берегу.",
+      "example2_tr": "Kuğu kıyıya yaklaştı."
     },
     {
       "exercise_id": "prefix-ex:meaning:подбежать",
@@ -5111,7 +5183,9 @@
       ],
       "example_ru": "Ребёнок подбежал к отцу.",
       "example_tr": "Çocuk babasına koşup yaklaştı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "К нам подбежала собака.",
+      "example2_tr": "Yanımıza bir köpek koşup geldi."
     },
     {
       "exercise_id": "prefix-ex:meaning:поднести",
@@ -5155,7 +5229,9 @@
       ],
       "example_ru": "Официант поднёс гостям воду.",
       "example_tr": "Garson misafirlere su getirdi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Поднеси спичку к свече.",
+      "example2_tr": "Kibriti muma yaklaştır."
     },
     {
       "exercise_id": "prefix-ex:meaning:подвезти",
@@ -5199,7 +5275,9 @@
       ],
       "example_ru": "Таксист подвёз меня к дому.",
       "example_tr": "Taksici beni eve kadar bıraktı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Вас подвезти до дома?",
+      "example2_tr": "Sizi eve kadar bırakayım mı?"
     },
     {
       "exercise_id": "prefix-ex:meaning:подвести",
@@ -5243,7 +5321,9 @@
       ],
       "example_ru": "Мама подвела детей к окну.",
       "example_tr": "Anne çocukları pencereye götürdü.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он подвёл гостей к столу.",
+      "example2_tr": "Misafirleri masaya götürdü."
     },
     {
       "exercise_id": "prefix-ex:meaning:отойти",
@@ -5287,7 +5367,9 @@
       ],
       "example_ru": "Отойди от края платформы!",
       "example_tr": "Peronun kenarından uzaklaş!",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Поезд отойдёт от платформы через минуту.",
+      "example2_tr": "Tren bir dakika sonra perondan kalkacak."
     },
     {
       "exercise_id": "prefix-ex:meaning:отъехать",
@@ -5331,7 +5413,9 @@
       ],
       "example_ru": "Машина отъехала от дома.",
       "example_tr": "Araba evden uzaklaştı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Такси отъехало от подъезда.",
+      "example2_tr": "Taksi apartman girişinden uzaklaştı."
     },
     {
       "exercise_id": "prefix-ex:meaning:отлететь",
@@ -5375,7 +5459,9 @@
       ],
       "example_ru": "Мяч отлетел далеко.",
       "example_tr": "Top uzağa gitti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "От удара шарик отлетел в угол.",
+      "example2_tr": "Darbeyle top köşeye fırladı."
     },
     {
       "exercise_id": "prefix-ex:meaning:отплыть",
@@ -5419,7 +5505,9 @@
       ],
       "example_ru": "Лодка отплыла от берега.",
       "example_tr": "Tekne kıyıdan ayrıldı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Пароход отплыл от пристани.",
+      "example2_tr": "Vapur iskeleden ayrıldı."
     },
     {
       "exercise_id": "prefix-ex:meaning:отбежать",
@@ -5463,7 +5551,9 @@
       ],
       "example_ru": "Собака отбежала в сторону.",
       "example_tr": "Köpek yana koştu.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Ребёнок отбежал от мамы.",
+      "example2_tr": "Çocuk annesinden birkaç adım uzaklaştı."
     },
     {
       "exercise_id": "prefix-ex:meaning:отнести",
@@ -5507,7 +5597,9 @@
       ],
       "example_ru": "Отнеси книги в библиотеку.",
       "example_tr": "Kitapları kütüphaneye götür.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Отнеси письмо на почту.",
+      "example2_tr": "Mektubu postaneye götür."
     },
     {
       "exercise_id": "prefix-ex:meaning:отвезти",
@@ -5551,7 +5643,9 @@
       ],
       "example_ru": "Папа отвёз детей в школу.",
       "example_tr": "Baba çocukları okula bıraktı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Я отвезу тебя в аэропорт.",
+      "example2_tr": "Seni havalimanına bırakacağım."
     },
     {
       "exercise_id": "prefix-ex:meaning:отвести",
@@ -5595,7 +5689,9 @@
       ],
       "example_ru": "Мама отвела сына в сад.",
       "example_tr": "Anne oğlunu anaokuluna bıraktı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Отведи собаку домой.",
+      "example2_tr": "Köpeği eve götür."
     },
     {
       "exercise_id": "prefix-ex:meaning:дойти",
@@ -5639,7 +5735,9 @@
       ],
       "example_ru": "Мы дошли до озера за час.",
       "example_tr": "Göle bir saatte yürüyerek vardık.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Скоро мы дойдём до перекрёстка.",
+      "example2_tr": "Birazdan kavşağa varacağız."
     },
     {
       "exercise_id": "prefix-ex:meaning:доехать",
@@ -5683,7 +5781,9 @@
       ],
       "example_ru": "Как доехать до вокзала?",
       "example_tr": "İstasyona nasıl gidilir?",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Мы доехали без пробок.",
+      "example2_tr": "Trafiğe takılmadan vardık."
     },
     {
       "exercise_id": "prefix-ex:meaning:долететь",
@@ -5727,7 +5827,9 @@
       ],
       "example_ru": "Самолёт долетел до Парижа.",
       "example_tr": "Uçak Paris'e kadar uçtu.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Птица не долетела до берега.",
+      "example2_tr": "Kuş kıyıya kadar uçamadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:доплыть",
@@ -5771,7 +5873,9 @@
       ],
       "example_ru": "Он доплыл до острова.",
       "example_tr": "Adaya kadar yüzdü.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Сможешь доплыть до буйка?",
+      "example2_tr": "Şamandıraya kadar yüzebilir misin?"
     },
     {
       "exercise_id": "prefix-ex:meaning:добежать",
@@ -5815,7 +5919,9 @@
       ],
       "example_ru": "Я добежал до финиша.",
       "example_tr": "Bitişe kadar koştum.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он не успел добежать до остановки.",
+      "example2_tr": "Durağa kadar koşmaya yetişemedi."
     },
     {
       "exercise_id": "prefix-ex:meaning:донести",
@@ -5859,7 +5965,9 @@
       ],
       "example_ru": "Я донёс сумки до дома.",
       "example_tr": "Çantaları eve kadar taşıdım.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Помоги мне донести коробку до машины.",
+      "example2_tr": "Kutuyu arabaya kadar taşımama yardım et."
     },
     {
       "exercise_id": "prefix-ex:meaning:довезти",
@@ -5903,7 +6011,9 @@
       ],
       "example_ru": "Он довёз нас до станции.",
       "example_tr": "Bizi istasyona kadar götürdü.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Таксист довёз нас до гостиницы.",
+      "example2_tr": "Taksici bizi otele kadar götürdü."
     },
     {
       "exercise_id": "prefix-ex:meaning:довести",
@@ -5947,7 +6057,9 @@
       ],
       "example_ru": "Он довёл меня до двери.",
       "example_tr": "Beni kapıya kadar götürdü.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Позвольте довести вас до выхода.",
+      "example2_tr": "Sizi çıkışa kadar götürmeme izin verin."
     },
     {
       "exercise_id": "prefix-ex:meaning:перейти",
@@ -5991,7 +6103,9 @@
       ],
       "example_ru": "Мы перешли дорогу.",
       "example_tr": "Yolu karşıya geçtik.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Переходите улицу только на зелёный свет.",
+      "example2_tr": "Yolu sadece yeşil ışıkta geçin."
     },
     {
       "exercise_id": "prefix-ex:meaning:переехать",
@@ -6035,7 +6149,9 @@
       ],
       "example_ru": "Они переехали в другой город.",
       "example_tr": "Başka bir şehre taşındılar.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Мы переедем в Москву в январе.",
+      "example2_tr": "Ocakta Moskova'ya taşınacağız."
     },
     {
       "exercise_id": "prefix-ex:meaning:перелететь",
@@ -6079,7 +6195,9 @@
       ],
       "example_ru": "Птицы перелетели через реку.",
       "example_tr": "Kuşlar nehrin karşısına uçtu.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Самолёт перелетел через океан.",
+      "example2_tr": "Uçak okyanusu aştı."
     },
     {
       "exercise_id": "prefix-ex:meaning:переплыть",
@@ -6123,7 +6241,9 @@
       ],
       "example_ru": "Он переплыл реку.",
       "example_tr": "Nehri yüzerek geçti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он хочет переплыть Босфор.",
+      "example2_tr": "Boğaz'ı yüzerek geçmek istiyor."
     },
     {
       "exercise_id": "prefix-ex:meaning:перебежать",
@@ -6167,7 +6287,9 @@
       ],
       "example_ru": "Кот перебежал дорогу.",
       "example_tr": "Kedi yolu koşarak geçti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Не перебегай дорогу перед машиной!",
+      "example2_tr": "Arabanın önünden yolu koşarak geçme!"
     },
     {
       "exercise_id": "prefix-ex:meaning:перенести",
@@ -6211,7 +6333,9 @@
       ],
       "example_ru": "Мы перенесли стол в другую комнату.",
       "example_tr": "Masayı başka odaya taşıdık.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Помоги перенести коробки на второй этаж.",
+      "example2_tr": "Kutuları ikinci kata taşımama yardım et."
     },
     {
       "exercise_id": "prefix-ex:meaning:перевезти",
@@ -6255,7 +6379,9 @@
       ],
       "example_ru": "Они перевезли вещи в новую квартиру.",
       "example_tr": "Eşyalarını yeni eve taşıdılar.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Грузовик перевёз мебель в новый офис.",
+      "example2_tr": "Kamyon mobilyaları yeni ofise taşıdı."
     },
     {
       "exercise_id": "prefix-ex:meaning:перевести",
@@ -6299,7 +6425,9 @@
       ],
       "example_ru": "Он перевёл детей через дорогу.",
       "example_tr": "Çocukları karşıya geçirdi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Помоги мне перевести бабушку через дорогу.",
+      "example2_tr": "Büyükanneyi karşıya geçirmeme yardım et."
     },
     {
       "exercise_id": "prefix-ex:meaning:пройти",
@@ -6343,7 +6471,9 @@
       ],
       "example_ru": "Мы прошли мимо магазина.",
       "example_tr": "Mağazanın yanından geçtik.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Пройдите, пожалуйста, в кабинет.",
+      "example2_tr": "Lütfen odaya geçin."
     },
     {
       "exercise_id": "prefix-ex:meaning:проехать",
@@ -6387,7 +6517,9 @@
       ],
       "example_ru": "Автобус проехал мимо остановки.",
       "example_tr": "Otobüs durağın yanından geçti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Мы проехали сто километров.",
+      "example2_tr": "Yüz kilometre yol yaptık."
     },
     {
       "exercise_id": "prefix-ex:meaning:пролететь",
@@ -6431,7 +6563,9 @@
       ],
       "example_ru": "Над городом пролетел самолёт.",
       "example_tr": "Şehrin üzerinden bir uçak geçti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Мимо окна пролетела птица.",
+      "example2_tr": "Pencerenin önünden bir kuş uçtu."
     },
     {
       "exercise_id": "prefix-ex:meaning:проплыть",
@@ -6475,7 +6609,9 @@
       ],
       "example_ru": "Мимо нас проплыла лодка.",
       "example_tr": "Yanımızdan bir tekne geçti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он проплыл километр без остановки.",
+      "example2_tr": "Durmadan bir kilometre yüzdü."
     },
     {
       "exercise_id": "prefix-ex:meaning:пробежать",
@@ -6519,7 +6655,9 @@
       ],
       "example_ru": "Он пробежал мимо меня.",
       "example_tr": "Yanımdan koşarak geçti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Она пробежала пять километров утром.",
+      "example2_tr": "Sabah beş kilometre koştu."
     },
     {
       "exercise_id": "prefix-ex:meaning:пронести",
@@ -6563,7 +6701,9 @@
       ],
       "example_ru": "Он пронёс сумку через контроль.",
       "example_tr": "Çantayı kontrolden geçirdi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Туда нельзя пронести еду.",
+      "example2_tr": "Oraya yiyecek sokulamaz."
     },
     {
       "exercise_id": "prefix-ex:meaning:провезти",
@@ -6607,7 +6747,9 @@
       ],
       "example_ru": "Контрабандист провёз товар через границу.",
       "example_tr": "Kaçakçı malı sınırdan geçirdi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Через границу нельзя провезти оружие.",
+      "example2_tr": "Sınırdan silah geçirilemez."
     },
     {
       "exercise_id": "prefix-ex:meaning:провести",
@@ -6651,7 +6793,9 @@
       ],
       "example_ru": "Гид провёл туристов через парк.",
       "example_tr": "Rehber turistleri parkın içinden geçirdi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он провёл нас в зал.",
+      "example2_tr": "Bizi salona götürdü."
     },
     {
       "exercise_id": "prefix-ex:meaning:зайти",
@@ -6695,7 +6839,9 @@
       ],
       "example_ru": "Я зашёл в магазин за хлебом.",
       "example_tr": "Ekmek almak için markete uğradım.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Зайдите ко мне после работы.",
+      "example2_tr": "İşten sonra bana uğrayın."
     },
     {
       "exercise_id": "prefix-ex:meaning:заехать",
@@ -6739,7 +6885,9 @@
       ],
       "example_ru": "Он заехал за угол.",
       "example_tr": "Köşenin arkasına (araçla) geçti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Я заеду за тобой в семь.",
+      "example2_tr": "Seni saat yedide almaya uğrayacağım."
     },
     {
       "exercise_id": "prefix-ex:meaning:залететь",
@@ -6783,7 +6931,9 @@
       ],
       "example_ru": "В комнату залетела муха.",
       "example_tr": "Odaya bir sinek girdi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "В открытое окно залетела оса.",
+      "example2_tr": "Açık pencereden içeri bir eşek arısı girdi."
     },
     {
       "exercise_id": "prefix-ex:meaning:заплыть",
@@ -6827,7 +6977,9 @@
       ],
       "example_ru": "Не заплывай далеко.",
       "example_tr": "Çok uzağa yüzme.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Лодка заплыла в соседнюю бухту.",
+      "example2_tr": "Tekne komşu koya girdi."
     },
     {
       "exercise_id": "prefix-ex:meaning:забежать",
@@ -6871,7 +7023,9 @@
       ],
       "example_ru": "Я забежал в аптеку.",
       "example_tr": "Eczaneye koşup uğradım.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Забеги ко мне на минутку.",
+      "example2_tr": "Bir dakikalığına bana uğra."
     },
     {
       "exercise_id": "prefix-ex:meaning:занести",
@@ -6915,7 +7069,9 @@
       ],
       "example_ru": "Я занёс ему книгу.",
       "example_tr": "Ona kitabı uğrayıp bıraktım.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Занесите документы в бухгалтерию.",
+      "example2_tr": "Belgeleri muhasebeye uğrayıp bırakın."
     },
     {
       "exercise_id": "prefix-ex:meaning:завезти",
@@ -6959,7 +7115,9 @@
       ],
       "example_ru": "Он завёз детей в школу по пути.",
       "example_tr": "Yolu üstünde çocukları okula bıraktı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Завези мне книгу по дороге домой.",
+      "example2_tr": "Eve giderken kitabı bana uğrayıp bırak."
     },
     {
       "exercise_id": "prefix-ex:meaning:завести",
@@ -7003,7 +7161,9 @@
       ],
       "example_ru": "Мама завела детей в дом.",
       "example_tr": "Anne çocukları eve aldı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он завёл гостей в комнату.",
+      "example2_tr": "Misafirleri odaya aldı."
     },
     {
       "exercise_id": "prefix-ex:same-root:перечитать",
@@ -7047,7 +7207,9 @@
       ],
       "example_ru": "Я перечитал письмо дважды.",
       "example_tr": "Mektubu iki kez yeniden okudum.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Хочу перечитать любимую книгу.",
+      "example2_tr": "Sevdiğim kitabı yeniden okumak istiyorum."
     },
     {
       "exercise_id": "prefix-ex:same-root:почитать",
@@ -7091,7 +7253,9 @@
       ],
       "example_ru": "Я почитаю перед сном.",
       "example_tr": "Uyumadan önce biraz okurum.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Почитай мне вслух, пожалуйста.",
+      "example2_tr": "Bana sesli oku, lütfen."
     },
     {
       "exercise_id": "prefix-ex:same-root:зачитать",
@@ -7135,7 +7299,9 @@
       ],
       "example_ru": "Он зачитал приказ вслух.",
       "example_tr": "Emri yüksek sesle okudu.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Ведущий зачитал список победителей.",
+      "example2_tr": "Sunucu kazananların listesini yüksek sesle okudu."
     },
     {
       "exercise_id": "prefix-ex:same-root:вычитать",
@@ -7179,7 +7345,9 @@
       ],
       "example_ru": "Я вычитал это в одной статье.",
       "example_tr": "Bunu bir makalede okuyup öğrendim.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Где ты это вычитал?",
+      "example2_tr": "Bunu nerede okudun (nereden öğrendin)?"
     },
     {
       "exercise_id": "prefix-ex:same-root:дочитать",
@@ -7223,7 +7391,9 @@
       ],
       "example_ru": "Я дочитаю книгу сегодня.",
       "example_tr": "Kitabı bugün bitireceğim.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Я не дочитал эту книгу до конца.",
+      "example2_tr": "Bu kitabı sonuna kadar okuyamadım."
     },
     {
       "exercise_id": "prefix-ex:same-root:прочитать",
@@ -7267,7 +7437,9 @@
       ],
       "example_ru": "Я прочитал эту книгу за неделю.",
       "example_tr": "Bu kitabı bir haftada okudum.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Прочитайте текст и ответьте на вопросы.",
+      "example2_tr": "Metni okuyun ve soruları cevaplayın."
     },
     {
       "exercise_id": "prefix-ex:same-root:подписать",
@@ -7311,7 +7483,9 @@
       ],
       "example_ru": "Подпишите договор здесь.",
       "example_tr": "Sözleşmeyi burada imzalayın.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Директор уже подписал приказ.",
+      "example2_tr": "Müdür emri zaten imzaladı."
     },
     {
       "exercise_id": "prefix-ex:same-root:записать",
@@ -7355,7 +7529,9 @@
       ],
       "example_ru": "Запишите мой номер телефона.",
       "example_tr": "Telefon numaramı yazın.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Запиши адрес на листке.",
+      "example2_tr": "Adresi bir kâğıda yaz."
     },
     {
       "exercise_id": "prefix-ex:same-root:описать",
@@ -7399,7 +7575,9 @@
       ],
       "example_ru": "Опишите, пожалуйста, эту картину.",
       "example_tr": "Bu resmi anlatın, lütfen.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он описал свой город очень красиво.",
+      "example2_tr": "Şehrini çok güzel anlattı."
     },
     {
       "exercise_id": "prefix-ex:same-root:списать",
@@ -7443,7 +7621,9 @@
       ],
       "example_ru": "Он списал ответ у соседа.",
       "example_tr": "Cevabı komşusundan kopyaladı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "На экзамене нельзя списывать.",
+      "example2_tr": "Sınavda kopya çekmek yasaktır."
     },
     {
       "exercise_id": "prefix-ex:same-root:переписать",
@@ -7487,7 +7667,9 @@
       ],
       "example_ru": "Мне пришлось переписать текст.",
       "example_tr": "Metni yeniden yazmak zorunda kaldım.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Перепиши текст аккуратно.",
+      "example2_tr": "Metni düzgünce yeniden yaz."
     },
     {
       "exercise_id": "prefix-ex:same-root:дописать",
@@ -7531,7 +7713,9 @@
       ],
       "example_ru": "Я допишу отчёт к вечеру.",
       "example_tr": "Raporu akşama kadar yazıp bitireceğim.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Мне нужно дописать статью.",
+      "example2_tr": "Makaleyi yazıp bitirmem gerek."
     },
     {
       "exercise_id": "prefix-ex:same-root:переделать",
@@ -7575,7 +7759,9 @@
       ],
       "example_ru": "Нам придётся всё переделать.",
       "example_tr": "Hepsini baştan yapmamız gerekecek.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Эту работу придётся переделать.",
+      "example2_tr": "Bu işi yeniden yapmak gerekecek."
     },
     {
       "exercise_id": "prefix-ex:same-root:доделать",
@@ -7619,7 +7805,9 @@
       ],
       "example_ru": "Я доделаю работу завтра.",
       "example_tr": "İşi yarın bitireceğim.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Нужно доделать ремонт до зимы.",
+      "example2_tr": "Tadilatı kışa kadar bitirmek gerek."
     },
     {
       "exercise_id": "prefix-ex:same-root:подделать",
@@ -7663,7 +7851,9 @@
       ],
       "example_ru": "Он подделал подпись.",
       "example_tr": "İmzayı taklit etti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Документы подделали.",
+      "example2_tr": "Belgeler sahteleştirildi."
     },
     {
       "exercise_id": "prefix-ex:same-root:приделать",
@@ -7707,7 +7897,9 @@
       ],
       "example_ru": "Он приделал ручку к двери.",
       "example_tr": "Kapıya bir kol taktı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Приделай полку к стене.",
+      "example2_tr": "Rafı duvara tak."
     },
     {
       "exercise_id": "prefix-ex:same-root:переплатить",
@@ -7751,7 +7943,9 @@
       ],
       "example_ru": "Мы переплатили за билеты.",
       "example_tr": "Biletlere fazla ödedik.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он переплатил за эту машину.",
+      "example2_tr": "O araba için fazla ödedi."
     },
     {
       "exercise_id": "prefix-ex:same-root:недоплатить",
@@ -7795,7 +7989,9 @@
       ],
       "example_ru": "Мне недоплатили за работу.",
       "example_tr": "İşim için bana eksik ödediler.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Вы недоплатили за проезд.",
+      "example2_tr": "Yol ücretini eksik ödediniz."
     },
     {
       "exercise_id": "prefix-ex:same-root:доплатить",
@@ -7839,7 +8035,9 @@
       ],
       "example_ru": "Вам нужно доплатить пять рублей.",
       "example_tr": "Beş ruble daha ödemeniz gerekiyor.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "За багаж нужно доплатить.",
+      "example2_tr": "Bagaj için ek ödeme yapmak gerekiyor."
     },
     {
       "exercise_id": "prefix-ex:same-root:выплатить",
@@ -7883,7 +8081,9 @@
       ],
       "example_ru": "Компания выплатила зарплату.",
       "example_tr": "Şirket maaşı ödedi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Кредит выплатили за пять лет.",
+      "example2_tr": "Kredi beş yılda ödendi."
     },
     {
       "exercise_id": "prefix-ex:same-root:досмотреть",
@@ -7927,7 +8127,9 @@
       ],
       "example_ru": "Я досмотрю фильм завтра.",
       "example_tr": "Filmi yarın sonuna kadar izleyeceğim.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Давай досмотрим сериал.",
+      "example2_tr": "Diziyi sonuna kadar izleyelim."
     },
     {
       "exercise_id": "prefix-ex:same-root:пересмотреть",
@@ -7971,7 +8173,9 @@
       ],
       "example_ru": "Я пересмотрел этот фильм.",
       "example_tr": "Bu filmi yeniden izledim.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Нужно пересмотреть решение.",
+      "example2_tr": "Kararı gözden geçirmek gerek."
     },
     {
       "exercise_id": "prefix-ex:same-root:осмотреть",
@@ -8015,7 +8219,9 @@
       ],
       "example_ru": "Врач осмотрел больного.",
       "example_tr": "Doktor hastayı muayene etti.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Туристы осмотрели весь замок.",
+      "example2_tr": "Turistler bütün kaleyi gezip gördü."
     },
     {
       "exercise_id": "prefix-ex:same-root:присмотреть",
@@ -8059,7 +8265,9 @@
       ],
       "example_ru": "Присмотри за детьми, пожалуйста.",
       "example_tr": "Çocuklara göz kulak ol, lütfen.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Соседка присмотрит за кошкой.",
+      "example2_tr": "Komşu kediye göz kulak olacak."
     },
     {
       "exercise_id": "prefix-ex:same-root:перестроить",
@@ -8103,7 +8311,9 @@
       ],
       "example_ru": "Они перестроили кухню.",
       "example_tr": "Mutfağı yeniden düzenlediler.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Планируют перестроить вокзал.",
+      "example2_tr": "Gar binasını yeniden yapmayı planlıyorlar."
     },
     {
       "exercise_id": "prefix-ex:same-root:пристроить",
@@ -8147,7 +8357,9 @@
       ],
       "example_ru": "Мы пристроили веранду к дому.",
       "example_tr": "Eve bir veranda ekledik.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "К школе пристроили спортзал.",
+      "example2_tr": "Okula bir spor salonu eklendi."
     },
     {
       "exercise_id": "prefix-ex:same-root:надстроить",
@@ -8191,7 +8403,9 @@
       ],
       "example_ru": "Старый дом надстроили на два этажа.",
       "example_tr": "Eski evin üstüne iki kat çıktılar.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Дом решили надстроить.",
+      "example2_tr": "Evin üstüne kat çıkmaya karar verdiler."
     },
     {
       "exercise_id": "prefix-ex:same-root:достроить",
@@ -8235,7 +8449,9 @@
       ],
       "example_ru": "Дом достроят к зиме.",
       "example_tr": "Ev kışa kadar bitirilecek.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Стройку так и не достроили.",
+      "example2_tr": "İnşaat hiç bitirilmedi."
     },
     {
       "exercise_id": "prefix-ex:same-root:застроить",
@@ -8279,7 +8495,9 @@
       ],
       "example_ru": "Пустырь застроили домами.",
       "example_tr": "Boş arsa evlerle dolduruldu.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Район полностью застроили.",
+      "example2_tr": "Mahalle tamamen binalarla dolduruldu."
     },
     {
       "exercise_id": "prefix-ex:cloze2:001",
@@ -9127,7 +9345,9 @@
       ],
       "example_ru": "Ребёнок заговорил в два года.",
       "example_tr": "Çocuk iki yaşında konuşmaya başladı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Все вдруг заговорили одновременно.",
+      "example2_tr": "Herkes birden aynı anda konuşmaya başladı."
     },
     {
       "exercise_id": "prefix-ex:same-root:уговорить",
@@ -9171,7 +9391,9 @@
       ],
       "example_ru": "Я уговорил друга поехать с нами.",
       "example_tr": "Arkadaşımı bizimle gelmeye ikna ettim.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Меня уговорили остаться.",
+      "example2_tr": "Beni kalmaya ikna ettiler."
     },
     {
       "exercise_id": "prefix-ex:same-root:отговорить",
@@ -9215,7 +9437,9 @@
       ],
       "example_ru": "Я отговорил его от этой идеи.",
       "example_tr": "Onu bu fikirden caydırdım.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Друзья отговорили его от поездки.",
+      "example2_tr": "Arkadaşları onu yolculuktan caydırdı."
     },
     {
       "exercise_id": "prefix-ex:same-root:договорить",
@@ -9259,7 +9483,9 @@
       ],
       "example_ru": "Дай мне договорить.",
       "example_tr": "Sözümü bitirmeme izin ver.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Не перебивай, дай ей договорить.",
+      "example2_tr": "Sözünü kesme, konuşmasını bitirsin."
     },
     {
       "exercise_id": "prefix-ex:same-root:проговорить",
@@ -9303,7 +9529,9 @@
       ],
       "example_ru": "Мы проговорили всю ночь.",
       "example_tr": "Bütün gece konuştuk.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Они проговорили до утра.",
+      "example2_tr": "Sabaha kadar konuştular."
     },
     {
       "exercise_id": "prefix-ex:same-root:выбрать",
@@ -9347,7 +9575,9 @@
       ],
       "example_ru": "Выберите любой цвет.",
       "example_tr": "İstediğiniz rengi seçin.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Мне трудно выбрать между ними.",
+      "example2_tr": "Aralarından seçmek benim için zor."
     },
     {
       "exercise_id": "prefix-ex:same-root:собрать",
@@ -9391,7 +9621,9 @@
       ],
       "example_ru": "Он собрал вещи.",
       "example_tr": "Eşyalarını topladı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Соберите все документы до пятницы.",
+      "example2_tr": "Bütün belgeleri cumaya kadar toplayın."
     },
     {
       "exercise_id": "prefix-ex:same-root:разобрать",
@@ -9435,7 +9667,9 @@
       ],
       "example_ru": "Мастер разобрал часы.",
       "example_tr": "Usta saati söktü.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он разобрал велосипед на части.",
+      "example2_tr": "Bisikleti parçalarına ayırdı."
     },
     {
       "exercise_id": "prefix-ex:same-root:забрать",
@@ -9479,7 +9713,9 @@
       ],
       "example_ru": "Я заберу тебя с вокзала.",
       "example_tr": "Seni istasyondan alacağım.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Забери ребёнка из садика в пять.",
+      "example2_tr": "Çocuğu beşte anaokulundan al."
     },
     {
       "exercise_id": "prefix-ex:same-root:убрать",
@@ -9523,7 +9759,9 @@
       ],
       "example_ru": "Она убрала комнату.",
       "example_tr": "Odayı topladı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Убери со стола.",
+      "example2_tr": "Masayı topla."
     },
     {
       "exercise_id": "prefix-ex:same-root:набрать",
@@ -9567,7 +9805,9 @@
       ],
       "example_ru": "Я набрал номер, но никто не ответил.",
       "example_tr": "Numarayı çevirdim ama kimse açmadı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Наберите этот номер ещё раз.",
+      "example2_tr": "Bu numarayı bir kez daha çevirin."
     },
     {
       "exercise_id": "prefix-ex:same-root:раздать",
@@ -9611,7 +9851,9 @@
       ],
       "example_ru": "Учитель раздал тетради.",
       "example_tr": "Öğretmen defterleri dağıttı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Волонтёры раздали еду.",
+      "example2_tr": "Gönüllüler yemek dağıttı."
     },
     {
       "exercise_id": "prefix-ex:same-root:отдать",
@@ -9655,7 +9897,9 @@
       ],
       "example_ru": "Отдай мне книгу.",
       "example_tr": "Kitabı bana geri ver.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Я отдам долг в пятницу.",
+      "example2_tr": "Borcumu cuma günü geri vereceğim."
     },
     {
       "exercise_id": "prefix-ex:same-root:передать",
@@ -9699,7 +9943,9 @@
       ],
       "example_ru": "Передайте ему привет.",
       "example_tr": "Ona selam iletin.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Передайте, пожалуйста, соль.",
+      "example2_tr": "Tuzu uzatır mısınız?"
     },
     {
       "exercise_id": "prefix-ex:same-root:задать",
@@ -9743,7 +9989,9 @@
       ],
       "example_ru": "Можно задать вопрос?",
       "example_tr": "Bir soru sorabilir miyim?",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Учитель задал много упражнений.",
+      "example2_tr": "Öğretmen çok alıştırma verdi."
     },
     {
       "exercise_id": "prefix-ex:same-root:выдать",
@@ -9787,7 +10035,9 @@
       ],
       "example_ru": "Мне выдали пропуск.",
       "example_tr": "Bana bir geçiş kartı verdiler.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Паспорт выдали в полиции.",
+      "example2_tr": "Pasaport polisten verildi."
     },
     {
       "exercise_id": "prefix-ex:same-root:переставить",
@@ -9831,7 +10081,9 @@
       ],
       "example_ru": "Я переставил мебель.",
       "example_tr": "Mobilyaların yerini değiştirdim.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Переставь стул к окну.",
+      "example2_tr": "Sandalyeyi pencerenin yanına taşı."
     },
     {
       "exercise_id": "prefix-ex:same-root:оставить",
@@ -9875,7 +10127,9 @@
       ],
       "example_ru": "Оставь ключи на столе.",
       "example_tr": "Anahtarları masada bırak.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Я оставил телефон дома.",
+      "example2_tr": "Telefonumu evde bıraktım."
     },
     {
       "exercise_id": "prefix-ex:same-root:заставить",
@@ -9919,7 +10173,9 @@
       ],
       "example_ru": "Они заставили меня ждать.",
       "example_tr": "Beni beklemeye zorladılar.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Меня не заставишь это сделать.",
+      "example2_tr": "Beni bunu yapmaya zorlayamazsın."
     },
     {
       "exercise_id": "prefix-ex:same-root:вставить",
@@ -9963,7 +10219,9 @@
       ],
       "example_ru": "Вставьте диск в компьютер.",
       "example_tr": "Diski bilgisayara takın.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Вставьте пропущенные слова.",
+      "example2_tr": "Eksik kelimeleri yerleştirin."
     },
     {
       "exercise_id": "prefix-ex:same-root:выставить",
@@ -10007,7 +10265,9 @@
       ],
       "example_ru": "Картины выставили в музее.",
       "example_tr": "Tablolar müzede sergilendi.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он выставил товар в витрине.",
+      "example2_tr": "Malı vitrine koydu."
     },
     {
       "exercise_id": "prefix-ex:same-root:составить",
@@ -10051,7 +10311,9 @@
       ],
       "example_ru": "Мы составили список.",
       "example_tr": "Bir liste hazırladık.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Составьте план на неделю.",
+      "example2_tr": "Hafta için bir plan hazırlayın."
     },
     {
       "exercise_id": "prefix-ex:same-root:передумать",
@@ -10095,7 +10357,9 @@
       ],
       "example_ru": "Я передумал ехать.",
       "example_tr": "Gitmekten vazgeçtim, fikrimi değiştirdim.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Если ты передумаешь, позвони.",
+      "example2_tr": "Fikrini değiştirirsen ara."
     },
     {
       "exercise_id": "prefix-ex:same-root:придумать",
@@ -10139,7 +10403,9 @@
       ],
       "example_ru": "Он придумал новое слово.",
       "example_tr": "Yeni bir kelime uydurdu.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Придумайте название для проекта.",
+      "example2_tr": "Proje için bir isim bulun."
     },
     {
       "exercise_id": "prefix-ex:same-root:выдумать",
@@ -10183,7 +10449,9 @@
       ],
       "example_ru": "Он всё выдумал.",
       "example_tr": "Hepsini uydurdu.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Этого не может быть, ты выдумал!",
+      "example2_tr": "Bu olamaz, sen uydurdun!"
     },
     {
       "exercise_id": "prefix-ex:same-root:обдумать",
@@ -10227,7 +10495,9 @@
       ],
       "example_ru": "Обдумайте моё предложение.",
       "example_tr": "Teklifimi iyice düşünün.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Мне нужно время, чтобы всё обдумать.",
+      "example2_tr": "Hepsini iyice düşünmek için zamana ihtiyacım var."
     },
     {
       "exercise_id": "prefix-ex:same-root:подумать",
@@ -10271,7 +10541,9 @@
       ],
       "example_ru": "Дай мне подумать.",
       "example_tr": "Düşünmeme izin ver.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Подумай хорошенько.",
+      "example2_tr": "İyice bir düşün."
     },
     {
       "exercise_id": "prefix-ex:same-root:задумать",
@@ -10315,7 +10587,9 @@
       ],
       "example_ru": "Он задумал путешествие.",
       "example_tr": "Bir yolculuk tasarladı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Что ты задумал?",
+      "example2_tr": "Aklında ne var (ne tasarladın)?"
     },
     {
       "exercise_id": "prefix-ex:same-root:выбросить",
@@ -10359,7 +10633,9 @@
       ],
       "example_ru": "Я выбросил старые газеты.",
       "example_tr": "Eski gazeteleri attım.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Выбросьте мусор в контейнер.",
+      "example2_tr": "Çöpü konteynere atın."
     },
     {
       "exercise_id": "prefix-ex:same-root:подбросить",
@@ -10403,7 +10679,9 @@
       ],
       "example_ru": "Он подбросил мяч вверх.",
       "example_tr": "Topu havaya attı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Он подбросил монетку.",
+      "example2_tr": "Parayı havaya attı."
     },
     {
       "exercise_id": "prefix-ex:same-root:набросить",
@@ -10447,7 +10725,9 @@
       ],
       "example_ru": "Она набросила платок на плечи.",
       "example_tr": "Atkısını omuzlarına attı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Набрось плед на плечи.",
+      "example2_tr": "Battaniyeyi omuzlarına at."
     },
     {
       "exercise_id": "prefix-ex:same-root:сбросить",
@@ -10491,7 +10771,9 @@
       ],
       "example_ru": "Он сбросил груз с машины.",
       "example_tr": "Yükü arabadan aşağı attı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Ветер сбросил листья с дерева.",
+      "example2_tr": "Rüzgâr yaprakları ağaçtan döktü."
     },
     {
       "exercise_id": "prefix-ex:same-root:забросить",
@@ -10535,7 +10817,9 @@
       ],
       "example_ru": "Он забросил учёбу.",
       "example_tr": "Okulu ihmal edip bıraktı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Я забросил спорт на полгода.",
+      "example2_tr": "Altı ay boyunca sporu bıraktım."
     },
     {
       "exercise_id": "prefix-ex:same-root:разбросать",
@@ -10579,7 +10863,9 @@
       ],
       "example_ru": "Дети разбросали игрушки.",
       "example_tr": "Çocuklar oyuncakları etrafa saçtı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Ветер разбросал бумаги по комнате.",
+      "example2_tr": "Rüzgâr kâğıtları odanın içine saçtı."
     },
     {
       "exercise_id": "prefix-ex:same-root:пожить",
@@ -10623,7 +10909,9 @@
       ],
       "example_ru": "Хочу пожить у моря.",
       "example_tr": "Denizin kıyısında bir süre yaşamak istiyorum.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Поживи у нас неделю.",
+      "example2_tr": "Bizde bir hafta kal."
     },
     {
       "exercise_id": "prefix-ex:same-root:прожить",
@@ -10667,7 +10955,9 @@
       ],
       "example_ru": "Она прожила здесь десять лет.",
       "example_tr": "Burada on yıl yaşadı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Мы прожили вместе двадцать лет.",
+      "example2_tr": "Yirmi yıl birlikte yaşadık."
     },
     {
       "exercise_id": "prefix-ex:same-root:пережить",
@@ -10711,7 +11001,9 @@
       ],
       "example_ru": "Он пережил тяжёлую зиму.",
       "example_tr": "Zor bir kışı atlattı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Они пережили войну.",
+      "example2_tr": "Savaşı atlattılar."
     },
     {
       "exercise_id": "prefix-ex:same-root:выжить",
@@ -10755,7 +11047,9 @@
       ],
       "example_ru": "Никто не смог выжить.",
       "example_tr": "Kimse hayatta kalamadı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Растение не смогло выжить без воды.",
+      "example2_tr": "Bitki susuz hayatta kalamadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:ожить",
@@ -10799,7 +11093,9 @@
       ],
       "example_ru": "Весной природа ожила.",
       "example_tr": "İlkbaharda doğa canlandı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Город ожил после дождя.",
+      "example2_tr": "Şehir yağmurdan sonra canlandı."
     },
     {
       "exercise_id": "prefix-ex:same-root:дожить",
@@ -10843,7 +11139,9 @@
       ],
       "example_ru": "Он дожил до ста лет.",
       "example_tr": "Yüz yaşına kadar yaşadı.",
-      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı.",
+      "example2_ru": "Я надеюсь дожить до этого дня.",
+      "example2_tr": "O güne kadar yaşamayı umuyorum."
     }
   ]
 }

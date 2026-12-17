@@ -3603,3 +3603,7 @@ body {
     margin: 0.5rem 0 0;
     line-height: 1.5;
 }
+
+.prefix-example p {
+    margin: 0.35rem 0 0;
+}

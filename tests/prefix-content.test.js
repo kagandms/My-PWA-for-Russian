@@ -121,5 +121,7 @@ test('every shipped meaning exercise carries a Russian example sentence with a T
     for (const exercise of meaning) {
         assert.ok(exercise.example_ru?.trim() && exercise.example_tr?.trim(), exercise.exercise_id);
         assert.match(exercise.example_ru, /[а-яё]/iu, exercise.exercise_id);
+        assert.ok(exercise.example2_ru?.trim() && exercise.example2_tr?.trim(), exercise.exercise_id);
+        assert.notEqual(exercise.example2_ru, exercise.example_ru, exercise.exercise_id);
     }
 });
