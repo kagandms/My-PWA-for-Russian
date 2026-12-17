@@ -2,11 +2,11 @@
   "schema_version": 1,
   "artifact_type": "prefix-lab-content",
   "content_version": "1.0",
-  "source_provenance": "Kaynak: kasadaki 20_Wiki/Rusca-Onek-Lab-Veri.md (YouTube önek dersleri + ru.wiktionary doğrulaması, 17 Ara 2026). Türkçe karşılıklar ve cümle çevirileri editoryaldır, henüz doğrulanmadı (candidate).",
+  "source_provenance": "Kaynak: kasadaki 20_Wiki/Rusca-Onek-Lab-Veri.md (YouTube önek dersleri + ru.wiktionary doğrulaması, 17 Ara 2026); ek fiiller (читать, писать, делать, платить, смотреть, строить kökleri) videolardan bağımsız, editoryal olarak eklendi. Türkçe karşılıklar ve açıklamalar editoryaldır, henüz doğrulanmadı (candidate).",
   "groups": [
     {
       "id": "motion-self",
-      "label_tr": "Hareket: идти, ехать, лететь, плыть, бежать",
+      "label_tr": "Hareket fiilleri",
       "prefixes": [
         "при-",
         "у-",
@@ -16,13 +16,18 @@
     },
     {
       "id": "motion-carry",
-      "label_tr": "Taşıma: нести, везти, вести",
+      "label_tr": "Taşıma fiilleri",
       "prefixes": [
         "при-",
         "у-",
         "в-",
         "вы-"
       ]
+    },
+    {
+      "id": "same-root",
+      "label_tr": "Aynı kök, farklı önek",
+      "prefixes": []
     }
   ],
   "verbs": [
@@ -599,6 +604,1500 @@
           "title": "ru.wiktionary: вывести",
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
           "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:подойти",
+      "group_id": "motion-self",
+      "root": "идти",
+      "prefix": "под-",
+      "perfective": "подойти",
+      "imperfective": "подходить",
+      "turkish": "(yürüyerek) yaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: подойти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BE%D0%B9%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:подъехать",
+      "group_id": "motion-self",
+      "root": "ехать",
+      "prefix": "под-",
+      "perfective": "подъехать",
+      "imperfective": "подъезжать",
+      "turkish": "(araçla) yaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: подъехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:подлететь",
+      "group_id": "motion-self",
+      "root": "лететь",
+      "prefix": "под-",
+      "perfective": "подлететь",
+      "imperfective": "подлетать",
+      "turkish": "(uçarak) yaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: подлететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:подплыть",
+      "group_id": "motion-self",
+      "root": "плыть",
+      "prefix": "под-",
+      "perfective": "подплыть",
+      "imperfective": "подплывать",
+      "turkish": "(yüzerek veya gemiyle) yaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: подплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:подбежать",
+      "group_id": "motion-self",
+      "root": "бежать",
+      "prefix": "под-",
+      "perfective": "подбежать",
+      "imperfective": "подбегать",
+      "turkish": "(koşarak) yaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: подбежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:поднести",
+      "group_id": "motion-carry",
+      "root": "нести",
+      "prefix": "под-",
+      "perfective": "поднести",
+      "imperfective": "подносить",
+      "turkish": "(elle taşıyarak) yaklaştırmak, sunmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: поднести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:подвезти",
+      "group_id": "motion-carry",
+      "root": "везти",
+      "prefix": "под-",
+      "perfective": "подвезти",
+      "imperfective": "подвозить",
+      "turkish": "(araçla taşıyarak) yaklaştırmak, sunmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: подвезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:подвести",
+      "group_id": "motion-carry",
+      "root": "вести",
+      "prefix": "под-",
+      "perfective": "подвести",
+      "imperfective": "подводить",
+      "turkish": "(yürüterek götürerek) yaklaştırmak, sunmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: подвести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:отойти",
+      "group_id": "motion-self",
+      "root": "идти",
+      "prefix": "от-",
+      "perfective": "отойти",
+      "imperfective": "отходить",
+      "turkish": "(yürüyerek) kısa mesafe uzaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: отойти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BE%D0%B9%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:отъехать",
+      "group_id": "motion-self",
+      "root": "ехать",
+      "prefix": "от-",
+      "perfective": "отъехать",
+      "imperfective": "отъезжать",
+      "turkish": "(araçla) kısa mesafe uzaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: отъехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D1%8A%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:отлететь",
+      "group_id": "motion-self",
+      "root": "лететь",
+      "prefix": "от-",
+      "perfective": "отлететь",
+      "imperfective": "отлетать",
+      "turkish": "(uçarak) kısa mesafe uzaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: отлететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:отплыть",
+      "group_id": "motion-self",
+      "root": "плыть",
+      "prefix": "от-",
+      "perfective": "отплыть",
+      "imperfective": "отплывать",
+      "turkish": "(yüzerek veya gemiyle) kısa mesafe uzaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: отплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:отбежать",
+      "group_id": "motion-self",
+      "root": "бежать",
+      "prefix": "от-",
+      "perfective": "отбежать",
+      "imperfective": "отбегать",
+      "turkish": "(koşarak) kısa mesafe uzaklaşmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: отбежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:отнести",
+      "group_id": "motion-carry",
+      "root": "нести",
+      "prefix": "от-",
+      "perfective": "отнести",
+      "imperfective": "относить",
+      "turkish": "(elle taşıyarak) götürüp bırakmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: отнести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:отвезти",
+      "group_id": "motion-carry",
+      "root": "везти",
+      "prefix": "от-",
+      "perfective": "отвезти",
+      "imperfective": "отвозить",
+      "turkish": "(araçla taşıyarak) götürüp bırakmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: отвезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:отвести",
+      "group_id": "motion-carry",
+      "root": "вести",
+      "prefix": "от-",
+      "perfective": "отвести",
+      "imperfective": "отводить",
+      "turkish": "(yürüterek götürerek) götürüp bırakmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: отвести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:дойти",
+      "group_id": "motion-self",
+      "root": "идти",
+      "prefix": "до-",
+      "perfective": "дойти",
+      "imperfective": "доходить",
+      "turkish": "(yürüyerek) (bir yere) kadar varmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: дойти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B9%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:доехать",
+      "group_id": "motion-self",
+      "root": "ехать",
+      "prefix": "до-",
+      "perfective": "доехать",
+      "imperfective": "доезжать",
+      "turkish": "(araçla) (bir yere) kadar varmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: доехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:долететь",
+      "group_id": "motion-self",
+      "root": "лететь",
+      "prefix": "до-",
+      "perfective": "долететь",
+      "imperfective": "долетать",
+      "turkish": "(uçarak) (bir yere) kadar varmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: долететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:доплыть",
+      "group_id": "motion-self",
+      "root": "плыть",
+      "prefix": "до-",
+      "perfective": "доплыть",
+      "imperfective": "доплывать",
+      "turkish": "(yüzerek veya gemiyle) (bir yere) kadar varmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: доплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:добежать",
+      "group_id": "motion-self",
+      "root": "бежать",
+      "prefix": "до-",
+      "perfective": "добежать",
+      "imperfective": "добегать",
+      "turkish": "(koşarak) (bir yere) kadar varmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: добежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:донести",
+      "group_id": "motion-carry",
+      "root": "нести",
+      "prefix": "до-",
+      "perfective": "донести",
+      "imperfective": "доносить",
+      "turkish": "(elle taşıyarak) (bir yere) kadar taşıyıp ulaştırmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: донести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:довезти",
+      "group_id": "motion-carry",
+      "root": "везти",
+      "prefix": "до-",
+      "perfective": "довезти",
+      "imperfective": "довозить",
+      "turkish": "(araçla taşıyarak) (bir yere) kadar taşıyıp ulaştırmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: довезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:довести",
+      "group_id": "motion-carry",
+      "root": "вести",
+      "prefix": "до-",
+      "perfective": "довести",
+      "imperfective": "доводить",
+      "turkish": "(yürüterek götürerek) (bir yere) kadar taşıyıp ulaştırmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: довести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:перейти",
+      "group_id": "motion-self",
+      "root": "идти",
+      "prefix": "пере-",
+      "perfective": "перейти",
+      "imperfective": "переходить",
+      "turkish": "(yürüyerek) karşıya geçmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: перейти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B9%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:переехать",
+      "group_id": "motion-self",
+      "root": "ехать",
+      "prefix": "пере-",
+      "perfective": "переехать",
+      "imperfective": "переезжать",
+      "turkish": "(araçla) karşıya geçmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: переехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:перелететь",
+      "group_id": "motion-self",
+      "root": "лететь",
+      "prefix": "пере-",
+      "perfective": "перелететь",
+      "imperfective": "перелетать",
+      "turkish": "(uçarak) karşıya geçmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: перелететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:переплыть",
+      "group_id": "motion-self",
+      "root": "плыть",
+      "prefix": "пере-",
+      "perfective": "переплыть",
+      "imperfective": "переплывать",
+      "turkish": "(yüzerek veya gemiyle) karşıya geçmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: переплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:перебежать",
+      "group_id": "motion-self",
+      "root": "бежать",
+      "prefix": "пере-",
+      "perfective": "перебежать",
+      "imperfective": "перебегать",
+      "turkish": "(koşarak) karşıya geçmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: перебежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:перенести",
+      "group_id": "motion-carry",
+      "root": "нести",
+      "prefix": "пере-",
+      "perfective": "перенести",
+      "imperfective": "переносить",
+      "turkish": "(elle taşıyarak) karşıya veya başka yere taşımak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: перенести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:перевезти",
+      "group_id": "motion-carry",
+      "root": "везти",
+      "prefix": "пере-",
+      "perfective": "перевезти",
+      "imperfective": "перевозить",
+      "turkish": "(araçla taşıyarak) karşıya veya başka yere taşımak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: перевезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:перевести",
+      "group_id": "motion-carry",
+      "root": "вести",
+      "prefix": "пере-",
+      "perfective": "перевести",
+      "imperfective": "переводить",
+      "turkish": "(yürüterek götürerek) karşıya veya başka yere taşımak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: перевести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:пройти",
+      "group_id": "motion-self",
+      "root": "идти",
+      "prefix": "про-",
+      "perfective": "пройти",
+      "imperfective": "проходить",
+      "turkish": "(yürüyerek) yanından durmadan geçip gitmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: пройти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B9%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:проехать",
+      "group_id": "motion-self",
+      "root": "ехать",
+      "prefix": "про-",
+      "perfective": "проехать",
+      "imperfective": "проезжать",
+      "turkish": "(araçla) yanından durmadan geçip gitmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: проехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:пролететь",
+      "group_id": "motion-self",
+      "root": "лететь",
+      "prefix": "про-",
+      "perfective": "пролететь",
+      "imperfective": "пролетать",
+      "turkish": "(uçarak) yanından durmadan geçip gitmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: пролететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:проплыть",
+      "group_id": "motion-self",
+      "root": "плыть",
+      "prefix": "про-",
+      "perfective": "проплыть",
+      "imperfective": "проплывать",
+      "turkish": "(yüzerek veya gemiyle) yanından durmadan geçip gitmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: проплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:пробежать",
+      "group_id": "motion-self",
+      "root": "бежать",
+      "prefix": "про-",
+      "perfective": "пробежать",
+      "imperfective": "пробегать",
+      "turkish": "(koşarak) yanından durmadan geçip gitmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: пробежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:пронести",
+      "group_id": "motion-carry",
+      "root": "нести",
+      "prefix": "про-",
+      "perfective": "пронести",
+      "imperfective": "проносить",
+      "turkish": "(elle taşıyarak) bir yerden geçirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: пронести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:провезти",
+      "group_id": "motion-carry",
+      "root": "везти",
+      "prefix": "про-",
+      "perfective": "провезти",
+      "imperfective": "провозить",
+      "turkish": "(araçla taşıyarak) bir yerden geçirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: провезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:провести",
+      "group_id": "motion-carry",
+      "root": "вести",
+      "prefix": "про-",
+      "perfective": "провести",
+      "imperfective": "проводить",
+      "turkish": "(yürüterek götürerek) bir yerden geçirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: провести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:зайти",
+      "group_id": "motion-self",
+      "root": "идти",
+      "prefix": "за-",
+      "perfective": "зайти",
+      "imperfective": "заходить",
+      "turkish": "(yürüyerek) yolda kısa süreliğine uğramak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: зайти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B9%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:заехать",
+      "group_id": "motion-self",
+      "root": "ехать",
+      "prefix": "за-",
+      "perfective": "заехать",
+      "imperfective": "заезжать",
+      "turkish": "(araçla) yolda kısa süreliğine uğramak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: заехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:залететь",
+      "group_id": "motion-self",
+      "root": "лететь",
+      "prefix": "за-",
+      "perfective": "залететь",
+      "imperfective": "залетать",
+      "turkish": "(uçarak) yolda kısa süreliğine uğramak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: залететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:заплыть",
+      "group_id": "motion-self",
+      "root": "плыть",
+      "prefix": "за-",
+      "perfective": "заплыть",
+      "imperfective": "заплывать",
+      "turkish": "(yüzerek veya gemiyle) yolda kısa süreliğine uğramak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: заплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:забежать",
+      "group_id": "motion-self",
+      "root": "бежать",
+      "prefix": "за-",
+      "perfective": "забежать",
+      "imperfective": "забегать",
+      "turkish": "(koşarak) yolda kısa süreliğine uğramak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: забежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:занести",
+      "group_id": "motion-carry",
+      "root": "нести",
+      "prefix": "за-",
+      "perfective": "занести",
+      "imperfective": "заносить",
+      "turkish": "(elle taşıyarak) uğrayıp içeri getirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: занести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:завезти",
+      "group_id": "motion-carry",
+      "root": "везти",
+      "prefix": "за-",
+      "perfective": "завезти",
+      "imperfective": "завозить",
+      "turkish": "(araçla taşıyarak) uğrayıp içeri getirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: завезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:завести",
+      "group_id": "motion-carry",
+      "root": "вести",
+      "prefix": "за-",
+      "perfective": "завести",
+      "imperfective": "заводить",
+      "turkish": "(yürüterek götürerek) uğrayıp içeri getirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: завести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "evidence_scope": "СВ–НСВ çifti ru.wiktionary karşılık alanıyla doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:почитать",
+      "group_id": "same-root",
+      "root": "читать",
+      "prefix": "по-",
+      "perfective": "почитать",
+      "imperfective": "читать",
+      "turkish": "biraz okumak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: почитать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:прочитать",
+      "group_id": "same-root",
+      "root": "читать",
+      "prefix": "про-",
+      "perfective": "прочитать",
+      "imperfective": "прочитывать",
+      "turkish": "baştan sona okumak (bir kez)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: прочитать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:дочитать",
+      "group_id": "same-root",
+      "root": "читать",
+      "prefix": "до-",
+      "perfective": "дочитать",
+      "imperfective": "дочитывать",
+      "turkish": "yarım kalan kitabı sonuna kadar okumak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: дочитать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:перечитать",
+      "group_id": "same-root",
+      "root": "читать",
+      "prefix": "пере-",
+      "perfective": "перечитать",
+      "imperfective": "перечитывать",
+      "turkish": "yeniden okumak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: перечитать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:зачитать",
+      "group_id": "same-root",
+      "root": "читать",
+      "prefix": "за-",
+      "perfective": "зачитать",
+      "imperfective": "зачитывать",
+      "turkish": "topluluğa sesli okumak (metni duyurmak)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: зачитать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:вычитать",
+      "group_id": "same-root",
+      "root": "читать",
+      "prefix": "вы-",
+      "perfective": "вычитать",
+      "imperfective": "вычитывать",
+      "turkish": "okuyarak bir şey öğrenmek, bir kaynaktan çıkarmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: вычитать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:написать",
+      "group_id": "same-root",
+      "root": "писать",
+      "prefix": "на-",
+      "perfective": "написать",
+      "imperfective": "писать",
+      "turkish": "bkz. alıştırma",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: написать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:дописать",
+      "group_id": "same-root",
+      "root": "писать",
+      "prefix": "до-",
+      "perfective": "дописать",
+      "imperfective": "дописывать",
+      "turkish": "yazmayı bitirmek (yarım kalanı tamamlamak)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: дописать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:переписать",
+      "group_id": "same-root",
+      "root": "писать",
+      "prefix": "пере-",
+      "perfective": "переписать",
+      "imperfective": "переписывать",
+      "turkish": "yeniden yazmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: переписать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:записать",
+      "group_id": "same-root",
+      "root": "писать",
+      "prefix": "за-",
+      "perfective": "записать",
+      "imperfective": "записывать",
+      "turkish": "not almak, yazıp kaydetmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: записать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:описать",
+      "group_id": "same-root",
+      "root": "писать",
+      "prefix": "о-",
+      "perfective": "описать",
+      "imperfective": "описывать",
+      "turkish": "ayrıntılı anlatmak, betimlemek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: описать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:подписать",
+      "group_id": "same-root",
+      "root": "писать",
+      "prefix": "под-",
+      "perfective": "подписать",
+      "imperfective": "подписывать",
+      "turkish": "imzalamak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: подписать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:списать",
+      "group_id": "same-root",
+      "root": "писать",
+      "prefix": "с-",
+      "perfective": "списать",
+      "imperfective": "списывать",
+      "turkish": "kopya çekmek, bakarak yazmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: списать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:сделать",
+      "group_id": "same-root",
+      "root": "делать",
+      "prefix": "с-",
+      "perfective": "сделать",
+      "imperfective": "делать",
+      "turkish": "bkz. alıştırma",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: сделать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:доделать",
+      "group_id": "same-root",
+      "root": "делать",
+      "prefix": "до-",
+      "perfective": "доделать",
+      "imperfective": "доделывать",
+      "turkish": "yarım kalan işi bitirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: доделать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:переделать",
+      "group_id": "same-root",
+      "root": "делать",
+      "prefix": "пере-",
+      "perfective": "переделать",
+      "imperfective": "переделывать",
+      "turkish": "baştan yapmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: переделать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:приделать",
+      "group_id": "same-root",
+      "root": "делать",
+      "prefix": "при-",
+      "perfective": "приделать",
+      "imperfective": "приделывать",
+      "turkish": "bir şeyi bir yere takmak, eklemek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: приделать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:наделать",
+      "group_id": "same-root",
+      "root": "делать",
+      "prefix": "на-",
+      "perfective": "наделать",
+      "imperfective": "наделывать",
+      "turkish": "bkz. alıştırma",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: наделать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:подделать",
+      "group_id": "same-root",
+      "root": "делать",
+      "prefix": "под-",
+      "perfective": "подделать",
+      "imperfective": "подделывать",
+      "turkish": "sahtesini yapmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: подделать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:заплатить",
+      "group_id": "same-root",
+      "root": "платить",
+      "prefix": "за-",
+      "perfective": "заплатить",
+      "imperfective": "платить",
+      "turkish": "bkz. alıştırma",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: заплатить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:доплатить",
+      "group_id": "same-root",
+      "root": "платить",
+      "prefix": "до-",
+      "perfective": "доплатить",
+      "imperfective": "доплачивать",
+      "turkish": "fark veya ek ödeme yapmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: доплатить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:переплатить",
+      "group_id": "same-root",
+      "root": "платить",
+      "prefix": "пере-",
+      "perfective": "переплатить",
+      "imperfective": "переплачивать",
+      "turkish": "fazla ödemek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: переплатить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:недоплатить",
+      "group_id": "same-root",
+      "root": "платить",
+      "prefix": "недо-",
+      "perfective": "недоплатить",
+      "imperfective": "недоплачивать",
+      "turkish": "eksik ödemek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: недоплатить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B5%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:выплатить",
+      "group_id": "same-root",
+      "root": "платить",
+      "prefix": "вы-",
+      "perfective": "выплатить",
+      "imperfective": "выплачивать",
+      "turkish": "maaş veya borcu hak sahibine ödemek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: выплатить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:посмотреть",
+      "group_id": "same-root",
+      "root": "смотреть",
+      "prefix": "по-",
+      "perfective": "посмотреть",
+      "imperfective": "смотреть",
+      "turkish": "bkz. alıştırma",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: посмотреть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:досмотреть",
+      "group_id": "same-root",
+      "root": "смотреть",
+      "prefix": "до-",
+      "perfective": "досмотреть",
+      "imperfective": "досматривать",
+      "turkish": "yarım kalan filmi sonuna kadar izlemek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: досмотреть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:пересмотреть",
+      "group_id": "same-root",
+      "root": "смотреть",
+      "prefix": "пере-",
+      "perfective": "пересмотреть",
+      "imperfective": "пересматривать",
+      "turkish": "yeniden izlemek veya gözden geçirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: пересмотреть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:осмотреть",
+      "group_id": "same-root",
+      "root": "смотреть",
+      "prefix": "о-",
+      "perfective": "осмотреть",
+      "imperfective": "осматривать",
+      "turkish": "iyice incelemek, muayene etmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: осмотреть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:присмотреть",
+      "group_id": "same-root",
+      "root": "смотреть",
+      "prefix": "при-",
+      "perfective": "присмотреть",
+      "imperfective": "присматривать",
+      "turkish": "göz kulak olmak (çocuğa bakmak)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: присмотреть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:построить",
+      "group_id": "same-root",
+      "root": "строить",
+      "prefix": "по-",
+      "perfective": "построить",
+      "imperfective": "строить",
+      "turkish": "bkz. alıştırma",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: построить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:достроить",
+      "group_id": "same-root",
+      "root": "строить",
+      "prefix": "до-",
+      "perfective": "достроить",
+      "imperfective": "достраивать",
+      "turkish": "yarım kalan inşaatı bitirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: достроить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:перестроить",
+      "group_id": "same-root",
+      "root": "строить",
+      "prefix": "пере-",
+      "perfective": "перестроить",
+      "imperfective": "перестраивать",
+      "turkish": "yeniden inşa etmek veya yeniden düzenlemek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: перестроить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:пристроить",
+      "group_id": "same-root",
+      "root": "строить",
+      "prefix": "при-",
+      "perfective": "пристроить",
+      "imperfective": "пристраивать",
+      "turkish": "yan tarafa ek bina yapmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: пристроить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:надстроить",
+      "group_id": "same-root",
+      "root": "строить",
+      "prefix": "над-",
+      "perfective": "надстроить",
+      "imperfective": "надстраивать",
+      "turkish": "üstüne kat çıkmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: надстроить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B4%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:застроить",
+      "group_id": "same-root",
+      "root": "строить",
+      "prefix": "за-",
+      "perfective": "застроить",
+      "imperfective": "застраивать",
+      "turkish": "boş alanı binalarla doldurmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: застроить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
         }
       ]
     }
@@ -2539,6 +4038,3163 @@
           "title": "ru.wiktionary: вбегает",
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B1%D0%B5%D0%B3%D0%B0%D0%B5%D1%82",
           "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:подойти",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüyerek) yaklaşmak",
+      "completed_sentence_ru": "подойти",
+      "meaning_tr": "подойти — подходить",
+      "usage_note_tr": "под- yaklaşmayı gösterir. СВ подойти, НСВ подходить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "подойти",
+          "text_ru": "подойти"
+        },
+        {
+          "option_id": "отойти",
+          "text_ru": "отойти"
+        },
+        {
+          "option_id": "пройти",
+          "text_ru": "пройти"
+        },
+        {
+          "option_id": "дойти",
+          "text_ru": "дойти"
+        }
+      ],
+      "accepted_option_ids": [
+        "подойти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: подойти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BE%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:подъехать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla) yaklaşmak",
+      "completed_sentence_ru": "подъехать",
+      "meaning_tr": "подъехать — подъезжать",
+      "usage_note_tr": "под- yaklaşmayı gösterir. СВ подъехать, НСВ подъезжать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "подъехать",
+          "text_ru": "подъехать"
+        },
+        {
+          "option_id": "отъехать",
+          "text_ru": "отъехать"
+        },
+        {
+          "option_id": "проехать",
+          "text_ru": "проехать"
+        },
+        {
+          "option_id": "доехать",
+          "text_ru": "доехать"
+        }
+      ],
+      "accepted_option_ids": [
+        "подъехать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: подъехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:подлететь",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(uçarak) yaklaşmak",
+      "completed_sentence_ru": "подлететь",
+      "meaning_tr": "подлететь — подлетать",
+      "usage_note_tr": "под- yaklaşmayı gösterir. СВ подлететь, НСВ подлетать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "подлететь",
+          "text_ru": "подлететь"
+        },
+        {
+          "option_id": "отлететь",
+          "text_ru": "отлететь"
+        },
+        {
+          "option_id": "пролететь",
+          "text_ru": "пролететь"
+        },
+        {
+          "option_id": "долететь",
+          "text_ru": "долететь"
+        }
+      ],
+      "accepted_option_ids": [
+        "подлететь"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: подлететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:подплыть",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yüzerek veya gemiyle) yaklaşmak",
+      "completed_sentence_ru": "подплыть",
+      "meaning_tr": "подплыть — подплывать",
+      "usage_note_tr": "под- yaklaşmayı gösterir. СВ подплыть, НСВ подплывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "подплыть",
+          "text_ru": "подплыть"
+        },
+        {
+          "option_id": "отплыть",
+          "text_ru": "отплыть"
+        },
+        {
+          "option_id": "проплыть",
+          "text_ru": "проплыть"
+        },
+        {
+          "option_id": "доплыть",
+          "text_ru": "доплыть"
+        }
+      ],
+      "accepted_option_ids": [
+        "подплыть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: подплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:подбежать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(koşarak) yaklaşmak",
+      "completed_sentence_ru": "подбежать",
+      "meaning_tr": "подбежать — подбегать",
+      "usage_note_tr": "под- yaklaşmayı gösterir. СВ подбежать, НСВ подбегать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "подбежать",
+          "text_ru": "подбежать"
+        },
+        {
+          "option_id": "отбежать",
+          "text_ru": "отбежать"
+        },
+        {
+          "option_id": "пробежать",
+          "text_ru": "пробежать"
+        },
+        {
+          "option_id": "добежать",
+          "text_ru": "добежать"
+        }
+      ],
+      "accepted_option_ids": [
+        "подбежать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: подбежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:поднести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(elle taşıyarak) yaklaştırmak, sunmak",
+      "completed_sentence_ru": "поднести",
+      "meaning_tr": "поднести — подносить",
+      "usage_note_tr": "под- yaklaşmayı gösterir. СВ поднести, НСВ подносить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "поднести",
+          "text_ru": "поднести"
+        },
+        {
+          "option_id": "отнести",
+          "text_ru": "отнести"
+        },
+        {
+          "option_id": "пронести",
+          "text_ru": "пронести"
+        },
+        {
+          "option_id": "донести",
+          "text_ru": "донести"
+        }
+      ],
+      "accepted_option_ids": [
+        "поднести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: поднести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:подвезти",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla taşıyarak) yaklaştırmak, sunmak",
+      "completed_sentence_ru": "подвезти",
+      "meaning_tr": "подвезти — подвозить",
+      "usage_note_tr": "под- yaklaşmayı gösterir. СВ подвезти, НСВ подвозить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "подвезти",
+          "text_ru": "подвезти"
+        },
+        {
+          "option_id": "отвезти",
+          "text_ru": "отвезти"
+        },
+        {
+          "option_id": "провезти",
+          "text_ru": "провезти"
+        },
+        {
+          "option_id": "довезти",
+          "text_ru": "довезти"
+        }
+      ],
+      "accepted_option_ids": [
+        "подвезти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: подвезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:подвести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüterek götürerek) yaklaştırmak, sunmak",
+      "completed_sentence_ru": "подвести",
+      "meaning_tr": "подвести — подводить",
+      "usage_note_tr": "под- yaklaşmayı gösterir. СВ подвести, НСВ подводить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "подвести",
+          "text_ru": "подвести"
+        },
+        {
+          "option_id": "отвести",
+          "text_ru": "отвести"
+        },
+        {
+          "option_id": "провести",
+          "text_ru": "провести"
+        },
+        {
+          "option_id": "довести",
+          "text_ru": "довести"
+        }
+      ],
+      "accepted_option_ids": [
+        "подвести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: подвести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:отойти",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüyerek) kısa mesafe uzaklaşmak",
+      "completed_sentence_ru": "отойти",
+      "meaning_tr": "отойти — отходить",
+      "usage_note_tr": "от- kısa mesafe uzaklaşmayı veya götürüp bırakmayı gösterir. СВ отойти, НСВ отходить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "отойти",
+          "text_ru": "отойти"
+        },
+        {
+          "option_id": "подойти",
+          "text_ru": "подойти"
+        },
+        {
+          "option_id": "пройти",
+          "text_ru": "пройти"
+        },
+        {
+          "option_id": "прийти",
+          "text_ru": "прийти"
+        }
+      ],
+      "accepted_option_ids": [
+        "отойти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: отойти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BE%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:отъехать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla) kısa mesafe uzaklaşmak",
+      "completed_sentence_ru": "отъехать",
+      "meaning_tr": "отъехать — отъезжать",
+      "usage_note_tr": "от- kısa mesafe uzaklaşmayı veya götürüp bırakmayı gösterir. СВ отъехать, НСВ отъезжать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "отъехать",
+          "text_ru": "отъехать"
+        },
+        {
+          "option_id": "подъехать",
+          "text_ru": "подъехать"
+        },
+        {
+          "option_id": "проехать",
+          "text_ru": "проехать"
+        },
+        {
+          "option_id": "приехать",
+          "text_ru": "приехать"
+        }
+      ],
+      "accepted_option_ids": [
+        "отъехать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: отъехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D1%8A%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:отлететь",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(uçarak) kısa mesafe uzaklaşmak",
+      "completed_sentence_ru": "отлететь",
+      "meaning_tr": "отлететь — отлетать",
+      "usage_note_tr": "от- kısa mesafe uzaklaşmayı veya götürüp bırakmayı gösterir. СВ отлететь, НСВ отлетать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "отлететь",
+          "text_ru": "отлететь"
+        },
+        {
+          "option_id": "подлететь",
+          "text_ru": "подлететь"
+        },
+        {
+          "option_id": "пролететь",
+          "text_ru": "пролететь"
+        },
+        {
+          "option_id": "прилететь",
+          "text_ru": "прилететь"
+        }
+      ],
+      "accepted_option_ids": [
+        "отлететь"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: отлететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:отплыть",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yüzerek veya gemiyle) kısa mesafe uzaklaşmak",
+      "completed_sentence_ru": "отплыть",
+      "meaning_tr": "отплыть — отплывать",
+      "usage_note_tr": "от- kısa mesafe uzaklaşmayı veya götürüp bırakmayı gösterir. СВ отплыть, НСВ отплывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "отплыть",
+          "text_ru": "отплыть"
+        },
+        {
+          "option_id": "подплыть",
+          "text_ru": "подплыть"
+        },
+        {
+          "option_id": "проплыть",
+          "text_ru": "проплыть"
+        },
+        {
+          "option_id": "приплыть",
+          "text_ru": "приплыть"
+        }
+      ],
+      "accepted_option_ids": [
+        "отплыть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: отплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:отбежать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(koşarak) kısa mesafe uzaklaşmak",
+      "completed_sentence_ru": "отбежать",
+      "meaning_tr": "отбежать — отбегать",
+      "usage_note_tr": "от- kısa mesafe uzaklaşmayı veya götürüp bırakmayı gösterir. СВ отбежать, НСВ отбегать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "отбежать",
+          "text_ru": "отбежать"
+        },
+        {
+          "option_id": "подбежать",
+          "text_ru": "подбежать"
+        },
+        {
+          "option_id": "пробежать",
+          "text_ru": "пробежать"
+        },
+        {
+          "option_id": "прибежать",
+          "text_ru": "прибежать"
+        }
+      ],
+      "accepted_option_ids": [
+        "отбежать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: отбежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:отнести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(elle taşıyarak) götürüp bırakmak",
+      "completed_sentence_ru": "отнести",
+      "meaning_tr": "отнести — относить",
+      "usage_note_tr": "от- kısa mesafe uzaklaşmayı veya götürüp bırakmayı gösterir. СВ отнести, НСВ относить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "отнести",
+          "text_ru": "отнести"
+        },
+        {
+          "option_id": "поднести",
+          "text_ru": "поднести"
+        },
+        {
+          "option_id": "пронести",
+          "text_ru": "пронести"
+        },
+        {
+          "option_id": "принести",
+          "text_ru": "принести"
+        }
+      ],
+      "accepted_option_ids": [
+        "отнести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: отнести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:отвезти",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla taşıyarak) götürüp bırakmak",
+      "completed_sentence_ru": "отвезти",
+      "meaning_tr": "отвезти — отвозить",
+      "usage_note_tr": "от- kısa mesafe uzaklaşmayı veya götürüp bırakmayı gösterir. СВ отвезти, НСВ отвозить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "отвезти",
+          "text_ru": "отвезти"
+        },
+        {
+          "option_id": "подвезти",
+          "text_ru": "подвезти"
+        },
+        {
+          "option_id": "провезти",
+          "text_ru": "провезти"
+        },
+        {
+          "option_id": "привезти",
+          "text_ru": "привезти"
+        }
+      ],
+      "accepted_option_ids": [
+        "отвезти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: отвезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:отвести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüterek götürerek) götürüp bırakmak",
+      "completed_sentence_ru": "отвести",
+      "meaning_tr": "отвести — отводить",
+      "usage_note_tr": "от- kısa mesafe uzaklaşmayı veya götürüp bırakmayı gösterir. СВ отвести, НСВ отводить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "отвести",
+          "text_ru": "отвести"
+        },
+        {
+          "option_id": "подвести",
+          "text_ru": "подвести"
+        },
+        {
+          "option_id": "провести",
+          "text_ru": "провести"
+        },
+        {
+          "option_id": "привести",
+          "text_ru": "привести"
+        }
+      ],
+      "accepted_option_ids": [
+        "отвести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: отвести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:дойти",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüyerek) (bir yere) kadar varmak",
+      "completed_sentence_ru": "дойти",
+      "meaning_tr": "дойти — доходить",
+      "usage_note_tr": "до- bir noktaya kadar ulaşmayı gösterir. СВ дойти, НСВ доходить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "дойти",
+          "text_ru": "дойти"
+        },
+        {
+          "option_id": "подойти",
+          "text_ru": "подойти"
+        },
+        {
+          "option_id": "пройти",
+          "text_ru": "пройти"
+        },
+        {
+          "option_id": "войти",
+          "text_ru": "войти"
+        }
+      ],
+      "accepted_option_ids": [
+        "дойти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: дойти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:доехать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla) (bir yere) kadar varmak",
+      "completed_sentence_ru": "доехать",
+      "meaning_tr": "доехать — доезжать",
+      "usage_note_tr": "до- bir noktaya kadar ulaşmayı gösterir. СВ доехать, НСВ доезжать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "доехать",
+          "text_ru": "доехать"
+        },
+        {
+          "option_id": "подъехать",
+          "text_ru": "подъехать"
+        },
+        {
+          "option_id": "проехать",
+          "text_ru": "проехать"
+        },
+        {
+          "option_id": "въехать",
+          "text_ru": "въехать"
+        }
+      ],
+      "accepted_option_ids": [
+        "доехать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: доехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:долететь",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(uçarak) (bir yere) kadar varmak",
+      "completed_sentence_ru": "долететь",
+      "meaning_tr": "долететь — долетать",
+      "usage_note_tr": "до- bir noktaya kadar ulaşmayı gösterir. СВ долететь, НСВ долетать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "долететь",
+          "text_ru": "долететь"
+        },
+        {
+          "option_id": "подлететь",
+          "text_ru": "подлететь"
+        },
+        {
+          "option_id": "пролететь",
+          "text_ru": "пролететь"
+        },
+        {
+          "option_id": "влететь",
+          "text_ru": "влететь"
+        }
+      ],
+      "accepted_option_ids": [
+        "долететь"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: долететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:доплыть",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yüzerek veya gemiyle) (bir yere) kadar varmak",
+      "completed_sentence_ru": "доплыть",
+      "meaning_tr": "доплыть — доплывать",
+      "usage_note_tr": "до- bir noktaya kadar ulaşmayı gösterir. СВ доплыть, НСВ доплывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "доплыть",
+          "text_ru": "доплыть"
+        },
+        {
+          "option_id": "подплыть",
+          "text_ru": "подплыть"
+        },
+        {
+          "option_id": "проплыть",
+          "text_ru": "проплыть"
+        },
+        {
+          "option_id": "вплыть",
+          "text_ru": "вплыть"
+        }
+      ],
+      "accepted_option_ids": [
+        "доплыть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: доплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:добежать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(koşarak) (bir yere) kadar varmak",
+      "completed_sentence_ru": "добежать",
+      "meaning_tr": "добежать — добегать",
+      "usage_note_tr": "до- bir noktaya kadar ulaşmayı gösterir. СВ добежать, НСВ добегать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "добежать",
+          "text_ru": "добежать"
+        },
+        {
+          "option_id": "подбежать",
+          "text_ru": "подбежать"
+        },
+        {
+          "option_id": "пробежать",
+          "text_ru": "пробежать"
+        },
+        {
+          "option_id": "вбежать",
+          "text_ru": "вбежать"
+        }
+      ],
+      "accepted_option_ids": [
+        "добежать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: добежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:донести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(elle taşıyarak) (bir yere) kadar taşıyıp ulaştırmak",
+      "completed_sentence_ru": "донести",
+      "meaning_tr": "донести — доносить",
+      "usage_note_tr": "до- bir noktaya kadar ulaşmayı gösterir. СВ донести, НСВ доносить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "донести",
+          "text_ru": "донести"
+        },
+        {
+          "option_id": "поднести",
+          "text_ru": "поднести"
+        },
+        {
+          "option_id": "пронести",
+          "text_ru": "пронести"
+        },
+        {
+          "option_id": "внести",
+          "text_ru": "внести"
+        }
+      ],
+      "accepted_option_ids": [
+        "донести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: донести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:довезти",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla taşıyarak) (bir yere) kadar taşıyıp ulaştırmak",
+      "completed_sentence_ru": "довезти",
+      "meaning_tr": "довезти — довозить",
+      "usage_note_tr": "до- bir noktaya kadar ulaşmayı gösterir. СВ довезти, НСВ довозить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "довезти",
+          "text_ru": "довезти"
+        },
+        {
+          "option_id": "подвезти",
+          "text_ru": "подвезти"
+        },
+        {
+          "option_id": "провезти",
+          "text_ru": "провезти"
+        },
+        {
+          "option_id": "ввезти",
+          "text_ru": "ввезти"
+        }
+      ],
+      "accepted_option_ids": [
+        "довезти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: довезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:довести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüterek götürerek) (bir yere) kadar taşıyıp ulaştırmak",
+      "completed_sentence_ru": "довести",
+      "meaning_tr": "довести — доводить",
+      "usage_note_tr": "до- bir noktaya kadar ulaşmayı gösterir. СВ довести, НСВ доводить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "довести",
+          "text_ru": "довести"
+        },
+        {
+          "option_id": "подвести",
+          "text_ru": "подвести"
+        },
+        {
+          "option_id": "провести",
+          "text_ru": "провести"
+        },
+        {
+          "option_id": "ввести",
+          "text_ru": "ввести"
+        }
+      ],
+      "accepted_option_ids": [
+        "довести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: довести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:перейти",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüyerek) karşıya geçmek",
+      "completed_sentence_ru": "перейти",
+      "meaning_tr": "перейти — переходить",
+      "usage_note_tr": "пере- bir şeyin ötesine geçmeyi veya yer değiştirmeyi gösterir. СВ перейти, НСВ переходить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "перейти",
+          "text_ru": "перейти"
+        },
+        {
+          "option_id": "подойти",
+          "text_ru": "подойти"
+        },
+        {
+          "option_id": "зайти",
+          "text_ru": "зайти"
+        },
+        {
+          "option_id": "дойти",
+          "text_ru": "дойти"
+        }
+      ],
+      "accepted_option_ids": [
+        "перейти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: перейти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:переехать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla) karşıya geçmek",
+      "completed_sentence_ru": "переехать",
+      "meaning_tr": "переехать — переезжать",
+      "usage_note_tr": "пере- bir şeyin ötesine geçmeyi veya yer değiştirmeyi gösterir. СВ переехать, НСВ переезжать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "переехать",
+          "text_ru": "переехать"
+        },
+        {
+          "option_id": "подъехать",
+          "text_ru": "подъехать"
+        },
+        {
+          "option_id": "заехать",
+          "text_ru": "заехать"
+        },
+        {
+          "option_id": "доехать",
+          "text_ru": "доехать"
+        }
+      ],
+      "accepted_option_ids": [
+        "переехать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: переехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:перелететь",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(uçarak) karşıya geçmek",
+      "completed_sentence_ru": "перелететь",
+      "meaning_tr": "перелететь — перелетать",
+      "usage_note_tr": "пере- bir şeyin ötesine geçmeyi veya yer değiştirmeyi gösterir. СВ перелететь, НСВ перелетать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "перелететь",
+          "text_ru": "перелететь"
+        },
+        {
+          "option_id": "подлететь",
+          "text_ru": "подлететь"
+        },
+        {
+          "option_id": "залететь",
+          "text_ru": "залететь"
+        },
+        {
+          "option_id": "долететь",
+          "text_ru": "долететь"
+        }
+      ],
+      "accepted_option_ids": [
+        "перелететь"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: перелететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:переплыть",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yüzerek veya gemiyle) karşıya geçmek",
+      "completed_sentence_ru": "переплыть",
+      "meaning_tr": "переплыть — переплывать",
+      "usage_note_tr": "пере- bir şeyin ötesine geçmeyi veya yer değiştirmeyi gösterir. СВ переплыть, НСВ переплывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "переплыть",
+          "text_ru": "переплыть"
+        },
+        {
+          "option_id": "подплыть",
+          "text_ru": "подплыть"
+        },
+        {
+          "option_id": "заплыть",
+          "text_ru": "заплыть"
+        },
+        {
+          "option_id": "доплыть",
+          "text_ru": "доплыть"
+        }
+      ],
+      "accepted_option_ids": [
+        "переплыть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: переплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:перебежать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(koşarak) karşıya geçmek",
+      "completed_sentence_ru": "перебежать",
+      "meaning_tr": "перебежать — перебегать",
+      "usage_note_tr": "пере- bir şeyin ötesine geçmeyi veya yer değiştirmeyi gösterir. СВ перебежать, НСВ перебегать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "перебежать",
+          "text_ru": "перебежать"
+        },
+        {
+          "option_id": "подбежать",
+          "text_ru": "подбежать"
+        },
+        {
+          "option_id": "забежать",
+          "text_ru": "забежать"
+        },
+        {
+          "option_id": "добежать",
+          "text_ru": "добежать"
+        }
+      ],
+      "accepted_option_ids": [
+        "перебежать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: перебежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:перенести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(elle taşıyarak) karşıya veya başka yere taşımak",
+      "completed_sentence_ru": "перенести",
+      "meaning_tr": "перенести — переносить",
+      "usage_note_tr": "пере- bir şeyin ötesine geçmeyi veya yer değiştirmeyi gösterir. СВ перенести, НСВ переносить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "перенести",
+          "text_ru": "перенести"
+        },
+        {
+          "option_id": "поднести",
+          "text_ru": "поднести"
+        },
+        {
+          "option_id": "занести",
+          "text_ru": "занести"
+        },
+        {
+          "option_id": "донести",
+          "text_ru": "донести"
+        }
+      ],
+      "accepted_option_ids": [
+        "перенести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: перенести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:перевезти",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla taşıyarak) karşıya veya başka yere taşımak",
+      "completed_sentence_ru": "перевезти",
+      "meaning_tr": "перевезти — перевозить",
+      "usage_note_tr": "пере- bir şeyin ötesine geçmeyi veya yer değiştirmeyi gösterir. СВ перевезти, НСВ перевозить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "перевезти",
+          "text_ru": "перевезти"
+        },
+        {
+          "option_id": "подвезти",
+          "text_ru": "подвезти"
+        },
+        {
+          "option_id": "завезти",
+          "text_ru": "завезти"
+        },
+        {
+          "option_id": "довезти",
+          "text_ru": "довезти"
+        }
+      ],
+      "accepted_option_ids": [
+        "перевезти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: перевезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:перевести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüterek götürerek) karşıya veya başka yere taşımak",
+      "completed_sentence_ru": "перевести",
+      "meaning_tr": "перевести — переводить",
+      "usage_note_tr": "пере- bir şeyin ötesine geçmeyi veya yer değiştirmeyi gösterir. СВ перевести, НСВ переводить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "перевести",
+          "text_ru": "перевести"
+        },
+        {
+          "option_id": "подвести",
+          "text_ru": "подвести"
+        },
+        {
+          "option_id": "завести",
+          "text_ru": "завести"
+        },
+        {
+          "option_id": "довести",
+          "text_ru": "довести"
+        }
+      ],
+      "accepted_option_ids": [
+        "перевести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: перевести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:пройти",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüyerek) yanından durmadan geçip gitmek",
+      "completed_sentence_ru": "пройти",
+      "meaning_tr": "пройти — проходить",
+      "usage_note_tr": "про- içinden veya yanından geçmeyi gösterir. СВ пройти, НСВ проходить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "пройти",
+          "text_ru": "пройти"
+        },
+        {
+          "option_id": "подойти",
+          "text_ru": "подойти"
+        },
+        {
+          "option_id": "зайти",
+          "text_ru": "зайти"
+        },
+        {
+          "option_id": "дойти",
+          "text_ru": "дойти"
+        }
+      ],
+      "accepted_option_ids": [
+        "пройти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: пройти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:проехать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla) yanından durmadan geçip gitmek",
+      "completed_sentence_ru": "проехать",
+      "meaning_tr": "проехать — проезжать",
+      "usage_note_tr": "про- içinden veya yanından geçmeyi gösterir. СВ проехать, НСВ проезжать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "проехать",
+          "text_ru": "проехать"
+        },
+        {
+          "option_id": "подъехать",
+          "text_ru": "подъехать"
+        },
+        {
+          "option_id": "заехать",
+          "text_ru": "заехать"
+        },
+        {
+          "option_id": "доехать",
+          "text_ru": "доехать"
+        }
+      ],
+      "accepted_option_ids": [
+        "проехать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: проехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:пролететь",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(uçarak) yanından durmadan geçip gitmek",
+      "completed_sentence_ru": "пролететь",
+      "meaning_tr": "пролететь — пролетать",
+      "usage_note_tr": "про- içinden veya yanından geçmeyi gösterir. СВ пролететь, НСВ пролетать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "пролететь",
+          "text_ru": "пролететь"
+        },
+        {
+          "option_id": "подлететь",
+          "text_ru": "подлететь"
+        },
+        {
+          "option_id": "залететь",
+          "text_ru": "залететь"
+        },
+        {
+          "option_id": "долететь",
+          "text_ru": "долететь"
+        }
+      ],
+      "accepted_option_ids": [
+        "пролететь"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: пролететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:проплыть",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yüzerek veya gemiyle) yanından durmadan geçip gitmek",
+      "completed_sentence_ru": "проплыть",
+      "meaning_tr": "проплыть — проплывать",
+      "usage_note_tr": "про- içinden veya yanından geçmeyi gösterir. СВ проплыть, НСВ проплывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "проплыть",
+          "text_ru": "проплыть"
+        },
+        {
+          "option_id": "подплыть",
+          "text_ru": "подплыть"
+        },
+        {
+          "option_id": "заплыть",
+          "text_ru": "заплыть"
+        },
+        {
+          "option_id": "доплыть",
+          "text_ru": "доплыть"
+        }
+      ],
+      "accepted_option_ids": [
+        "проплыть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: проплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:пробежать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(koşarak) yanından durmadan geçip gitmek",
+      "completed_sentence_ru": "пробежать",
+      "meaning_tr": "пробежать — пробегать",
+      "usage_note_tr": "про- içinden veya yanından geçmeyi gösterir. СВ пробежать, НСВ пробегать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "пробежать",
+          "text_ru": "пробежать"
+        },
+        {
+          "option_id": "подбежать",
+          "text_ru": "подбежать"
+        },
+        {
+          "option_id": "забежать",
+          "text_ru": "забежать"
+        },
+        {
+          "option_id": "добежать",
+          "text_ru": "добежать"
+        }
+      ],
+      "accepted_option_ids": [
+        "пробежать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: пробежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:пронести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(elle taşıyarak) bir yerden geçirmek",
+      "completed_sentence_ru": "пронести",
+      "meaning_tr": "пронести — проносить",
+      "usage_note_tr": "про- içinden veya yanından geçmeyi gösterir. СВ пронести, НСВ проносить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "пронести",
+          "text_ru": "пронести"
+        },
+        {
+          "option_id": "поднести",
+          "text_ru": "поднести"
+        },
+        {
+          "option_id": "занести",
+          "text_ru": "занести"
+        },
+        {
+          "option_id": "донести",
+          "text_ru": "донести"
+        }
+      ],
+      "accepted_option_ids": [
+        "пронести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: пронести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:провезти",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla taşıyarak) bir yerden geçirmek",
+      "completed_sentence_ru": "провезти",
+      "meaning_tr": "провезти — провозить",
+      "usage_note_tr": "про- içinden veya yanından geçmeyi gösterir. СВ провезти, НСВ провозить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "провезти",
+          "text_ru": "провезти"
+        },
+        {
+          "option_id": "подвезти",
+          "text_ru": "подвезти"
+        },
+        {
+          "option_id": "завезти",
+          "text_ru": "завезти"
+        },
+        {
+          "option_id": "довезти",
+          "text_ru": "довезти"
+        }
+      ],
+      "accepted_option_ids": [
+        "провезти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: провезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:провести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüterek götürerek) bir yerden geçirmek",
+      "completed_sentence_ru": "провести",
+      "meaning_tr": "провести — проводить",
+      "usage_note_tr": "про- içinden veya yanından geçmeyi gösterir. СВ провести, НСВ проводить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "провести",
+          "text_ru": "провести"
+        },
+        {
+          "option_id": "подвести",
+          "text_ru": "подвести"
+        },
+        {
+          "option_id": "завести",
+          "text_ru": "завести"
+        },
+        {
+          "option_id": "довести",
+          "text_ru": "довести"
+        }
+      ],
+      "accepted_option_ids": [
+        "провести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: провести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:зайти",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüyerek) yolda kısa süreliğine uğramak",
+      "completed_sentence_ru": "зайти",
+      "meaning_tr": "зайти — заходить",
+      "usage_note_tr": "за- yolda kısa uğramayı veya içeri getirmeyi gösterir. СВ зайти, НСВ заходить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "зайти",
+          "text_ru": "зайти"
+        },
+        {
+          "option_id": "подойти",
+          "text_ru": "подойти"
+        },
+        {
+          "option_id": "дойти",
+          "text_ru": "дойти"
+        },
+        {
+          "option_id": "выйти",
+          "text_ru": "выйти"
+        }
+      ],
+      "accepted_option_ids": [
+        "зайти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: зайти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:заехать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla) yolda kısa süreliğine uğramak",
+      "completed_sentence_ru": "заехать",
+      "meaning_tr": "заехать — заезжать",
+      "usage_note_tr": "за- yolda kısa uğramayı veya içeri getirmeyi gösterir. СВ заехать, НСВ заезжать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "заехать",
+          "text_ru": "заехать"
+        },
+        {
+          "option_id": "подъехать",
+          "text_ru": "подъехать"
+        },
+        {
+          "option_id": "доехать",
+          "text_ru": "доехать"
+        },
+        {
+          "option_id": "выехать",
+          "text_ru": "выехать"
+        }
+      ],
+      "accepted_option_ids": [
+        "заехать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: заехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:залететь",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(uçarak) yolda kısa süreliğine uğramak",
+      "completed_sentence_ru": "залететь",
+      "meaning_tr": "залететь — залетать",
+      "usage_note_tr": "за- yolda kısa uğramayı veya içeri getirmeyi gösterir. СВ залететь, НСВ залетать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "залететь",
+          "text_ru": "залететь"
+        },
+        {
+          "option_id": "подлететь",
+          "text_ru": "подлететь"
+        },
+        {
+          "option_id": "долететь",
+          "text_ru": "долететь"
+        },
+        {
+          "option_id": "вылететь",
+          "text_ru": "вылететь"
+        }
+      ],
+      "accepted_option_ids": [
+        "залететь"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: залететь",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:заплыть",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yüzerek veya gemiyle) yolda kısa süreliğine uğramak",
+      "completed_sentence_ru": "заплыть",
+      "meaning_tr": "заплыть — заплывать",
+      "usage_note_tr": "за- yolda kısa uğramayı veya içeri getirmeyi gösterir. СВ заплыть, НСВ заплывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "заплыть",
+          "text_ru": "заплыть"
+        },
+        {
+          "option_id": "подплыть",
+          "text_ru": "подплыть"
+        },
+        {
+          "option_id": "доплыть",
+          "text_ru": "доплыть"
+        },
+        {
+          "option_id": "выплыть",
+          "text_ru": "выплыть"
+        }
+      ],
+      "accepted_option_ids": [
+        "заплыть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: заплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:забежать",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(koşarak) yolda kısa süreliğine uğramak",
+      "completed_sentence_ru": "забежать",
+      "meaning_tr": "забежать — забегать",
+      "usage_note_tr": "за- yolda kısa uğramayı veya içeri getirmeyi gösterir. СВ забежать, НСВ забегать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "забежать",
+          "text_ru": "забежать"
+        },
+        {
+          "option_id": "подбежать",
+          "text_ru": "подбежать"
+        },
+        {
+          "option_id": "добежать",
+          "text_ru": "добежать"
+        },
+        {
+          "option_id": "выбежать",
+          "text_ru": "выбежать"
+        }
+      ],
+      "accepted_option_ids": [
+        "забежать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: забежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:занести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(elle taşıyarak) uğrayıp içeri getirmek",
+      "completed_sentence_ru": "занести",
+      "meaning_tr": "занести — заносить",
+      "usage_note_tr": "за- yolda kısa uğramayı veya içeri getirmeyi gösterir. СВ занести, НСВ заносить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "занести",
+          "text_ru": "занести"
+        },
+        {
+          "option_id": "поднести",
+          "text_ru": "поднести"
+        },
+        {
+          "option_id": "донести",
+          "text_ru": "донести"
+        },
+        {
+          "option_id": "вынести",
+          "text_ru": "вынести"
+        }
+      ],
+      "accepted_option_ids": [
+        "занести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: занести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:завезти",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(araçla taşıyarak) uğrayıp içeri getirmek",
+      "completed_sentence_ru": "завезти",
+      "meaning_tr": "завезти — завозить",
+      "usage_note_tr": "за- yolda kısa uğramayı veya içeri getirmeyi gösterir. СВ завезти, НСВ завозить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "завезти",
+          "text_ru": "завезти"
+        },
+        {
+          "option_id": "подвезти",
+          "text_ru": "подвезти"
+        },
+        {
+          "option_id": "довезти",
+          "text_ru": "довезти"
+        },
+        {
+          "option_id": "вывезти",
+          "text_ru": "вывезти"
+        }
+      ],
+      "accepted_option_ids": [
+        "завезти"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: завезти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:meaning:завести",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(yürüterek götürerek) uğrayıp içeri getirmek",
+      "completed_sentence_ru": "завести",
+      "meaning_tr": "завести — заводить",
+      "usage_note_tr": "за- yolda kısa uğramayı veya içeri getirmeyi gösterir. СВ завести, НСВ заводить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "завести",
+          "text_ru": "завести"
+        },
+        {
+          "option_id": "подвести",
+          "text_ru": "подвести"
+        },
+        {
+          "option_id": "довести",
+          "text_ru": "довести"
+        },
+        {
+          "option_id": "вывести",
+          "text_ru": "вывести"
+        }
+      ],
+      "accepted_option_ids": [
+        "завести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: завести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:перечитать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(читать) yeniden okumak",
+      "completed_sentence_ru": "перечитать",
+      "meaning_tr": "перечитать — перечитывать",
+      "usage_note_tr": "пере- işi yeniden yapmayı gösterir: перечитать — tekrar okumak. СВ перечитать, НСВ перечитывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "перечитать",
+          "text_ru": "перечитать"
+        },
+        {
+          "option_id": "почитать",
+          "text_ru": "почитать"
+        },
+        {
+          "option_id": "зачитать",
+          "text_ru": "зачитать"
+        },
+        {
+          "option_id": "вычитать",
+          "text_ru": "вычитать"
+        }
+      ],
+      "accepted_option_ids": [
+        "перечитать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: перечитать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:почитать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(читать) biraz okumak",
+      "completed_sentence_ru": "почитать",
+      "meaning_tr": "почитать — читать",
+      "usage_note_tr": "по- kısa süreli, hafif eylemi gösterir: почитать — biraz okumak. СВ почитать, НСВ читать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "почитать",
+          "text_ru": "почитать"
+        },
+        {
+          "option_id": "перечитать",
+          "text_ru": "перечитать"
+        },
+        {
+          "option_id": "дочитать",
+          "text_ru": "дочитать"
+        },
+        {
+          "option_id": "зачитать",
+          "text_ru": "зачитать"
+        }
+      ],
+      "accepted_option_ids": [
+        "почитать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: почитать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:зачитать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(читать) topluluğa sesli okumak (metni duyurmak)",
+      "completed_sentence_ru": "зачитать",
+      "meaning_tr": "зачитать — зачитывать",
+      "usage_note_tr": "зачитать: yüksek sesle okuyarak duyurmak (ör. kararı, mektubu). СВ зачитать, НСВ зачитывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "зачитать",
+          "text_ru": "зачитать"
+        },
+        {
+          "option_id": "перечитать",
+          "text_ru": "перечитать"
+        },
+        {
+          "option_id": "почитать",
+          "text_ru": "почитать"
+        },
+        {
+          "option_id": "вычитать",
+          "text_ru": "вычитать"
+        }
+      ],
+      "accepted_option_ids": [
+        "зачитать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: зачитать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:вычитать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(читать) okuyarak bir şey öğrenmek, bir kaynaktan çıkarmak",
+      "completed_sentence_ru": "вычитать",
+      "meaning_tr": "вычитать — вычитывать",
+      "usage_note_tr": "вы- içeriden çıkarmayı gösterir: вычитать в книге — kitaptan okuyup öğrenmek. СВ вычитать, НСВ вычитывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "вычитать",
+          "text_ru": "вычитать"
+        },
+        {
+          "option_id": "зачитать",
+          "text_ru": "зачитать"
+        },
+        {
+          "option_id": "почитать",
+          "text_ru": "почитать"
+        },
+        {
+          "option_id": "перечитать",
+          "text_ru": "перечитать"
+        }
+      ],
+      "accepted_option_ids": [
+        "вычитать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вычитать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:дочитать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(читать) yarım kalan kitabı sonuna kadar okumak",
+      "completed_sentence_ru": "дочитать",
+      "meaning_tr": "дочитать — дочитывать",
+      "usage_note_tr": "до- sona kadar ulaşmayı gösterir: дочитать — okumayı bitirmek. СВ дочитать, НСВ дочитывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "дочитать",
+          "text_ru": "дочитать"
+        },
+        {
+          "option_id": "перечитать",
+          "text_ru": "перечитать"
+        },
+        {
+          "option_id": "почитать",
+          "text_ru": "почитать"
+        },
+        {
+          "option_id": "зачитать",
+          "text_ru": "зачитать"
+        }
+      ],
+      "accepted_option_ids": [
+        "дочитать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: дочитать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:прочитать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(читать) baştan sona okumak (bir kez)",
+      "completed_sentence_ru": "прочитать",
+      "meaning_tr": "прочитать — прочитывать",
+      "usage_note_tr": "про- eylemi baştan sona yapmayı gösterir: прочитать — okuyup bitirmek. СВ прочитать, НСВ прочитывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "прочитать",
+          "text_ru": "прочитать"
+        },
+        {
+          "option_id": "почитать",
+          "text_ru": "почитать"
+        },
+        {
+          "option_id": "зачитать",
+          "text_ru": "зачитать"
+        },
+        {
+          "option_id": "вычитать",
+          "text_ru": "вычитать"
+        }
+      ],
+      "accepted_option_ids": [
+        "прочитать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: прочитать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:подписать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(писать) imzalamak",
+      "completed_sentence_ru": "подписать",
+      "meaning_tr": "подписать — подписывать",
+      "usage_note_tr": "под- altına yazmayı gösterir: подписать — imzalamak. СВ подписать, НСВ подписывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "подписать",
+          "text_ru": "подписать"
+        },
+        {
+          "option_id": "написать",
+          "text_ru": "написать"
+        },
+        {
+          "option_id": "записать",
+          "text_ru": "записать"
+        },
+        {
+          "option_id": "описать",
+          "text_ru": "описать"
+        }
+      ],
+      "accepted_option_ids": [
+        "подписать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: подписать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:записать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(писать) not almak, yazıp kaydetmek",
+      "completed_sentence_ru": "записать",
+      "meaning_tr": "записать — записывать",
+      "usage_note_tr": "за- kayda almayı gösterir: записать — yazıp kaydetmek. СВ записать, НСВ записывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "записать",
+          "text_ru": "записать"
+        },
+        {
+          "option_id": "написать",
+          "text_ru": "написать"
+        },
+        {
+          "option_id": "подписать",
+          "text_ru": "подписать"
+        },
+        {
+          "option_id": "описать",
+          "text_ru": "описать"
+        }
+      ],
+      "accepted_option_ids": [
+        "записать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: записать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:описать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(писать) ayrıntılı anlatmak, betimlemek",
+      "completed_sentence_ru": "описать",
+      "meaning_tr": "описать — описывать",
+      "usage_note_tr": "о- etrafını kapsamayı gösterir: описать — betimlemek. СВ описать, НСВ описывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "описать",
+          "text_ru": "описать"
+        },
+        {
+          "option_id": "написать",
+          "text_ru": "написать"
+        },
+        {
+          "option_id": "подписать",
+          "text_ru": "подписать"
+        },
+        {
+          "option_id": "списать",
+          "text_ru": "списать"
+        }
+      ],
+      "accepted_option_ids": [
+        "описать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: описать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:списать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(писать) kopya çekmek, bakarak yazmak",
+      "completed_sentence_ru": "списать",
+      "meaning_tr": "списать — списывать",
+      "usage_note_tr": "с- bir kaynaktan almayı gösterir: списать — kopya çekmek. СВ списать, НСВ списывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "списать",
+          "text_ru": "списать"
+        },
+        {
+          "option_id": "написать",
+          "text_ru": "написать"
+        },
+        {
+          "option_id": "записать",
+          "text_ru": "записать"
+        },
+        {
+          "option_id": "описать",
+          "text_ru": "описать"
+        }
+      ],
+      "accepted_option_ids": [
+        "списать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: списать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:переписать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(писать) yeniden yazmak",
+      "completed_sentence_ru": "переписать",
+      "meaning_tr": "переписать — переписывать",
+      "usage_note_tr": "пере- işi yeniden yapmayı gösterir: переписать — baştan yazmak. СВ переписать, НСВ переписывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "переписать",
+          "text_ru": "переписать"
+        },
+        {
+          "option_id": "дописать",
+          "text_ru": "дописать"
+        },
+        {
+          "option_id": "подписать",
+          "text_ru": "подписать"
+        },
+        {
+          "option_id": "описать",
+          "text_ru": "описать"
+        }
+      ],
+      "accepted_option_ids": [
+        "переписать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: переписать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:дописать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(писать) yazmayı bitirmek (yarım kalanı tamamlamak)",
+      "completed_sentence_ru": "дописать",
+      "meaning_tr": "дописать — дописывать",
+      "usage_note_tr": "до- sona kadar ulaşmayı gösterir: дописать — yazıp bitirmek. СВ дописать, НСВ дописывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "дописать",
+          "text_ru": "дописать"
+        },
+        {
+          "option_id": "переписать",
+          "text_ru": "переписать"
+        },
+        {
+          "option_id": "подписать",
+          "text_ru": "подписать"
+        },
+        {
+          "option_id": "описать",
+          "text_ru": "описать"
+        }
+      ],
+      "accepted_option_ids": [
+        "дописать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: дописать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:переделать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(делать) baştan yapmak",
+      "completed_sentence_ru": "переделать",
+      "meaning_tr": "переделать — переделывать",
+      "usage_note_tr": "пере- işi yeniden yapmayı gösterir: переделать — baştan yapmak. СВ переделать, НСВ переделывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "переделать",
+          "text_ru": "переделать"
+        },
+        {
+          "option_id": "доделать",
+          "text_ru": "доделать"
+        },
+        {
+          "option_id": "подделать",
+          "text_ru": "подделать"
+        },
+        {
+          "option_id": "приделать",
+          "text_ru": "приделать"
+        }
+      ],
+      "accepted_option_ids": [
+        "переделать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: переделать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:доделать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(делать) yarım kalan işi bitirmek",
+      "completed_sentence_ru": "доделать",
+      "meaning_tr": "доделать — доделывать",
+      "usage_note_tr": "до- sona kadar ulaşmayı gösterir: доделать — işi tamamlamak. СВ доделать, НСВ доделывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "доделать",
+          "text_ru": "доделать"
+        },
+        {
+          "option_id": "переделать",
+          "text_ru": "переделать"
+        },
+        {
+          "option_id": "подделать",
+          "text_ru": "подделать"
+        },
+        {
+          "option_id": "приделать",
+          "text_ru": "приделать"
+        }
+      ],
+      "accepted_option_ids": [
+        "доделать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: доделать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:подделать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(делать) sahtesini yapmak",
+      "completed_sentence_ru": "подделать",
+      "meaning_tr": "подделать — подделывать",
+      "usage_note_tr": "подделать: taklit etmek, sahtesini yapmak (belge, imza). СВ подделать, НСВ подделывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "подделать",
+          "text_ru": "подделать"
+        },
+        {
+          "option_id": "сделать",
+          "text_ru": "сделать"
+        },
+        {
+          "option_id": "переделать",
+          "text_ru": "переделать"
+        },
+        {
+          "option_id": "приделать",
+          "text_ru": "приделать"
+        }
+      ],
+      "accepted_option_ids": [
+        "подделать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: подделать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:приделать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(делать) bir şeyi bir yere takmak, eklemek",
+      "completed_sentence_ru": "приделать",
+      "meaning_tr": "приделать — приделывать",
+      "usage_note_tr": "при- tutturmayı gösterir: приделать — eklemek, takmak. СВ приделать, НСВ приделывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "приделать",
+          "text_ru": "приделать"
+        },
+        {
+          "option_id": "сделать",
+          "text_ru": "сделать"
+        },
+        {
+          "option_id": "доделать",
+          "text_ru": "доделать"
+        },
+        {
+          "option_id": "подделать",
+          "text_ru": "подделать"
+        }
+      ],
+      "accepted_option_ids": [
+        "приделать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: приделать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:переплатить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(платить) fazla ödemek",
+      "completed_sentence_ru": "переплатить",
+      "meaning_tr": "переплатить — переплачивать",
+      "usage_note_tr": "пере- ölçüyü aşmayı gösterir: переплатить — gerekenden fazla ödemek. СВ переплатить, НСВ переплачивать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "переплатить",
+          "text_ru": "переплатить"
+        },
+        {
+          "option_id": "доплатить",
+          "text_ru": "доплатить"
+        },
+        {
+          "option_id": "недоплатить",
+          "text_ru": "недоплатить"
+        },
+        {
+          "option_id": "выплатить",
+          "text_ru": "выплатить"
+        }
+      ],
+      "accepted_option_ids": [
+        "переплатить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: переплатить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:недоплатить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(платить) eksik ödemek",
+      "completed_sentence_ru": "недоплатить",
+      "meaning_tr": "недоплатить — недоплачивать",
+      "usage_note_tr": "недо- eksik yapmayı gösterir: недоплатить — eksik ödemek. СВ недоплатить, НСВ недоплачивать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "недоплатить",
+          "text_ru": "недоплатить"
+        },
+        {
+          "option_id": "переплатить",
+          "text_ru": "переплатить"
+        },
+        {
+          "option_id": "доплатить",
+          "text_ru": "доплатить"
+        },
+        {
+          "option_id": "заплатить",
+          "text_ru": "заплатить"
+        }
+      ],
+      "accepted_option_ids": [
+        "недоплатить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: недоплатить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B5%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:доплатить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(платить) fark veya ek ödeme yapmak",
+      "completed_sentence_ru": "доплатить",
+      "meaning_tr": "доплатить — доплачивать",
+      "usage_note_tr": "до- eksiği tamamlamayı gösterir: доплатить — farkı ödemek. СВ доплатить, НСВ доплачивать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "доплатить",
+          "text_ru": "доплатить"
+        },
+        {
+          "option_id": "переплатить",
+          "text_ru": "переплатить"
+        },
+        {
+          "option_id": "недоплатить",
+          "text_ru": "недоплатить"
+        },
+        {
+          "option_id": "заплатить",
+          "text_ru": "заплатить"
+        }
+      ],
+      "accepted_option_ids": [
+        "доплатить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: доплатить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:выплатить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(платить) maaş veya borcu hak sahibine ödemek",
+      "completed_sentence_ru": "выплатить",
+      "meaning_tr": "выплатить — выплачивать",
+      "usage_note_tr": "выплатить: (maaş, tazminat, borç) ödemek. СВ выплатить, НСВ выплачивать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "выплатить",
+          "text_ru": "выплатить"
+        },
+        {
+          "option_id": "переплатить",
+          "text_ru": "переплатить"
+        },
+        {
+          "option_id": "доплатить",
+          "text_ru": "доплатить"
+        },
+        {
+          "option_id": "недоплатить",
+          "text_ru": "недоплатить"
+        }
+      ],
+      "accepted_option_ids": [
+        "выплатить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: выплатить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:досмотреть",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(смотреть) yarım kalan filmi sonuna kadar izlemek",
+      "completed_sentence_ru": "досмотреть",
+      "meaning_tr": "досмотреть — досматривать",
+      "usage_note_tr": "до- sona kadar ulaşmayı gösterir: досмотреть — izlemeyi bitirmek. СВ досмотреть, НСВ досматривать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "досмотреть",
+          "text_ru": "досмотреть"
+        },
+        {
+          "option_id": "пересмотреть",
+          "text_ru": "пересмотреть"
+        },
+        {
+          "option_id": "осмотреть",
+          "text_ru": "осмотреть"
+        },
+        {
+          "option_id": "присмотреть",
+          "text_ru": "присмотреть"
+        }
+      ],
+      "accepted_option_ids": [
+        "досмотреть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: досмотреть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:пересмотреть",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(смотреть) yeniden izlemek veya gözden geçirmek",
+      "completed_sentence_ru": "пересмотреть",
+      "meaning_tr": "пересмотреть — пересматривать",
+      "usage_note_tr": "пере- işi yeniden yapmayı gösterir: пересмотреть — tekrar bakmak, gözden geçirmek. СВ пересмотреть, НСВ пересматривать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "пересмотреть",
+          "text_ru": "пересмотреть"
+        },
+        {
+          "option_id": "досмотреть",
+          "text_ru": "досмотреть"
+        },
+        {
+          "option_id": "осмотреть",
+          "text_ru": "осмотреть"
+        },
+        {
+          "option_id": "присмотреть",
+          "text_ru": "присмотреть"
+        }
+      ],
+      "accepted_option_ids": [
+        "пересмотреть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: пересмотреть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:осмотреть",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(смотреть) iyice incelemek, muayene etmek",
+      "completed_sentence_ru": "осмотреть",
+      "meaning_tr": "осмотреть — осматривать",
+      "usage_note_tr": "о- her yönden kapsamayı gösterir: осмотреть — iyice bakmak. СВ осмотреть, НСВ осматривать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "осмотреть",
+          "text_ru": "осмотреть"
+        },
+        {
+          "option_id": "досмотреть",
+          "text_ru": "досмотреть"
+        },
+        {
+          "option_id": "пересмотреть",
+          "text_ru": "пересмотреть"
+        },
+        {
+          "option_id": "присмотреть",
+          "text_ru": "присмотреть"
+        }
+      ],
+      "accepted_option_ids": [
+        "осмотреть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: осмотреть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:присмотреть",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(смотреть) göz kulak olmak (çocuğa bakmak)",
+      "completed_sentence_ru": "присмотреть",
+      "meaning_tr": "присмотреть — присматривать",
+      "usage_note_tr": "присмотреть за ребёнком: çocuğa göz kulak olmak. СВ присмотреть, НСВ присматривать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "присмотреть",
+          "text_ru": "присмотреть"
+        },
+        {
+          "option_id": "досмотреть",
+          "text_ru": "досмотреть"
+        },
+        {
+          "option_id": "пересмотреть",
+          "text_ru": "пересмотреть"
+        },
+        {
+          "option_id": "осмотреть",
+          "text_ru": "осмотреть"
+        }
+      ],
+      "accepted_option_ids": [
+        "присмотреть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: присмотреть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:перестроить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(строить) yeniden inşa etmek veya yeniden düzenlemek",
+      "completed_sentence_ru": "перестроить",
+      "meaning_tr": "перестроить — перестраивать",
+      "usage_note_tr": "пере- işi yeniden yapmayı gösterir: перестроить — yeniden kurmak. СВ перестроить, НСВ перестраивать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "перестроить",
+          "text_ru": "перестроить"
+        },
+        {
+          "option_id": "достроить",
+          "text_ru": "достроить"
+        },
+        {
+          "option_id": "пристроить",
+          "text_ru": "пристроить"
+        },
+        {
+          "option_id": "надстроить",
+          "text_ru": "надстроить"
+        }
+      ],
+      "accepted_option_ids": [
+        "перестроить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: перестроить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:пристроить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(строить) yan tarafa ek bina yapmak",
+      "completed_sentence_ru": "пристроить",
+      "meaning_tr": "пристроить — пристраивать",
+      "usage_note_tr": "при- tutturmayı gösterir: пристроить — yanına ek bina yapmak. СВ пристроить, НСВ пристраивать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "пристроить",
+          "text_ru": "пристроить"
+        },
+        {
+          "option_id": "надстроить",
+          "text_ru": "надстроить"
+        },
+        {
+          "option_id": "достроить",
+          "text_ru": "достроить"
+        },
+        {
+          "option_id": "перестроить",
+          "text_ru": "перестроить"
+        }
+      ],
+      "accepted_option_ids": [
+        "пристроить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: пристроить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:надстроить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(строить) üstüne kat çıkmak",
+      "completed_sentence_ru": "надстроить",
+      "meaning_tr": "надстроить — надстраивать",
+      "usage_note_tr": "над- üstüne eklemeyi gösterir: надстроить — kat çıkmak. СВ надстроить, НСВ надстраивать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "надстроить",
+          "text_ru": "надстроить"
+        },
+        {
+          "option_id": "пристроить",
+          "text_ru": "пристроить"
+        },
+        {
+          "option_id": "достроить",
+          "text_ru": "достроить"
+        },
+        {
+          "option_id": "застроить",
+          "text_ru": "застроить"
+        }
+      ],
+      "accepted_option_ids": [
+        "надстроить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: надстроить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B4%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:достроить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(строить) yarım kalan inşaatı bitirmek",
+      "completed_sentence_ru": "достроить",
+      "meaning_tr": "достроить — достраивать",
+      "usage_note_tr": "до- sona kadar ulaşmayı gösterir: достроить — inşaatı tamamlamak. СВ достроить, НСВ достраивать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "достроить",
+          "text_ru": "достроить"
+        },
+        {
+          "option_id": "перестроить",
+          "text_ru": "перестроить"
+        },
+        {
+          "option_id": "пристроить",
+          "text_ru": "пристроить"
+        },
+        {
+          "option_id": "надстроить",
+          "text_ru": "надстроить"
+        }
+      ],
+      "accepted_option_ids": [
+        "достроить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: достроить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:застроить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(строить) boş alanı binalarla doldurmak",
+      "completed_sentence_ru": "застроить",
+      "meaning_tr": "застроить — застраивать",
+      "usage_note_tr": "за- alanı doldurmayı gösterir: застроить — binalarla kaplamak. СВ застроить, НСВ застраивать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "застроить",
+          "text_ru": "застроить"
+        },
+        {
+          "option_id": "достроить",
+          "text_ru": "достроить"
+        },
+        {
+          "option_id": "пристроить",
+          "text_ru": "пристроить"
+        },
+        {
+          "option_id": "перестроить",
+          "text_ru": "перестроить"
+        }
+      ],
+      "accepted_option_ids": [
+        "застроить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: застроить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
       ]
     }

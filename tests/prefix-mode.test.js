@@ -136,15 +136,21 @@ function clickOption(document, optionId) {
     return option;
 }
 
-test('passes the application exit handler to the mode for both active and summary exits', () => {
+test('exits to the application from the selection screen and the summary, but back to the selection from a question', () => {
     const { document, mode } = createHarness();
     let closeCount = 0;
 
     mode.init({ onExit: () => { closeCount += 1; } });
     mode.startSession(1);
     document.getElementById('prefixExit').click();
+    assert.equal(closeCount, 0);
+    assert.equal(mode.state, 'idle');
+    assert.ok(document.getElementById('prefixGroup'), 'selection screen is shown again');
+
+    document.getElementById('prefixExit').click();
     assert.equal(closeCount, 1);
 
+    mode.init({ onExit: () => { closeCount += 1; } });
     mode.startSession(1);
     clickOption(document, 'in');
     document.getElementById('prefixCheck').click();

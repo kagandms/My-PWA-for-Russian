@@ -37,7 +37,7 @@ test('shipped artifact is internally consistent and loads fully', async () => {
     assert.equal(repository.error, null);
     assert.equal(repository.getExercises('mixed').length, content.exercises.length);
     assert.equal(repository.getVerbs('mixed').length, content.verbs.length);
-    assert.ok(content.exercises.length >= 50);
+    assert.ok(content.exercises.length >= 120);
     const ids = content.exercises.map(exercise => exercise.exercise_id);
     assert.equal(new Set(ids).size, ids.length);
 });
@@ -101,4 +101,15 @@ test('returns an empty pool with an error message for an invalid artifact', asyn
 
     assert.equal(repository.getExercises().length, 0);
     assert.match(repository.error, /Invalid prefix content artifact/u);
+});
+
+test('ships verbs beyond the motion set: same-root exercises have one accepted prefix verb among sibling prefixes', () => {
+    const sameRoot = content.exercises.filter(exercise => exercise.group_id === 'same-root');
+
+    assert.ok(sameRoot.length >= 25);
+    for (const exercise of sameRoot) {
+        assert.equal(exercise.accepted_option_ids.length, 1, exercise.exercise_id);
+        assert.ok(exercise.prompt_tr.startsWith('('), exercise.exercise_id);
+    }
+    assert.ok(content.verbs.some(verb => verb.group_id === 'same-root' && verb.root === 'писать'));
 });

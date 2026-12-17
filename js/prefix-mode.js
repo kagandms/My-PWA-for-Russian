@@ -42,7 +42,7 @@
             }).join('');
             const availableCount = this.repository?.getExercises?.(this.groupId)?.length || 0;
             container.innerHTML = `<div class="prefix-header"><button id="prefixExit" class="back-btn" type="button">← Ana Sayfa</button><h2>Önek Lab</h2></div>
-                <div class="prefix-picker"><p>Hareket fiillerinde при-, у-, в- ve вы- öneklerinin anlamını ayırt et.</p>
+                <div class="prefix-picker"><p>Rusça öneklerin anlamını ayırt et.</p>
                 <label for="prefixGroup">Fiil grubu</label><select id="prefixGroup"><option value="mixed"${this.groupId === 'mixed' ? ' selected' : ''}>Karışık (${this.repository?.getExercises?.('mixed')?.length || 0})</option>${groupOptions}</select>
                 <div class="prefix-session-length" aria-label="Oturum uzunluğu">${SESSION_LENGTHS.map(count => `<button type="button" data-prefix-count="${count}">${count} soru</button>`).join('')}</div>
                 <p class="prefix-empty" role="status">${availableCount ? '' : 'Bu havuzda henüz yayımlanabilir soru yok.'}</p></div>`;
@@ -87,13 +87,13 @@
             const options = this.shuffle(exercise.options).map(option => `<button type="button" class="prefix-option" data-option-id="${this.escapeHtml(option.option_id)}" aria-pressed="false">${this.escapeHtml(option.text_ru)}</button>`).join('');
             this.getContainer().innerHTML = `<div class="prefix-header"><button id="prefixExit" class="back-btn" type="button">← Çıkış</button><h2>Önek Lab</h2><span class="prefix-score">${this.index + 1}/${this.exercises.length}</span></div>
                 <div class="prefix-progress" role="progressbar" aria-valuemin="0" aria-valuemax="${this.exercises.length}" aria-valuenow="${this.index}"><div id="prefixProgressBar" class="prefix-progress-bar" style="width:${Math.round((this.index / this.exercises.length) * 100)}%"></div></div>
-                <article class="prefix-question"><p class="prefix-group">${this.escapeHtml(exercise.group_label_tr || '')}</p><p class="prefix-sentence">${this.escapeHtml(this.promptFor(exercise))}</p>
+                <article class="prefix-question"><p class="prefix-sentence">${this.escapeHtml(this.promptFor(exercise))}</p>
                 <div class="prefix-options" role="group" aria-label="Rusça fiil seçenekleri">${options}</div>
                 <p id="prefixHint" class="prefix-hint hidden"></p>
                 <div class="prefix-actions"><button id="prefixHintButton" type="button">İpucu</button><button id="prefixCheck" class="next-btn" type="button" disabled>Kontrol et</button></div>
                 <div id="prefixFeedback" class="prefix-feedback hidden" role="status" aria-live="polite"></div>
                 <button id="prefixNext" class="next-btn hidden" type="button">Sonraki →</button></article>`;
-            this.document.getElementById('prefixExit')?.addEventListener('click', () => this.exit());
+            this.document.getElementById('prefixExit')?.addEventListener('click', () => this.init());
             this.getContainer().querySelectorAll('[data-option-id]').forEach(button => button.addEventListener('click', () => this.selectOption(button.dataset.optionId)));
             this.document.getElementById('prefixHintButton')?.addEventListener('click', () => this.showHint());
             this.document.getElementById('prefixCheck')?.addEventListener('click', () => this.checkAnswer());
