@@ -2898,7 +2898,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B9%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он пришёл домой поздно.",
+      "example_tr": "Eve geç geldi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:уйти",
@@ -2939,7 +2942,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B9%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Она ушла из дома рано утром.",
+      "example_tr": "Sabah erkenden evden çıkıp gitti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:войти",
@@ -2980,7 +2986,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BE%D0%B9%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он вошёл в комнату и закрыл дверь.",
+      "example_tr": "Odaya girip kapıyı kapattı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:выйти",
@@ -3021,7 +3030,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B9%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мы вышли из дома в восемь.",
+      "example_tr": "Saat sekizde evden çıktık.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:приехать",
@@ -3062,7 +3074,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мы приехали на вокзал вовремя.",
+      "example_tr": "İstasyona zamanında geldik.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:уехать",
@@ -3103,7 +3118,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Дети уехали к бабушке.",
+      "example_tr": "Çocuklar büyükanneye gitti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:въехать",
@@ -3144,7 +3162,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8A%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Машина въехала во двор.",
+      "example_tr": "Araba avluya girdi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:выехать",
@@ -3185,7 +3206,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Поезд выехал из города.",
+      "example_tr": "Tren şehirden ayrıldı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:прилететь",
@@ -3226,7 +3250,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Самолёт прилетел в Москву утром.",
+      "example_tr": "Uçak sabah Moskova'ya geldi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:улететь",
@@ -3267,7 +3294,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Птицы улетели на юг.",
+      "example_tr": "Kuşlar güneye uçup gitti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:влететь",
@@ -3308,7 +3338,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Птица влетела в окно.",
+      "example_tr": "Kuş pencereden içeri uçtu.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:вылететь",
@@ -3349,7 +3382,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Самолёт вылетел вовремя.",
+      "example_tr": "Uçak zamanında kalktı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:приплыть",
@@ -3390,7 +3426,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Корабль приплыл в порт.",
+      "example_tr": "Gemi limana geldi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:уплыть",
@@ -3431,7 +3470,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Лодка уплыла далеко.",
+      "example_tr": "Tekne uzaklara gitti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:вплыть",
@@ -3472,7 +3514,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Корабль вплыл в бухту.",
+      "example_tr": "Gemi koya girdi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:выплыть",
@@ -3513,7 +3558,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Рыба выплыла из-под моста.",
+      "example_tr": "Balık köprünün altından çıkıp yüzdü.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:прибежать",
@@ -3554,7 +3602,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Ребёнок прибежал к маме.",
+      "example_tr": "Çocuk annesine koşup geldi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:убежать",
@@ -3595,7 +3646,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Собака убежала со двора.",
+      "example_tr": "Köpek avludan kaçtı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:вбежать",
@@ -3636,7 +3690,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мальчик вбежал в класс.",
+      "example_tr": "Çocuk sınıfa koşarak girdi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:выбежать",
@@ -3677,7 +3734,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Девочка выбежала на улицу.",
+      "example_tr": "Kız sokağa koşarak çıktı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:принести",
@@ -3718,7 +3778,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Принеси мне воды, пожалуйста.",
+      "example_tr": "Bana su getir, lütfen.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:унести",
@@ -3759,7 +3822,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Официант унёс тарелки.",
+      "example_tr": "Garson tabakları götürdü.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:внести",
@@ -3800,7 +3866,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Рабочие внесли диван в комнату.",
+      "example_tr": "İşçiler kanepeyi odaya getirdi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:вынести",
@@ -3841,7 +3910,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он вынес мусор на улицу.",
+      "example_tr": "Çöpü sokağa çıkardı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:привезти",
@@ -3882,7 +3954,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Курьер привёз заказ.",
+      "example_tr": "Kurye siparişi getirdi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:увезти",
@@ -3923,7 +3998,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Они увезли вещи на дачу.",
+      "example_tr": "Eşyaları yazlığa götürdüler.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:ввезти",
@@ -3964,7 +4042,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Товары ввезли в страну.",
+      "example_tr": "Mallar ülkeye sokuldu.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:вывезти",
@@ -4005,7 +4086,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мебель вывезли со склада.",
+      "example_tr": "Mobilyalar depodan çıkarıldı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:привести",
@@ -4046,7 +4130,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Она привела ребёнка в школу.",
+      "example_tr": "Çocuğu okula getirdi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:увести",
@@ -4087,7 +4174,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Охранник увёл посетителя.",
+      "example_tr": "Güvenlik görevlisi ziyaretçiyi götürdü.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:ввести",
@@ -4128,7 +4218,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он ввёл данные в компьютер.",
+      "example_tr": "Verileri bilgisayara girdi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:вывести",
@@ -4169,7 +4262,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мама вывела детей на прогулку.",
+      "example_tr": "Anne çocukları gezmeye çıkardı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:cloze:001",
@@ -4836,7 +4932,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BE%D0%B9%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он подошёл к двери и постучал.",
+      "example_tr": "Kapıya yaklaşıp vurdu.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:подъехать",
@@ -4877,7 +4976,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "К дому подъехало такси.",
+      "example_tr": "Eve bir taksi yaklaştı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:подлететь",
@@ -4918,7 +5020,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Самолёт подлетел к аэропорту.",
+      "example_tr": "Uçak havalimanına yaklaştı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:подплыть",
@@ -4959,7 +5064,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Лодка подплыла к берегу.",
+      "example_tr": "Tekne kıyıya yaklaştı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:подбежать",
@@ -5000,7 +5108,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Ребёнок подбежал к отцу.",
+      "example_tr": "Çocuk babasına koşup yaklaştı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:поднести",
@@ -5041,7 +5152,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Официант поднёс гостям воду.",
+      "example_tr": "Garson misafirlere su getirdi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:подвезти",
@@ -5082,7 +5196,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Таксист подвёз меня к дому.",
+      "example_tr": "Taksici beni eve kadar bıraktı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:подвести",
@@ -5123,7 +5240,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мама подвела детей к окну.",
+      "example_tr": "Anne çocukları pencereye götürdü.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:отойти",
@@ -5164,7 +5284,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BE%D0%B9%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Отойди от края платформы!",
+      "example_tr": "Peronun kenarından uzaklaş!",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:отъехать",
@@ -5205,7 +5328,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D1%8A%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Машина отъехала от дома.",
+      "example_tr": "Araba evden uzaklaştı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:отлететь",
@@ -5246,7 +5372,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мяч отлетел далеко.",
+      "example_tr": "Top uzağa gitti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:отплыть",
@@ -5287,7 +5416,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Лодка отплыла от берега.",
+      "example_tr": "Tekne kıyıdan ayrıldı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:отбежать",
@@ -5328,7 +5460,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Собака отбежала в сторону.",
+      "example_tr": "Köpek yana koştu.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:отнести",
@@ -5369,7 +5504,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Отнеси книги в библиотеку.",
+      "example_tr": "Kitapları kütüphaneye götür.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:отвезти",
@@ -5410,7 +5548,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Папа отвёз детей в школу.",
+      "example_tr": "Baba çocukları okula bıraktı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:отвести",
@@ -5451,7 +5592,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мама отвела сына в сад.",
+      "example_tr": "Anne oğlunu anaokuluna bıraktı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:дойти",
@@ -5492,7 +5636,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B9%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мы дошли до озера за час.",
+      "example_tr": "Göle bir saatte yürüyerek vardık.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:доехать",
@@ -5533,7 +5680,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Как доехать до вокзала?",
+      "example_tr": "İstasyona nasıl gidilir?",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:долететь",
@@ -5574,7 +5724,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Самолёт долетел до Парижа.",
+      "example_tr": "Uçak Paris'e kadar uçtu.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:доплыть",
@@ -5615,7 +5768,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он доплыл до острова.",
+      "example_tr": "Adaya kadar yüzdü.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:добежать",
@@ -5656,7 +5812,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я добежал до финиша.",
+      "example_tr": "Bitişe kadar koştum.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:донести",
@@ -5697,7 +5856,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я донёс сумки до дома.",
+      "example_tr": "Çantaları eve kadar taşıdım.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:довезти",
@@ -5738,7 +5900,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он довёз нас до станции.",
+      "example_tr": "Bizi istasyona kadar götürdü.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:довести",
@@ -5779,7 +5944,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он довёл меня до двери.",
+      "example_tr": "Beni kapıya kadar götürdü.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:перейти",
@@ -5820,7 +5988,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B9%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мы перешли дорогу.",
+      "example_tr": "Yolu karşıya geçtik.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:переехать",
@@ -5861,7 +6032,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Они переехали в другой город.",
+      "example_tr": "Başka bir şehre taşındılar.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:перелететь",
@@ -5902,7 +6076,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Птицы перелетели через реку.",
+      "example_tr": "Kuşlar nehrin karşısına uçtu.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:переплыть",
@@ -5943,7 +6120,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он переплыл реку.",
+      "example_tr": "Nehri yüzerek geçti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:перебежать",
@@ -5984,7 +6164,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Кот перебежал дорогу.",
+      "example_tr": "Kedi yolu koşarak geçti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:перенести",
@@ -6025,7 +6208,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мы перенесли стол в другую комнату.",
+      "example_tr": "Masayı başka odaya taşıdık.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:перевезти",
@@ -6066,7 +6252,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Они перевезли вещи в новую квартиру.",
+      "example_tr": "Eşyalarını yeni eve taşıdılar.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:перевести",
@@ -6107,7 +6296,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он перевёл детей через дорогу.",
+      "example_tr": "Çocukları karşıya geçirdi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:пройти",
@@ -6148,7 +6340,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B9%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мы прошли мимо магазина.",
+      "example_tr": "Mağazanın yanından geçtik.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:проехать",
@@ -6189,7 +6384,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Автобус проехал мимо остановки.",
+      "example_tr": "Otobüs durağın yanından geçti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:пролететь",
@@ -6230,7 +6428,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Над городом пролетел самолёт.",
+      "example_tr": "Şehrin üzerinden bir uçak geçti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:проплыть",
@@ -6271,7 +6472,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мимо нас проплыла лодка.",
+      "example_tr": "Yanımızdan bir tekne geçti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:пробежать",
@@ -6312,7 +6516,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он пробежал мимо меня.",
+      "example_tr": "Yanımdan koşarak geçti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:пронести",
@@ -6353,7 +6560,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он пронёс сумку через контроль.",
+      "example_tr": "Çantayı kontrolden geçirdi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:провезти",
@@ -6394,7 +6604,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Контрабандист провёз товар через границу.",
+      "example_tr": "Kaçakçı malı sınırdan geçirdi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:провести",
@@ -6435,7 +6648,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Гид провёл туристов через парк.",
+      "example_tr": "Rehber turistleri parkın içinden geçirdi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:зайти",
@@ -6476,7 +6692,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B9%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я зашёл в магазин за хлебом.",
+      "example_tr": "Ekmek almak için markete uğradım.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:заехать",
@@ -6517,7 +6736,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он заехал за угол.",
+      "example_tr": "Köşenin arkasına (araçla) geçti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:залететь",
@@ -6558,7 +6780,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BB%D0%B5%D1%82%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "В комнату залетела муха.",
+      "example_tr": "Odaya bir sinek girdi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:заплыть",
@@ -6599,7 +6824,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Не заплывай далеко.",
+      "example_tr": "Çok uzağa yüzme.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:забежать",
@@ -6640,7 +6868,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я забежал в аптеку.",
+      "example_tr": "Eczaneye koşup uğradım.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:занести",
@@ -6681,7 +6912,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я занёс ему книгу.",
+      "example_tr": "Ona kitabı uğrayıp bıraktım.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:завезти",
@@ -6722,7 +6956,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B2%D0%B5%D0%B7%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он завёз детей в школу по пути.",
+      "example_tr": "Yolu üstünde çocukları okula bıraktı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:meaning:завести",
@@ -6763,7 +7000,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
           "example_provenance": "Fiil çifti ru.wiktionary ile doğrulandı; Türkçe anlam editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мама завела детей в дом.",
+      "example_tr": "Anne çocukları eve aldı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:перечитать",
@@ -6804,7 +7044,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я перечитал письмо дважды.",
+      "example_tr": "Mektubu iki kez yeniden okudum.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:почитать",
@@ -6845,7 +7088,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я почитаю перед сном.",
+      "example_tr": "Uyumadan önce biraz okurum.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:зачитать",
@@ -6886,7 +7132,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он зачитал приказ вслух.",
+      "example_tr": "Emri yüksek sesle okudu.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:вычитать",
@@ -6927,7 +7176,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я вычитал это в одной статье.",
+      "example_tr": "Bunu bir makalede okuyup öğrendim.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:дочитать",
@@ -6968,7 +7220,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я дочитаю книгу сегодня.",
+      "example_tr": "Kitabı bugün bitireceğim.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:прочитать",
@@ -7009,7 +7264,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я прочитал эту книгу за неделю.",
+      "example_tr": "Bu kitabı bir haftada okudum.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:подписать",
@@ -7050,7 +7308,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Подпишите договор здесь.",
+      "example_tr": "Sözleşmeyi burada imzalayın.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:записать",
@@ -7091,7 +7352,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Запишите мой номер телефона.",
+      "example_tr": "Telefon numaramı yazın.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:описать",
@@ -7132,7 +7396,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Опишите, пожалуйста, эту картину.",
+      "example_tr": "Bu resmi anlatın, lütfen.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:списать",
@@ -7173,7 +7440,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он списал ответ у соседа.",
+      "example_tr": "Cevabı komşusundan kopyaladı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:переписать",
@@ -7214,7 +7484,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мне пришлось переписать текст.",
+      "example_tr": "Metni yeniden yazmak zorunda kaldım.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:дописать",
@@ -7255,7 +7528,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я допишу отчёт к вечеру.",
+      "example_tr": "Raporu akşama kadar yazıp bitireceğim.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:переделать",
@@ -7296,7 +7572,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Нам придётся всё переделать.",
+      "example_tr": "Hepsini baştan yapmamız gerekecek.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:доделать",
@@ -7337,7 +7616,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я доделаю работу завтра.",
+      "example_tr": "İşi yarın bitireceğim.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:подделать",
@@ -7378,7 +7660,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он подделал подпись.",
+      "example_tr": "İmzayı taklit etti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:приделать",
@@ -7419,7 +7704,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он приделал ручку к двери.",
+      "example_tr": "Kapıya bir kol taktı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:переплатить",
@@ -7460,7 +7748,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мы переплатили за билеты.",
+      "example_tr": "Biletlere fazla ödedik.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:недоплатить",
@@ -7501,7 +7792,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B5%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мне недоплатили за работу.",
+      "example_tr": "İşim için bana eksik ödediler.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:доплатить",
@@ -7542,7 +7836,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Вам нужно доплатить пять рублей.",
+      "example_tr": "Beş ruble daha ödemeniz gerekiyor.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:выплатить",
@@ -7583,7 +7880,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Компания выплатила зарплату.",
+      "example_tr": "Şirket maaşı ödedi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:досмотреть",
@@ -7624,7 +7924,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я досмотрю фильм завтра.",
+      "example_tr": "Filmi yarın sonuna kadar izleyeceğim.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:пересмотреть",
@@ -7665,7 +7968,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я пересмотрел этот фильм.",
+      "example_tr": "Bu filmi yeniden izledim.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:осмотреть",
@@ -7706,7 +8012,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Врач осмотрел больного.",
+      "example_tr": "Doktor hastayı muayene etti.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:присмотреть",
@@ -7747,7 +8056,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Присмотри за детьми, пожалуйста.",
+      "example_tr": "Çocuklara göz kulak ol, lütfen.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:перестроить",
@@ -7788,7 +8100,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Они перестроили кухню.",
+      "example_tr": "Mutfağı yeniden düzenlediler.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:пристроить",
@@ -7829,7 +8144,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мы пристроили веранду к дому.",
+      "example_tr": "Eve bir veranda ekledik.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:надстроить",
@@ -7870,7 +8188,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B4%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Старый дом надстроили на два этажа.",
+      "example_tr": "Eski evin üstüne iki kat çıktılar.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:достроить",
@@ -7911,7 +8232,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Дом достроят к зиме.",
+      "example_tr": "Ev kışa kadar bitirilecek.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:застроить",
@@ -7952,7 +8276,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Пустырь застроили домами.",
+      "example_tr": "Boş arsa evlerle dolduruldu.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:cloze2:001",
@@ -8797,7 +9124,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Ребёнок заговорил в два года.",
+      "example_tr": "Çocuk iki yaşında konuşmaya başladı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:уговорить",
@@ -8838,7 +9168,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я уговорил друга поехать с нами.",
+      "example_tr": "Arkadaşımı bizimle gelmeye ikna ettim.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:отговорить",
@@ -8879,7 +9212,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я отговорил его от этой идеи.",
+      "example_tr": "Onu bu fikirden caydırdım.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:договорить",
@@ -8920,7 +9256,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Дай мне договорить.",
+      "example_tr": "Sözümü bitirmeme izin ver.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:проговорить",
@@ -8961,7 +9300,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мы проговорили всю ночь.",
+      "example_tr": "Bütün gece konuştuk.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:выбрать",
@@ -9002,7 +9344,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Выберите любой цвет.",
+      "example_tr": "İstediğiniz rengi seçin.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:собрать",
@@ -9043,7 +9388,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он собрал вещи.",
+      "example_tr": "Eşyalarını topladı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:разобрать",
@@ -9084,7 +9432,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мастер разобрал часы.",
+      "example_tr": "Usta saati söktü.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:забрать",
@@ -9125,7 +9476,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я заберу тебя с вокзала.",
+      "example_tr": "Seni istasyondan alacağım.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:убрать",
@@ -9166,7 +9520,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Она убрала комнату.",
+      "example_tr": "Odayı topladı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:набрать",
@@ -9207,7 +9564,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я набрал номер, но никто не ответил.",
+      "example_tr": "Numarayı çevirdim ama kimse açmadı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:раздать",
@@ -9248,7 +9608,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7%D0%B4%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Учитель раздал тетради.",
+      "example_tr": "Öğretmen defterleri dağıttı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:отдать",
@@ -9289,7 +9652,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B4%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Отдай мне книгу.",
+      "example_tr": "Kitabı bana geri ver.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:передать",
@@ -9330,7 +9696,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Передайте ему привет.",
+      "example_tr": "Ona selam iletin.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:задать",
@@ -9371,7 +9740,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B4%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Можно задать вопрос?",
+      "example_tr": "Bir soru sorabilir miyim?",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:выдать",
@@ -9412,7 +9784,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B4%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мне выдали пропуск.",
+      "example_tr": "Bana bir geçiş kartı verdiler.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:переставить",
@@ -9453,7 +9828,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я переставил мебель.",
+      "example_tr": "Mobilyaların yerini değiştirdim.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:оставить",
@@ -9494,7 +9872,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Оставь ключи на столе.",
+      "example_tr": "Anahtarları masada bırak.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:заставить",
@@ -9535,7 +9916,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Они заставили меня ждать.",
+      "example_tr": "Beni beklemeye zorladılar.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:вставить",
@@ -9576,7 +9960,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Вставьте диск в компьютер.",
+      "example_tr": "Diski bilgisayara takın.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:выставить",
@@ -9617,7 +10004,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Картины выставили в музее.",
+      "example_tr": "Tablolar müzede sergilendi.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:составить",
@@ -9658,7 +10048,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Мы составили список.",
+      "example_tr": "Bir liste hazırladık.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:передумать",
@@ -9699,7 +10092,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я передумал ехать.",
+      "example_tr": "Gitmekten vazgeçtim, fikrimi değiştirdim.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:придумать",
@@ -9740,7 +10136,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он придумал новое слово.",
+      "example_tr": "Yeni bir kelime uydurdu.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:выдумать",
@@ -9781,7 +10180,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он всё выдумал.",
+      "example_tr": "Hepsini uydurdu.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:обдумать",
@@ -9822,7 +10224,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B1%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Обдумайте моё предложение.",
+      "example_tr": "Teklifimi iyice düşünün.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:подумать",
@@ -9863,7 +10268,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Дай мне подумать.",
+      "example_tr": "Düşünmeme izin ver.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:задумать",
@@ -9904,7 +10312,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он задумал путешествие.",
+      "example_tr": "Bir yolculuk tasarladı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:выбросить",
@@ -9945,7 +10356,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Я выбросил старые газеты.",
+      "example_tr": "Eski gazeteleri attım.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:подбросить",
@@ -9986,7 +10400,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он подбросил мяч вверх.",
+      "example_tr": "Topu havaya attı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:набросить",
@@ -10027,7 +10444,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Она набросила платок на плечи.",
+      "example_tr": "Atkısını omuzlarına attı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:сбросить",
@@ -10068,7 +10488,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он сбросил груз с машины.",
+      "example_tr": "Yükü arabadan aşağı attı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:забросить",
@@ -10109,7 +10532,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он забросил учёбу.",
+      "example_tr": "Okulu ihmal edip bıraktı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:разбросать",
@@ -10150,7 +10576,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Дети разбросали игрушки.",
+      "example_tr": "Çocuklar oyuncakları etrafa saçtı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:пожить",
@@ -10191,7 +10620,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B6%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Хочу пожить у моря.",
+      "example_tr": "Denizin kıyısında bir süre yaşamak istiyorum.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:прожить",
@@ -10232,7 +10664,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B6%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Она прожила здесь десять лет.",
+      "example_tr": "Burada on yıl yaşadı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:пережить",
@@ -10273,7 +10708,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B6%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он пережил тяжёлую зиму.",
+      "example_tr": "Zor bir kışı atlattı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:выжить",
@@ -10314,7 +10752,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B6%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Никто не смог выжить.",
+      "example_tr": "Kimse hayatta kalamadı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:ожить",
@@ -10355,7 +10796,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B6%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Весной природа ожила.",
+      "example_tr": "İlkbaharda doğa canlandı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     },
     {
       "exercise_id": "prefix-ex:same-root:дожить",
@@ -10396,7 +10840,10 @@
           "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B6%D0%B8%D1%82%D1%8C",
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
-      ]
+      ],
+      "example_ru": "Он дожил до ста лет.",
+      "example_tr": "Yüz yaşına kadar yaşadı.",
+      "example_provenance": "Örnek cümle ve Türkçesi editoryal olarak yazıldı; henüz doğrulanmadı."
     }
   ]
 }

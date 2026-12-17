@@ -3598,3 +3598,8 @@ body {
     width: 100%;
     margin-top: 0.5rem;
 }
+
+.prefix-example {
+    margin: 0.5rem 0 0;
+    line-height: 1.5;
+}

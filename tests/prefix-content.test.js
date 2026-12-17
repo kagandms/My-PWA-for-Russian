@@ -113,3 +113,13 @@ test('ships verbs beyond the motion set: same-root exercises have one accepted p
     }
     assert.ok(content.verbs.some(verb => verb.group_id === 'same-root' && verb.root === 'писать'));
 });
+
+test('every shipped meaning exercise carries a Russian example sentence with a Turkish translation', () => {
+    const meaning = content.exercises.filter(exercise => exercise.type === 'meaning');
+
+    assert.ok(meaning.length >= 140);
+    for (const exercise of meaning) {
+        assert.ok(exercise.example_ru?.trim() && exercise.example_tr?.trim(), exercise.exercise_id);
+        assert.match(exercise.example_ru, /[а-яё]/iu, exercise.exercise_id);
+    }
+});

@@ -155,8 +155,9 @@
             const feedback = this.document.getElementById('prefixFeedback');
             feedback.classList.add(outcome === 'correct' ? 'prefix-feedback-correct' : 'prefix-feedback-wrong');
             const label = outcome === 'correct' ? 'Doğru.' : outcome === 'incorrect' ? 'Yanlış seçim.' : 'Bu yanıt için sonuç belirlenemedi; içerik incelemesi gerekli.';
+            const example = exercise.example_ru ? `<p class="prefix-example"><strong>Örnek:</strong> ${this.escapeHtml(exercise.example_ru)}<br>${this.escapeHtml(exercise.example_tr || '')}</p>` : '';
             const candidate = exercise.is_candidate ? `<p class="prefix-candidate">${CANDIDATE_NOTE}</p>` : '';
-            feedback.innerHTML = `<strong>${label}</strong><p>${this.escapeHtml(exercise.completed_sentence_ru)}</p>${exercise.type === 'meaning' ? '' : `<p><strong>Türkçesi:</strong> ${this.escapeHtml(exercise.meaning_tr)}</p>`}<p>${this.escapeHtml(exercise.usage_note_tr)}</p>${candidate}`;
+            feedback.innerHTML = `<strong>${label}</strong><p>${this.escapeHtml(exercise.completed_sentence_ru)}</p>${exercise.type === 'meaning' ? '' : `<p><strong>Türkçesi:</strong> ${this.escapeHtml(exercise.meaning_tr)}</p>`}<p>${this.escapeHtml(exercise.usage_note_tr)}</p>${example}${candidate}`;
             feedback.classList.remove('hidden');
             this.getContainer().querySelectorAll('[data-option-id]').forEach(button => { button.disabled = true; });
             this.document.getElementById('prefixHintButton').classList.add('hidden');
