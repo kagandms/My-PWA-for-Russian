@@ -185,3 +185,39 @@ test('records the prefix-choice error tag for a wrong answer and shows the candi
     assert.equal(attempts[0].direction, 'ru-cloze');
     assert.equal(mode.state, 'answered');
 });
+
+test('marks the correct and wrong options, tracks the streak and reports the best streak in the summary', () => {
+    const { document, mode } = createHarness();
+
+    mode.init({ onExit: () => {} });
+    mode.startSession(1);
+    clickOption(document, 'in');
+    document.getElementById('prefixCheck').click();
+    const container = document.getElementById('prefixLabMode');
+    const options = container.querySelectorAll('[data-option-id]');
+
+    assert.ok(options.find(button => button.dataset.optionId === 'in').classes.has('correct'));
+    assert.equal(options.find(button => button.dataset.optionId === 'out').classes.has('wrong'), false);
+    assert.equal(mode.streak, 1);
+
+    document.getElementById('prefixNext').click();
+    assert.equal(mode.bestStreak, 1);
+    assert.ok(document.getElementById('prefixRestart'));
+});
+
+test('gives a wrong choice the wrong class and resets the streak', () => {
+    const { document, mode } = createHarness();
+
+    mode.init({ onExit: () => {} });
+    mode.startSession(1);
+    mode.streak = 4;
+    mode.bestStreak = 4;
+    clickOption(document, 'out');
+    document.getElementById('prefixCheck').click();
+    const options = document.getElementById('prefixLabMode').querySelectorAll('[data-option-id]');
+
+    assert.ok(options.find(button => button.dataset.optionId === 'out').classes.has('wrong'));
+    assert.ok(options.find(button => button.dataset.optionId === 'in').classes.has('correct'));
+    assert.equal(mode.streak, 0);
+    assert.equal(mode.bestStreak, 4);
+});

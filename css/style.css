@@ -3523,3 +3523,142 @@ body {
         display: none;
     }
 }
+
+/* Önek Lab: canlı görünüm (önek renkleri, ilerleme, animasyonlar) */
+.prefix-progress {
+    width: 100%;
+    max-width: 42rem;
+    height: 10px;
+    margin: 0.75rem auto 0;
+    border-radius: 999px;
+    background: rgba(127, 127, 127, 0.3);
+    overflow: hidden;
+}
+
+.prefix-progress-bar {
+    height: 100%;
+    min-width: 10px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #58cc02, #1cb0f6, #ce82ff);
+    transition: width 0.5s ease;
+}
+
+.prefix-score {
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.prefix-group {
+    display: inline-block;
+    padding: 0.15rem 0.7rem;
+    border-radius: 999px;
+    background: rgba(28, 176, 246, 0.15);
+    color: var(--primary-blue, #1cb0f6);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.prefix-sentence {
+    font-weight: 800;
+}
+
+.prefix-enter {
+    animation: prefix-rise 0.35s ease both;
+}
+
+.prefix-options button {
+    border-width: 2px;
+    border-bottom-width: 4px;
+    font-weight: 700;
+    transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.2s ease;
+}
+
+.prefix-options button:hover:not(:disabled) {
+    transform: translateY(-2px);
+}
+
+.prefix-options button:active:not(:disabled) {
+    transform: translateY(1px);
+}
+
+.prefix-options button.prefix-tone-pri { border-color: #58cc02; background: rgba(88, 204, 2, 0.12); }
+.prefix-options button.prefix-tone-u { border-color: #ff9600; background: rgba(255, 150, 0, 0.12); }
+.prefix-options button.prefix-tone-v { border-color: #1cb0f6; background: rgba(28, 176, 246, 0.12); }
+.prefix-options button.prefix-tone-vy { border-color: #ce82ff; background: rgba(206, 130, 255, 0.14); }
+
+.prefix-options button.selected {
+    transform: translateY(-2px) scale(1.03);
+}
+
+.prefix-options button.correct {
+    border-color: #58cc02;
+    background: rgba(88, 204, 2, 0.35);
+    box-shadow: 0 0 0 3px rgba(88, 204, 2, 0.45);
+    animation: prefix-pop 0.45s ease;
+}
+
+.prefix-options button.wrong {
+    border-color: #ff4b4b;
+    background: rgba(255, 75, 75, 0.28);
+    animation: prefix-shake 0.4s ease;
+}
+
+.prefix-options button:disabled:not(.correct):not(.wrong) {
+    opacity: 0.55;
+}
+
+.prefix-feedback {
+    border-left: 5px solid var(--primary-blue, #1cb0f6);
+    animation: prefix-rise 0.3s ease both;
+}
+
+.prefix-feedback-correct {
+    border-left-color: #58cc02;
+    background: rgba(88, 204, 2, 0.14);
+}
+
+.prefix-feedback-wrong {
+    border-left-color: #ff4b4b;
+    background: rgba(255, 75, 75, 0.12);
+}
+
+.prefix-stars {
+    font-size: 2.5rem;
+    margin: 0;
+    animation: prefix-pop 0.6s ease;
+}
+
+.prefix-percent {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin: 0.25rem 0;
+    color: var(--accent, #58cc02);
+}
+
+@keyframes prefix-rise {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes prefix-pop {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.12); }
+    100% { transform: scale(1); }
+}
+
+@keyframes prefix-shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-6px); }
+    40%, 80% { transform: translateX(6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .prefix-enter,
+    .prefix-feedback,
+    .prefix-options button,
+    .prefix-stars,
+    .prefix-progress-bar {
+        animation: none;
+        transition: none;
+    }
+}
