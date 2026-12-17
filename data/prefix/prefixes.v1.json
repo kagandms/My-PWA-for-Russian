@@ -2100,6 +2100,762 @@
           "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
         }
       ]
+    },
+    {
+      "verb_id": "prefix-verb:заговорить",
+      "group_id": "same-root",
+      "root": "говорить",
+      "prefix": "за-",
+      "perfective": "заговорить",
+      "imperfective": "заговаривать",
+      "turkish": "konuşmaya başlamak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: заговорить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:договорить",
+      "group_id": "same-root",
+      "root": "говорить",
+      "prefix": "до-",
+      "perfective": "договорить",
+      "imperfective": "договаривать",
+      "turkish": "sözünü bitirmek, konuşmayı sonuna kadar götürmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: договорить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:отговорить",
+      "group_id": "same-root",
+      "root": "говорить",
+      "prefix": "от-",
+      "perfective": "отговорить",
+      "imperfective": "отговаривать",
+      "turkish": "caydırmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: отговорить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:уговорить",
+      "group_id": "same-root",
+      "root": "говорить",
+      "prefix": "у-",
+      "perfective": "уговорить",
+      "imperfective": "уговаривать",
+      "turkish": "ikna etmek, razı etmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: уговорить",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:проговорить",
+      "group_id": "same-root",
+      "root": "говорить",
+      "prefix": "про-",
+      "perfective": "проговорить",
+      "imperfective": "проговаривать",
+      "turkish": "bir süre boyunca konuşmak (saatlerce)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: проговорить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:поговорить",
+      "group_id": "same-root",
+      "root": "говорить",
+      "prefix": "по-",
+      "perfective": "поговорить",
+      "imperfective": "говорить",
+      "turkish": "bkz. alıştırma",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: поговорить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:выбрать",
+      "group_id": "same-root",
+      "root": "брать",
+      "prefix": "вы-",
+      "perfective": "выбрать",
+      "imperfective": "выбирать",
+      "turkish": "seçmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: выбрать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:собрать",
+      "group_id": "same-root",
+      "root": "брать",
+      "prefix": "с-",
+      "perfective": "собрать",
+      "imperfective": "собирать",
+      "turkish": "bir araya toplamak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: собрать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:разобрать",
+      "group_id": "same-root",
+      "root": "брать",
+      "prefix": "раз-",
+      "perfective": "разобрать",
+      "imperfective": "разбирать",
+      "turkish": "parçalarına ayırmak, sökmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: разобрать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:забрать",
+      "group_id": "same-root",
+      "root": "брать",
+      "prefix": "за-",
+      "perfective": "забрать",
+      "imperfective": "забирать",
+      "turkish": "bir yerden alıp götürmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: забрать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:убрать",
+      "group_id": "same-root",
+      "root": "брать",
+      "prefix": "у-",
+      "perfective": "убрать",
+      "imperfective": "убирать",
+      "turkish": "odayı toparlamak, ortadan kaldırmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: убрать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:набрать",
+      "group_id": "same-root",
+      "root": "брать",
+      "prefix": "на-",
+      "perfective": "набрать",
+      "imperfective": "набирать",
+      "turkish": "numara çevirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: набрать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:раздать",
+      "group_id": "same-root",
+      "root": "давать",
+      "prefix": "раз-",
+      "perfective": "раздать",
+      "imperfective": "раздавать",
+      "turkish": "dağıtmak (herkese)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: раздать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7%D0%B4%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:отдать",
+      "group_id": "same-root",
+      "root": "давать",
+      "prefix": "от-",
+      "perfective": "отдать",
+      "imperfective": "отдавать",
+      "turkish": "geri vermek, teslim etmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: отдать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B4%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:передать",
+      "group_id": "same-root",
+      "root": "давать",
+      "prefix": "пере-",
+      "perfective": "передать",
+      "imperfective": "передавать",
+      "turkish": "bir mesajı veya nesneyi iletmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: передать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:задать",
+      "group_id": "same-root",
+      "root": "давать",
+      "prefix": "за-",
+      "perfective": "задать",
+      "imperfective": "задавать",
+      "turkish": "soru sormak veya ödev vermek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: задать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B4%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:выдать",
+      "group_id": "same-root",
+      "root": "давать",
+      "prefix": "вы-",
+      "perfective": "выдать",
+      "imperfective": "выдавать",
+      "turkish": "resmî belge vermek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: выдать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B4%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:переставить",
+      "group_id": "same-root",
+      "root": "ставить",
+      "prefix": "пере-",
+      "perfective": "переставить",
+      "imperfective": "переставлять",
+      "turkish": "yerini değiştirmek (başka yere koymak)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: переставить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:поставить",
+      "group_id": "same-root",
+      "root": "ставить",
+      "prefix": "по-",
+      "perfective": "поставить",
+      "imperfective": "ставить",
+      "turkish": "bkz. alıştırma",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: поставить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:оставить",
+      "group_id": "same-root",
+      "root": "ставить",
+      "prefix": "о-",
+      "perfective": "оставить",
+      "imperfective": "оставлять",
+      "turkish": "geride bırakmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: оставить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:вставить",
+      "group_id": "same-root",
+      "root": "ставить",
+      "prefix": "в-",
+      "perfective": "вставить",
+      "imperfective": "вставлять",
+      "turkish": "içine takmak, araya sokmak (cam, diş, söz)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: вставить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:заставить",
+      "group_id": "same-root",
+      "root": "ставить",
+      "prefix": "за-",
+      "perfective": "заставить",
+      "imperfective": "заставлять",
+      "turkish": "zorlamak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: заставить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:выставить",
+      "group_id": "same-root",
+      "root": "ставить",
+      "prefix": "вы-",
+      "perfective": "выставить",
+      "imperfective": "выставлять",
+      "turkish": "sergilemek, dışarıya koymak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: выставить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:составить",
+      "group_id": "same-root",
+      "root": "ставить",
+      "prefix": "с-",
+      "perfective": "составить",
+      "imperfective": "составлять",
+      "turkish": "oluşturmak, derlemek (liste, plan)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: составить",
+          "url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:передумать",
+      "group_id": "same-root",
+      "root": "думать",
+      "prefix": "пере-",
+      "perfective": "передумать",
+      "imperfective": "передумывать",
+      "turkish": "fikrini değiştirmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: передумать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:придумать",
+      "group_id": "same-root",
+      "root": "думать",
+      "prefix": "при-",
+      "perfective": "придумать",
+      "imperfective": "придумывать",
+      "turkish": "icat etmek, bir çözüm veya isim bulmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: придумать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:выдумать",
+      "group_id": "same-root",
+      "root": "думать",
+      "prefix": "вы-",
+      "perfective": "выдумать",
+      "imperfective": "выдумывать",
+      "turkish": "uydurmak (yalan, hikâye)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: выдумать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:обдумать",
+      "group_id": "same-root",
+      "root": "думать",
+      "prefix": "об-",
+      "perfective": "обдумать",
+      "imperfective": "обдумывать",
+      "turkish": "iyice düşünüp tartmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: обдумать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B1%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:подумать",
+      "group_id": "same-root",
+      "root": "думать",
+      "prefix": "по-",
+      "perfective": "подумать",
+      "imperfective": "думать",
+      "turkish": "biraz düşünmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: подумать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:задумать",
+      "group_id": "same-root",
+      "root": "думать",
+      "prefix": "за-",
+      "perfective": "задумать",
+      "imperfective": "задумывать",
+      "turkish": "tasarlamak, aklından geçirmek (bir plan)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: задумать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:выбросить",
+      "group_id": "same-root",
+      "root": "бросать",
+      "prefix": "вы-",
+      "perfective": "выбросить",
+      "imperfective": "выбрасывать",
+      "turkish": "çöpe veya dışarı atmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: выбросить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:подбросить",
+      "group_id": "same-root",
+      "root": "бросать",
+      "prefix": "под-",
+      "perfective": "подбросить",
+      "imperfective": "подбрасывать",
+      "turkish": "havaya atmak (yukarı)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: подбросить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:набросить",
+      "group_id": "same-root",
+      "root": "бросать",
+      "prefix": "на-",
+      "perfective": "набросить",
+      "imperfective": "набрасывать",
+      "turkish": "üstüne atmak (şal, örtü)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: набросить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:сбросить",
+      "group_id": "same-root",
+      "root": "бросать",
+      "prefix": "с-",
+      "perfective": "сбросить",
+      "imperfective": "сбрасывать",
+      "turkish": "aşağı atmak, üzerinden atmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: сбросить",
+          "url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:забросить",
+      "group_id": "same-root",
+      "root": "бросать",
+      "prefix": "за-",
+      "perfective": "забросить",
+      "imperfective": "забрасывать",
+      "turkish": "bir işi ihmal edip bırakmak (proje)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: забросить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:разбросать",
+      "group_id": "same-root",
+      "root": "бросать",
+      "prefix": "раз-",
+      "perfective": "разбросать",
+      "imperfective": "разбрасывать",
+      "turkish": "etrafa saçmak, dağıtmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: разбросать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:пожить",
+      "group_id": "same-root",
+      "root": "жить",
+      "prefix": "по-",
+      "perfective": "пожить",
+      "imperfective": "жить",
+      "turkish": "bir süre yaşamak, bir yerde kalmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: пожить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B6%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:прожить",
+      "group_id": "same-root",
+      "root": "жить",
+      "prefix": "про-",
+      "perfective": "прожить",
+      "imperfective": "проживать",
+      "turkish": "bir süreyi yaşayarak geçirmek (yıllarca)",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: прожить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B6%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:пережить",
+      "group_id": "same-root",
+      "root": "жить",
+      "prefix": "пере-",
+      "perfective": "пережить",
+      "imperfective": "переживать",
+      "turkish": "zor bir olayı atlatmak, yaşayıp geçmek",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: пережить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B6%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:выжить",
+      "group_id": "same-root",
+      "root": "жить",
+      "prefix": "вы-",
+      "perfective": "выжить",
+      "imperfective": "выживать",
+      "turkish": "hayatta kalmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: выжить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B6%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:ожить",
+      "group_id": "same-root",
+      "root": "жить",
+      "prefix": "о-",
+      "perfective": "ожить",
+      "imperfective": "оживать",
+      "turkish": "canlanmak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: ожить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B6%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
+    },
+    {
+      "verb_id": "prefix-verb:дожить",
+      "group_id": "same-root",
+      "root": "жить",
+      "prefix": "до-",
+      "perfective": "дожить",
+      "imperfective": "доживать",
+      "turkish": "(bir tarihe veya yaşa) kadar yaşamak",
+      "verification_status": "candidate",
+      "translation_review_status": "candidate",
+      "sources": [
+        {
+          "title": "ru.wiktionary: дожить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B6%D0%B8%D1%82%D1%8C",
+          "evidence_scope": "Fiilin varlığı ve СВ–НСВ çifti ru.wiktionary ile doğrulandı; Türkçe karşılık editoryal tahmindir."
+        }
+      ]
     }
   ],
   "exercises": [
@@ -7999,6 +8755,1646 @@
           "title": "ru.wiktionary: пробежать",
           "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
           "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:заговорить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(говорить) konuşmaya başlamak",
+      "completed_sentence_ru": "заговорить",
+      "meaning_tr": "заговорить — заговаривать",
+      "usage_note_tr": "за- eylemin başlangıcını gösterir: заговорить — konuşmaya başlamak. СВ заговорить, НСВ заговаривать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "заговорить",
+          "text_ru": "заговорить"
+        },
+        {
+          "option_id": "договорить",
+          "text_ru": "договорить"
+        },
+        {
+          "option_id": "отговорить",
+          "text_ru": "отговорить"
+        },
+        {
+          "option_id": "уговорить",
+          "text_ru": "уговорить"
+        }
+      ],
+      "accepted_option_ids": [
+        "заговорить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: заговорить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:уговорить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(говорить) ikna etmek, razı etmek",
+      "completed_sentence_ru": "уговорить",
+      "meaning_tr": "уговорить — уговаривать",
+      "usage_note_tr": "у- sonuca ulaşmayı gösterir: уговорить — ikna edip yaptırmak. СВ уговорить, НСВ уговаривать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "уговорить",
+          "text_ru": "уговорить"
+        },
+        {
+          "option_id": "отговорить",
+          "text_ru": "отговорить"
+        },
+        {
+          "option_id": "договорить",
+          "text_ru": "договорить"
+        },
+        {
+          "option_id": "заговорить",
+          "text_ru": "заговорить"
+        }
+      ],
+      "accepted_option_ids": [
+        "уговорить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: уговорить",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:отговорить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(говорить) caydırmak",
+      "completed_sentence_ru": "отговорить",
+      "meaning_tr": "отговорить — отговаривать",
+      "usage_note_tr": "от- vazgeçirmeyi gösterir: отговорить — caydırmak. СВ отговорить, НСВ отговаривать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "отговорить",
+          "text_ru": "отговорить"
+        },
+        {
+          "option_id": "уговорить",
+          "text_ru": "уговорить"
+        },
+        {
+          "option_id": "заговорить",
+          "text_ru": "заговорить"
+        },
+        {
+          "option_id": "договорить",
+          "text_ru": "договорить"
+        }
+      ],
+      "accepted_option_ids": [
+        "отговорить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: отговорить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:договорить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(говорить) sözünü bitirmek, konuşmayı sonuna kadar götürmek",
+      "completed_sentence_ru": "договорить",
+      "meaning_tr": "договорить — договаривать",
+      "usage_note_tr": "до- sona kadar ulaşmayı gösterir: договорить — sözünü bitirmek. СВ договорить, НСВ договаривать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "договорить",
+          "text_ru": "договорить"
+        },
+        {
+          "option_id": "заговорить",
+          "text_ru": "заговорить"
+        },
+        {
+          "option_id": "уговорить",
+          "text_ru": "уговорить"
+        },
+        {
+          "option_id": "отговорить",
+          "text_ru": "отговорить"
+        }
+      ],
+      "accepted_option_ids": [
+        "договорить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: договорить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:проговорить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(говорить) bir süre boyunca konuşmak (saatlerce)",
+      "completed_sentence_ru": "проговорить",
+      "meaning_tr": "проговорить — проговаривать",
+      "usage_note_tr": "про- süreyi eylemle geçirmeyi gösterir: проговорить час — bir saat konuşmak. СВ проговорить, НСВ проговаривать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "проговорить",
+          "text_ru": "проговорить"
+        },
+        {
+          "option_id": "заговорить",
+          "text_ru": "заговорить"
+        },
+        {
+          "option_id": "уговорить",
+          "text_ru": "уговорить"
+        },
+        {
+          "option_id": "отговорить",
+          "text_ru": "отговорить"
+        }
+      ],
+      "accepted_option_ids": [
+        "проговорить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: проговорить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:выбрать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(брать) seçmek",
+      "completed_sentence_ru": "выбрать",
+      "meaning_tr": "выбрать — выбирать",
+      "usage_note_tr": "вы- içinden ayırmayı gösterir: выбрать — seçmek. СВ выбрать, НСВ выбирать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "выбрать",
+          "text_ru": "выбрать"
+        },
+        {
+          "option_id": "собрать",
+          "text_ru": "собрать"
+        },
+        {
+          "option_id": "разобрать",
+          "text_ru": "разобрать"
+        },
+        {
+          "option_id": "забрать",
+          "text_ru": "забрать"
+        }
+      ],
+      "accepted_option_ids": [
+        "выбрать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: выбрать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:собрать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(брать) bir araya toplamak",
+      "completed_sentence_ru": "собрать",
+      "meaning_tr": "собрать — собирать",
+      "usage_note_tr": "с- bir araya getirmeyi gösterir: собрать — toplamak. СВ собрать, НСВ собирать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "собрать",
+          "text_ru": "собрать"
+        },
+        {
+          "option_id": "выбрать",
+          "text_ru": "выбрать"
+        },
+        {
+          "option_id": "разобрать",
+          "text_ru": "разобрать"
+        },
+        {
+          "option_id": "забрать",
+          "text_ru": "забрать"
+        }
+      ],
+      "accepted_option_ids": [
+        "собрать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: собрать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:разобрать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(брать) parçalarına ayırmak, sökmek",
+      "completed_sentence_ru": "разобрать",
+      "meaning_tr": "разобрать — разбирать",
+      "usage_note_tr": "раз- parçalara ayırmayı gösterir: разобрать — sökmek. СВ разобрать, НСВ разбирать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "разобрать",
+          "text_ru": "разобрать"
+        },
+        {
+          "option_id": "собрать",
+          "text_ru": "собрать"
+        },
+        {
+          "option_id": "выбрать",
+          "text_ru": "выбрать"
+        },
+        {
+          "option_id": "забрать",
+          "text_ru": "забрать"
+        }
+      ],
+      "accepted_option_ids": [
+        "разобрать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: разобрать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:забрать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(брать) bir yerden alıp götürmek",
+      "completed_sentence_ru": "забрать",
+      "meaning_tr": "забрать — забирать",
+      "usage_note_tr": "за- alıp götürmeyi gösterir: забрать — almak (bir yerden). СВ забрать, НСВ забирать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "забрать",
+          "text_ru": "забрать"
+        },
+        {
+          "option_id": "собрать",
+          "text_ru": "собрать"
+        },
+        {
+          "option_id": "разобрать",
+          "text_ru": "разобрать"
+        },
+        {
+          "option_id": "выбрать",
+          "text_ru": "выбрать"
+        }
+      ],
+      "accepted_option_ids": [
+        "забрать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: забрать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:убрать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(брать) odayı toparlamak, ortadan kaldırmak",
+      "completed_sentence_ru": "убрать",
+      "meaning_tr": "убрать — убирать",
+      "usage_note_tr": "у- uzaklaştırmayı gösterir: убрать — kaldırmak, toparlamak. СВ убрать, НСВ убирать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "убрать",
+          "text_ru": "убрать"
+        },
+        {
+          "option_id": "выбрать",
+          "text_ru": "выбрать"
+        },
+        {
+          "option_id": "разобрать",
+          "text_ru": "разобрать"
+        },
+        {
+          "option_id": "набрать",
+          "text_ru": "набрать"
+        }
+      ],
+      "accepted_option_ids": [
+        "убрать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: убрать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%83%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:набрать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(брать) numara çevirmek",
+      "completed_sentence_ru": "набрать",
+      "meaning_tr": "набрать — набирать",
+      "usage_note_tr": "на- dolu miktarı gösterir; набрать номер: numara çevirmek. СВ набрать, НСВ набирать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "набрать",
+          "text_ru": "набрать"
+        },
+        {
+          "option_id": "выбрать",
+          "text_ru": "выбрать"
+        },
+        {
+          "option_id": "забрать",
+          "text_ru": "забрать"
+        },
+        {
+          "option_id": "собрать",
+          "text_ru": "собрать"
+        }
+      ],
+      "accepted_option_ids": [
+        "набрать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: набрать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B1%D1%80%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:раздать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(давать) dağıtmak (herkese)",
+      "completed_sentence_ru": "раздать",
+      "meaning_tr": "раздать — раздавать",
+      "usage_note_tr": "раз- farklı yönlere dağıtmayı gösterir: раздать — dağıtmak. СВ раздать, НСВ раздавать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "раздать",
+          "text_ru": "раздать"
+        },
+        {
+          "option_id": "отдать",
+          "text_ru": "отдать"
+        },
+        {
+          "option_id": "передать",
+          "text_ru": "передать"
+        },
+        {
+          "option_id": "задать",
+          "text_ru": "задать"
+        }
+      ],
+      "accepted_option_ids": [
+        "раздать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: раздать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7%D0%B4%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:отдать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(давать) geri vermek, teslim etmek",
+      "completed_sentence_ru": "отдать",
+      "meaning_tr": "отдать — отдавать",
+      "usage_note_tr": "от- bırakıp vermeyi gösterir: отдать — geri vermek. СВ отдать, НСВ отдавать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "отдать",
+          "text_ru": "отдать"
+        },
+        {
+          "option_id": "раздать",
+          "text_ru": "раздать"
+        },
+        {
+          "option_id": "передать",
+          "text_ru": "передать"
+        },
+        {
+          "option_id": "задать",
+          "text_ru": "задать"
+        }
+      ],
+      "accepted_option_ids": [
+        "отдать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: отдать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%B4%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:передать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(давать) bir mesajı veya nesneyi iletmek",
+      "completed_sentence_ru": "передать",
+      "meaning_tr": "передать — передавать",
+      "usage_note_tr": "пере- bir taraftan diğerine aktarmayı gösterir: передать — iletmek. СВ передать, НСВ передавать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "передать",
+          "text_ru": "передать"
+        },
+        {
+          "option_id": "отдать",
+          "text_ru": "отдать"
+        },
+        {
+          "option_id": "раздать",
+          "text_ru": "раздать"
+        },
+        {
+          "option_id": "выдать",
+          "text_ru": "выдать"
+        }
+      ],
+      "accepted_option_ids": [
+        "передать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: передать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:задать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(давать) soru sormak veya ödev vermek",
+      "completed_sentence_ru": "задать",
+      "meaning_tr": "задать — задавать",
+      "usage_note_tr": "задать вопрос: soru sormak; задать задание: ödev vermek. СВ задать, НСВ задавать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "задать",
+          "text_ru": "задать"
+        },
+        {
+          "option_id": "отдать",
+          "text_ru": "отдать"
+        },
+        {
+          "option_id": "раздать",
+          "text_ru": "раздать"
+        },
+        {
+          "option_id": "передать",
+          "text_ru": "передать"
+        }
+      ],
+      "accepted_option_ids": [
+        "задать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: задать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B4%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:выдать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(давать) resmî belge vermek",
+      "completed_sentence_ru": "выдать",
+      "meaning_tr": "выдать — выдавать",
+      "usage_note_tr": "выдать паспорт: pasaport vermek (вы- dışarı çıkarmayı gösterir). СВ выдать, НСВ выдавать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "выдать",
+          "text_ru": "выдать"
+        },
+        {
+          "option_id": "раздать",
+          "text_ru": "раздать"
+        },
+        {
+          "option_id": "отдать",
+          "text_ru": "отдать"
+        },
+        {
+          "option_id": "задать",
+          "text_ru": "задать"
+        }
+      ],
+      "accepted_option_ids": [
+        "выдать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: выдать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B4%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:переставить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(ставить) yerini değiştirmek (başka yere koymak)",
+      "completed_sentence_ru": "переставить",
+      "meaning_tr": "переставить — переставлять",
+      "usage_note_tr": "пере- yeniden ve başka yere yapmayı gösterir: переставить — yerini değiştirmek. СВ переставить, НСВ переставлять.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "переставить",
+          "text_ru": "переставить"
+        },
+        {
+          "option_id": "поставить",
+          "text_ru": "поставить"
+        },
+        {
+          "option_id": "оставить",
+          "text_ru": "оставить"
+        },
+        {
+          "option_id": "вставить",
+          "text_ru": "вставить"
+        }
+      ],
+      "accepted_option_ids": [
+        "переставить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: переставить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:оставить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(ставить) geride bırakmak",
+      "completed_sentence_ru": "оставить",
+      "meaning_tr": "оставить — оставлять",
+      "usage_note_tr": "о- geride bırakmayı gösterir: оставить — bırakmak. СВ оставить, НСВ оставлять.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "оставить",
+          "text_ru": "оставить"
+        },
+        {
+          "option_id": "поставить",
+          "text_ru": "поставить"
+        },
+        {
+          "option_id": "вставить",
+          "text_ru": "вставить"
+        },
+        {
+          "option_id": "заставить",
+          "text_ru": "заставить"
+        }
+      ],
+      "accepted_option_ids": [
+        "оставить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: оставить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:заставить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(ставить) zorlamak",
+      "completed_sentence_ru": "заставить",
+      "meaning_tr": "заставить — заставлять",
+      "usage_note_tr": "заставить + инф.: zorlamak. СВ заставить, НСВ заставлять.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "заставить",
+          "text_ru": "заставить"
+        },
+        {
+          "option_id": "поставить",
+          "text_ru": "поставить"
+        },
+        {
+          "option_id": "оставить",
+          "text_ru": "оставить"
+        },
+        {
+          "option_id": "вставить",
+          "text_ru": "вставить"
+        }
+      ],
+      "accepted_option_ids": [
+        "заставить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: заставить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:вставить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(ставить) içine takmak, araya sokmak (cam, diş, söz)",
+      "completed_sentence_ru": "вставить",
+      "meaning_tr": "вставить — вставлять",
+      "usage_note_tr": "в- içeri yerleştirmeyi gösterir: вставить — takmak, araya sokmak. СВ вставить, НСВ вставлять.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "вставить",
+          "text_ru": "вставить"
+        },
+        {
+          "option_id": "оставить",
+          "text_ru": "оставить"
+        },
+        {
+          "option_id": "заставить",
+          "text_ru": "заставить"
+        },
+        {
+          "option_id": "выставить",
+          "text_ru": "выставить"
+        }
+      ],
+      "accepted_option_ids": [
+        "вставить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: вставить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:выставить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(ставить) sergilemek, dışarıya koymak",
+      "completed_sentence_ru": "выставить",
+      "meaning_tr": "выставить — выставлять",
+      "usage_note_tr": "вы- dışarı çıkarmayı gösterir: выставить — sergilemek, dışarı koymak. СВ выставить, НСВ выставлять.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "выставить",
+          "text_ru": "выставить"
+        },
+        {
+          "option_id": "вставить",
+          "text_ru": "вставить"
+        },
+        {
+          "option_id": "оставить",
+          "text_ru": "оставить"
+        },
+        {
+          "option_id": "заставить",
+          "text_ru": "заставить"
+        }
+      ],
+      "accepted_option_ids": [
+        "выставить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: выставить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:составить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(ставить) oluşturmak, derlemek (liste, plan)",
+      "completed_sentence_ru": "составить",
+      "meaning_tr": "составить — составлять",
+      "usage_note_tr": "с- parçaları bir araya getirmeyi gösterir: составить — derlemek, oluşturmak. СВ составить, НСВ составлять.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "составить",
+          "text_ru": "составить"
+        },
+        {
+          "option_id": "поставить",
+          "text_ru": "поставить"
+        },
+        {
+          "option_id": "оставить",
+          "text_ru": "оставить"
+        },
+        {
+          "option_id": "вставить",
+          "text_ru": "вставить"
+        }
+      ],
+      "accepted_option_ids": [
+        "составить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: составить",
+          "url": "https://ru.wiktionary.org/wiki/%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:передумать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(думать) fikrini değiştirmek",
+      "completed_sentence_ru": "передумать",
+      "meaning_tr": "передумать — передумывать",
+      "usage_note_tr": "пере- yeniden ve başka türlü yapmayı gösterir: передумать — fikrini değiştirmek. СВ передумать, НСВ передумывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "передумать",
+          "text_ru": "передумать"
+        },
+        {
+          "option_id": "подумать",
+          "text_ru": "подумать"
+        },
+        {
+          "option_id": "придумать",
+          "text_ru": "придумать"
+        },
+        {
+          "option_id": "обдумать",
+          "text_ru": "обдумать"
+        }
+      ],
+      "accepted_option_ids": [
+        "передумать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: передумать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:придумать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(думать) icat etmek, bir çözüm veya isim bulmak",
+      "completed_sentence_ru": "придумать",
+      "meaning_tr": "придумать — придумывать",
+      "usage_note_tr": "при- eklemeyi ve ortaya çıkarmayı gösterir: придумать — bulmak, icat etmek. СВ придумать, НСВ придумывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "придумать",
+          "text_ru": "придумать"
+        },
+        {
+          "option_id": "подумать",
+          "text_ru": "подумать"
+        },
+        {
+          "option_id": "передумать",
+          "text_ru": "передумать"
+        },
+        {
+          "option_id": "обдумать",
+          "text_ru": "обдумать"
+        }
+      ],
+      "accepted_option_ids": [
+        "придумать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: придумать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:выдумать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(думать) uydurmak (yalan, hikâye)",
+      "completed_sentence_ru": "выдумать",
+      "meaning_tr": "выдумать — выдумывать",
+      "usage_note_tr": "вы- içinden çıkarmayı gösterir: выдумать — uydurmak. СВ выдумать, НСВ выдумывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "выдумать",
+          "text_ru": "выдумать"
+        },
+        {
+          "option_id": "подумать",
+          "text_ru": "подумать"
+        },
+        {
+          "option_id": "передумать",
+          "text_ru": "передумать"
+        },
+        {
+          "option_id": "обдумать",
+          "text_ru": "обдумать"
+        }
+      ],
+      "accepted_option_ids": [
+        "выдумать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: выдумать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:обдумать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(думать) iyice düşünüp tartmak",
+      "completed_sentence_ru": "обдумать",
+      "meaning_tr": "обдумать — обдумывать",
+      "usage_note_tr": "об- her yönden ele almayı gösterir: обдумать — iyice düşünmek. СВ обдумать, НСВ обдумывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "обдумать",
+          "text_ru": "обдумать"
+        },
+        {
+          "option_id": "подумать",
+          "text_ru": "подумать"
+        },
+        {
+          "option_id": "передумать",
+          "text_ru": "передумать"
+        },
+        {
+          "option_id": "придумать",
+          "text_ru": "придумать"
+        }
+      ],
+      "accepted_option_ids": [
+        "обдумать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: обдумать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B1%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:подумать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(думать) biraz düşünmek",
+      "completed_sentence_ru": "подумать",
+      "meaning_tr": "подумать — думать",
+      "usage_note_tr": "по- kısa süreli eylemi gösterir: подумать — biraz düşünmek. СВ подумать, НСВ думать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "подумать",
+          "text_ru": "подумать"
+        },
+        {
+          "option_id": "придумать",
+          "text_ru": "придумать"
+        },
+        {
+          "option_id": "передумать",
+          "text_ru": "передумать"
+        },
+        {
+          "option_id": "выдумать",
+          "text_ru": "выдумать"
+        }
+      ],
+      "accepted_option_ids": [
+        "подумать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: подумать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:задумать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(думать) tasarlamak, aklından geçirmek (bir plan)",
+      "completed_sentence_ru": "задумать",
+      "meaning_tr": "задумать — задумывать",
+      "usage_note_tr": "за- başlangıcı ve önceden hazırlığı gösterir: задумать — tasarlamak. СВ задумать, НСВ задумывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "задумать",
+          "text_ru": "задумать"
+        },
+        {
+          "option_id": "подумать",
+          "text_ru": "подумать"
+        },
+        {
+          "option_id": "передумать",
+          "text_ru": "передумать"
+        },
+        {
+          "option_id": "выдумать",
+          "text_ru": "выдумать"
+        }
+      ],
+      "accepted_option_ids": [
+        "задумать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: задумать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B4%D1%83%D0%BC%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:выбросить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(бросать) çöpe veya dışarı atmak",
+      "completed_sentence_ru": "выбросить",
+      "meaning_tr": "выбросить — выбрасывать",
+      "usage_note_tr": "вы- dışarı çıkarmayı gösterir: выбросить — atmak. СВ выбросить, НСВ выбрасывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "выбросить",
+          "text_ru": "выбросить"
+        },
+        {
+          "option_id": "подбросить",
+          "text_ru": "подбросить"
+        },
+        {
+          "option_id": "набросить",
+          "text_ru": "набросить"
+        },
+        {
+          "option_id": "сбросить",
+          "text_ru": "сбросить"
+        }
+      ],
+      "accepted_option_ids": [
+        "выбросить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: выбросить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:подбросить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(бросать) havaya atmak (yukarı)",
+      "completed_sentence_ru": "подбросить",
+      "meaning_tr": "подбросить — подбрасывать",
+      "usage_note_tr": "под- aşağıdan yukarıya kısa hareketi gösterir: подбросить — havaya atmak. СВ подбросить, НСВ подбрасывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "подбросить",
+          "text_ru": "подбросить"
+        },
+        {
+          "option_id": "выбросить",
+          "text_ru": "выбросить"
+        },
+        {
+          "option_id": "набросить",
+          "text_ru": "набросить"
+        },
+        {
+          "option_id": "сбросить",
+          "text_ru": "сбросить"
+        }
+      ],
+      "accepted_option_ids": [
+        "подбросить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: подбросить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:набросить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(бросать) üstüne atmak (şal, örtü)",
+      "completed_sentence_ru": "набросить",
+      "meaning_tr": "набросить — набрасывать",
+      "usage_note_tr": "на- yüzeyin üstüne yöneltmeyi gösterir: набросить — üstüne atmak. СВ набросить, НСВ набрасывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "набросить",
+          "text_ru": "набросить"
+        },
+        {
+          "option_id": "выбросить",
+          "text_ru": "выбросить"
+        },
+        {
+          "option_id": "подбросить",
+          "text_ru": "подбросить"
+        },
+        {
+          "option_id": "сбросить",
+          "text_ru": "сбросить"
+        }
+      ],
+      "accepted_option_ids": [
+        "набросить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: набросить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:сбросить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(бросать) aşağı atmak, üzerinden atmak",
+      "completed_sentence_ru": "сбросить",
+      "meaning_tr": "сбросить — сбрасывать",
+      "usage_note_tr": "с- yukarıdan aşağıya veya yüzeyden uzaklaştırmayı gösterir: сбросить — aşağı atmak. СВ сбросить, НСВ сбрасывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "сбросить",
+          "text_ru": "сбросить"
+        },
+        {
+          "option_id": "набросить",
+          "text_ru": "набросить"
+        },
+        {
+          "option_id": "подбросить",
+          "text_ru": "подбросить"
+        },
+        {
+          "option_id": "выбросить",
+          "text_ru": "выбросить"
+        }
+      ],
+      "accepted_option_ids": [
+        "сбросить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: сбросить",
+          "url": "https://ru.wiktionary.org/wiki/%D1%81%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:забросить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(бросать) bir işi ihmal edip bırakmak (proje)",
+      "completed_sentence_ru": "забросить",
+      "meaning_tr": "забросить — забрасывать",
+      "usage_note_tr": "забросить проект: projeyi ihmal edip bırakmak. СВ забросить, НСВ забрасывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "забросить",
+          "text_ru": "забросить"
+        },
+        {
+          "option_id": "выбросить",
+          "text_ru": "выбросить"
+        },
+        {
+          "option_id": "подбросить",
+          "text_ru": "подбросить"
+        },
+        {
+          "option_id": "сбросить",
+          "text_ru": "сбросить"
+        }
+      ],
+      "accepted_option_ids": [
+        "забросить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: забросить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:разбросать",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(бросать) etrafa saçmak, dağıtmak",
+      "completed_sentence_ru": "разбросать",
+      "meaning_tr": "разбросать — разбрасывать",
+      "usage_note_tr": "раз- farklı yönlere dağıtmayı gösterir: разбросать — saçmak. СВ разбросать, НСВ разбрасывать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "разбросать",
+          "text_ru": "разбросать"
+        },
+        {
+          "option_id": "выбросить",
+          "text_ru": "выбросить"
+        },
+        {
+          "option_id": "подбросить",
+          "text_ru": "подбросить"
+        },
+        {
+          "option_id": "набросить",
+          "text_ru": "набросить"
+        }
+      ],
+      "accepted_option_ids": [
+        "разбросать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: разбросать",
+          "url": "https://ru.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:пожить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(жить) bir süre yaşamak, bir yerde kalmak",
+      "completed_sentence_ru": "пожить",
+      "meaning_tr": "пожить — жить",
+      "usage_note_tr": "по- kısa süreli eylemi gösterir: пожить — bir süre yaşamak. СВ пожить, НСВ жить.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "пожить",
+          "text_ru": "пожить"
+        },
+        {
+          "option_id": "пережить",
+          "text_ru": "пережить"
+        },
+        {
+          "option_id": "выжить",
+          "text_ru": "выжить"
+        },
+        {
+          "option_id": "ожить",
+          "text_ru": "ожить"
+        }
+      ],
+      "accepted_option_ids": [
+        "пожить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: пожить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B6%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:прожить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(жить) bir süreyi yaşayarak geçirmek (yıllarca)",
+      "completed_sentence_ru": "прожить",
+      "meaning_tr": "прожить — проживать",
+      "usage_note_tr": "про- süreyi eylemle geçirmeyi gösterir: прожить десять лет — on yıl yaşamak. СВ прожить, НСВ проживать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "прожить",
+          "text_ru": "прожить"
+        },
+        {
+          "option_id": "пережить",
+          "text_ru": "пережить"
+        },
+        {
+          "option_id": "дожить",
+          "text_ru": "дожить"
+        },
+        {
+          "option_id": "ожить",
+          "text_ru": "ожить"
+        }
+      ],
+      "accepted_option_ids": [
+        "прожить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: прожить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B6%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:пережить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(жить) zor bir olayı atlatmak, yaşayıp geçmek",
+      "completed_sentence_ru": "пережить",
+      "meaning_tr": "пережить — переживать",
+      "usage_note_tr": "пере- bir şeyin ötesine geçmeyi gösterir: пережить — atlatmak. СВ пережить, НСВ переживать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "пережить",
+          "text_ru": "пережить"
+        },
+        {
+          "option_id": "прожить",
+          "text_ru": "прожить"
+        },
+        {
+          "option_id": "ожить",
+          "text_ru": "ожить"
+        },
+        {
+          "option_id": "дожить",
+          "text_ru": "дожить"
+        }
+      ],
+      "accepted_option_ids": [
+        "пережить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: пережить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B6%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:выжить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(жить) hayatta kalmak",
+      "completed_sentence_ru": "выжить",
+      "meaning_tr": "выжить — выживать",
+      "usage_note_tr": "вы- bir tehlikeden çıkmayı gösterir: выжить — hayatta kalmak. СВ выжить, НСВ выживать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "выжить",
+          "text_ru": "выжить"
+        },
+        {
+          "option_id": "прожить",
+          "text_ru": "прожить"
+        },
+        {
+          "option_id": "ожить",
+          "text_ru": "ожить"
+        },
+        {
+          "option_id": "дожить",
+          "text_ru": "дожить"
+        }
+      ],
+      "accepted_option_ids": [
+        "выжить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: выжить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B2%D1%8B%D0%B6%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:ожить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(жить) canlanmak",
+      "completed_sentence_ru": "ожить",
+      "meaning_tr": "ожить — оживать",
+      "usage_note_tr": "о- eski duruma dönmeyi gösterir: ожить — canlanmak. СВ ожить, НСВ оживать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "ожить",
+          "text_ru": "ожить"
+        },
+        {
+          "option_id": "выжить",
+          "text_ru": "выжить"
+        },
+        {
+          "option_id": "пережить",
+          "text_ru": "пережить"
+        },
+        {
+          "option_id": "дожить",
+          "text_ru": "дожить"
+        }
+      ],
+      "accepted_option_ids": [
+        "ожить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: ожить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D0%B6%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:same-root:дожить",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "meaning",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "prompt_tr": "(жить) (bir tarihe veya yaşa) kadar yaşamak",
+      "completed_sentence_ru": "дожить",
+      "meaning_tr": "дожить — доживать",
+      "usage_note_tr": "до- bir noktaya kadar ulaşmayı gösterir: дожить до ста лет — yüz yaşına kadar yaşamak. СВ дожить, НСВ доживать.",
+      "hint_tr": "Önek anlamına bak.",
+      "options": [
+        {
+          "option_id": "дожить",
+          "text_ru": "дожить"
+        },
+        {
+          "option_id": "прожить",
+          "text_ru": "прожить"
+        },
+        {
+          "option_id": "выжить",
+          "text_ru": "выжить"
+        },
+        {
+          "option_id": "ожить",
+          "text_ru": "ожить"
+        }
+      ],
+      "accepted_option_ids": [
+        "дожить"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: дожить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B6%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
       ]
     }
