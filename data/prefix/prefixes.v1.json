@@ -7197,6 +7197,810 @@
           "example_provenance": "Fiilin varlığı ve çifti ru.wiktionary ile doğrulandı; Türkçe anlam ve açıklama editoryal."
         }
       ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:001",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Автобус ___ к остановке по расписанию.",
+      "completed_sentence_ru": "Автобус подъезжает к остановке по расписанию.",
+      "meaning_tr": "Otobüs tarifeye göre durağa yaklaşıyor.",
+      "usage_note_tr": "подъезжать к + дат. п.: yaklaşmak (под- yaklaşma).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "подъезжает",
+          "text_ru": "подъезжает"
+        },
+        {
+          "option_id": "отъезжает",
+          "text_ru": "отъезжает"
+        }
+      ],
+      "accepted_option_ids": [
+        "подъезжает"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: подъезжать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D0%B7%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:002",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "___ от меня на метр.",
+      "completed_sentence_ru": "Отойдите от меня на метр.",
+      "meaning_tr": "Benden bir metre uzaklaşın.",
+      "usage_note_tr": "отойти от + род. п.: kısa mesafe uzaklaşmak (от- uzaklaşma).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "Отойдите",
+          "text_ru": "Отойдите"
+        },
+        {
+          "option_id": "Подойдите",
+          "text_ru": "Подойдите"
+        }
+      ],
+      "accepted_option_ids": [
+        "Отойдите"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: отойти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BE%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:003",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Лодка ___ от берега.",
+      "completed_sentence_ru": "Лодка отплыла от берега.",
+      "meaning_tr": "Tekne kıyıdan ayrıldı.",
+      "usage_note_tr": "отплыть от + род. п.: uzaklaşmak (от- uzaklaşma).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "отплыла",
+          "text_ru": "отплыла"
+        },
+        {
+          "option_id": "подплыла",
+          "text_ru": "подплыла"
+        }
+      ],
+      "accepted_option_ids": [
+        "отплыла"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: отплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BE%D1%82%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:004",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Собака ___ до хозяина и побежала обратно.",
+      "completed_sentence_ru": "Собака добежала до хозяина и побежала обратно.",
+      "meaning_tr": "Köpek sahibine kadar koşup geri koştu.",
+      "usage_note_tr": "добежать до + род. п.: bir noktaya kadar koşmak (до- ulaşma).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "добежала",
+          "text_ru": "добежала"
+        },
+        {
+          "option_id": "подбежала",
+          "text_ru": "подбежала"
+        }
+      ],
+      "accepted_option_ids": [
+        "добежала"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: добежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:005",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Мы ___ до города за 2 часа.",
+      "completed_sentence_ru": "Мы доехали до города за 2 часа.",
+      "meaning_tr": "Şehre 2 saatte vardık.",
+      "usage_note_tr": "доехать до + род. п.: varmak (до- ulaşma).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "доехали",
+          "text_ru": "доехали"
+        },
+        {
+          "option_id": "переехали",
+          "text_ru": "переехали"
+        }
+      ],
+      "accepted_option_ids": [
+        "доехали"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: доехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:006",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Спортсмен ___ до берега.",
+      "completed_sentence_ru": "Спортсмен доплыл до берега.",
+      "meaning_tr": "Sporcu kıyıya kadar yüzdü.",
+      "usage_note_tr": "доплыть до + род. п.: yüzerek varmak (до- ulaşma).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "доплыл",
+          "text_ru": "доплыл"
+        },
+        {
+          "option_id": "переплыл",
+          "text_ru": "переплыл"
+        }
+      ],
+      "accepted_option_ids": [
+        "доплыл"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: доплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:007",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Мы очень быстро ___ через весь парк и не нашли вас.",
+      "completed_sentence_ru": "Мы очень быстро прошли через весь парк и не нашли вас.",
+      "meaning_tr": "Bütün parkı çok hızlı geçtik ve sizi bulamadık.",
+      "usage_note_tr": "пройти через + вин. п.: içinden geçmek (про- geçme).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "прошли",
+          "text_ru": "прошли"
+        },
+        {
+          "option_id": "подошли",
+          "text_ru": "подошли"
+        }
+      ],
+      "accepted_option_ids": [
+        "прошли"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: пройти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:008",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Каждое утро мы ___ Кремль и даже не обращаем на него внимания.",
+      "completed_sentence_ru": "Каждое утро мы проезжаем Кремль и даже не обращаем на него внимания.",
+      "meaning_tr": "Her sabah Kremlin'in yanından geçiyoruz ve dikkat bile etmiyoruz.",
+      "usage_note_tr": "проезжать + вин. п.: yanından geçip gitmek (про- geçme).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "проезжаем",
+          "text_ru": "проезжаем"
+        },
+        {
+          "option_id": "подъезжаем",
+          "text_ru": "подъезжаем"
+        },
+        {
+          "option_id": "отъезжаем",
+          "text_ru": "отъезжаем"
+        }
+      ],
+      "accepted_option_ids": [
+        "проезжаем"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: проезжать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:009",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Не ___ улицу на красный свет.",
+      "completed_sentence_ru": "Не переходите улицу на красный свет.",
+      "meaning_tr": "Kırmızı ışıkta karşıya geçmeyin.",
+      "usage_note_tr": "переходить + вин. п.: karşıya geçmek (пере- ötesine geçme).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "переходите",
+          "text_ru": "переходите"
+        },
+        {
+          "option_id": "подходите",
+          "text_ru": "подходите"
+        }
+      ],
+      "accepted_option_ids": [
+        "переходите"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: переходить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:010",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Эта река очень широкая, её нужно ___.",
+      "completed_sentence_ru": "Эта река очень широкая, её нужно переплыть.",
+      "meaning_tr": "Bu nehir çok geniş, yüzerek karşıya geçmek gerek.",
+      "usage_note_tr": "переплыть + вин. п.: yüzerek karşıya geçmek (пере- ötesine geçme).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "переплыть",
+          "text_ru": "переплыть"
+        },
+        {
+          "option_id": "доплыть",
+          "text_ru": "доплыть"
+        }
+      ],
+      "accepted_option_ids": [
+        "переплыть"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: переплыть",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BB%D1%8B%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:011",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Жизнь артистов такова, что им часто приходится ___ с одного места на другое.",
+      "completed_sentence_ru": "Жизнь артистов такова, что им часто приходится переезжать с одного места на другое.",
+      "meaning_tr": "Sanatçıların hayatı öyledir ki sık sık bir yerden başka yere taşınmak zorunda kalırlar.",
+      "usage_note_tr": "переезжать с ... на ...: taşınmak (пере- yer değiştirme).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "переезжать",
+          "text_ru": "переезжать"
+        },
+        {
+          "option_id": "доезжать",
+          "text_ru": "доезжать"
+        }
+      ],
+      "accepted_option_ids": [
+        "переезжать"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: переезжать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B5%D0%B7%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:012",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "По дороге на работу я ___ в магазин.",
+      "completed_sentence_ru": "По дороге на работу я зашёл в магазин.",
+      "meaning_tr": "İşe giderken markete uğradım.",
+      "usage_note_tr": "зайти в + вин. п.: yolda uğramak (за- kısa uğrama).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "зашёл",
+          "text_ru": "зашёл"
+        },
+        {
+          "option_id": "дошёл",
+          "text_ru": "дошёл"
+        }
+      ],
+      "accepted_option_ids": [
+        "зашёл"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: зайти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:013",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Ваня ___ в аптеку за лекарством.",
+      "completed_sentence_ru": "Ваня забежал в аптеку за лекарством.",
+      "meaning_tr": "Vanya ilaç için eczaneye koşup girdi.",
+      "usage_note_tr": "забежать в + вин. п.: koşarak uğramak (за- kısa uğrama).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "забежал",
+          "text_ru": "забежал"
+        },
+        {
+          "option_id": "подбежал",
+          "text_ru": "подбежал"
+        }
+      ],
+      "accepted_option_ids": [
+        "забежал"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: забежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:014",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Не ___ за буйки, там опасно.",
+      "completed_sentence_ru": "Не заплывайте за буйки, там опасно.",
+      "meaning_tr": "Şamandıraların ötesine yüzmeyin, orası tehlikeli.",
+      "usage_note_tr": "заплывать за + вин. п.: ötesine yüzmek (за- sınırın ötesi).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "заплывайте",
+          "text_ru": "заплывайте"
+        },
+        {
+          "option_id": "подплывайте",
+          "text_ru": "подплывайте"
+        }
+      ],
+      "accepted_option_ids": [
+        "заплывайте"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: заплывать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%BF%D0%BB%D1%8B%D0%B2%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:015",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Он ___ за угол дома и оставил там машину.",
+      "completed_sentence_ru": "Он заехал за угол дома и оставил там машину.",
+      "meaning_tr": "Evin köşesinin arkasına geçip arabayı orada bıraktı.",
+      "usage_note_tr": "заехать за + вин. п.: arkasına geçmek (за- arkasına).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "заехал",
+          "text_ru": "заехал"
+        },
+        {
+          "option_id": "доехал",
+          "text_ru": "доехал"
+        }
+      ],
+      "accepted_option_ids": [
+        "заехал"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: заехать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B5%D1%85%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:016",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "___ уже много времени с нашей последней встречи.",
+      "completed_sentence_ru": "Прошло уже много времени с нашей последней встречи.",
+      "meaning_tr": "Son görüşmemizden bu yana çok zaman geçti.",
+      "usage_note_tr": "пройти (о времени): zaman geçmek (про- geçme).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "Прошло",
+          "text_ru": "Прошло"
+        },
+        {
+          "option_id": "Отошло",
+          "text_ru": "Отошло"
+        },
+        {
+          "option_id": "Дошло",
+          "text_ru": "Дошло"
+        }
+      ],
+      "accepted_option_ids": [
+        "Прошло"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: пройти",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B9%D1%82%D0%B8",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:017",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Как вы ___ своё свободное время?",
+      "completed_sentence_ru": "Как вы проводите своё свободное время?",
+      "meaning_tr": "Boş zamanınızı nasıl geçiriyorsunuz?",
+      "usage_note_tr": "проводить время: zaman geçirmek (про- geçme).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "проводите",
+          "text_ru": "проводите"
+        },
+        {
+          "option_id": "подводите",
+          "text_ru": "подводите"
+        },
+        {
+          "option_id": "переводите",
+          "text_ru": "переводите"
+        }
+      ],
+      "accepted_option_ids": [
+        "проводите"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: проводить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:018",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Ты сможешь ___ сумки до дома?",
+      "completed_sentence_ru": "Ты сможешь донести сумки до дома?",
+      "meaning_tr": "Çantaları eve kadar taşıyabilir misin?",
+      "usage_note_tr": "донести до + род. п.: kadar taşıyıp ulaştırmak (до- ulaşma).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "донести",
+          "text_ru": "донести"
+        },
+        {
+          "option_id": "внести",
+          "text_ru": "внести"
+        }
+      ],
+      "accepted_option_ids": [
+        "донести"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: донести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BD%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:019",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Мама всегда ___ ребёнка до школы.",
+      "completed_sentence_ru": "Мама всегда доводит ребёнка до школы.",
+      "meaning_tr": "Anne çocuğu her zaman okula kadar götürür.",
+      "usage_note_tr": "доводить до + род. п.: kadar götürmek (до- ulaşma).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "доводит",
+          "text_ru": "доводит"
+        },
+        {
+          "option_id": "переводит",
+          "text_ru": "переводит"
+        }
+      ],
+      "accepted_option_ids": [
+        "доводит"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: доводить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:020",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Извините, я не ___ книгу.",
+      "completed_sentence_ru": "Извините, я не дочитал книгу.",
+      "meaning_tr": "Kusura bakmayın, kitabı bitiremedim.",
+      "usage_note_tr": "дочитать: sonuna kadar okumak (до- ulaşma).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "дочитал",
+          "text_ru": "дочитал"
+        },
+        {
+          "option_id": "вычитал",
+          "text_ru": "вычитал"
+        }
+      ],
+      "accepted_option_ids": [
+        "дочитал"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: дочитать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:021",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Эту книгу я ___ уже раз десять.",
+      "completed_sentence_ru": "Эту книгу я перечитывала уже раз десять.",
+      "meaning_tr": "Bu kitabı zaten on kez yeniden okudum.",
+      "usage_note_tr": "перечитывать: tekrar tekrar okumak (пере- yeniden).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "перечитывала",
+          "text_ru": "перечитывала"
+        },
+        {
+          "option_id": "дочитывала",
+          "text_ru": "дочитывала"
+        }
+      ],
+      "accepted_option_ids": [
+        "перечитывала"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: перечитывать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%B8%D1%82%D1%8B%D0%B2%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:022",
+      "content_version": "1.0",
+      "group_id": "same-root",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Давай ___ фрукты, думаю, их не хватит.",
+      "completed_sentence_ru": "Давай докупим фрукты, думаю, их не хватит.",
+      "meaning_tr": "Meyve de alalım, sanırım yetmez.",
+      "usage_note_tr": "докупить: eksiği tamamlamak için satın almak (до- ek, tamamlama).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "докупим",
+          "text_ru": "докупим"
+        },
+        {
+          "option_id": "перекупим",
+          "text_ru": "перекупим"
+        }
+      ],
+      "accepted_option_ids": [
+        "докупим"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: докупить",
+          "url": "https://ru.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:023",
+      "content_version": "1.0",
+      "group_id": "motion-carry",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Они ___ деньги в другой банк.",
+      "completed_sentence_ru": "Они перевели деньги в другой банк.",
+      "meaning_tr": "Parayı başka bankaya aktardılar.",
+      "usage_note_tr": "перевести деньги в другой банк: havale etmek (пере- aktarma).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "перевели",
+          "text_ru": "перевели"
+        },
+        {
+          "option_id": "довели",
+          "text_ru": "довели"
+        }
+      ],
+      "accepted_option_ids": [
+        "перевели"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: перевести",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "example_provenance": "Cümle editoryal olarak yazıldı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
+    },
+    {
+      "exercise_id": "prefix-ex:cloze2:024",
+      "content_version": "1.0",
+      "group_id": "motion-self",
+      "type": "cloze",
+      "verification_status": "candidate",
+      "ambiguity_status": "resolved",
+      "sentence_ru": "Он очень быстро ___ по списку и не нашёл свою фамилию.",
+      "completed_sentence_ru": "Он очень быстро пробежал по списку и не нашёл свою фамилию.",
+      "meaning_tr": "Listeye hızla göz gezdirdi ve soyadını bulamadı.",
+      "usage_note_tr": "пробежать по + дат. п.: hızlıca göz gezdirmek (про- geçme).",
+      "hint_tr": "Önek anlamına ve edata bak.",
+      "options": [
+        {
+          "option_id": "пробежал",
+          "text_ru": "пробежал"
+        },
+        {
+          "option_id": "добежал",
+          "text_ru": "добежал"
+        }
+      ],
+      "accepted_option_ids": [
+        "пробежал"
+      ],
+      "sources": [
+        {
+          "title": "ru.wiktionary: пробежать",
+          "url": "https://ru.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D0%B1%D0%B5%D0%B6%D0%B0%D1%82%D1%8C",
+          "example_provenance": "Cümle YouTube önek dersindeki örnekten alındı; seçenekler belirsizliği önlemek için sınırlandırıldı; Türkçe çeviri editoryal."
+        }
+      ]
     }
   ]
 }

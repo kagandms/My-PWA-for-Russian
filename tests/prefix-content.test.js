@@ -104,7 +104,7 @@ test('returns an empty pool with an error message for an invalid artifact', asyn
 });
 
 test('ships verbs beyond the motion set: same-root exercises have one accepted prefix verb among sibling prefixes', () => {
-    const sameRoot = content.exercises.filter(exercise => exercise.group_id === 'same-root');
+    const sameRoot = content.exercises.filter(exercise => exercise.group_id === 'same-root' && exercise.type === 'meaning');
 
     assert.ok(sameRoot.length >= 25);
     for (const exercise of sameRoot) {
