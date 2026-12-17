@@ -25,7 +25,7 @@ test('ships only synthetic Listening metadata and static runtime modules in the 
     const source = read('sw.js');
     const assetsBlock = source.match(/const ASSETS = \[(.*?)\];/s)?.[1] || '';
 
-    assert.match(source, /rutr-v93/u);
+    assert.match(source, /rutr-v94/u);
     for (const asset of [
         './js/trki-listening-core.js',
         './js/trki-listening-repository.js',

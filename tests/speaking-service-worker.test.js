@@ -33,7 +33,7 @@ test('ships every Speaking runtime and versioned artifact in the current cache',
         './data/speaking/free-speech-topics.v1.json'
     ];
 
-    assert.match(source, /rutr-v93/u);
+    assert.match(source, /rutr-v94/u);
     for (const asset of expectedAssets) {
         assert.ok(assets.includes(asset), `missing ${asset}`);
         assert.equal(fs.existsSync(path.join(ROOT, asset.slice(2))), true, `missing file ${asset}`);

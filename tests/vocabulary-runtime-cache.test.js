@@ -6,7 +6,7 @@ import test from 'node:test';
 
 const ROOT = process.cwd();
 
-test('service worker ships a v93 schema-compatible runtime artifact set', () => {
+test('service worker ships a v94 schema-compatible runtime artifact set', () => {
     const serviceWorker = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
     const expectedAssets = [
         './js/vocabulary-repository.js',
@@ -47,13 +47,18 @@ test('service worker ships a v93 schema-compatible runtime artifact set', () => 
         './js/conjunction-attempt-store.js',
         './js/conjunction-core.js',
         './js/conjunction-mode.js',
+        './js/prefix-repository.js',
+        './js/prefix-attempt-store.js',
+        './js/prefix-core.js',
+        './js/prefix-mode.js',
         './data/conjunctions/conjunctions.v1.json',
+        './data/prefix/prefixes.v1.json',
         './data/grammar/error-taxonomy.v1.json',
         './data/grammar/grammar-lab.v1.json',
         './data/grammar/contrast-training.v1.json'
     ];
 
-    assert.match(serviceWorker, /rutr-v93/u);
+    assert.match(serviceWorker, /rutr-v94/u);
     for (const asset of expectedAssets) assert.match(serviceWorker, new RegExp(asset.replaceAll('.', '\\.'), 'u'));
     assert.match(serviceWorker, /NETWORK_FIRST_PATHS/u);
     assert.match(serviceWorker, /legacy-identity-map\.v1\.json/u);
@@ -109,7 +114,7 @@ test('repository bridge loads before data.js and does not touch localStorage', (
     assert.equal(repositorySource.includes('localStorage'), false);
 });
 
-test('service worker migrates v80 users to v93, serves practice assets offline, and preserves localStorage', async () => {
+test('service worker migrates v80 users to v94, serves practice assets offline, and preserves localStorage', async () => {
     const crypto = await import('node:crypto');
     const sha256 = value => crypto.createHash('sha256').update(value).digest('hex');
 
@@ -200,7 +205,7 @@ test('service worker migrates v80 users to v93, serves practice assets offline, 
             if (!cacheStores.has(name)) cacheStores.set(name, new Map());
             return createCache(name);
         },
-        match: async request => cacheStores.get('rutr-v93')?.get(requestKey(request)) || null,
+        match: async request => cacheStores.get('rutr-v94')?.get(requestKey(request)) || null,
         keys: async () => [...cacheStores.keys()],
         delete: async name => cacheStores.delete(name)
     };
@@ -235,15 +240,15 @@ test('service worker migrates v80 users to v93, serves practice assets offline, 
 
     vm.runInNewContext(source, context, { filename: 'sw.js' });
 
-    // 3. Install aşaması: networkOnline = true iken ASSETS cache.add / fetch üzerinden rutr-v93'a yüklenir
+    // 3. Install aşaması: networkOnline = true iken ASSETS cache.add / fetch üzerinden rutr-v94'a yüklenir
     // Install sonrasında cache'e hiçbir elle yanıt eklenmez!
     const installWaits = [];
     handlers.install({ waitUntil: promise => installWaits.push(promise) });
     await Promise.all(installWaits);
 
-    const v93Store = cacheStores.get('rutr-v93');
-    assert.ok(v93Store, 'rutr-v93 cache was created via install');
-    assert.ok(v93Store.size > 0, 'rutr-v93 cache populated via cache.add/fetch during install');
+    const v94Store = cacheStores.get('rutr-v94');
+    assert.ok(v94Store, 'rutr-v94 cache was created via install');
+    assert.ok(v94Store.size > 0, 'rutr-v94 cache populated via cache.add/fetch during install');
 
     // 4. Activate aşaması: eski cache'ler (rutr-v54, rutr-v80) silinir
     const activateWaits = [];
@@ -253,7 +258,7 @@ test('service worker migrates v80 users to v93, serves practice assets offline, 
     assert.equal(cacheStores.has('rutr-v54'), false, 'rutr-v54 was deleted');
     assert.equal(cacheStores.has('rutr-v80'), false, 'rutr-v80 was deleted');
     assert.equal(cacheStores.has('rutr-v90'), false, 'rutr-v90 was deleted');
-    assert.equal(cacheStores.has('rutr-v93'), true, 'rutr-v93 is the active cache');
+    assert.equal(cacheStores.has('rutr-v94'), true, 'rutr-v94 is the active cache');
 
     // 5. Aktivasyondan sonra ağ kapatılır!
     networkOnline = false;
@@ -316,6 +321,6 @@ test('service worker migrates v80 users to v93, serves practice assets offline, 
     assert.throws(
         () => assert.equal(staleV80Sample, freshStorage),
         /AssertionError/,
-        'Verification must fail if stale v80 content is served instead of fresh v93 content'
+        'Verification must fail if stale v80 content is served instead of fresh v94 content'
     );
 });

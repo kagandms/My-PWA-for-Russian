@@ -29,6 +29,7 @@ class StorageManager {
             'ru_tr_trki_listening_attempts_v1',
             'ru_tr_sentence_attempts_v1',
             'ru_tr_conjunction_attempts_v1',
+            'ru_tr_prefix_attempts_v1',
             'dailyWordsDate',
             'dailyWordsIds',
             'theme'
@@ -391,6 +392,28 @@ class StorageManager {
                         typeof attempt.selected_option_id !== 'string' ||
                         !['none', 'hint'].includes(attempt.assistance_level) ||
                         attempt.direction !== 'ru-cloze' ||
+                        !['correct', 'incorrect', 'undetermined', 'skipped'].includes(attempt.outcome) ||
+                        typeof attempt.timestamp !== 'string' || !attempt.timestamp.trim()) {
+                        throw new Error(`Bozuk veri: ${key}.attempts geçerli kayıtlar içermelidir.`);
+                    }
+                    if (attempt.is_fixture === true || attempt.exercise_id.startsWith('fixture:') || attempt.exercise_id.startsWith('candidate:')) {
+                        throw new Error(`Bozuk veri: ${key}.attempts fixture veya aday içeremez.`);
+                    }
+                }
+                break;
+            }
+            case 'ru_tr_prefix_attempts_v1': {
+                if (!Array.isArray(parsed.attempts)) {
+                    throw new Error(`Bozuk veri: ${key}.attempts zorunlu bir dizi olmalıdır.`);
+                }
+                for (const attempt of parsed.attempts) {
+                    if (!attempt || typeof attempt !== 'object' || Array.isArray(attempt) ||
+                        typeof attempt.attempt_id !== 'string' || !attempt.attempt_id.trim() ||
+                        typeof attempt.exercise_id !== 'string' || !attempt.exercise_id.trim() ||
+                        typeof attempt.content_version !== 'string' || !attempt.content_version.trim() ||
+                        typeof attempt.selected_option_id !== 'string' ||
+                        !['none', 'hint'].includes(attempt.assistance_level) ||
+                        !['ru-cloze', 'tr-ru-meaning'].includes(attempt.direction) ||
                         !['correct', 'incorrect', 'undetermined', 'skipped'].includes(attempt.outcome) ||
                         typeof attempt.timestamp !== 'string' || !attempt.timestamp.trim()) {
                         throw new Error(`Bozuk veri: ${key}.attempts geçerli kayıtlar içermelidir.`);

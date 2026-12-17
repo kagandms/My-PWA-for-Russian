@@ -438,6 +438,28 @@ test('includes conjunction attempts in safe backup import and validates records'
     }), /geçerli kayıtlar içermelidir/u);
 });
 
+test('includes prefix attempts in safe backup import and validates records', () => {
+    const storage = createStorage();
+    const manager = loadStorageManager(storage);
+    const snapshot = {
+        schema_version: 1,
+        namespace: 'ru_tr_prefix_attempts_v1',
+        updated_at: '2026-12-17T00:00:00.000Z',
+        attempts: [{
+            attempt_id: 'attempt:1', exercise_id: 'prefix-ex:1', content_version: '1.0',
+            direction: 'tr-ru-meaning', selected_option_id: 'войти', outcome: 'correct', assistance_level: 'none', timestamp: '2026-12-17T00:00:00.000Z'
+        }]
+    };
+
+    manager.applyImportedData({ schemaVersion: 1, data: { ru_tr_prefix_attempts_v1: JSON.stringify(snapshot) } });
+
+    assert.equal(JSON.parse(storage.getItem('ru_tr_prefix_attempts_v1')).attempts[0].exercise_id, 'prefix-ex:1');
+    assert.throws(() => manager.applyImportedData({
+        schemaVersion: 1,
+        data: { ru_tr_prefix_attempts_v1: JSON.stringify({ ...snapshot, attempts: [{ ...snapshot.attempts[0], direction: 'tr->ru' }] }) }
+    }), /geçerli kayıtlar içermelidir/u);
+});
+
 test('unknown keys and device id are prevented from being written to storage', () => {
     const storage = createStorage({ theme: 'dark' });
     const manager = loadStorageManager(storage);
