@@ -1,17 +1,6 @@
 (function exposePrefixLabMode(root) {
     const SESSION_LENGTHS = [5, 10, 20];
     const CANDIDATE_NOTE = 'Taslak: Türkçe karşılık ve çeviri henüz doğrulanmadı.';
-    const PRAISE = ['🎉 Harika!', '👏 Tam isabet!', '🔥 Böyle devam!', '✨ Doğru!', '💪 Çok iyi!'];
-    const ENCOURAGE = ['🙈 Olmadı, önek anlamına bir daha bak.', '🤔 Yaklaştın, farkı not et.', '💡 Hata öğrenmenin parçası.'];
-
-    function toneFor(text) {
-        const word = String(text || '').trim().toLowerCase();
-        if (word.startsWith('вы')) return 'vy';
-        if (word.startsWith('при')) return 'pri';
-        if (word.startsWith('у')) return 'u';
-        if (word.startsWith('в')) return 'v';
-        return 'other';
-    }
 
     class PrefixLabMode {
         constructor(options = {}) {
@@ -95,10 +84,10 @@
             this.state = 'active';
             this.selectedOptionId = null;
             this.hintUsed = false;
-            const options = this.shuffle(exercise.options).map(option => `<button type="button" class="prefix-option prefix-tone-${toneFor(option.text_ru)}" data-option-id="${this.escapeHtml(option.option_id)}" aria-pressed="false">${this.escapeHtml(option.text_ru)}</button>`).join('');
-            this.getContainer().innerHTML = `<div class="prefix-header"><button id="prefixExit" class="back-btn" type="button">← Çıkış</button><h2>Önek Lab</h2><span class="prefix-score" aria-live="polite">${this.streak >= 2 ? `🔥 ${this.streak}` : ''} ${this.index + 1}/${this.exercises.length}</span></div>
+            const options = this.shuffle(exercise.options).map(option => `<button type="button" class="prefix-option" data-option-id="${this.escapeHtml(option.option_id)}" aria-pressed="false">${this.escapeHtml(option.text_ru)}</button>`).join('');
+            this.getContainer().innerHTML = `<div class="prefix-header"><button id="prefixExit" class="back-btn" type="button">← Çıkış</button><h2>Önek Lab</h2><span class="prefix-score">${this.index + 1}/${this.exercises.length}</span></div>
                 <div class="prefix-progress" role="progressbar" aria-valuemin="0" aria-valuemax="${this.exercises.length}" aria-valuenow="${this.index}"><div id="prefixProgressBar" class="prefix-progress-bar" style="width:${Math.round((this.index / this.exercises.length) * 100)}%"></div></div>
-                <article class="prefix-question prefix-enter"><p class="prefix-group">${this.escapeHtml(exercise.group_label_tr || '')}</p><p class="prefix-sentence">${this.escapeHtml(this.promptFor(exercise))}</p>
+                <article class="prefix-question"><p class="prefix-group">${this.escapeHtml(exercise.group_label_tr || '')}</p><p class="prefix-sentence">${this.escapeHtml(this.promptFor(exercise))}</p>
                 <div class="prefix-options" role="group" aria-label="Rusça fiil seçenekleri">${options}</div>
                 <p id="prefixHint" class="prefix-hint hidden"></p>
                 <div class="prefix-actions"><button id="prefixHintButton" type="button">İpucu</button><button id="prefixCheck" class="next-btn" type="button" disabled>Kontrol et</button></div>
@@ -163,15 +152,10 @@
             if (bar?.style) bar.style.width = `${Math.round(((this.index + 1) / this.exercises.length) * 100)}%`;
         }
 
-        pick(list) {
-            return list[Math.floor(this.rng() * list.length)] ?? list[0];
-        }
-
         renderFeedback(exercise, outcome) {
             const feedback = this.document.getElementById('prefixFeedback');
             feedback.classList.add(outcome === 'correct' ? 'prefix-feedback-correct' : 'prefix-feedback-wrong');
-            const streak = outcome === 'correct' && this.streak >= 3 ? ` (${this.streak} üst üste)` : '';
-            const label = outcome === 'correct' ? `${this.pick(PRAISE)}${streak}` : outcome === 'incorrect' ? this.pick(ENCOURAGE) : 'Bu yanıt için sonuç belirlenemedi; içerik incelemesi gerekli.';
+            const label = outcome === 'correct' ? 'Doğru.' : outcome === 'incorrect' ? 'Yanlış seçim.' : 'Bu yanıt için sonuç belirlenemedi; içerik incelemesi gerekli.';
             const candidate = exercise.is_candidate ? `<p class="prefix-candidate">${CANDIDATE_NOTE}</p>` : '';
             feedback.innerHTML = `<strong>${label}</strong><p>${this.escapeHtml(exercise.completed_sentence_ru)}</p><p><strong>Türkçesi:</strong> ${this.escapeHtml(exercise.meaning_tr)}</p><p>${this.escapeHtml(exercise.usage_note_tr)}</p>${candidate}`;
             feedback.classList.remove('hidden');
@@ -194,9 +178,7 @@
             const wrong = this.attempts.filter(attempt => attempt.outcome === 'incorrect').length;
             const total = this.attempts.length || 1;
             const percent = Math.round((correct / total) * 100);
-            const stars = percent >= 90 ? '⭐⭐⭐' : percent >= 60 ? '⭐⭐' : '⭐';
-            const message = percent >= 90 ? 'Harikasın, önekler oturuyor!' : percent >= 60 ? 'İyi gidiyorsun, bir tur daha!' : 'Tekrar ettikçe oturacak.';
-            this.getContainer().innerHTML = `<div class="prefix-header"><h2>Çalışma tamamlandı</h2></div><div class="prefix-summary"><p class="prefix-stars" aria-hidden="true">${stars}</p><p class="prefix-percent">%${percent}</p><p>${this.escapeHtml(message)}</p><p>${this.attempts.length} soru · ${correct} doğru · ${wrong} yanlış · en uzun seri ${this.bestStreak}</p><button id="prefixRestart" class="next-btn" type="button">Tekrar çalış</button><button id="prefixSummaryExit" class="modal-btn" type="button">Ana menüye dön</button></div>`;
+            this.getContainer().innerHTML = `<div class="prefix-header"><h2>Çalışma tamamlandı</h2></div><div class="prefix-summary"><p class="prefix-percent">%${percent}</p><p>${this.attempts.length} soru · ${correct} doğru · ${wrong} yanlış · en uzun seri ${this.bestStreak}</p><button id="prefixRestart" class="next-btn" type="button">Tekrar çalış</button><button id="prefixSummaryExit" class="modal-btn" type="button">Ana menüye dön</button></div>`;
             this.document.getElementById('prefixRestart')?.addEventListener('click', () => this.startSession(this.exercises.length));
             this.document.getElementById('prefixSummaryExit')?.addEventListener('click', () => this.exit());
         }
