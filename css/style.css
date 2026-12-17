@@ -3607,3 +3607,46 @@ body {
 .prefix-example p {
     margin: 0.35rem 0 0;
 }
+
+/* Ana menü: geniş ekranda da kompakt kartlar (ikon solda, başlık ve açıklama yan yana) */
+@media (min-width: 481px) {
+    .main-menu .mode-grid {
+        gap: 0.6rem;
+    }
+
+    .main-menu .mode-card {
+        display: grid;
+        grid-template-columns: 2.2rem minmax(0, 1fr);
+        grid-template-areas: "icon title" "icon desc";
+        column-gap: 0.75rem;
+        row-gap: 0.1rem;
+        align-items: center;
+        justify-items: start;
+        padding: 0.7rem 0.9rem;
+        border-radius: 14px;
+        border-bottom-width: 3px;
+        text-align: left;
+    }
+
+    .main-menu .mode-icon {
+        grid-area: icon;
+        margin: 0;
+        font-size: 1.5rem;
+        line-height: 1;
+        justify-self: center;
+    }
+
+    .main-menu .mode-title {
+        grid-area: title;
+        font-size: 0.95rem;
+    }
+
+    .main-menu .mode-desc {
+        grid-area: desc;
+        max-width: 100%;
+        overflow: hidden;
+        font-size: 0.7rem;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+}
